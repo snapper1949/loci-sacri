@@ -1,0 +1,811 @@
+import { places, kindLabels, certaintyLabels } from "./data.js";
+import { photoFor, referencesFor } from "./sources.js";
+import { sections as placeSections } from "./sections.js";
+import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
+
+const app = document.querySelector("#app");
+const listEl = document.querySelector("#list");
+const detailEl = document.querySelector("#detail");
+const toolsEl = document.querySelector("#tools");
+const countEl = document.querySelector("#count");
+const searchEl = document.querySelector("#search");
+const regionEl = document.querySelector("#region");
+const keyToggle = document.querySelector("#key-toggle");
+const keyBody = document.querySelector("#key-body");
+const resetBtn = document.querySelector("#reset-view");
+
+const state = {
+  query: "",
+  kind: "all",
+  region: "all",
+  selectedId: null,
+};
+
+const byId = new Map(places.map((place) => [place.id, place]));
+
+function fold(value) {
+  return value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "");
+}
+
+function haystack(place) {
+  return fold(
+    [
+      place.name,
+      place.italianName,
+      place.city,
+      place.region,
+      place.relic,
+      place.summary,
+      place.saints.join(" "),
+      (place.aliases || []).join(" "),
+    ].join(" ")
+  );
+}
+
+const indexed = places.map((place) => ({ place, text: haystack(place) }));
+
+function filtered() {
+  const query = fold(state.query.trim());
+  return indexed
+    .filter(({ place, text }) => {
+      if (state.kind !== "all" && !place.kinds.includes(state.kind)) return false;
+      if (state.region !== "all" && place.region !== state.region) return false;
+      if (query && !text.includes(query)) return false;
+      return true;
+    })
+    .map(({ place }) => place);
+}
+
+function fillRegions() {
+  const regions = [...new Set(places.map((place) => place.region))].sort((a, b) =>
+    a.localeCompare(b)
+  );
+  regionEl.innerHTML = "";
+  const all = document.createElement("option");
+  all.value = "all";
+  all.textContent = "All regions";
+  regionEl.append(all);
+  for (const region of regions) {
+    const option = document.createElement("option");
+    option.value = region;
+    option.textContent = region;
+    regionEl.append(option);
+  }
+}
+
+function renderList() {
+  const items = filtered();
+  const kindLabel = state.kind === "all" ? "" : kindLabels[state.kind];
+  const regionLabel = state.region === "all" ? "" : state.region;
+  const bits = [`${items.length} ${items.length === 1 ? "place" : "places"}`];
+  if (kindLabel) bits.push(kindLabel);
+  if (regionLabel) bits.push(regionLabel);
+  countEl.textContent = bits.join(" · ");
+
+  listEl.replaceChildren();
+  if (!items.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.innerHTML = "";
+    const text = document.createElement("p");
+    text.textContent = "Nothing in the guide matches that. Try a saint, a city, or clear the filters.";
+    const clear = document.createElement("button");
+    clear.type = "button";
+    clear.textContent = "Clear filters";
+    clear.addEventListener("click", () => {
+      state.query = "";
+      state.kind = "all";
+      state.region = "all";
+      searchEl.value = "";
+      regionEl.value = "all";
+      document.querySelectorAll(".filters button").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.kind === "all" ? "true" : "false");
+      });
+      renderList();
+      syncMarkers();
+    });
+    empty.append(text, clear);
+    listEl.append(empty);
+    return;
+  }
+
+  for (const place of items) {
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "card";
+    card.dataset.id = place.id;
+    card.setAttribute("role", "listitem");
+    if (place.id === state.selectedId) card.setAttribute("aria-current", "true");
+
+    const kicker = document.createElement("span");
+    kicker.className = "kicker";
+    kicker.textContent = `${place.city} · ${place.region}`;
+
+    const title = document.createElement("span");
+    title.className = "card-title";
+    title.textContent = place.name;
+
+    const summary = document.createElement("span");
+    summary.className = "card-summary";
+    summary.textContent = place.summary;
+
+    const tags = document.createElement("span");
+    tags.className = "tags";
+    for (const kind of place.kinds) {
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = kindLabels[kind];
+      tags.append(tag);
+    }
+
+    card.append(kicker, title, summary, tags);
+    card.addEventListener("click", () => selectPlace(place.id, { fromList: true }));
+    listEl.append(card);
+  }
+}
+
+function externalLink(text, href) {
+  const a = document.createElement("a");
+  a.href = href;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  a.textContent = text;
+  return a;
+}
+
+function photoFigure(place) {
+  const photo = photoFor(place.id);
+  if (!photo) return null;
+  const figure = document.createElement("figure");
+  figure.className = "photo";
+  const frame = document.createElement("div");
+  frame.className = "photo-frame";
+  const img = document.createElement("img");
+  img.src = photo.src;
+  img.alt = place.name;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.addEventListener("error", () => {
+    frame.replaceChildren(externalLink("View the photo on Wikimedia Commons", photo.page));
+    frame.classList.add("is-missing");
+  });
+  frame.append(img);
+  const caption = document.createElement("figcaption");
+  caption.append(
+    document.createTextNode("Photo: "),
+    externalLink(photo.by, photo.page),
+    document.createTextNode(" · "),
+    externalLink(photo.license, photo.licenseUrl),
+    document.createTextNode(" · Wikimedia Commons")
+  );
+  figure.append(frame, caption);
+  return figure;
+}
+
+function referencesSection(place) {
+  const refs = referencesFor(place.id);
+  if (!refs.length) return null;
+  const section = document.createElement("section");
+  section.className = "refs";
+  const heading = document.createElement("h3");
+  heading.textContent = "References";
+  const list = document.createElement("ol");
+  for (const [label, href] of refs) {
+    const item = document.createElement("li");
+    item.append(externalLink(label, href));
+    list.append(item);
+  }
+  const note = document.createElement("p");
+  note.textContent = "Check the shrine’s own site before a visit. Hours and access change.";
+  section.append(heading, list, note);
+  return section;
+}
+
+function pageSection(key, heading, paragraphs, lead) {
+  if (!paragraphs?.length && !lead) return null;
+  const section = document.createElement("section");
+  section.className = `section section-${key}`;
+  const h = document.createElement("h3");
+  h.textContent = heading;
+  section.append(h);
+  if (lead) section.append(lead);
+  for (const text of paragraphs || []) {
+    const p = document.createElement("p");
+    p.textContent = text;
+    section.append(p);
+  }
+  return section;
+}
+
+function renderDetail(place) {
+  detailEl.replaceChildren();
+  const back = document.createElement("button");
+  back.type = "button";
+  back.className = "back";
+  back.textContent = "All places";
+  back.addEventListener("click", () => clearSelection());
+
+  const title = document.createElement("h2");
+  title.textContent = place.name;
+
+  const italian = document.createElement("p");
+  italian.className = "italian";
+  italian.textContent = place.italianName;
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const where = document.createElement("span");
+  where.textContent = `${place.city} · ${place.region}`;
+  const era = document.createElement("span");
+  era.textContent = place.era;
+  const badge = document.createElement("span");
+  badge.className = `badge ${place.certainty}`;
+  badge.textContent = certaintyLabels[place.certainty];
+  meta.append(where, era, badge);
+
+  const callout = document.createElement("div");
+  callout.className = "callout";
+  const label = document.createElement("span");
+  label.textContent = "Venerated here";
+  const relic = document.createElement("p");
+  relic.textContent = place.relic;
+  callout.append(label, relic);
+
+  const sec = placeSections[place.id] || { overview: [place.summary], history: place.account || [] };
+  const blocks = [
+    pageSection("overview", "Overview", sec.overview),
+    pageSection("history", "History", sec.history),
+    pageSection("relics", "Relics, remains and tombs", sec.relics, callout),
+    pageSection("art", "Art", sec.art),
+    pageSection("visit", "Visiting as a pilgrim", sec.visit),
+  ].filter(Boolean);
+
+  const visit = document.createElement("section");
+  visit.className = "section where";
+  const visitHeading = document.createElement("h3");
+  visitHeading.textContent = "Finding it";
+  const visitText = document.createElement("p");
+  visitText.textContent = sec.where || place.where;
+  visit.append(visitHeading, visitText);
+
+  const photo = photoFigure(place);
+  const refs = referencesSection(place);
+
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...blocks, visit, ...(refs ? [refs] : []));
+  detailEl.hidden = false;
+  listEl.hidden = true;
+  toolsEl.hidden = true;
+  detailEl.scrollTop = 0;
+  document.title = `${place.name} — Loci Sacri`;
+}
+
+function clearSelection({ updateHash = true } = {}) {
+  state.selectedId = null;
+  state.churchId = null;
+  syncChurchHighlight();
+  detailEl.hidden = true;
+  detailEl.replaceChildren();
+  listEl.hidden = false;
+  toolsEl.hidden = false;
+  document.title = "Loci Sacri — Relics and church history of Italy";
+  if (updateHash && location.hash) {
+    history.pushState(null, "", location.pathname + location.search);
+  }
+  if (window.matchMedia("(max-width: 860px)").matches) {
+    setMobileView("places");
+  }
+  renderList();
+  syncMarkers();
+}
+
+function selectPlace(id, { fromList = false, fly = true } = {}) {
+  const place = byId.get(id);
+  if (!place) return;
+  state.selectedId = id;
+  state.churchId = null;
+  syncChurchHighlight();
+  renderDetail(place);
+  renderList();
+  const url = new URL(location.href);
+  url.hash = id;
+  if (location.hash !== `#${id}`) history.pushState(null, "", url);
+  const mapVisible = map.getSize().x > 40;
+  syncMarkers({ fly: fly && mapVisible });
+  if (window.matchMedia("(max-width: 860px)").matches) {
+    setMobileView("detail");
+  } else if (fromList) {
+    detailEl.querySelector(".back")?.focus();
+  }
+}
+
+function setMobileView(view) {
+  const hadSize = map.getSize().x > 40;
+  app.classList.remove("view-places", "view-map", "view-detail");
+  app.classList.add(`view-${view}`);
+  document.querySelectorAll(".dock button").forEach((button) => {
+    const pressed =
+      button.dataset.view === "map" ? view === "map" : view !== "map";
+    button.setAttribute("aria-pressed", pressed ? "true" : "false");
+  });
+  if (view === "map") {
+    requestAnimationFrame(() => {
+      map.invalidateSize();
+      if (!hadSize && !state.selectedId) showItaly();
+      if (!hadSize && state.selectedId) {
+        const place = byId.get(state.selectedId);
+        map.setView([place.lat, place.lng], 14);
+      }
+    });
+  }
+}
+
+const map = L.map("map", {
+  zoomControl: false,
+  attributionControl: false,
+  minZoom: 5,
+  maxZoom: 16,
+});
+
+L.control.zoom({ position: "bottomright" }).addTo(map);
+L.control
+  .attribution({ position: "bottomleft", prefix: false })
+  .addAttribution('Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ')
+  .addTo(map);
+
+const esriBase = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  { maxZoom: 16, maxNativeZoom: 16 }
+);
+const esriLabels = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+  { maxZoom: 16, maxNativeZoom: 16, pane: "shadowPane" }
+);
+const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 });
+
+let fellBack = false;
+esriBase.on("tileerror", () => {
+  if (fellBack) return;
+  fellBack = true;
+  map.removeLayer(esriBase);
+  map.removeLayer(esriLabels);
+  osm.addTo(map);
+});
+esriBase.addTo(map);
+esriLabels.addTo(map);
+
+const cluster = L.markerClusterGroup({
+  showCoverageOnHover: false,
+  maxClusterRadius: 46,
+  spiderfyOnMaxZoom: true,
+  iconCreateFunction(group) {
+    return L.divIcon({
+      html: `<span class="cluster-pin">${group.getChildCount()}</span>`,
+      className: "cluster-shell",
+      iconSize: [38, 38],
+      iconAnchor: [19, 19],
+    });
+  },
+});
+map.addLayer(cluster);
+
+const markers = new Map();
+
+function pinIcon(active) {
+  return L.divIcon({
+    className: "pin-shell",
+    html: `<span class="pin-dot${active ? " is-active" : ""}"></span>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+  });
+}
+
+function italyBounds() {
+  return L.latLngBounds(places.map((place) => [place.lat, place.lng])).pad(0.18);
+}
+
+function showItaly() {
+  map.invalidateSize();
+  map.fitBounds(italyBounds(), { padding: [28, 28], animate: !reduceMotion() });
+}
+
+function frameResults() {
+  const items = filtered();
+  if (!items.length) return;
+  const unfiltered =
+    state.kind === "all" && state.region === "all" && !state.query.trim();
+  if (unfiltered) {
+    showItaly();
+    return;
+  }
+  if (items.length === 1) {
+    const place = items[0];
+    if (reduceMotion()) map.setView([place.lat, place.lng], 12);
+    else map.flyTo([place.lat, place.lng], 12, { duration: 0.7 });
+    return;
+  }
+  map.fitBounds(L.latLngBounds(items.map((place) => [place.lat, place.lng])).pad(0.3), {
+    padding: [40, 40],
+    maxZoom: 11,
+    animate: !reduceMotion(),
+  });
+}
+
+function reduceMotion() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function syncMarkers({ fly = false } = {}) {
+  const visible = new Set(filtered().map((place) => place.id));
+  cluster.clearLayers();
+  for (const place of places) {
+    if (!visible.has(place.id)) continue;
+    let marker = markers.get(place.id);
+    const active = place.id === state.selectedId;
+    if (!marker) {
+      marker = L.marker([place.lat, place.lng], { icon: pinIcon(active), title: place.name });
+      marker.bindTooltip(place.name, { direction: "top", offset: [0, -8] });
+      marker.on("click", () => selectPlace(place.id));
+      markers.set(place.id, marker);
+    } else {
+      marker.setIcon(pinIcon(active));
+    }
+    cluster.addLayer(marker);
+  }
+  if (state.selectedId && visible.has(state.selectedId) && fly) {
+    const place = byId.get(state.selectedId);
+    const zoom = place.region === "Lazio" || place.city === "Venice" ? 15 : 13;
+    if (reduceMotion()) map.setView([place.lat, place.lng], zoom);
+    else map.flyTo([place.lat, place.lng], zoom, { duration: 0.8 });
+  }
+}
+
+/* ---------- Every church in Italy (from Wikidata), shown when zoomed in ---------- */
+
+const CHURCH_ZOOM = 13;
+const churchRenderer = L.canvas({ padding: 0.3 });
+const churchLayer = L.layerGroup().addTo(map);
+const churchMarkers = new Map();
+const churchData = new Map();
+let churchRun = 0;
+let churchTimer = null;
+
+const ChurchHint = L.Control.extend({
+  options: { position: "topleft" },
+  onAdd() {
+    const el = L.DomUtil.create("div", "church-hint");
+    L.DomEvent.disableClickPropagation(el);
+    return el;
+  },
+});
+const churchHint = new ChurchHint().addTo(map);
+
+function setChurchHint(text) {
+  const el = churchHint.getContainer();
+  el.textContent = text;
+  el.hidden = !text;
+}
+
+function churchIdFromHash(hash) {
+  const match = /^church-(Q\d+)$/.exec(hash || "");
+  return match ? match[1] : null;
+}
+
+/** Skip Wikidata churches that sit on top of one of the guide's own places. */
+function nearCuratedPlace(church) {
+  const here = L.latLng(church.lat, church.lng);
+  for (const place of places) {
+    if (Math.abs(place.lat - church.lat) > 0.002 || Math.abs(place.lng - church.lng) > 0.003) continue;
+    if (here.distanceTo([place.lat, place.lng]) < 60) return true;
+  }
+  return false;
+}
+
+function churchStyle(active) {
+  return active
+    ? { radius: 8, color: "#4a1522", weight: 2, fillColor: "#c6a56a", fillOpacity: 1 }
+    : { radius: 5, color: "#fbf8f3", weight: 1.5, fillColor: "#2f4a40", fillOpacity: 0.9 };
+}
+
+function syncChurchHighlight() {
+  for (const [qid, marker] of churchMarkers) marker.setStyle(churchStyle(qid === state.churchId));
+}
+
+async function refreshChurches() {
+  const run = ++churchRun;
+  if (map.getZoom() < CHURCH_ZOOM) {
+    churchLayer.clearLayers();
+    churchMarkers.clear();
+    setChurchHint("Zoom in to see every church");
+    return;
+  }
+  setChurchHint("Loading churches…");
+  let churches;
+  try {
+    churches = await churchesIn(map.getBounds().pad(0.2));
+  } catch {
+    if (run === churchRun) setChurchHint("Churches could not load. Check your connection.");
+    return;
+  }
+  if (run !== churchRun) return;
+  const keep = new Set();
+  for (const church of churches) {
+    if (nearCuratedPlace(church)) continue;
+    keep.add(church.q);
+    churchData.set(church.q, church);
+    if (churchMarkers.has(church.q)) continue;
+    const marker = L.circleMarker([church.lat, church.lng], {
+      ...churchStyle(church.q === state.churchId),
+      renderer: churchRenderer,
+    });
+    marker.bindTooltip(church.name, { direction: "top", offset: [0, -6] });
+    marker.on("click", () => openChurch(church));
+    churchMarkers.set(church.q, marker);
+    churchLayer.addLayer(marker);
+  }
+  for (const [qid, marker] of churchMarkers) {
+    if (keep.has(qid) || qid === state.churchId) continue;
+    churchLayer.removeLayer(marker);
+    churchMarkers.delete(qid);
+  }
+  setChurchHint(`${keep.size.toLocaleString()} churches in view`);
+}
+
+function queueChurches() {
+  clearTimeout(churchTimer);
+  churchTimer = setTimeout(refreshChurches, 250);
+}
+map.on("moveend", queueChurches);
+
+function commonsPhoto(file) {
+  if (!file) return null;
+  return {
+    src: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=960`,
+    page: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file)}`,
+  };
+}
+
+function churchPhoto(church) {
+  const photo = commonsPhoto(church.img);
+  if (!photo) return null;
+  const figure = document.createElement("figure");
+  figure.className = "photo";
+  const frame = document.createElement("div");
+  frame.className = "photo-frame";
+  const img = document.createElement("img");
+  img.src = photo.src;
+  img.alt = church.name;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.addEventListener("error", () => {
+    frame.replaceChildren(externalLink("View the photo on Wikimedia Commons", photo.page));
+    frame.classList.add("is-missing");
+  });
+  frame.append(img);
+  const caption = document.createElement("figcaption");
+  caption.append(
+    document.createTextNode("Photo: Wikimedia Commons · "),
+    externalLink("author and license", photo.page)
+  );
+  figure.append(frame, caption);
+  return figure;
+}
+
+function churchFacts(church) {
+  const rows = [
+    ["Built", church.y ? (church.y < 0 ? `${-church.y} BC` : String(church.y)) : ""],
+    ["Dedicated to", church.de],
+    ["Style", church.st],
+    ["Architect", church.ar],
+    ["Heritage status", church.he],
+  ].filter(([, value]) => value);
+  if (!rows.length) return null;
+  const list = document.createElement("dl");
+  list.className = "facts";
+  for (const [label, value] of rows) {
+    const dt = document.createElement("dt");
+    dt.textContent = label;
+    const dd = document.createElement("dd");
+    dd.textContent = value;
+    list.append(dt, dd);
+  }
+  return list;
+}
+
+function churchReferences(church) {
+  const refs = [];
+  if (church.site) refs.push(["Official website", church.site]);
+  if (church.we) refs.push([`Wikipedia (English): ${church.we}`, wikiUrl("en", church.we)]);
+  if (church.wi) refs.push([`Wikipedia (Italian): ${church.wi}`, wikiUrl("it", church.wi)]);
+  refs.push([`Wikidata: ${church.q}`, `https://www.wikidata.org/wiki/${church.q}`]);
+  const section = document.createElement("section");
+  section.className = "refs";
+  const heading = document.createElement("h3");
+  heading.textContent = "References";
+  const list = document.createElement("ol");
+  for (const [label, href] of refs) {
+    const item = document.createElement("li");
+    item.append(externalLink(label, href));
+    list.append(item);
+  }
+  const note = document.createElement("p");
+  note.textContent =
+    "Facts on this page come from Wikidata and Wikipedia, which volunteers edit. Check Mass times and opening hours with the parish before a visit.";
+  section.append(heading, list, note);
+  return section;
+}
+
+async function renderChurch(church) {
+  detailEl.replaceChildren();
+  const back = document.createElement("button");
+  back.type = "button";
+  back.className = "back";
+  back.textContent = "All places";
+  back.addEventListener("click", () => clearSelection());
+
+  const title = document.createElement("h2");
+  title.textContent = church.name;
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  if (church.town) {
+    const where = document.createElement("span");
+    where.textContent = church.town;
+    meta.append(where);
+  }
+  const badge = document.createElement("span");
+  badge.className = "badge church";
+  badge.textContent = "Church";
+  meta.append(badge);
+
+  const facts = churchFacts(church);
+
+  const about = document.createElement("div");
+  about.className = "account";
+  const hasArticle = church.we || church.wi;
+  const loading = document.createElement("p");
+  loading.className = "muted";
+  loading.textContent = hasArticle ? "Loading the Wikipedia summary…" : "";
+  if (hasArticle) about.append(loading);
+
+  const photo = churchPhoto(church);
+  detailEl.append(back, ...(photo ? [photo] : []), title, meta, ...(facts ? [facts] : []), about, churchReferences(church));
+  detailEl.hidden = false;
+  listEl.hidden = true;
+  toolsEl.hidden = true;
+  detailEl.scrollTop = 0;
+  document.title = `${church.name} — Loci Sacri`;
+
+  if (!hasArticle) {
+    const none = document.createElement("p");
+    none.className = "muted";
+    none.textContent =
+      "No encyclopedia article describes this church yet, so the guide shows only the facts recorded on Wikidata.";
+    about.append(none);
+    return;
+  }
+  const summary = await wikipediaSummary(church);
+  if (state.churchId !== church.q) return;
+  about.replaceChildren();
+  if (!summary) {
+    loading.textContent = "The Wikipedia summary could not load. The article is linked below.";
+    about.append(loading);
+    return;
+  }
+  const label = document.createElement("span");
+  label.className = "source-label";
+  label.textContent = `From Wikipedia (${summary.lang === "en" ? "English" : "Italian"})`;
+  const text = document.createElement("p");
+  text.textContent = summary.text;
+  const credit = document.createElement("p");
+  credit.className = "muted";
+  credit.append(
+    document.createTextNode("Text under "),
+    externalLink("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
+    document.createTextNode(". "),
+    externalLink("Read the full article", summary.url || wikiUrl(summary.lang, summary.lang === "en" ? church.we : church.wi))
+  );
+  about.append(label, text, credit);
+}
+
+function openChurch(church, { fly = false } = {}) {
+  state.selectedId = null;
+  state.churchId = church.q;
+  churchData.set(church.q, church);
+  renderList();
+  syncMarkers();
+  syncChurchHighlight();
+  const hash = `#church-${church.q}`;
+  if (location.hash !== hash) history.pushState(null, "", hash);
+  renderChurch(church);
+  if (fly) map.setView([church.lat, church.lng], 16);
+  if (window.matchMedia("(max-width: 860px)").matches) setMobileView("detail");
+}
+
+async function openChurchById(qid) {
+  const church = churchData.get(qid) || (await churchById(qid));
+  if (church) openChurch(church, { fly: true });
+}
+
+fillRegions();
+renderList();
+syncMarkers();
+showItaly();
+refreshChurches();
+
+document.querySelectorAll(".filters button").forEach((button) => {
+  button.addEventListener("click", () => {
+    state.kind = button.dataset.kind;
+    document.querySelectorAll(".filters button").forEach((other) => {
+      other.setAttribute("aria-pressed", other === button ? "true" : "false");
+    });
+    if (state.selectedId) clearSelection();
+    else {
+      renderList();
+      syncMarkers();
+    }
+    frameResults();
+  });
+});
+
+searchEl.addEventListener("input", () => {
+  state.query = searchEl.value;
+  if (state.selectedId) {
+    state.selectedId = null;
+    detailEl.hidden = true;
+    listEl.hidden = false;
+    toolsEl.hidden = false;
+    if (location.hash) history.pushState(null, "", location.pathname + location.search);
+  }
+  renderList();
+  syncMarkers();
+  frameResults();
+});
+
+regionEl.addEventListener("change", () => {
+  state.region = regionEl.value;
+  if (state.selectedId) clearSelection();
+  else {
+    renderList();
+    syncMarkers();
+  }
+  frameResults();
+});
+
+keyToggle.addEventListener("click", () => {
+  const open = keyBody.hidden;
+  keyBody.hidden = !open;
+  keyToggle.setAttribute("aria-expanded", open ? "true" : "false");
+});
+
+resetBtn.addEventListener("click", showItaly);
+
+document.querySelectorAll(".dock button").forEach((button) => {
+  button.addEventListener("click", () => {
+    if (button.dataset.view === "map") setMobileView("map");
+    else setMobileView(state.selectedId ? "detail" : "places");
+  });
+});
+
+window.addEventListener("hashchange", () => {
+  const id = location.hash.replace("#", "");
+  if (!id) {
+    if (state.selectedId || state.churchId) clearSelection({ updateHash: false });
+    return;
+  }
+  if (byId.has(id) && id !== state.selectedId) selectPlace(id);
+  const qid = churchIdFromHash(id);
+  if (qid && qid !== state.churchId) openChurchById(qid);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && (state.selectedId || state.churchId)) clearSelection();
+});
+
+const initial = location.hash.replace("#", "");
+if (byId.has(initial)) selectPlace(initial, { fly: true });
+else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
+
+window.addEventListener("resize", () => map.invalidateSize());

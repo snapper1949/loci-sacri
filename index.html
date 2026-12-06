@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loci Sacri — Relics and church history of Italy</title>
+    <meta
+      name="description"
+      content="A guide to the shrines of Italy: tombs and relics of the saints, and the churches that hold the Church’s memory. The map begins in Italy."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4a1522" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Loci Sacri" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,520;0,9..144,640;1,9..144,520&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app view-places" id="app">
+      <aside class="panel" id="panel">
+        <header class="mast">
+          <p class="eyebrow">Chapter I · Italy</p>
+          <h1>Loci Sacri</h1>
+          <p class="lede">
+            A thorough map of Italy’s major tombs, relics, and sacred history.
+            The first chapter of a guide that can grow beyond Italy.
+          </p>
+        </header>
+
+        <div class="tools" id="tools">
+          <label class="search">
+            <span class="sr-only">Search places</span>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search a saint, city, or church"
+              autocomplete="off"
+            />
+          </label>
+          <div class="filters" role="group" aria-label="Kind of place">
+            <button type="button" data-kind="all" aria-pressed="true">All</button>
+            <button type="button" data-kind="remains" aria-pressed="false">Remains</button>
+            <button type="button" data-kind="relics" aria-pressed="false">Relics</button>
+            <button type="button" data-kind="history" aria-pressed="false">History</button>
+          </div>
+          <div class="tool-row">
+            <label class="region">
+              <span>Region</span>
+              <select id="region"></select>
+            </label>
+            <p class="count" id="count" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="list" id="list" role="list"></div>
+        <article class="detail" id="detail" hidden></article>
+
+        <footer class="key">
+          <button type="button" class="key-toggle" id="key-toggle" aria-expanded="false">
+            How the labels work
+          </button>
+          <div class="key-body" id="key-body" hidden>
+            <p><strong>Documented.</strong> The shrine’s record of keeping this tomb or relic is well attested.</p>
+            <p><strong>Tradition.</strong> A long Church account. The place exists to honor it.</p>
+            <p><strong>Contested.</strong> Historians disagree about origin or identity. The shrine is real either way.</p>
+            <p>These are the major public shrines. Zoom in and every other church recorded on Wikidata appears as a small green dot, with facts and a Wikipedia summary where one exists.</p>
+            <p>Opening hours are not listed. They change, and some relics are shown only on certain days.</p>
+          </div>
+        </footer>
+      </aside>
+
+      <main class="stage">
+        <div id="map" role="region" aria-label="Map of sacred places in Italy"></div>
+        <button type="button" class="reset-view" id="reset-view">Show Italy</button>
+      </main>
+
+      <nav class="dock" aria-label="Switch view">
+        <button type="button" data-view="places" aria-pressed="true">Places</button>
+        <button type="button" data-view="map" aria-pressed="false">Map</button>
+      </nav>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script type="module" src="src/app.js?v=5"></script>
+    <script>
+      if ("serviceWorker" in navigator && location.protocol === "https:") {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      }
+    </script>
+  </body>
+</html>
