@@ -89,34 +89,43 @@ export const sections = {
  },
  "maggiore": {
   "overview": [
-   "Rome’s great Marian basilica: the crib, the icon, and the tomb of Pope Francis."
+   "The greatest church of Mary in Rome and one of the four papal basilicas. It keeps the icon Salus Populi Romani, relics of the manger of Bethlehem, and since 2025 the tomb of Pope Francis."
   ],
   "history": [
-   "The basilica is one of the oldest churches in Rome dedicated to Mary. Its fifth-century mosaics still run above the columns of the nave.",
-   "The slab is inscribed only FRANCISCUS. He chose this church, rather than St. Peter’s, to be near the icon."
+   "After the Council of Ephesus in 431 proclaimed Mary the Mother of God, Pope Sixtus III built this basilica on the Esquiline Hill. A later legend says Mary chose the site by making snow fall here on a summer night, 5 August, in the time of Pope Liberius. Its plan and its 5th-century mosaics have survived through every rebuilding.",
+   "Popes enriched it for centuries. Sixtus V and Paul V each added a great domed chapel around 1600. On Christmas night in 1538, St. Ignatius of Loyola celebrated his first Mass at the chapel of the crib. Pope Francis visited the icon of Mary before and after each of his journeys, and he asked to be buried here rather than in St. Peter’s."
   ],
   "relics": [
-   "Under the high altar, a crystal reliquary holds pieces of wood venerated as the manger from Bethlehem.",
-   "Pope Francis was buried here on 26 April 2025, in a niche beside that chapel. St. Pius V, the pope of Lepanto, lies in the Sistine Chapel of this basilica, the chapel Sixtus V built here."
+   "Under the high altar, in a crystal reliquary, are pieces of wood venerated as the manger of Bethlehem, the Sacra Culla. Tradition also places relics of St. Jerome, who translated the Bible in Bethlehem, in the basilica.",
+   "Pope Francis was buried on 26 April 2025 in a niche in the left aisle, between the Pauline and Sforza chapels. The plain slab is inscribed only FRANCISCUS. St. Pius V, the pope of the Rosary and Lepanto, lies in the Sistine Chapel, opposite Sixtus V. Gian Lorenzo Bernini is buried under a simple slab near the high altar."
   ],
   "art": [
-   "In the Pauline Chapel hangs Salus Populi Romani, the icon of Mary that popes have turned to for the city."
+   "The 5th-century mosaics along the nave tell stories of Abraham, Moses, and Joshua, and those on the triumphal arch show the childhood of Christ. Jacopo Torriti’s apse mosaic of 1295 shows Christ crowning his mother. The coffered ceiling is said to be gilded with some of the first gold brought from the Americas. In the Pauline Chapel the icon Salus Populi Romani hangs over the altar among lapis lazuli and gilt bronze. The bell tower, at about 75 metres, is the tallest in Rome."
   ],
-  "visit": []
+  "visit": [
+   "On 5 August, the feast of Our Lady of the Snows, white petals are dropped from the ceiling during Mass. Christmas is the other great day. Many pilgrims pray first at the icon, as the popes do, and then at the tomb of Pope Francis. Confessions are heard throughout the day."
+  ],
+  "where": "On Piazza di Santa Maria Maggiore on the Esquiline, a ten-minute walk from Termini station. Security checks are at the side entrance. The tomb of Pope Francis is in the left aisle, before the Pauline Chapel.",
+  "written": true
  },
  "chains": {
   "overview": [
-   "The chains said to have bound Peter, kept beneath Michelangelo’s Moses."
+   "The church of St. Peter in Chains, which keeps chains venerated as those that bound the apostle in Jerusalem and in Rome. It also holds Michelangelo’s Moses."
   ],
   "history": [
-   "The shrine’s story is that a chain from Peter’s imprisonment in Jerusalem and a chain from the Mamertine prison in Rome fused into one when they were brought together."
+   "The Empress Eudoxia, wife of Valentinian III, had the church rebuilt around 440 to house the chains, and Pope Sixtus III consecrated it. The story says Eudoxia’s mother brought from Jerusalem the chain that bound Peter in Herod’s prison, from which an angel freed him (Acts 12). When Pope Leo the Great held it beside the chain from Peter’s Roman imprisonment, the two links joined into one. The church was restored in the 15th century, when Cardinal Giuliano della Rovere, later Pope Julius II, held its title."
   ],
   "relics": [
-   "The church’s name means St. Peter in Chains.",
-   "The chains are displayed in a reliquary under the altar. Most visitors come first for Michelangelo’s Moses, made for the tomb of Julius II and never finished as the full monument he planned. The relic and the sculpture share one nave, which is the odd, memorable fact of the visit."
+   "The chains are kept in a gilt bronze reliquary with glass sides, in the confession below the high altar. The feast of St. Peter in Chains, 1 August, is the day of special devotion. In the crypt a 4th-century sarcophagus holds relics venerated as those of the seven Maccabean brothers, Jewish martyrs of the Old Testament."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Michelangelo carved Moses around 1513 to 1515 for the tomb of Julius II. The tomb was meant to be the grandest in Rome, with some forty statues, but it was cut down over decades and finished here in 1545 with Moses at its centre, flanked by Leah and Rachel. Julius himself is buried in St. Peter’s. The horns on Moses’ head come from a Latin translation of Exodus describing his face shining as he came down from Sinai."
+  ],
+  "visit": [
+   "Many visitors come only for Moses. Pause first at the chains, and remember that in prison Peter slept so calmly that the angel had to strike him to wake him, while the church prayed for him. Then look at Moses as a man who also met God and lived to tell it."
+  ],
+  "where": "On Piazza di San Pietro in Vincoli on the Oppian Hill, up a flight of steps from Via Cavour. Metro B, Cavour or Colosseo.",
+  "written": true
  },
  "scala-santa": {
   "overview": [
@@ -140,17 +149,22 @@ export const sections = {
  },
  "cecilia": {
   "overview": [
-   "The martyr’s body, and Maderno’s sculpture of her as she was found."
+   "The church of St. Cecilia, virgin and martyr of Rome, built by tradition over her house. Her body lies under the altar, and a famous marble statue shows her as she was found in 1599."
   ],
   "history": [
-   "The saint became a patron of music centuries later, from a misread line in her passion about singing to God in her heart."
+   "The tradition says Cecilia was a Roman noblewoman who vowed her life to God, converted her husband Valerian and his brother Tiburtius, and was martyred with them in the 3rd century. Her executioners tried to suffocate her in the steam bath of her own house, then struck her three times with a sword. She lived for three days. A church stood over the house by the 5th century.",
+   "In 821 Pope Paschal I found her body in the catacomb of St. Callixtus and brought it here, rebuilding the church. In 1599, during works for the Jubilee, Cardinal Paolo Sfondrati opened her coffin, and witnesses described the body as whole. Benedictine nuns still keep the church."
   ],
   "relics": [
-   "Cecilia was first buried in the catacombs of St. Callixtus. Her body was later brought to this church in Trastevere, built over a Roman house the tradition calls her home. In 1599 Cardinal Sfondrati opened the tomb during works in the basilica and the body was described as incorrupt.",
-   "Stefano Maderno carved the marble figure in the sanctuary to match the position of the body as it was found: face down, hands extended, a cloth at the neck. The sculpture is the church’s true portrait."
+   "Her body rests in the crypt beneath the high altar, with those of Valerian, Tiburtius, and Popes Urban and Lucius. Excavations below the church show Roman houses and a room with heating pipes, venerated as the bath where she suffered."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Stefano Maderno’s marble statue, carved in 1600, lies under the altar in the position witnesses saw: on her side, face turned away, a gash at her neck, three fingers on one hand and one on the other, a confession of the Trinity. Above is Arnolfo di Cambio’s Gothic canopy of 1293. The 9th-century apse mosaic shows Pope Paschal with the square halo of a living person. In the nuns’ choir, open at set times, is Pietro Cavallini’s fresco of the Last Judgment of around 1293, one of the masterpieces of Roman painting."
+  ],
+  "visit": [
+   "Cecilia is patron of musicians, and on her feast, 22 November, the church fills with music. Try to time a visit for the hours when the nuns’ choir is open to see Cavallini’s Christ. The courtyard garden in front is one of the loveliest corners of Trastevere."
+  ],
+  "written": true
  },
  "agnese": {
   "overview": [
@@ -412,18 +426,23 @@ export const sections = {
  },
  "mark": {
   "overview": [
-   "The evangelist Venice took from Alexandria and built a republic around."
+   "The golden basilica of St. Mark the Evangelist, built to hold his body, stolen from Alexandria in 828. For a thousand years it was the chapel of the Doge and the soul of the Venetian Republic. Since 1807 it has been the cathedral of Venice."
   ],
   "history": [
-   "Doge and republic then rebuilt the state chapel, more than once, as Mark’s shrine. The present church was consecrated in 1094.",
-   "The identification rests on that ninth-century claim. The basilica was the doge’s chapel, not the city’s cathedral, until the nineteenth century. The cathedral was San Pietro di Castello. Mark’s church was the one that mattered."
+   "In 828 two Venetian merchants took a body they identified as Mark’s from his tomb in Alexandria and brought it home. The city’s story says they hid it under pork so Muslim customs officers would not look. A first church was finished in 832, rebuilt after a fire in 976, and the present church was consecrated in 1094. Venetian legend says that during the works the body was lost and then revealed again, on 25 June 1094, when a pillar opened.",
+   "The church was the Doge’s chapel, where Venice’s state ceremonies took place, while the bishop’s cathedral was San Pietro di Castello. When Napoleon ended the Republic, the patriarch’s seat was moved here in 1807."
   ],
   "relics": [
-   "In 828, Venetian merchants carried the body they identified as Mark the Evangelist out of Alexandria. The city’s own story says they hid the relics under pork so Muslim officials would not inspect the cargo.",
-   "What is certain is that Venice ordered its religion and its politics around these relics for a thousand years."
+   "The body of St. Mark rests under the high altar, beneath the Pala d’Oro. Its identity rests on the 9th-century account of its translation. In the left transept is the Madonna Nicopeia, a Byzantine icon brought from Constantinople after 1204 and long carried before Venetian armies. Venetians still pray to her today."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "More than 8,000 square metres of gold mosaic cover the domes and vaults, made over eight centuries: Pentecost, the Ascension, the Creation, the life of Mark. The Pala d’Oro behind the altar is a screen of gold, enamels, and jewels, finished in 1345. The four bronze horses brought from Constantinople in 1204 are now in the museum upstairs, with copies on the façade. The floor is a sea of marble inlay."
+  ],
+  "visit": [
+   "Entry is free, but booking a time online avoids the queue, and large bags are not allowed. The Pala d’Oro, museum, and treasury have tickets. Come to Mass or Vespers to see the mosaics lit and used as they were made to be. On 25 April, the feast of St. Mark, Venetian men give a red rosebud to the women they love."
+  ],
+  "where": "On Piazza San Marco. Vaporetto San Marco or San Zaccaria. The body is under the high altar, behind which is the Pala d’Oro.",
+  "written": true
  },
  "lucy": {
   "overview": [
@@ -656,19 +675,22 @@ export const sections = {
  },
  "apollinare": {
   "overview": [
-   "A lone basilica on the old port, with the bishop in the apse mosaic and under the altar."
+   "The great basilica of St. Apollinaris, first bishop of Ravenna, standing alone in the fields at Classe, the old port of the city. Its green and gold apse mosaic shows the saint praying among his flock."
   ],
   "history": [
-   "Apollinaris is the traditional first bishop of Ravenna, sent, the legend says, by Peter. This basilica was consecrated in the sixth century over the cemetery where he was venerated, when Ravenna was the capital of the Byzantine West.",
-   "Classe is also the place to feel how a capital moves on: the port silted, the city shrank toward Ravenna proper, and the church stayed in the fields. The mosaics are the documented glory. The identity of the grave is the city’s founding tradition."
+   "Tradition says Apollinaris was a disciple of St. Peter, sent from Antioch to preach in Ravenna, and that he died a martyr. He was buried in the cemetery at Classe, where the Roman fleet was based. Julianus Argentarius paid for this basilica, and Archbishop Maximian consecrated it on 9 May 549. The sea later retreated, the port silted up, and the church was left in the countryside. It is part of the UNESCO World Heritage Site of Ravenna."
   ],
   "relics": [
-   "The body is venerated under the high altar."
+   "Tradition places the relics of Apollinaris beneath the high altar. Along the aisles stand the marble sarcophagi of the archbishops of Ravenna, carved from the 5th to the 8th century with lambs, peacocks, and crosses. The feast of St. Apollinaris is 23 July."
   ],
   "art": [
-   "The apse mosaic shows him standing in a green field among sheep, the cross in a blue sky above him."
+   "The apse mosaic is a vision of the Transfiguration: a great jewelled cross in a starry blue disc, with Moses and Elijah in the clouds and three sheep for Peter, James, and John. Below, Apollinaris stands with his arms raised in prayer in a green paradise of trees and flowers, with twelve sheep for his faithful. The tall round bell tower is typical of Ravenna."
   ],
-  "visit": []
+  "visit": [
+   "Classe is about five kilometres south of Ravenna by bus or train. Come in the early morning or late afternoon, when the light falls on the mosaic. The spacious nave is nearly empty, so it is easy to stand under the cross and pray as the first Christians of Ravenna did."
+  ],
+  "where": "At Classe, about five kilometres south of Ravenna, on the road to Rimini. Bus 4 or the train to Classe station.",
+  "written": true
  },
  "monreale": {
   "overview": [
@@ -1017,17 +1039,22 @@ export const sections = {
  },
  "cosmedin-valentine": {
   "overview": [
-   "The Bocca della Verità church, and a skull called Valentine’s. Terni claims him too."
+   "A small medieval church by the ancient river port of Rome, famous for the Mouth of Truth in its portico. Inside, a side altar keeps a skull venerated as that of St. Valentine."
   ],
   "history": [
-   "The church is famous for the Bocca della Verità. Inside, a side altar keeps a skull long labeled as St. Valentine."
+   "The church grew out of a 6th-century welfare centre for the poor, a diaconia, by the old grain market. Greek monks and merchants made it their own, and it took the name Cosmedin from a Greek word for ornament. Pope Hadrian I enlarged it in the 8th century, and it was rebuilt in the 12th, when the slender Romanesque bell tower was added. Today it is the church of the Melkite Greek Catholic community in Rome, which celebrates the Byzantine liturgy here."
   ],
   "relics": [
-   "Rome’s station calendar knew a Valentine, a Roman priest, buried on the Flaminian Way. Terni has its own martyr Valentine and a basilica over a tomb. Dublin and other cities have also claimed relics.",
-   "More than one Valentine existed in the early lists, and the relics have been divided and renamed for centuries. This skull is a real object of devotion in a real church. That it is the Valentine of Terni, or the only Valentine, is contested. The Mouth of Truth is a Roman drain cover. The reliquary is the Christian layer."
+   "In a glass case on a side altar, crowned with flowers, is a skull long labelled as St. Valentine. Early records know more than one martyr Valentine: a Roman priest buried on the Via Flaminia, and a bishop of Terni with his own basilica. Relics attributed to Valentine are also kept in Terni, Dublin, and other places. This skull is a real object of devotion, but which Valentine it is, if any, is uncertain."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The church keeps its medieval interior almost whole: a Cosmatesque floor, marble choir enclosure and pulpits, and a Gothic canopy over the altar signed by Deodato di Cosma in 1294. The sacristy has a fragment of an 8th-century mosaic of the Adoration of the Magi from Old St. Peter’s. The Mouth of Truth in the portico is an ancient marble disc, probably a drain cover, which legend says will bite the hand of a liar."
+  ],
+  "visit": [
+   "The queue outside is for the Mouth of Truth. Go inside, where it is quiet, and hear the Byzantine liturgy if you can on a Sunday. Couples come on 14 February to pray for their marriages."
+  ],
+  "where": "On Piazza della Bocca della Verità, by the Circus Maximus and the Tiber. The reliquary is on the left inside the church.",
+  "written": true
  },
  "quo-vadis": {
   "overview": [
@@ -1074,18 +1101,23 @@ export const sections = {
  },
  "pantheon": {
   "overview": [
-   "A Roman temple made a church, and filled, by the old account, with bones from the catacombs."
+   "The best-preserved building of ancient Rome, a pagan temple turned into a church of Mary and the martyrs in 609. It is still a working church, and its survival for nearly two thousand years is owed to that consecration."
   ],
   "history": [
-   "In 609 Pope Boniface IV consecrated the Pantheon to St. Mary and all the martyrs. The consecration is documented. The size of the translation grew in the telling.",
-   "The building is the best-preserved major interior of ancient Rome, and it has been a church for fourteen centuries, which is why it survived. It is on this map for that turning of a pagan monument into a martyrs’ church, not for a single named tomb."
+   "The Emperor Hadrian built the present Pantheon around 113 to 125, keeping on its front the name of Agrippa, who built the first temple here. In 609 the Byzantine emperor Phocas gave it to Pope Boniface IV, who consecrated it on 13 May as Santa Maria ad Martyres, St. Mary and the Martyrs. It was the first pagan temple in Rome made into a church. The annual commemoration of all the martyrs that began here is one root of the feast of All Saints."
   ],
   "relics": [
-   "The Liber Pontificalis and later medieval tellings say cartloads of bones were brought from the catacombs to give the temple a Christian grave.",
-   "The artists buried in it came much later."
+   "Medieval accounts say twenty-eight cartloads of martyrs’ bones were brought from the catacombs and placed under the altar at the consecration. The consecration is well documented. The number of relics grew in the telling.",
+   "The painter Raphael is buried here, as he asked, in a niche under a statue of the Madonna. Kings Victor Emmanuel II and Umberto I of Italy and Queen Margherita also have tombs."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The dome, 43 metres across, was the largest in the world for over a thousand years and is still the largest of unreinforced concrete. The open oculus at its top is the only window. On the high altar is a 7th-century icon of the Virgin and Child, one of the oldest in Rome, probably given at the consecration."
+  ],
+  "visit": [
+   "On Pentecost Sunday, after the late morning Mass, Rome’s firefighters drop thousands of red rose petals through the oculus, a sign of the Holy Spirit descending as tongues of fire. Mass is celebrated on Saturday evenings, Sundays, and holy days, and those coming to Mass enter free. At other times there is a ticket."
+  ],
+  "where": "On Piazza della Rotonda in the historic centre, between Piazza Navona and the Trevi Fountain.",
+  "written": true
  },
  "bridget": {
   "overview": [
@@ -1531,19 +1563,22 @@ export const sections = {
  },
  "zaccaria": {
   "overview": [
-   "A convent church of relics brought from the East, and Bellini’s altarpiece."
+   "A Renaissance church in Venice dedicated to Zechariah, the father of John the Baptist, whose relics it keeps. It was the church of the richest convent of the Republic and holds Giovanni Bellini’s great altarpiece."
   ],
   "history": [
-   "San Zaccaria was one of the great convents of the Republic, visited each year by the doge. The dedication of the church is that claim."
+   "The first church was built in the 9th century, when the Byzantine emperor Leo V sent Venice relics of Zechariah, and Doge Giustiniano Partecipazio founded a convent of Benedictine nuns. Many nuns came from noble families, and eight doges are buried here. Each Easter Monday the doge came in procession to visit. The present church was built from 1458 to about 1515, designed by Antonio Gambello and finished by Mauro Codussi."
   ],
   "relics": [
-   "Relics identified as Zechariah, father of the Baptist, were among the Eastern treasures Venice gathered.",
-   "The crypt underneath, often with water on the floor, is the older sacred layer. Mark and Lucy are the apostolic and martyr bodies of Venice. Zechariah is a smaller Eastern relic in a grander room."
+   "The body venerated as Zechariah lies in an urn on the second altar on the right. The church also keeps relics of St. Athanasius of Alexandria, part of which Pope Paul VI gave to the Coptic Orthodox Church in 1973. The crypt of the 10th century, often under water, is open to visitors."
   ],
   "art": [
-   "The visit most people make is for Giovanni Bellini’s Madonna enthroned with saints, still on its own altar."
+   "Giovanni Bellini painted the San Zaccaria Altarpiece in 1505, when he was in his seventies. Mary sits enthroned with the Child, surrounded by Sts. Peter, Catherine, Lucy, and Jerome, while an angel plays music at her feet, all bathed in soft light. In the Chapel of San Tarasio, Andrea del Castagno painted the vault in 1442, one of the first Renaissance works in Venice."
   ],
-  "visit": []
+  "visit": [
+   "The church is a few minutes from St. Mark’s, yet often quiet. Sit before the Bellini, then go down into the crypt, where water seeps across the floor around the old columns."
+  ],
+  "where": "On Campo San Zaccaria in Castello, behind the Riva degli Schiavoni, two minutes east of St. Mark’s. Vaporetto San Zaccaria.",
+  "written": true
  },
  "san-rocco-venice": {
   "overview": [
@@ -1604,18 +1639,22 @@ export const sections = {
  },
  "san-vitale": {
   "overview": [
-   "The mosaic church of the Byzantine capital in the West."
+   "An octagonal church in Ravenna whose 6th-century mosaics are among the greatest treasures of Christian art. It was built when Ravenna was the capital of the Byzantine Empire in Italy, and the Emperor Justinian and Empress Theodora still stand on its walls."
   ],
   "history": [
-   "Vitalis, the dedicatee, is a martyr of the local story. San Vitale is the throne room of the liturgy."
+   "Bishop Ecclesius began the church around 526, paid for by the banker Julianus Argentarius. Archbishop Maximian consecrated it in 547 or 548, a few years after Justinian’s armies took Ravenna from the Goths. Its centralised plan, with a dome over an octagon, comes from Constantinople, and Charlemagne copied it for his chapel at Aachen. San Vitale, the nearby Mausoleum of Galla Placidia, and other early Christian monuments of Ravenna are a UNESCO World Heritage Site."
   ],
   "relics": [
-   "The church is on this map for the history it makes visible, not for a reliquary. Classe, outside the city, is the tomb-church of Apollinaris."
+   "The church is dedicated to St. Vitalis, a martyr venerated in Ravenna, whom legend calls the father of Sts. Gervasius and Protasius of Milan. His relics are honoured at the altar, but the visit is above all for the mosaics. His feast is 28 April."
   ],
   "art": [
-   "San Vitale was consecrated in 547, when Ravenna was the seat of Byzantine power in Italy. The apse mosaics of Justinian and Theodora bringing gifts, and of Christ seated on the globe, are the most complete court pictures to survive from that century."
+   "In the apse, a young beardless Christ sits on the globe of the world, handing Vitalis a crown, while Bishop Ecclesius offers a model of the church. On the side walls, Justinian and Theodora advance with gifts for the Eucharist: he with a gold paten, she with a chalice, as if joining the offertory procession forever. The choir arches show Abel and Melchizedek offering sacrifice and Abraham receiving three angels, Old Testament images of the Mass. Beside the church, the small Mausoleum of Galla Placidia, from the 5th century, has a deep blue vault of gold stars."
   ],
-  "visit": []
+  "visit": [
+   "One ticket covers San Vitale, Galla Placidia, and other monuments, and visits to the mausoleum are timed. Stand in the apse and look at the procession of the emperor and empress. It was made for people who would carry their own gifts to the same altar. Then visit Sant’Apollinare Nuovo in town and Sant’Apollinare in Classe outside it."
+  ],
+  "where": "In the centre of Ravenna, on Via San Vitale, a short walk from the tomb of Dante.",
+  "written": true
  },
  "don-bosco": {
   "overview": [
@@ -2462,18 +2501,23 @@ export const sections = {
  },
  "santa-sabina": {
   "overview": [
-   "Rome’s best-preserved early Christian basilica, mother church of the Dominicans, where the Pope begins Lent."
+   "Rome’s best-preserved early Christian basilica, high on the Aventine Hill. It is the mother church of the Dominicans, and each Ash Wednesday the Pope opens Lent here."
   ],
   "history": [
-   "Santa Sabina was built around 422 to 432 by a priest named Peter of Illyria. It keeps its original plan: a long nave, Corinthian columns, and clear windows that fill it with light. In 1219 Pope Honorius III gave it to St. Dominic, and it is still the mother church of the Order of Preachers.",
-   "The friars still show the room where Dominic lived, and through a hole in the portico wall you can see an orange tree said to descend from the one he planted."
+   "A priest named Peter of Illyria built Santa Sabina between about 422 and 432, possibly over the house of a Roman matron named Sabina. It keeps its original plan: a long nave, ancient Corinthian columns, and wide windows full of light. Later decoration was stripped away in the 20th century to return it to its first simplicity.",
+   "In 1219 Pope Honorius III gave the church and the convent beside it to St. Dominic, who had founded the Order of Preachers a few years before. The Master of the Order still lives here."
   ],
-  "relics": [],
-  "art": [],
+  "relics": [
+   "Relics of St. Sabina and of other early Roman martyrs rest beneath the altar. The friars keep the room where Dominic lived and prayed, now a chapel, and the room in which St. Thomas Aquinas is said to have stayed."
+  ],
+  "art": [
+   "The main doors in the portico are carved cypress wood from about 430, among the oldest wooden church doors in the world. One small panel shows the earliest known public image of the Crucifixion. Above the entrance inside, a 5th-century mosaic inscription in gold records the founding, flanked by two women who stand for the Church of the Jews and the Church of the Gentiles."
+  ],
   "visit": [
-   "Look at the main doors in the portico. They are carved cypress wood from about 430, and one panel shows the earliest known public image of the Crucifixion.",
-   "On Ash Wednesday the Pope walks in procession from nearby Sant’Anselmo to Santa Sabina and receives ashes here, opening Lent for the whole Church. On other days it is one of the quietest places in Rome to pray. Step out to the Orange Garden afterward for the view of St. Peter’s dome."
-  ]
+   "On Ash Wednesday the Pope walks in procession from nearby Sant’Anselmo to Santa Sabina, receives ashes, and celebrates Mass. On other days it is one of the quietest places to pray in Rome. Through a hole in the portico wall you can see an orange tree said to descend from one Dominic planted. Afterward, step into the Giardino degli Aranci, the Orange Garden, for a view across Rome to St. Peter’s dome."
+  ],
+  "where": "On the Aventine Hill, beside the Giardino degli Aranci. Enter through the side portico on Piazza Pietro d’Illiria. Bus 81 or 160, or a short walk up from the Circus Maximus.",
+  "written": true
  },
  "angeli-martiri": {
   "overview": [
