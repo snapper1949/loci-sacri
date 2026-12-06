@@ -240,6 +240,9 @@ export const extraRefs = {
     ["Vatican News: canonization Mass, 19 October 2025", "https://www.vaticannews.va/en/pope/news/2025-10/pope-leo-xiv-canonization-mass-to-rot-maloyan-longo.print.html"],
   ],
   "shroud": [
+    ["Wikipedia (English): Shroud of Turin", "https://en.wikipedia.org/wiki/Shroud_of_Turin"],
+    ["Wikipedia (English): Chapel of the Holy Shroud", "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Shroud"],
+    ["Wikipedia (English): Radiocarbon dating of the Shroud of Turin", "https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin"],
     ["Turismo Torino: Chapel of the Holy Shroud", "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/museums-and-heritage/cappella-della-sindone"],
   ],
   "trent-council": [
@@ -256,6 +259,221 @@ export const extraRefs = {
   ],
   "gemma": [
     ["Wikipedia: Gemma Galgani", "https://en.wikipedia.org/wiki/Gemma_Galgani"],
+  ],
+  // Sources used to check the written page sections (Dec 2026)
+  "st-peter": [
+    ["Wikipedia (English): Saint Peter", "https://en.wikipedia.org/wiki/Saint_Peter"],
+    ["Wikipedia (English): Saint Peter's tomb", "https://en.wikipedia.org/wiki/Saint_Peter's_tomb"],
+    ["Wikipedia (English): Old St. Peter's Basilica", "https://en.wikipedia.org/wiki/Old_St._Peter's_Basilica"],
+  ],
+  "st-paul": [
+    ["Wikipedia (English): Paul the Apostle", "https://en.wikipedia.org/wiki/Paul_the_Apostle"],
+  ],
+  "lateran": [
+    ["Wikipedia (English): Lateran Palace", "https://en.wikipedia.org/wiki/Lateran_Palace"],
+  ],
+  "santa-croce": [
+    ["Wikipedia (English): Helena, mother of Constantine I", "https://en.wikipedia.org/wiki/Helena,_mother_of_Constantine_I"],
+    ["Wikipedia (English): Titulus Crucis", "https://en.wikipedia.org/wiki/Titulus_Crucis"],
+  ],
+  "maggiore": [
+    ["Wikipedia (English): Salus Populi Romani", "https://en.wikipedia.org/wiki/Salus_Populi_Romani"],
+  ],
+  "chains": [
+    ["Wikipedia (English): Moses (Michelangelo)", "https://en.wikipedia.org/wiki/Moses_(Michelangelo)"],
+  ],
+  "scala-santa": [
+    ["Wikipedia (English): Sancta Sanctorum (Lateran, Rome)", "https://en.wikipedia.org/wiki/Sancta_Sanctorum_(Lateran,_Rome)"],
+  ],
+  "cecilia": [
+    ["Wikipedia (English): Saint Cecilia", "https://en.wikipedia.org/wiki/Saint_Cecilia"],
+    ["Wikipedia (English): Saint Cecilia (Stefano Maderno)", "https://en.wikipedia.org/wiki/Saint_Cecilia_(Stefano_Maderno)"],
+  ],
+  "lorenzo": [
+    ["Wikipedia (English): Saint Lawrence", "https://en.wikipedia.org/wiki/Saint_Lawrence"],
+  ],
+  "san-clemente": [
+    ["Wikipedia (English): Pope Clement I", "https://en.wikipedia.org/wiki/Pope_Clement_I"],
+    ["Wikipedia (English): Saints Cyril and Methodius", "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius"],
+    ["Wikipedia (English): Masolino da Panicale", "https://en.wikipedia.org/wiki/Masolino_da_Panicale"],
+  ],
+  "gesu": [
+    ["Wikipedia (English): Ignatius of Loyola", "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"],
+    ["Wikipedia (English): Francis Xavier", "https://en.wikipedia.org/wiki/Francis_Xavier"],
+    ["Wikipedia (English): Triumph of the Name of Jesus", "https://en.wikipedia.org/wiki/Triumph_of_the_Name_of_Jesus"],
+    ["Wikipedia (English): Pedro Arrupe", "https://en.wikipedia.org/wiki/Pedro_Arrupe"],
+  ],
+  "catherine-rome": [
+    ["Wikipedia (English): Catherine of Siena", "https://en.wikipedia.org/wiki/Catherine_of_Siena"],
+    ["Wikipedia (English): Fra Angelico", "https://en.wikipedia.org/wiki/Fra_Angelico"],
+    ["Wikipedia (English): Elephant and Obelisk", "https://en.wikipedia.org/wiki/Elephant_and_Obelisk"],
+  ],
+  "francis": [
+    ["Wikipedia (English): Francis of Assisi", "https://en.wikipedia.org/wiki/Francis_of_Assisi"],
+    ["Wikipedia (English): 1997 Umbria and Marche earthquake", "https://en.wikipedia.org/wiki/1997_Umbria_and_Marche_earthquake"],
+  ],
+  "anthony": [
+    ["Wikipedia (English): Anthony of Padua", "https://en.wikipedia.org/wiki/Anthony_of_Padua"],
+    ["Wikipedia (English): Equestrian statue of Gattamelata", "https://en.wikipedia.org/wiki/Equestrian_statue_of_Gattamelata"],
+    ["Wikipedia (English): Scuola del Santo", "https://en.wikipedia.org/wiki/Scuola_del_Santo"],
+  ],
+  "nicholas": [
+    ["Wikipedia (English): Saint Nicholas", "https://en.wikipedia.org/wiki/Saint_Nicholas"],
+    ["Wikipedia (English): Council of Bari", "https://en.wikipedia.org/wiki/Council_of_Bari"],
+    ["St. Nicholas Center: The Bari sailors, 1087", "https://www.stnicholascenter.org/who-is-st-nicholas/saint-in-bari/bari-sailors-1087"],
+    ["St. Nicholas Center: Basilica di San Nicola", "https://www.stnicholascenter.org/gazetteer/265"],
+  ],
+  "mark": [
+    ["Wikipedia (English): Mark the Evangelist", "https://en.wikipedia.org/wiki/Mark_the_Evangelist"],
+    ["Wikipedia (English): Pala d'Oro", "https://en.wikipedia.org/wiki/Pala_d'Oro"],
+    ["Wikipedia (English): Horses of Saint Mark", "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark"],
+    ["Wikipedia (English): Nicopeia", "https://en.wikipedia.org/wiki/Nicopeia"],
+  ],
+  "januarius": [
+    ["Wikipedia (English): Januarius", "https://en.wikipedia.org/wiki/Januarius"],
+    ["Wikipedia (English): Santa Restituta", "https://en.wikipedia.org/wiki/Santa_Restituta"],
+    ["Ancient History Sites: Naples Cathedral", "https://www.ancient-history-sites.com/sites/naples-cathedral/"],
+    ["Religion Unplugged: The Treasure of San Gennaro (2023)", "https://religionunplugged.com/news/2023/5/24/inside-the-treasure-of-san-gennaro-unveiling-the-secrets-of-naples-religious-relics"],
+  ],
+  "milan": [
+    ["Wikipedia (English): Charles Borromeo", "https://en.wikipedia.org/wiki/Charles_Borromeo"],
+    ["Wikipedia (English): Holy Nail", "https://en.wikipedia.org/wiki/Holy_Nail"],
+    ["Wikipedia (English): Madonnina (statue)", "https://en.wikipedia.org/wiki/Madonnina_(statue)"],
+  ],
+  "orvieto": [
+    ["Wikipedia (English): Miracle of Bolsena", "https://en.wikipedia.org/wiki/Miracle_of_Bolsena"],
+    ["Wikipedia (English): Feast of Corpus Christi", "https://en.wikipedia.org/wiki/Feast_of_Corpus_Christi"],
+    ["Wikipedia (English): Luca Signorelli", "https://en.wikipedia.org/wiki/Luca_Signorelli"],
+  ],
+  "zenobius": [
+    ["Wikipedia (English): Zenobius of Florence", "https://en.wikipedia.org/wiki/Zenobius_of_Florence"],
+    ["Wikipedia (English): Brunelleschi's Dome", "https://en.wikipedia.org/wiki/Brunelleschi's_Dome"],
+    ["Wikipedia (English): Scoppio del carro", "https://en.wikipedia.org/wiki/Scoppio_del_carro"],
+    ["Wikipedia (English): Santa Reparata, Florence", "https://en.wikipedia.org/wiki/Santa_Reparata,_Florence"],
+  ],
+  "apollinare": [
+    ["Wikipedia (English): Apollinaris of Ravenna", "https://en.wikipedia.org/wiki/Apollinaris_of_Ravenna"],
+  ],
+  "monreale": [
+    ["Wikipedia (English): William II of Sicily", "https://en.wikipedia.org/wiki/William_II_of_Sicily"],
+    ["Wikipedia (English): Louis IX of France", "https://en.wikipedia.org/wiki/Louis_IX_of_France"],
+    ["Monreale Cathedral, Bluffton University image archive", "https://homepages.bluffton.edu/~Sullivanm/monreale/cathedral.html"],
+  ],
+  "rosalia": [
+    ["Wikipedia (English): Saint Rosalia", "https://en.wikipedia.org/wiki/Saint_Rosalia"],
+    ["Wikipedia (English): Feast of Saint Rosalia", "https://en.wikipedia.org/wiki/Feast_of_Saint_Rosalia"],
+    ["Wikipedia (English): Walter Ophamil", "https://en.wikipedia.org/wiki/Walter_Ophamil"],
+  ],
+  "aloysius": [
+    ["Wikipedia (English): Aloysius Gonzaga", "https://en.wikipedia.org/wiki/Aloysius_Gonzaga"],
+    ["Wikipedia (English): John Berchmans", "https://en.wikipedia.org/wiki/John_Berchmans"],
+    ["Wikipedia (English): Robert Bellarmine", "https://en.wikipedia.org/wiki/Robert_Bellarmine"],
+    ["Wikipedia (English): Andrea Pozzo", "https://en.wikipedia.org/wiki/Andrea_Pozzo"],
+  ],
+  "sebastian": [
+    ["Wikipedia (English): Saint Sebastian", "https://en.wikipedia.org/wiki/Saint_Sebastian"],
+    ["Wikipedia (English): Catacombs of San Sebastiano", "https://en.wikipedia.org/wiki/Catacombs_of_San_Sebastiano"],
+  ],
+  "cosmedin-valentine": [
+    ["Wikipedia (English): Bocca della Verità", "https://en.wikipedia.org/wiki/Bocca_della_Verit%C3%A0"],
+    ["Wikipedia (English): Saint Valentine", "https://en.wikipedia.org/wiki/Saint_Valentine"],
+  ],
+  "zaccaria": [
+    ["Wikipedia (English): San Zaccaria Altarpiece", "https://en.wikipedia.org/wiki/San_Zaccaria_Altarpiece"],
+  ],
+  "san-vitale": [
+    ["Wikipedia (English): Vitalis of Milan", "https://en.wikipedia.org/wiki/Vitalis_of_Milan"],
+    ["Wikipedia (English): Mausoleum of Galla Placidia", "https://en.wikipedia.org/wiki/Mausoleum_of_Galla_Placidia"],
+  ],
+  "certosa-pavia": [
+    ["Wikipedia (English): Gian Galeazzo Visconti", "https://en.wikipedia.org/wiki/Gian_Galeazzo_Visconti"],
+    ["Wikipedia (English): Giovanni Antonio Amadeo", "https://en.wikipedia.org/wiki/Giovanni_Antonio_Amadeo"],
+  ],
+  "pietrelcina": [
+    ["Wikipedia (English): Padre Pio", "https://en.wikipedia.org/wiki/Padre_Pio"],
+  ],
+  "palatine": [
+    ["Wikipedia (English): Roger II of Sicily", "https://en.wikipedia.org/wiki/Roger_II_of_Sicily"],
+    ["Wikipedia (English): Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale", "https://en.wikipedia.org/wiki/Arab-Norman_Palermo_and_the_Cathedral_Churches_of_Cefal%C3%B9_and_Monreale"],
+  ],
+  "cefalu": [
+    ["Wikipedia (English): Roger II of Sicily", "https://en.wikipedia.org/wiki/Roger_II_of_Sicily"],
+  ],
+  "sotto-il-monte": [
+    ["Wikipedia (English): Pope John XXIII", "https://en.wikipedia.org/wiki/Pope_John_XXIII"],
+    ["Wikipedia (English): Loris Francesco Capovilla", "https://en.wikipedia.org/wiki/Loris_Francesco_Capovilla"],
+  ],
+  "popolo": [
+    ["Wikipedia (English): Cerasi Chapel", "https://en.wikipedia.org/wiki/Cerasi_Chapel"],
+    ["Wikipedia (English): Chigi Chapel", "https://en.wikipedia.org/wiki/Chigi_Chapel"],
+    ["Wikipedia (English): Madonna del Popolo", "https://en.wikipedia.org/wiki/Madonna_del_Popolo"],
+  ],
+  "santa-sabina": [
+    ["Wikipedia (English): Sabina (saint)", "https://en.wikipedia.org/wiki/Sabina_(saint)"],
+    ["Wikipedia (English): Saint Dominic", "https://en.wikipedia.org/wiki/Saint_Dominic"],
+  ],
+  "angeli-martiri": [
+    ["Wikipedia (English): Baths of Diocletian", "https://en.wikipedia.org/wiki/Baths_of_Diocletian"],
+  ],
+  "trastevere": [
+    ["Wikipedia (English): Pope Callixtus I", "https://en.wikipedia.org/wiki/Pope_Callixtus_I"],
+  ],
+  "santa-croce-florence": [
+    ["Wikipedia (English): Bardi Chapel", "https://en.wikipedia.org/wiki/Bardi_Chapel"],
+    ["Wikipedia (English): Pazzi Chapel", "https://en.wikipedia.org/wiki/Pazzi_Chapel"],
+    ["Wikipedia (English): Crucifix (Cimabue, Santa Croce)", "https://en.wikipedia.org/wiki/Crucifix_(Cimabue,_Santa_Croce)"],
+  ],
+  "santa-maria-novella": [
+    ["Wikipedia (English): Holy Trinity (Masaccio)", "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)"],
+    ["Wikipedia (English): Council of Florence", "https://en.wikipedia.org/wiki/Council_of_Florence"],
+    ["Wikipedia (English): Tornabuoni Chapel", "https://en.wikipedia.org/wiki/Tornabuoni_Chapel"],
+    ["Wikipedia (English): Tommaso Caccini", "https://en.wikipedia.org/wiki/Tommaso_Caccini"],
+  ],
+  "san-lorenzo-florence": [
+    ["Wikipedia (English): Laurentian Library", "https://en.wikipedia.org/wiki/Laurentian_Library"],
+    ["Wikipedia (English): Medici Chapel", "https://en.wikipedia.org/wiki/Medici_Chapel"],
+    ["Wikipedia (English): Saint Lawrence", "https://en.wikipedia.org/wiki/Saint_Lawrence"],
+  ],
+  "san-miniato": [
+    ["Wikipedia (English): Minias of Florence", "https://en.wikipedia.org/wiki/Minias_of_Florence"],
+  ],
+  "salute": [
+    ["Wikipedia (English): Baldassare Longhena", "https://en.wikipedia.org/wiki/Baldassare_Longhena"],
+    ["Wikipedia (English): Festa della Salute", "https://en.wikipedia.org/wiki/Festa_della_Salute"],
+    ["Wikipedia (English): Panagia Mesopantitisa", "https://en.wikipedia.org/wiki/Panagia_Mesopantitisa"],
+  ],
+  "zanipolo": [
+    ["Wikipedia (English): Marco Antonio Bragadin", "https://en.wikipedia.org/wiki/Marco_Antonio_Bragadin"],
+    ["Wikipedia (English): Equestrian statue of Bartolomeo Colleoni", "https://en.wikipedia.org/wiki/Equestrian_statue_of_Bartolomeo_Colleoni"],
+    ["Wikipedia (English): Scuola Grande di San Marco", "https://en.wikipedia.org/wiki/Scuola_Grande_di_San_Marco"],
+    ["Wikipedia (English): Jacopo Tiepolo", "https://en.wikipedia.org/wiki/Jacopo_Tiepolo"],
+  ],
+  "san-giorgio-maggiore": [
+    ["Wikipedia (English): The Last Supper (Tintoretto)", "https://en.wikipedia.org/wiki/The_Last_Supper_(Tintoretto)"],
+    ["Wikipedia (English): The Wedding at Cana (Veronese)", "https://en.wikipedia.org/wiki/The_Wedding_at_Cana_(Veronese)"],
+    ["Wikipedia (English): Giorgio Cini Foundation", "https://en.wikipedia.org/wiki/Giorgio_Cini_Foundation"],
+    ["Wikipedia (English): 1799–1800 papal conclave", "https://en.wikipedia.org/wiki/1799%E2%80%931800_papal_conclave"],
+  ],
+  "grazie-milan": [
+    ["Wikipedia (English): The Last Supper (Leonardo)", "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"],
+    ["Wikipedia (English): Ludovico Sforza", "https://en.wikipedia.org/wiki/Ludovico_Sforza"],
+    ["Wikipedia (English): Beatrice d'Este", "https://en.wikipedia.org/wiki/Beatrice_d'Este"],
+  ],
+  "modena": [
+    ["Wikipedia (English): Geminianus", "https://en.wikipedia.org/wiki/Geminianus"],
+    ["Wikipedia (English): Wiligelmo", "https://en.wikipedia.org/wiki/Wiligelmo"],
+    ["Wikipedia (English): Ghirlandina", "https://en.wikipedia.org/wiki/Ghirlandina"],
+  ],
+  "siena-duomo": [
+    ["Wikipedia (English): Siena Cathedral Pulpit", "https://en.wikipedia.org/wiki/Siena_Cathedral_Pulpit"],
+    ["Wikipedia (English): Piccolomini Library", "https://en.wikipedia.org/wiki/Piccolomini_Library"],
+    ["Wikipedia (English): Maestà (Duccio)", "https://en.wikipedia.org/wiki/Maest%C3%A0_(Duccio)"],
+    ["Wikipedia (English): Battle of Montaperti", "https://en.wikipedia.org/wiki/Battle_of_Montaperti"],
+    ["Wikipedia (English): John the Baptist", "https://en.wikipedia.org/wiki/John_the_Baptist"],
+  ],
+  "pisa-duomo": [
+    ["Wikipedia (English): Rainerius", "https://en.wikipedia.org/wiki/Rainerius"],
+    ["Wikipedia (English): Buscheto", "https://en.wikipedia.org/wiki/Buscheto"],
   ],
 };
 

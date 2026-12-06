@@ -5,7 +5,7 @@
  * Wikidata/Wikipedia requests always go to the network (tiles fall back to the browser's own cache).
  * Bump VERSION whenever app files change.
  */
-const VERSION = "2026-12-06-4";
+const VERSION = "2026-12-06-5";
 const SHELL = `shell-${VERSION}`;
 const MEDIA = "media-v1";
 const SHELL_FILES = [

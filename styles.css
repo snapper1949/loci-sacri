@@ -617,7 +617,43 @@ button { cursor: pointer; }
 .muted a { color: var(--burgundy); }
 
 /* Place page sections */
-.section { margin: 26px 0 0; }
+.section { margin: 0; border-top: 1px solid var(--line, rgba(0,0,0,.12)); }
+.section > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 2px;
+  -webkit-tap-highlight-color: transparent;
+}
+.section > summary::-webkit-details-marker { display: none; }
+.section > summary::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--burgundy);
+  border-bottom: 2px solid var(--burgundy);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform .2s;
+}
+.section[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+.section > summary:focus-visible { outline: 2px solid var(--burgundy); outline-offset: 2px; }
+.section[open] { padding-bottom: 16px; }
+.section > p:first-of-type, .section > .callout { margin-top: 0; }
+.section-toggle {
+  display: block;
+  margin: 22px 0 6px auto;
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--burgundy);
+  cursor: pointer;
+}
 .section h3 {
   margin: 0;
   font-family: var(--serif);

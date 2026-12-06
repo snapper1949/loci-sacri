@@ -204,13 +204,16 @@ function referencesSection(place) {
   return section;
 }
 
-function pageSection(key, heading, paragraphs, lead) {
+function pageSection(key, heading, paragraphs, lead, open = false) {
   if (!paragraphs?.length && !lead) return null;
-  const section = document.createElement("section");
+  const section = document.createElement("details");
   section.className = `section section-${key}`;
+  section.open = open;
+  const summary = document.createElement("summary");
   const h = document.createElement("h3");
   h.textContent = heading;
-  section.append(h);
+  summary.append(h);
+  section.append(summary);
   if (lead) section.append(lead);
   for (const text of paragraphs || []) {
     const p = document.createElement("p");
@@ -218,6 +221,25 @@ function pageSection(key, heading, paragraphs, lead) {
     section.append(p);
   }
   return section;
+}
+
+function sectionToggle(blocks) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "section-toggle";
+  const sync = () => {
+    const allOpen = blocks.every((b) => b.open);
+    button.textContent = allOpen ? "Close all sections" : "Open all sections";
+    button.setAttribute("aria-expanded", String(allOpen));
+  };
+  button.addEventListener("click", () => {
+    const openAll = !blocks.every((b) => b.open);
+    for (const b of blocks) b.open = openAll;
+    sync();
+  });
+  for (const b of blocks) b.addEventListener("toggle", sync);
+  sync();
+  return button;
 }
 
 function renderDetail(place) {
@@ -256,25 +278,20 @@ function renderDetail(place) {
 
   const sec = placeSections[place.id] || { overview: [place.summary], history: place.account || [] };
   const blocks = [
-    pageSection("overview", "Overview", sec.overview),
+    pageSection("overview", "Overview", sec.overview, null, true),
     pageSection("history", "History", sec.history),
     pageSection("relics", "Relics, remains and tombs", sec.relics, callout),
     pageSection("art", "Art", sec.art),
     pageSection("visit", "Visiting as a pilgrim", sec.visit),
+    pageSection("where", "Finding it", [sec.where || place.where]),
   ].filter(Boolean);
-
-  const visit = document.createElement("section");
-  visit.className = "section where";
-  const visitHeading = document.createElement("h3");
-  visitHeading.textContent = "Finding it";
-  const visitText = document.createElement("p");
-  visitText.textContent = sec.where || place.where;
-  visit.append(visitHeading, visitText);
+  blocks.at(-1).classList.add("where");
+  const toggle = sectionToggle(blocks);
 
   const photo = photoFigure(place);
   const refs = referencesSection(place);
 
-  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...blocks, visit, ...(refs ? [refs] : []));
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, toggle, ...blocks, ...(refs ? [refs] : []));
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;

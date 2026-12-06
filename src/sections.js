@@ -224,7 +224,7 @@ export const sections = {
    "The relics of Clement lie under the high altar of the upper church. In the lower church is the shrine of St. Cyril, covered with plaques of thanks from Slavic nations. He is a patron of Europe, and pilgrims from Slovakia, the Czech Republic, Bulgaria, and beyond come to pray here, especially on his feast, 14 February."
   ],
   "art": [
-   "The 12th-century apse mosaic shows the cross as a living tree, its vines spreading out to hold the whole world, with twelve doves on the cross for the apostles. The marble choir enclosure was brought up from the lower church and dates from the 6th century. Masolino painted the Chapel of St. Catherine around 1430. In the lower church, 11th-century frescoes tell the legends of Clement. One has painted captions with some of the earliest words written in Italian, an angry pagan shouting at his servants. At the bottom level is a Mithraeum, a temple of the Persian god Mithras from the 2nd or 3rd century."
+   "The 12th-century apse mosaic shows the cross as a living tree, its vines spreading out to hold the whole world, with twelve doves on the cross for the apostles. The marble choir enclosure was brought up from the lower church and dates from the 6th century. Masolino painted the Chapel of St. Catherine around 1428 to 1431. In the lower church, 11th-century frescoes tell the legends of Clement. One has painted captions with some of the earliest words written in Italian, an angry pagan shouting at his servants. At the bottom level is a Mithraeum, a temple of the Persian god Mithras from the 2nd or 3rd century."
   ],
   "visit": [
    "The lower levels have a ticket and are cool even in summer. At the bottom you can hear an underground stream rushing through the Roman walls. Pray at Cyril’s tomb for Christian unity between East and West. The church is a short walk from the Colosseum."
@@ -430,7 +430,7 @@ export const sections = {
    "The basilica in Bari that holds the bones of St. Nicholas of Myra, the bishop behind the story of Santa Claus. It is a place of prayer for Catholics and Orthodox alike."
   ],
   "history": [
-   "Nicholas was bishop of Myra, in what is now southern Turkey, in the 4th century. Stories of his secret gifts and his care for sailors spread across East and West. In 1087 sixty-two sailors from Bari took his bones from his shrine in Myra, as the region passed under Seljuk rule, and brought them home on 9 May.",
+   "Nicholas was bishop of Myra, in what is now southern Turkey, in the 4th century. Stories of his secret gifts and his care for sailors spread across East and West. In 1087 a band of sailors from Bari, sixty-two of them named in the old records, took his bones from his shrine in Myra, as the region passed under Seljuk rule, and brought them home on 9 May.",
    "The city began a great church at once. Pope Urban II placed the relics in the new crypt in 1089, and in 1098 he held a council here to discuss differences with the Greek Church. The upper church was consecrated in 1197. Since 1951 Dominican friars have cared for the basilica."
   ],
   "relics": [
@@ -513,7 +513,7 @@ export const sections = {
   ],
   "art": [
    "The Chapel of the Treasure is a baroque jewel box. Domenichino painted its frescoes and Giovanni Lanfranco its dome, and Jusepe de Ribera painted the saint coming unharmed from the furnace. Silver busts of the city’s many patron saints stand around the walls.",
-   "The Treasure Museum next door holds a mitre set with nearly four thousand jewels, gifts of kings and of ordinary Neapolitans. The Succorpo, with its fine Renaissance carving, shows the cardinal kneeling in prayer."
+   "The Treasure Museum next door holds a mitre of 1713 set with more than 3,600 jewels, gifts of kings and of ordinary Neapolitans. The Succorpo, with its fine Renaissance carving, shows the cardinal kneeling in prayer."
   ],
   "visit": [
    "Come on 19 September if you can, and arrive early. The archbishop holds up the ampoules, and when the blood flows a white handkerchief is waved and the crowd cheers. On other days pray in the Chapel of the Treasure and go down to the Succorpo.",
@@ -535,7 +535,7 @@ export const sections = {
    "Above the apse, marked by a small red light, the cathedral keeps a nail venerated as one of the nails of the Crucifixion. Charles carried it barefoot through the streets during the plague. Each year in September, near the Exaltation of the Holy Cross, the archbishop rises in the Nivola, a cloud-shaped lift, to bring it down for veneration. The nail is held by tradition."
   ],
   "art": [
-   "The church is a forest of marble: more than 3,000 statues inside and out, and 135 spires. The stained glass windows, some of the 15th century, tell Bible stories in deep colour.",
+   "The church is a forest of marble: thousands of statues inside and out, and more than a hundred spires. The stained glass windows, some of the 15th century, tell Bible stories in deep colour.",
    "Look for Marco d’Agrate’s statue of St. Bartholomew, carrying his own flayed skin, and the bronze Trivulzio Candelabrum, a great medieval seven-branched candlestick. On top of the highest spire the gilded Madonnina, set up in 1774, watches over the city."
   ],
   "visit": [
@@ -782,7 +782,7 @@ export const sections = {
    "There is no single great shrine. Monreale is here for what it shows of the Church at the meeting of Byzantium, Rome, and the Norman south."
   ],
   "art": [
-   "The mosaics cover about 6,400 square meters. The nave tells Genesis, the aisles the miracles of Christ, and the transepts the lives of Peter and Paul. In the apse a vast Christ Pantocrator blesses the church. Above the two thrones, William II is shown crowned by Christ, and offering his church to Mary.",
+   "The mosaics cover more than 6,000 square meters. The nave tells Genesis, the aisles the miracles of Christ, and the transepts the lives of Peter and Paul. In the apse a vast Christ Pantocrator blesses the church. Above the two thrones, William II is shown crowned by Christ, and offering his church to Mary.",
    "Bonanno Pisano cast the bronze main door in 1186, with Bible scenes. The north door is by Barisanus of Trani. The cloister next door has 228 paired columns, many inlaid with mosaic, with carved capitals telling Bible stories."
   ],
   "visit": [
@@ -798,7 +798,7 @@ export const sections = {
   ],
   "history": [
    "Archbishop Walter Ophamil built the cathedral from 1185, on the site of an older church that had been a mosque under Arab rule. It was altered many times. In the late 18th century Ferdinando Fuga rebuilt the interior in neoclassical style and added the dome.",
-   "Rosalia, by tradition from a noble Norman family, left the court to live as a hermit and died around 1170. In 1624, while plague struck Palermo, her bones were found in a cave on Monte Pellegrino. They were carried through the city, the plague ended, and she became Palermo’s patron."
+   "Rosalia, by tradition from a noble Norman family, left the court to live as a hermit on Monte Pellegrino and died in the 1160s. In 1624, while plague struck Palermo, her bones were found in a cave on Monte Pellegrino. They were carried through the city, the plague ended, and she became Palermo’s patron."
   ],
   "relics": [
    "Her relics rest in a silver urn of 1631 in her chapel, to the right of the sanctuary. They are carried through the city during her feast in July.",
@@ -1208,7 +1208,7 @@ export const sections = {
    "The best-preserved building of ancient Rome, a pagan temple turned into a church of Mary and the martyrs in 609. It is still a working church, and its survival for nearly two thousand years is owed to that consecration."
   ],
   "history": [
-   "The Emperor Hadrian built the present Pantheon around 113 to 125, keeping on its front the name of Agrippa, who built the first temple here. In 609 the Byzantine emperor Phocas gave it to Pope Boniface IV, who consecrated it on 13 May as Santa Maria ad Martyres, St. Mary and the Martyrs. It was the first pagan temple in Rome made into a church. The annual commemoration of all the martyrs that began here is one root of the feast of All Saints."
+   "The Emperor Hadrian built the present Pantheon, finished around 126, keeping on its front the name of Agrippa, who built the first temple here. In 609 the Byzantine emperor Phocas gave it to Pope Boniface IV, who consecrated it on 13 May as Santa Maria ad Martyres, St. Mary and the Martyrs. It was the first pagan temple in Rome made into a church. The annual commemoration of all the martyrs that began here is one root of the feast of All Saints."
   ],
   "relics": [
    "Medieval accounts say twenty-eight cartloads of martyrs’ bones were brought from the catacombs and placed under the altar at the consecration. The consecration is well documented. The number of relics grew in the telling.",
@@ -2941,7 +2941,7 @@ export const sections = {
    "In 1799 and 1800, with Rome occupied by the French, the cardinals met in the monastery and elected Pope Pius VII. Since 1951 much of the monastery has belonged to the Giorgio Cini Foundation, while a small Benedictine community keeps the church."
   ],
   "relics": [
-   "Relics of St. Stephen the first martyr were brought here from Constantinople in 1110. Each 26 December the doges used to come by boat for his feast. The claim rests on that medieval tradition.",
+   "Relics of St. Stephen the first martyr were brought here from Constantinople in the early 12th century. Each 26 December the doges used to come by boat for his feast. The claim rests on that medieval tradition.",
    "Several doges are buried in the church."
   ],
   "art": [
