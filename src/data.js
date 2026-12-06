@@ -300,7 +300,7 @@ const corePlaces = [
     where: "Piazza del Gesù, near the Largo di Torre Argentina. Ignatius is in the left transept. Xavier’s arm is in the opposite transept.",
     account: [
       "Ignatius of Loyola died in Rome in 1556. His body lies under the altar of the great chapel in the left transept, beneath the silver statue and Andrea Pozzo’s glory of the name of Jesus. The Gesù itself, begun in 1568, set the pattern for Jesuit churches across the Catholic world.",
-      "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa, where he died in 1552 on the doorstep of China. The arm was brought to Rome in 1614. St. Robert Bellarmine, Jesuit cardinal and doctor of the Church, is buried in the same church.",
+      "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa, where he died in 1552 on the doorstep of China. The arm was brought to Rome in 1614.",
     ],
   },
   {

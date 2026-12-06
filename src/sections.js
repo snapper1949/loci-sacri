@@ -233,16 +233,26 @@ export const sections = {
  },
  "gesu": {
   "overview": [
-   "Mother church of the Jesuits: Ignatius is here, and one arm of Xavier."
+   "The mother church of the Jesuits in Rome. St. Ignatius of Loyola is buried here, and the right arm of St. Francis Xavier is kept here."
   ],
   "history": [
-   "Ignatius of Loyola died in Rome in 1556. His body lies under the altar of the great chapel in the left transept, beneath the silver statue and Andrea Pozzo’s glory of the name of Jesus. The Gesù itself, begun in 1568, set the pattern for Jesuit churches across the Catholic world."
+   "Ignatius of Loyola founded the Society of Jesus with his companions, and the pope approved it in 1540. He died in Rome in 1556. Cardinal Alessandro Farnese paid for the church. Vignola designed it, and Giacomo della Porta built the façade. It was begun in 1568 and consecrated in 1584.",
+   "Its wide single nave, built for preaching, and its side chapels became the pattern for Jesuit churches across the world. The Superior General of the Jesuits still lives next door."
   ],
   "relics": [
-   "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa, where he died in 1552 on the doorstep of China. The arm was brought to Rome in 1614. St. Robert Bellarmine, Jesuit cardinal and doctor of the Church, is buried in the same church."
+   "Ignatius lies in a gilded bronze urn under the altar of his chapel in the left transept. Every afternoon, with music, the painting above the altar slides down to reveal a statue of the saint.",
+   "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa. He died in 1552 on an island off the coast of China, and the arm was brought to Rome in 1614. Pedro Arrupe, the Superior General who died in 1991, is buried in the church."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Andrea Pozzo designed the altar of St. Ignatius, built from 1696 to 1700, with lapis lazuli and gilded bronze. Its marble groups show Faith overcoming idolatry and Religion overcoming heresy. The ceiling, painted by Baciccio in the 1670s, is the Triumph of the Name of Jesus, with figures spilling over the frames.",
+   "Next door, the rooms where Ignatius lived and died are kept as chapels. Pozzo painted the corridor leading to them with a perspective illusion that shifts as you walk."
+  ],
+  "visit": [
+   "Pray at the tomb of Ignatius, then cross to the arm of Xavier. Ask at the sacristy about the times for the Rooms of St. Ignatius and the daily unveiling of his statue.",
+   "Ignatius’s feast is 31 July and Xavier’s 3 December. For other Jesuit saints, walk five minutes to Sant’Ignazio, where Aloysius Gonzaga is buried."
+  ],
+  "where": "On Piazza del Gesù, near Largo di Torre Argentina. Ignatius is in the left transept. Xavier’s arm is in the right transept. The Rooms of St. Ignatius are next door, at Piazza del Gesù 45.",
+  "written": true
  },
  "philip-neri": {
   "overview": [
@@ -259,35 +269,49 @@ export const sections = {
  },
  "catherine-rome": {
   "overview": [
-   "Catherine’s body, under the only Gothic church in the center of Rome."
+   "Rome’s only Gothic church, the Dominican basilica behind the Pantheon. St. Catherine of Siena lies under its high altar."
   ],
   "history": [
-   "Catherine of Siena died in Rome in 1380, a guest near this Dominican church, after years of pressing popes and republics toward reform and toward the papacy’s return from Avignon. She was buried under the altar. The head was taken to Siena within a few years. A foot is claimed elsewhere."
+   "The church takes its name from the ruins of a temple of Minerva near the site. The Dominicans began the present church around 1280, with a pointed Gothic vault rare in Rome. The convent was a center of Dominican learning, and in 1633 Galileo was made to abjure his views in a hall of the convent.",
+   "Catherine of Siena died in Rome on 29 April 1380, worn out by her work for the Church. For years she had urged the pope to return from Avignon and to reform the clergy. She was buried here. She was made a patron of Italy in 1939, a Doctor of the Church in 1970, and a patron of Europe in 1999."
   ],
   "relics": [
-   "The body remained.",
-   "The church stands on the ruins of a temple of Minerva, which gives it the name. Fra Angelico is buried on the left as you enter. Michelangelo’s Christ with the cross stands by the high altar. Catherine’s tomb is the reason the church is on this map. The rest is why people stay."
+   "Her body lies in a sarcophagus beneath the high altar, with a carved figure of the saint. Her head was taken to Siena in 1384 and is in the church of San Domenico there.",
+   "The walls of the room where she died were moved here in 1637 and set up behind the sacristy. Fra Angelico, the painter-friar and Blessed, is buried in the church, and so are the Medici popes Leo X and Clement VII, in the choir."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The vault is painted deep blue with gold stars, from a 19th-century restoration. Filippino Lippi frescoed the Carafa Chapel, on the right, with the story of St. Thomas Aquinas and the Annunciation.",
+   "Michelangelo’s statue of the Risen Christ holding the cross stands left of the high altar. Outside, Bernini’s little elephant carries an Egyptian obelisk."
+  ],
+  "visit": [
+   "Pray at the high altar, then ask whether the Room of St. Catherine is open. Her feast is 29 April, when the Dominicans keep a solemn Mass.",
+   "To follow her life, combine this with Siena, where her head and her family home are kept. The Pantheon is a minute’s walk away."
+  ],
+  "where": "On Piazza della Minerva, just behind the Pantheon. Her body is under the high altar. Her head is in Siena.",
+  "written": true
  },
  "francis": {
   "overview": [
-   "Francis’s hidden grave, under two churches and a cycle of frescoes."
+   "The double basilica in Assisi built over the grave of St. Francis. The lower church is dim and close, made for prayer at the tomb. The upper church is bright and tall, with the story of his life painted along its walls."
   ],
   "history": [
-   "The neo-classical crypt around it is from that rediscovery. His habit and other relics are kept in a separate chapel."
+   "Francis died at the Porziuncola, below the town, on the evening of 3 October 1226. He was declared a saint in July 1228, and the next day Pope Gregory IX laid the first stone of this basilica on a hill outside the walls, once called the Hill of Hell and renamed the Hill of Paradise. Brother Elias led the work. In 1230 the body was brought here and buried deep under the altar, and the exact place was hidden for fear of theft.",
+   "Pope Innocent IV consecrated both churches in 1253. The friars of the Sacred Convent still serve the basilica. On 26 September 1997 an earthquake brought down parts of the upper church’s vaults, killing four people. The basilica was repaired and reopened in 1999, and in 2000 it was listed with Assisi as a UNESCO World Heritage Site."
   ],
   "relics": [
-   "Brother Elias raised this basilica with unusual speed and buried him beneath the high altar, then hid the exact grave, afraid of theft.",
-   "The body itself is the point of the lower church."
+   "The tomb lies in the crypt, beneath the lower church. It was found again in 1818 after secret digging, and a crypt was built around it. The stone urn with his body sits above the altar, behind a grille. Four of his first companions, Leo, Rufino, Masseo, and Angelo, are buried at the corners around him. Near the entrance lies Jacopa dei Settesoli, the Roman noblewoman he called Brother Jacopa.",
+   "The Chapel of the Relics, off the lower church, keeps his patched habit, his sandals, and a small parchment with a blessing for Brother Leo written in Francis’s own hand."
   ],
   "art": [
-   "Francis died at the Porziuncola in 1226. The lower church and the brighter upper church were both covered with frescoes, Giotto’s among them, and Assisi became a second Rome for medieval pilgrims."
+   "The upper church holds the twenty-eight scenes of the Legend of St. Francis, traditionally given to Giotto and his workshop, from his gift of his cloak to a poor knight to his death. Cimabue painted the Crucifixion in the transept, now darkened with age.",
+   "In the lower church, Cimabue’s Madonna with St. Francis shows the saint as his friends remembered him. Pietro Lorenzetti painted the Passion in the left transept, and Simone Martini the life of St. Martin in the first chapel on the left. The stained glass of the upper church is among the oldest in Italy."
   ],
   "visit": [
-   "The tomb was found again in 1818, after centuries of not knowing quite which stone to stand on."
-  ]
+   "Begin in the lower church and go down to the tomb. Keep silence, and dress modestly, with shoulders and knees covered. Then climb to the upper church and walk the life of Francis from the right of the altar around the nave.",
+   "On the evening of 3 October the friars keep the Transitus, the memory of his death, and on 4 October Italy celebrates its patron here. 2026 marks eight hundred years since his death. Many pilgrims arrive on foot along the Via di Francesco."
+  ],
+  "where": "At the west end of Assisi, on Piazza Inferiore di San Francesco. The tomb is in the crypt below the lower church. Buses from Santa Maria degli Angeli station stop at Piazza Giovanni Paolo II, a short walk away.",
+  "written": true
  },
  "clare": {
   "overview": [
@@ -333,19 +357,26 @@ export const sections = {
  },
  "anthony": {
   "overview": [
-   "“Il Santo”: Anthony’s tomb, and the tongue kept apart in a reliquary."
+   "“Il Santo,” the basilica in Padua where St. Anthony is buried. Pilgrims come from all over the world to lay a hand on his tomb and pray to the saint of lost things and of the poor."
   ],
   "history": [
-   "The building, with its cluster of domes, was raised so the crowds would have somewhere to go. His tomb is in the Chapel of the Saint, a Renaissance room on the north side, and people still press a hand to the stone."
+   "Anthony was born in Lisbon in about 1195 and first joined the Augustinian canons. Moved by the deaths of Franciscan martyrs in Morocco, he became a friar in 1220. He was a great preacher in Italy and France and spent his last years in Padua. He died at Arcella, just outside the city, on 13 June 1231.",
+   "He was declared a saint in less than a year, in 1232. Work on the basilica began that same year, around the small church where he was buried, and went on into the 14th century. Its eight domes and two bell towers give it the look of a Byzantine church. It belongs to the Holy See and is served by the Conventual Franciscans."
   ],
   "relics": [
-   "Anthony died in 1231 at Arcella, just outside Padua, and was buried in the church that this basilica replaced.",
-   "When the body was examined in 1263, the tongue was found preserved. It is kept, with the vocal cords, in a reliquary in the Chapel of the Relics behind the high altar. The devotion fits the saint’s reputation as a preacher."
+   "His body lies in the Chapel of the Ark (Cappella dell’Arca), on the left side of the nave. Pilgrims walk behind the altar and press a hand to the green marble of the tomb, and leave photos and letters there.",
+   "In 1263, when the body was moved, St. Bonaventure found the tongue incorrupt. It is kept, with his jaw and vocal cords, in reliquaries in the Chapel of the Relics, the Treasury Chapel, behind the high altar."
   ],
   "art": [
-   "Donatello’s bronze altar and his equestrian Gattamelata, outside on the square, are the artistic reason to linger."
+   "Donatello made the bronzes of the high altar between 1443 and 1450, with Mary, saints, and four miracles of Anthony. Outside on the square stands his bronze horseman Gattamelata, the first great equestrian statue since ancient Rome.",
+   "In the Chapel of the Ark, nine large marble reliefs of the 16th century, by Tullio Lombardo, Jacopo Sansovino, and others, tell Anthony’s miracles. Altichiero’s frescoes fill the Chapel of St. James. Next door, the Scuola del Santo has early frescoes by Titian of the saint’s miracles."
   ],
-  "visit": []
+  "visit": [
+   "Wait your turn to pass behind the tomb, then sit in the nave for a while. Confessions are heard in many languages. On 13 June, his feast, the city follows his relics in a long evening procession. Many people keep a devotion of thirteen Tuesdays in his honour.",
+   "Visit the cloisters and the shrine at Arcella, where he died. Bread blessed in his name, St. Anthony’s bread, still recalls his care for the poor."
+  ],
+  "where": "In the south of Padua’s old center, on Piazza del Santo. The tomb is in the Chapel of the Ark, on the left. The tongue is in the Treasury Chapel, behind the high altar.",
+  "written": true
  },
  "dominic": {
   "overview": [
@@ -396,17 +427,26 @@ export const sections = {
  },
  "nicholas": {
   "overview": [
-   "The sailor-saint’s bones, taken from Anatolia and buried in a Norman crypt."
+   "The basilica in Bari that holds the bones of St. Nicholas of Myra, the bishop behind the story of Santa Claus. It is a place of prayer for Catholics and Orthodox alike."
   ],
   "history": [
-   "The basilica above is sober Norman stone. Nicholas as gift-giver is a later northern story."
+   "Nicholas was bishop of Myra, in what is now southern Turkey, in the 4th century. Stories of his secret gifts and his care for sailors spread across East and West. In 1087 sixty-two sailors from Bari took his bones from his shrine in Myra, as the region passed under Seljuk rule, and brought them home on 9 May.",
+   "The city began a great church at once. Pope Urban II placed the relics in the new crypt in 1089, and in 1098 he held a council here to discuss differences with the Greek Church. The upper church was consecrated in 1197. Since 1951 Dominican friars have cared for the basilica."
   ],
   "relics": [
-   "In 1087, sailors from Bari removed the bones of Nicholas from his shrine in Myra, on the Turkish coast, as that region was passing under Seljuk control. They brought them home. Pope Urban II consecrated the crypt in 1089. The translation is one of the best recorded relic-journeys of the Middle Ages.",
-   "The crypt below is the shrine: a silver altar over the tomb, and a devotion to the “manna,” a liquid the shrine has long collected from the grave. Bari is where the medieval West actually put his body."
+   "The bones lie in the crypt, under the altar, sealed in the rock. Through a small opening the shrine collects a clear liquid known as the manna of St. Nicholas. It is drawn each year on 9 May and given to pilgrims in small bottles.",
+   "A chapel in the crypt is set aside for Orthodox liturgy, and many Russian and Eastern European pilgrims come to pray at the tomb. In 2017 part of the relics travelled to Moscow and St. Petersburg, where more than two million people came to venerate them."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The church is plain, strong Apulian Romanesque, with a façade flanked by two unfinished towers. The Lions’ Portal on the north side is carved with knights and scenes of chivalry.",
+   "Behind the high altar stands the marble throne of Abbot Elias, carved around 1100, held up by small straining figures. A silver altar of the 17th century covers the tomb in the crypt. The ceiling of the nave holds baroque paintings by Carlo Rosa."
+  ],
+  "visit": [
+   "Go down to the crypt and pray at the tomb. Orthodox and Catholic pilgrims often stand side by side here. Bari’s two feasts are 6 December, his feast day, and 7 to 9 May, which recall the arrival of the relics. In May a statue of the saint is carried out to sea on a boat.",
+   "Afterwards walk the lanes of Bari Vecchia to the cathedral of San Sabino, a few minutes away."
+  ],
+  "where": "In Bari’s old town, a short walk from the seafront. The tomb is in the crypt, down a wide stair from the nave.",
+  "written": true
  },
  "andrew": {
   "overview": [
@@ -461,49 +501,72 @@ export const sections = {
  },
  "januarius": {
   "overview": [
-   "The ampoules of San Gennaro’s blood, and the city’s oldest public devotion."
+   "Naples Cathedral, where the city keeps the blood and bones of its patron, San Gennaro. Several times a year the people gather to see whether his dried blood turns to liquid."
   ],
   "history": [
-   "Januarius, bishop of Benevento, was martyred near Pozzuoli around the beginning of the fourth century.",
-   "The city treats the manner of that liquefaction as a sign. The phenomenon has been recorded for centuries."
+   "Januarius, bishop of Benevento, was beheaded near Pozzuoli around 305, in the persecution of Diocletian. His remains were moved several times, to the catacombs of Naples, to Benevento, and to the abbey of Montevergine. They came back to Naples in 1497.",
+   "The present Gothic cathedral was built under the Angevin kings around 1300. The neo-Gothic façade is from 1905. The church incorporates two older buildings: the 4th-century basilica of Santa Restituta and the baptistery of San Giovanni in Fonte, the oldest in the West, with its early mosaics."
   ],
   "relics": [
-   "Naples keeps two related shrines in the cathedral complex: relics of the body in the Renaissance crypt called the Succorpo, and two ampoules of his blood in the Chapel of the Treasure.",
-   "Why the substance changes is not a settled natural explanation, and the Church presents it as a prodigy attached to the martyr, not as a proof that settles every question about the relic’s origin."
+   "Two ampoules said to contain his blood are kept in the Royal Chapel of the Treasure of San Gennaro, built by the city after a vow during the plague of 1527. The first written record of the blood liquefying dates from 1389. It is shown three times a year: on the Saturday before the first Sunday of May, on 19 September, his feast, and on 16 December, in memory of the eruption of Vesuvius in 1631.",
+   "His bones rest in the Succorpo, a marble crypt beneath the sanctuary, built from 1497 by Cardinal Oliviero Carafa. The Church has never ruled on the cause of the liquefaction. It is treated as a sign for the faithful, and the relic is held by tradition."
   ],
-  "art": [],
+  "art": [
+   "The Chapel of the Treasure is a baroque jewel box. Domenichino painted its frescoes and Giovanni Lanfranco its dome, and Jusepe de Ribera painted the saint coming unharmed from the furnace. Silver busts of the city’s many patron saints stand around the walls.",
+   "The Treasure Museum next door holds a mitre set with nearly four thousand jewels, gifts of kings and of ordinary Neapolitans. The Succorpo, with its fine Renaissance carving, shows the cardinal kneeling in prayer."
+  ],
   "visit": [
-   "On his feast and on other set days, the dried blood is brought near the altar and often liquefies."
-  ]
+   "Come on 19 September if you can, and arrive early. The archbishop holds up the ampoules, and when the blood flows a white handkerchief is waved and the crowd cheers. On other days pray in the Chapel of the Treasure and go down to the Succorpo.",
+   "Pozzuoli, where he was martyred, has a shrine at the site, and the Catacombs of San Gennaro are in the Sanità district."
+  ],
+  "where": "On Via del Duomo, in the historic center of Naples. The Chapel of the Treasure opens off the right aisle. The Succorpo is under the sanctuary.",
+  "written": true
  },
  "milan": {
   "overview": [
-   "Charles Borromeo in the crypt, and a nail of the Cross raised once a year."
+   "Milan’s great white Gothic cathedral, crowned by the golden Madonnina. St. Charles Borromeo lies in its crypt, and a nail of the Cross is kept high above its altar."
   ],
-  "history": [],
+  "history": [
+   "Archbishop Antonio da Saluzzo and Duke Gian Galeazzo Visconti began the cathedral in 1386. A special office, the Fabbrica del Duomo, was set up to build it and still cares for it today. It took nearly six centuries: the façade was finished under Napoleon in the early 1800s, and the last doors were set in 1965.",
+   "Charles Borromeo became archbishop in 1564, at the end of the Council of Trent. He reformed the clergy, founded seminaries, and stayed with his people through the plague of 1576 to 1577. He died in 1584 and was declared a saint in 1610. The cathedral still uses the Ambrosian rite, the old liturgy of Milan."
+  ],
   "relics": [
-   "Charles Borromeo, archbishop of Milan, died in 1584 and was buried in the cathedral he had pushed toward completion. His body, vested, lies in a rock-crystal sarcophagus in the crypt called the Scurolo. He is the Counter-Reformation saint of this church: the bishop who stayed in the city through the plague of 1576.",
-   "Above the apse the cathedral also keeps a nail venerated as one of the nails of the Crucifixion. Charles’s tomb is a documented burial."
+   "Charles lies, in his vestments, in a crystal and silver urn in the Scurolo, an octagonal chapel beneath the sanctuary. His body is honoured especially on 4 November, his feast.",
+   "Above the apse, marked by a small red light, the cathedral keeps a nail venerated as one of the nails of the Crucifixion. Charles carried it barefoot through the streets during the plague. Each year in September, near the Exaltation of the Holy Cross, the archbishop rises in the Nivola, a cloud-shaped lift, to bring it down for veneration. The nail is held by tradition."
   ],
-  "art": [],
+  "art": [
+   "The church is a forest of marble: more than 3,000 statues inside and out, and 135 spires. The stained glass windows, some of the 15th century, tell Bible stories in deep colour.",
+   "Look for Marco d’Agrate’s statue of St. Bartholomew, carrying his own flayed skin, and the bronze Trivulzio Candelabrum, a great medieval seven-branched candlestick. On top of the highest spire the gilded Madonnina, set up in 1774, watches over the city."
+  ],
   "visit": [
-   "Once a year, near the Exaltation of the Holy Cross, the Rito della Nivola raises a priest in a cloud-shaped lift to bring it down for veneration. The nail is held by tradition, and it is rarely seen up close."
-  ]
+   "Go down to the Scurolo to pray at Charles’s tomb, then look up toward the red light above the apse where the nail is kept. A ticket is needed for the cathedral and the roof.",
+   "The walk on the roof terraces, among the spires, gives a close view of the Madonnina. For the earliest Christian Milan, visit the Basilica of Sant’Ambrogio, a short metro ride away."
+  ],
+  "where": "On Piazza del Duomo, Milan. Metro lines 1 and 3, Duomo. Charles is in the Scurolo, under the sanctuary. The nail is kept high above the apse.",
+  "written": true
  },
  "shroud": {
   "overview": [
-   "The cloth with the image of a man, kept in Guarini’s chapel and rarely shown."
+   "Turin Cathedral, where the Shroud of Turin is kept: a linen sheet bearing the faint image of a crucified man. It is shown only on rare occasions."
   ],
   "history": [
-   "A fire in 1997 damaged the chapel. The cloth was saved. It now lies in a case in the cathedral’s left transept, and the restored chapel reopened in 2018.",
-   "A radiocarbon test in 1988 dated a sample from the cloth to the Middle Ages. The sampling, the repair patches, and the meaning of that date are still argued. Between those occasions, visitors see the case in the transept, not the cloth."
+   "The cathedral, dedicated to St. John the Baptist, was built from 1491 to 1498 and is the only Renaissance church in Turin. The Shroud first appears in records at Lirey, in France, in the 1350s. The House of Savoy acquired it in 1453 and kept it at Chambéry, where a fire in 1532 scorched it. Poor Clare nuns sewed patches over the holes.",
+   "In 1578 Duke Emmanuel Philibert brought it to Turin, partly to spare St. Charles Borromeo a long walk over the Alps to venerate it. Guarino Guarini built the domed chapel to house it from 1668. In 1983 the last king of Italy, Umberto II, left the Shroud to the pope, and the archbishop of Turin is its custodian."
   ],
   "relics": [
-   "The cathedral has kept the Shroud since 1578, when it was brought from Chambéry for a pilgrimage of Charles Borromeo and remained with the House of Savoy. It is a linen sheet bearing the faint image of a man’s front and back. Guarini’s black-marble chapel, with its stacked dome, was built to house it.",
-   "The Church venerates the Shroud as a relic and has not defined it as the burial cloth of Jesus. It is shown only on rare public occasions."
+   "The Shroud lies flat in a sealed, climate-controlled case in a chapel on the left side of the nave, under the royal gallery. Visitors see the case, not the cloth, except during public expositions.",
+   "A radiocarbon test in 1988 dated a sample to the Middle Ages. The sampling, the repairs, and the meaning of that date are still argued, and no one has explained how the image was made. The Church venerates the Shroud as an image that leads to prayer on the Passion, and has not declared it the burial cloth of Jesus."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Guarini’s Chapel of the Holy Shroud rises behind the sanctuary in black marble, its dome built of stacked, shifting arches that open into a star. A fire in 1997 badly damaged it, and firefighters broke the glass to save the Shroud. The chapel reopened in 2018 and is visited through the Royal Museums.",
+   "In the nave, the white Renaissance front and simple interior contrast with the dark chapel behind. A full-size photograph of the Shroud hangs near the case."
+  ],
+  "visit": [
+   "Pray before the case in the side chapel. To understand the Shroud, visit the Museum of the Shroud, a short walk away on Via San Domenico.",
+   "Public expositions are announced by the archdiocese years ahead, and booking is free but required. Then see the Guarini chapel through the Royal Palace."
+  ],
+  "where": "On Piazza San Giovanni, beside the Palazzo Reale in central Turin. The Shroud is in a case in a chapel on the left side of the nave. The Guarini chapel is entered from the Royal Museums.",
+  "written": true
  },
  "monza": {
   "overview": [
@@ -535,21 +598,26 @@ export const sections = {
  },
  "orvieto": {
   "overview": [
-   "The bloodied corporal that a pope received, and the cathedral built for it."
+   "The great Gothic cathedral on the cliff of Orvieto, built to hold the Corporal of Bolsena, a linen cloth stained in a Eucharistic miracle. It is bound up with the feast of Corpus Christi."
   ],
   "history": [
-   "Tradition says the host bled onto the corporal. He took the cloth to Pope Urban IV, who was then in Orvieto. The cathedral, begun later in the century, was built to house it."
+   "In 1263, a priest on pilgrimage to Rome, by tradition Peter of Prague, stopped to say Mass at Bolsena, on the lake below Orvieto. He had doubts about the real presence of Christ in the Eucharist. Tradition says that at the consecration the host bled onto the corporal, the linen on the altar. Pope Urban IV was then living in Orvieto, and the cloth was brought to him.",
+   "In 1264 Urban extended the feast of Corpus Christi to the whole Church. Thomas Aquinas, who was then teaching in Orvieto, wrote texts for its office, including the hymns still sung today. Pope Nicholas IV laid the first stone of the cathedral in 1290. Lorenzo Maitani of Siena directed the work from 1310 and designed the façade."
   ],
   "relics": [
-   "The corporal is still kept in a reliquary in the north transept."
+   "The corporal is kept in the Chapel of the Corporal, in the north transept, in a marble tabernacle. Its great silver and enamel reliquary, made by Ugolino di Vieri in 1337 and 1338, shaped like the cathedral’s front, is shown nearby.",
+   "The miracle is held by tradition. The Church honours it as a sign tied to the Eucharist, and the cloth is shown to the people on Corpus Christi."
   ],
   "art": [
-   "The facade, the most famous thing about the building, is the public face of a shrine that started as a stained piece of linen."
+   "The façade gleams with mosaic, rose window, and bronze. On its lower pillars Maitani and his workshop carved the story of salvation, from Genesis to the Last Judgment. Inside, the walls are banded in white and grey-green stone.",
+   "In the Chapel of San Brizio, opposite the corporal, Fra Angelico began the vault in 1447. Luca Signorelli finished the chapel from 1499 to 1504 with the End of the World, the Antichrist, the resurrection of the body, and Heaven and Hell. The Chapel of the Corporal is frescoed with the story of the miracle and with other Eucharistic miracles."
   ],
   "visit": [
-   "In 1263, a priest who doubted the real presence celebrated Mass at Bolsena, on the lake below this cliff.",
-   "Urban’s institution of the feast of Corpus Christi belongs to this moment, and the office of the feast is tied to the work of Thomas Aquinas."
-  ]
+   "Come on Corpus Christi, when the corporal is carried through the town in a long procession with people in medieval dress. Bolsena keeps the same feast with streets carpeted in flowers, and you can visit the church of Santa Cristina there, where the miracle took place.",
+   "On ordinary days, pray first in the Chapel of the Corporal, then cross to the Signorelli chapel."
+  ],
+  "where": "On Piazza del Duomo, at the top of Orvieto. A funicular climbs from the railway station. The corporal is in the north transept, on the left; Signorelli’s chapel is in the right transept.",
+  "written": true
  },
  "lanciano": {
   "overview": [
@@ -644,17 +712,26 @@ export const sections = {
  },
  "zenobius": {
   "overview": [
-   "The old bishop of Florence, in a bronze casket under Brunelleschi’s dome."
+   "Florence Cathedral, Santa Maria del Fiore, under Brunelleschi’s great dome. It keeps the relics of St. Zenobius, the city’s first known bishop."
   ],
   "history": [
-   "Zenobius was bishop of Florence in the early fifth century, when the city was still a late Roman town, and he is its ancient patron. His relics are kept in the last chapel of the central tribune, in a bronze shrine Lorenzo Ghiberti made in the 1430s and 1440s, under the dome Brunelleschi had just taught the city how to build.",
-   "The Duomo is on this map for Zenobius, and for the stratigraphy: a Renaissance shrine of a late-antique bishop, set into a medieval cathedral that swallowed its predecessor."
+   "Zenobius was bishop of Florence in the early 5th century, a friend of St. Ambrose of Milan. Florentines tell that when his body was carried to the old cathedral, a dead elm tree burst into leaf as it passed. A column near the Baptistery marks the spot.",
+   "The new cathedral was begun in 1296 to a design by Arnolfo di Cambio, over the older church of Santa Reparata. Filippo Brunelleschi built the dome from 1420 to 1436, the largest masonry dome in the world. Pope Eugene IV consecrated the church on 25 March 1436. The marble façade was finished only in 1887."
   ],
   "relics": [
-   "Beneath the nave, the crypt preserves the remains of Santa Reparata, the previous cathedral, and older floors under that."
+   "The relics of Zenobius are in the central chapel at the far end of the church, in a bronze shrine by Lorenzo Ghiberti, made in the 1430s and 1440s. Its panels show his miracles, including the raising of a dead child.",
+   "Below the nave, the crypt preserves the remains of Santa Reparata, the earlier cathedral, with its mosaic floors. Brunelleschi himself is buried there, under a simple slab."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Inside the dome, Giorgio Vasari and Federico Zuccari painted a vast Last Judgment. Paolo Uccello painted the clock face and the fresco of the soldier John Hawkwood. Domenico di Michelino’s painting of Dante holding the Divine Comedy hangs in the left aisle.",
+   "Outside, the Baptistery of San Giovanni, with Ghiberti’s Gates of Paradise, and Giotto’s bell tower complete the cathedral group. Michelangelo’s Pietà for his own tomb is in the cathedral museum."
+  ],
+  "visit": [
+   "Entry to the cathedral is free. The dome climb, the bell tower, the crypt, and the museum need a ticket and a booked time. Go to the end of the church to pray at the shrine of Zenobius.",
+   "On Easter morning Florence keeps the Scoppio del Carro, when a rocket lit at the altar flies out to set off fireworks on a cart in the square. The flame is lit from stones said to come from the Holy Sepulchre."
+  ],
+  "where": "On Piazza del Duomo, in the center of Florence. Zenobius is in the central chapel at the east end. The excavated church of Santa Reparata is in the crypt.",
+  "written": true
  },
  "volto-santo": {
   "overview": [
@@ -694,31 +771,49 @@ export const sections = {
  },
  "monreale": {
   "overview": [
-   "The Norman kingdom’s great church: Genesis to the Gospels, in gold mosaic."
+   "The great Norman cathedral on the hill above Palermo. Its walls are covered in gold mosaic, telling the whole Bible, from Creation to the Apostles."
   ],
   "history": [
-   "King William II founded this cathedral in the 1170s, a Benedictine house and a royal monument in one. The interior is wrapped in mosaic: the creation, the patriarchs, the life of Christ, and Christ Pantocrator in the apse, larger than the visitor expects. Greek craftsmen worked for a Latin king in an island that also spoke Arabic."
+   "King William II founded the cathedral and a Benedictine abbey here in 1174. It was a royal church and a political statement, rising above the city of the archbishop of Palermo. In 1183 the pope made Monreale an archdiocese.",
+   "The building and its mosaics were finished in barely fifteen years, so the whole interior speaks with one voice. In 2015 it was listed with the other Arab-Norman monuments of Palermo as a UNESCO World Heritage Site."
   ],
   "relics": [
-   "William II’s porphyry tomb is here. The other imperial sarcophagi, Roger II and Frederick II among them, are down in Palermo’s cathedral. Monreale is on this map as church history rather than as a relic shrine: a single building that shows what the Church looked like at the meeting of Byzantium, Rome, and the Norman south."
+   "William II, the founder, lies in a white marble tomb, and his father William I in a porphyry one, near the sanctuary. In a chapel nearby an urn holds the heart and entrails of St. Louis IX, King of France, who died near Tunis in 1270. His brother, King Charles of Anjou, brought them here.",
+   "There is no single great shrine. Monreale is here for what it shows of the Church at the meeting of Byzantium, Rome, and the Norman south."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The mosaics cover about 6,400 square meters. The nave tells Genesis, the aisles the miracles of Christ, and the transepts the lives of Peter and Paul. In the apse a vast Christ Pantocrator blesses the church. Above the two thrones, William II is shown crowned by Christ, and offering his church to Mary.",
+   "Bonanno Pisano cast the bronze main door in 1186, with Bible scenes. The north door is by Barisanus of Trani. The cloister next door has 228 paired columns, many inlaid with mosaic, with carved capitals telling Bible stories."
+  ],
+  "visit": [
+   "Give yourself time. Sit in the nave and read the walls like a book, starting with Creation at the top right. Then walk the cloister, and climb to the roof terraces for the view over Palermo and the Conca d’Oro valley.",
+   "Combine it with Cefalù and the Palatine Chapel to see all three of the great Norman mosaic churches."
+  ],
+  "where": "In Monreale, on the hill above Palermo. Bus 389 runs from Piazza Indipendenza in Palermo. The cloister has its own entrance on the square.",
+  "written": true
  },
  "rosalia": {
   "overview": [
-   "Rosalia, found in a cave during the plague, and the sarcophagi of kings."
+   "Palermo’s cathedral, where St. Rosalia lies in a silver urn and the Norman and imperial kings of Sicily lie in porphyry. It joins the city’s faith and its royal past under one roof."
   ],
   "history": [
-   "The plague subsided, and Rosalia became the city’s patron. Her feast in July still ends with a procession and a tall car, the carro, in the streets.",
-   "The same building holds a different kind of memory. Two histories share the floor: a baroque civic salvation, and the medieval kingdom that also built Monreale and the Palatine Chapel."
+   "Archbishop Walter Ophamil built the cathedral from 1185, on the site of an older church that had been a mosque under Arab rule. It was altered many times. In the late 18th century Ferdinando Fuga rebuilt the interior in neoclassical style and added the dome.",
+   "Rosalia, by tradition from a noble Norman family, left the court to live as a hermit and died around 1170. In 1624, while plague struck Palermo, her bones were found in a cave on Monte Pellegrino. They were carried through the city, the plague ended, and she became Palermo’s patron."
   ],
   "relics": [
-   "In 1624, while plague was in Palermo, bones found in a cave on Monte Pellegrino were identified as Rosalia, a twelfth-century hermit the city had half forgotten. They were brought to the cathedral.",
-   "The sarcophagi in the south aisle include Roger II, Henry VI, Constance, and Frederick II, the Norman and imperial rulers of Sicily."
+   "Her relics rest in a silver urn of 1631 in her chapel, to the right of the sanctuary. They are carried through the city during her feast in July.",
+   "In the chapels at the start of the south aisle are the tombs of Roger II, his daughter Constance, her husband Emperor Henry VI, and their son Emperor Frederick II, among others. The treasury keeps the jewelled crown of Constance of Aragon, Frederick’s wife."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Outside, the cathedral is a mix of styles: Norman walls, Gothic towers and porch, and Fuga’s dome. On one column of the south porch is carved a verse from the Quran, a reminder of the mosque that stood here.",
+   "Inside, the white neoclassical nave is calm and bright. Rosalia’s chapel is richly decorated with marble and silver."
+  ],
+  "visit": [
+   "The great feast, the Festino, peaks on 14 July with a procession and a tall carriage, the carro, through the streets. On the night of 3 to 4 September many people climb Monte Pellegrino on foot to her cave sanctuary.",
+   "Inside the cathedral, pray in her chapel, then visit the royal tombs and the treasury. A ticket also lets you walk on the roof."
+  ],
+  "where": "On Corso Vittorio Emanuele in Palermo. Rosalia is in her chapel to the right of the sanctuary. Her cave sanctuary is on Monte Pellegrino, north of the city.",
+  "written": true
  },
  "pellegrino": {
   "overview": [
@@ -897,17 +992,26 @@ export const sections = {
  },
  "aloysius": {
   "overview": [
-   "The young Jesuit Aloysius, under the altar of a church famous for its painted dome."
+   "The great Jesuit church of Sant’Ignazio in Rome, famous for its painted ceiling. Here lies St. Aloysius Gonzaga, the young Jesuit who died nursing plague victims."
   ],
   "history": [
-   "Aloysius Gonzaga died in Rome in 1591, at twenty-three, after nursing plague victims. He is buried in Sant’Ignazio, the church of the Roman College."
+   "Aloysius Gonzaga was born in 1568 at Castiglione delle Stiviere, heir to a noble family. He gave up his title to his brother and joined the Jesuits in Rome in 1585. In 1591, during an epidemic, he carried the sick to hospital, caught the disease, and died on 21 June, aged twenty-three. He was declared a saint in 1726 and is a patron of young people.",
+   "The church was built from 1626 to 1650 as the church of the Roman College, the Jesuits’ university, and dedicated to St. Ignatius when he was canonized. Cardinal Ludovico Ludovisi paid for it. It was consecrated in 1722."
   ],
   "relics": [
-   "The altar of the right transept, with Pierre Legros’s sculpture of the saint in glory, is the tomb.",
-   "John Berchmans, a Flemish Jesuit scholastic who died in Rome in 1621, is also here. The ceiling’s fake dome, painted by Andrea Pozzo, is what most visitors look up at. The relics are at eye level in the transepts. A relic and the family castle remain at Castiglione delle Stiviere, where he was born. The body is in Rome."
+   "Aloysius lies in an urn of lapis lazuli under the altar of the right transept, with Pierre Legros’s marble relief of the saint in glory above.",
+   "St. John Berchmans, a Flemish Jesuit student who died in Rome in 1621, also rests in the church. St. Robert Bellarmine, Jesuit cardinal and Doctor of the Church, is buried beside Aloysius, whose spiritual director he was."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "Andrea Pozzo painted the vault between 1685 and 1694, the Glory of St. Ignatius, with the saint received into heaven and the light of Christ spreading to the four continents. The money for a dome ran out, so Pozzo painted one on a flat canvas.",
+   "A marble disc in the nave floor marks the point where the illusion works best. Walk past it and watch the columns tilt."
+  ],
+  "visit": [
+   "Stand on the disc and look up, then go to the right transept to pray at Aloysius’s tomb. His feast, 21 June, is kept with a solemn Mass. The rooms where he lived are kept at the Roman College nearby.",
+   "Combine the visit with the Gesù, five minutes away, and the Pantheon."
+  ],
+  "where": "On Piazza di Sant’Ignazio, near the Pantheon and Via del Corso. Aloysius is in the altar of the right transept.",
+  "written": true
  },
  "monica": {
   "overview": [
@@ -1826,18 +1930,26 @@ export const sections = {
  },
  "certosa-pavia": {
   "overview": [
-   "The charterhouse the Visconti built as a mausoleum, still a monastery."
+   "The charterhouse of Pavia, a Carthusian monastery founded by the Visconti dukes of Milan as their family tomb. Its marble front is one of the richest in Italy."
   ],
   "history": [
-   "Cistercians and then Carmelites followed the Carthusians after the suppressions. A small community is there again. It is church history as patronage: a ruling house buying prayers in marble. For Augustine, stay in Pavia itself."
+   "Gian Galeazzo Visconti, first Duke of Milan, founded the Certosa in 1396, partly as a vow for his wife and partly as a mausoleum for his house. The Carthusians, an order of hermit monks living in silence, settled here. The church was consecrated in 1497. The façade took most of a century, led by Giovanni Antonio Amadeo.",
+   "Emperor Joseph II suppressed the monastery in 1782. Other orders and then the Carthusians returned for a time, before the Italian state took the property in 1866. In the 20th century monks came back, and the monastery is again a house of prayer as well as a monument."
   ],
   "relics": [
-   "Gian Galeazzo Visconti founded the Certosa in 1396 as a Carthusian house and as a tomb for his dynasty. The dukes’ tombs are in the transept."
+   "In the right transept is the tomb of the founder, Gian Galeazzo, finished in the 1490s. In the left transept, the marble effigies of Ludovico il Moro and his wife Beatrice d’Este lie side by side. They were carved for a tomb in Milan and moved here. Neither is buried at the Certosa.",
+   "There is no famous relic. For St. Augustine’s tomb, go to San Pietro in Ciel d’Oro in Pavia itself."
   ],
   "art": [
-   "The facade, added over a century, is one of the densest pieces of Lombard sculpture. The choir and the cloisters are the monastic half."
+   "The façade is crowded with marble carving: medallions of Roman emperors, scenes from the life of Christ, and the story of the Certosa’s founding. Inside, the church is Gothic in plan and full of Renaissance and baroque chapels, with paintings by Bergognone and a panel of God the Father by Perugino.",
+   "The monks’ choir has fine inlaid wooden stalls. The Great Cloister is lined with twenty-four small houses, each with its own garden, where the Carthusians lived in solitude."
   ],
-  "visit": []
+  "visit": [
+   "Walk the church slowly, then join the guided visit of the monastery to see the cloisters and a monk’s cell. It shows how a Carthusian lived: alone, in silence, meeting the brothers only for the Office and on feast days.",
+   "Combine the visit with Pavia, ten kilometres south, where St. Augustine lies in San Pietro in Ciel d’Oro."
+  ],
+  "where": "In the village of Certosa di Pavia, north of Pavia. Trains stop at Certosa di Pavia station, about a twenty-minute walk away. Augustine’s tomb is in Pavia, not here.",
+  "written": true
  },
  "trent-council": {
   "overview": [
@@ -2047,16 +2159,26 @@ export const sections = {
  },
  "pietrelcina": {
   "overview": [
-   "The town Padre Pio asked visitors not to skip. The tomb is on the Gargano."
+   "The small town in the hills of Campania where St. Pio was born and grew up. His tomb is at San Giovanni Rotondo, but the beginning of his story is here."
   ],
   "history": [
-   "Francesco Forgione was born in Pietrelcina in 1887. The house, the church where he was baptized, and the places tied to his early life are a sanctuary scattered through a small town. He asked that people who came to him at San Giovanni Rotondo also remember Pietrelcina."
+   "Francesco Forgione was born in Pietrelcina on 25 May 1887 to a farming family, and baptized the next day in the church of Santa Maria degli Angeli. At fifteen he joined the Capuchins and took the name Pio. He was ordained in Benevento in 1910.",
+   "Because of poor health he spent much of 1909 to 1916 back home. In 1916 he went to San Giovanni Rotondo, where he received the visible stigmata in 1918 and lived until his death on 23 September 1968. He was declared a saint in 2002."
   ],
   "relics": [
-   "The tomb, the hospital, and the crowds are on the Gargano, and that pin is already on this map. This one is the beginning. The two towns are hours apart."
+   "His body is at San Giovanni Rotondo, on the Gargano. Here are the family house, the small room in the tower where he prayed, and the church of his baptism.",
+   "Outside the town, at the family farm of Piana Romana, stands the stump of the elm where, by his own account, he first felt the pains of the stigmata in 1910. A chapel has been built around it."
   ],
-  "art": [],
-  "visit": []
+  "art": [
+   "The old quarter, the Castello, keeps the narrow lanes and stone houses of his childhood. The Capuchin friary and Sanctuary of the Holy Family were built in the town after his death.",
+   "There is no great art here. Pilgrims come to see where a saint began."
+  ],
+  "visit": [
+   "Walk from the birth house to the church of Santa Maria degli Angeli, then drive or walk out to Piana Romana. His feast is 23 September.",
+   "He asked that people who came to him also remember Pietrelcina. San Giovanni Rotondo is about two and a half hours away by car."
+  ],
+  "where": "In Pietrelcina, about 13 km northeast of Benevento. The birth house is in the old quarter. Piana Romana is a short drive outside town. The body is at San Giovanni Rotondo.",
+  "written": true
  },
  "paola": {
   "overview": [
@@ -2265,35 +2387,48 @@ export const sections = {
  },
  "palatine": {
   "overview": [
-   "Roger II’s palace chapel: mosaics, a muqarnas ceiling, and a Latin king’s liturgy."
+   "The royal chapel in the Norman Palace of Palermo, built by King Roger II. Byzantine mosaics, an Arab painted ceiling, and a Latin altar meet in one room."
   ],
   "history": [
-   "Roger II built the Palatine Chapel in the 1130s and 1140s as the church of his palace. The rite was Latin. It is the most concentrated room of Norman Sicily’s mixed Christianity."
+   "Roger II was crowned King of Sicily in 1130 and built this chapel inside his palace soon after. It was dedicated to St. Peter in 1140. His kingdom included Greeks, Arabs, and Latins, and the chapel was made by craftsmen from all three.",
+   "Greek masters set the mosaics of the dome and sanctuary in the 1140s. The nave mosaics were finished under his son, William I. The palace is now the seat of the Sicilian Regional Assembly, and the chapel is part of the UNESCO site of Arab-Norman Palermo."
   ],
   "relics": [
-   "Rosalia’s relics and the porphyry tombs of the kings are in the cathedral, not here. The chapel is on the map because church history in Palermo is not only a martyr’s bones. It is also this room, where three artistic languages were put to work for one Mass."
+   "The chapel holds no famous relic or tomb. It was the king’s own church. A raised platform at the west end marks where the royal throne stood, facing the altar.",
+   "The kings of Sicily are buried in Palermo Cathedral, down the hill, where St. Rosalia also lies."
   ],
   "art": [
-   "Greek mosaicists covered the walls. Arab craftsmen made the wooden ceiling."
+   "Christ Pantocrator looks down from the dome, surrounded by angels. The nave tells the Old Testament story from Creation, and the side aisles show the lives of Peter and Paul. Inscriptions are in Greek and Latin, and some in Arabic.",
+   "The wooden ceiling of the nave is carved in muqarnas, the honeycomb vaulting of Islamic architecture, and painted with dancers, musicians, and animals. It is the largest painted ceiling of its kind to survive. Look too for the tall carved Easter candlestick beside the pulpit."
   ],
-  "visit": []
+  "visit": [
+   "The chapel is visited with the Norman Palace, and tickets cover both. Lines are shortest early in the morning. Dress modestly, and check the times, since visits stop during Sunday Mass.",
+   "Take a moment to sit and look up. The chapel is small, and it was made for prayer."
+  ],
+  "where": "Inside the Norman Palace (Palazzo dei Normanni) at the top of Corso Vittorio Emanuele, Palermo. Palermo Cathedral is a ten-minute walk downhill.",
+  "written": true
  },
  "cefalu": {
   "overview": [
-   "The Pantocrator of Cefalù, a Norman vow-church beneath La Rocca."
+   "A Norman cathedral at the foot of the great rock of Cefalù, on Sicily’s north coast. Its apse holds one of the most famous images of Christ in all of Christian art."
   ],
   "history": [
-   "Roger II began this cathedral in 1131, by tradition after surviving a storm and vowing a church to the Savior. The building took much longer."
+   "King Roger II began the cathedral in 1131. By tradition he had vowed a church to the Savior after surviving a storm at sea and landing here. He meant it to be his burial church and placed two porphyry sarcophagi in it.",
+   "The mosaics of the apse were finished by 1148, as an inscription records. The rest of the building went on much longer, and the twin-towered front was completed only in the 13th century. In 1215 Emperor Frederick II had the porphyry tombs moved to Palermo Cathedral. In 2015 Cefalù was listed with the other Arab-Norman monuments of Palermo as a UNESCO World Heritage Site."
   ],
   "relics": [
-   "The porphyry sarcophagi Roger intended for himself ended up in Palermo instead.",
-   "There is no major relic."
+   "The cathedral has no famous relic, and the king it was built for does not lie here. Its heart is the image in the apse. A sunny cloister beside the church has carved Romanesque capitals."
   ],
   "art": [
-   "The apse mosaic of Christ Pantocrator, blessing, with the Gospel open, was in place by mid-century and is one of the great Byzantine faces in Italy.",
-   "Cefalù is here as the third Norman mosaic church, with the Palatine Chapel and Monreale. Seeing only Monreale misses the earlier, sterner Christ at Cefalù."
+   "Christ Pantocrator, the Ruler of All, fills the apse. He blesses with his right hand and holds an open book with the words of John’s Gospel in Greek and Latin: “I am the light of the world.” Greek mosaicists set the gold around him.",
+   "Below him are Mary with four archangels, and then rows of apostles, all on a gold ground. The nave is plain, with ancient columns, so the eye goes straight to the face of Christ."
   ],
-  "visit": []
+  "visit": [
+   "Walk up the nave without looking up, then raise your eyes at the steps of the choir. Morning light is best. The town keeps the feast of the Most Holy Savior, its patron, in early August.",
+   "If you are visiting all three Norman mosaic churches, come here first, then the Palatine Chapel, then Monreale."
+  ],
+  "where": "On Piazza Duomo, at the foot of La Rocca in Cefalù. Trains run often from Palermo, about an hour away.",
+  "written": true
  },
  "bonaria": {
   "overview": [
@@ -2450,15 +2585,26 @@ export const sections = {
  },
  "sotto-il-monte": {
   "overview": [
-   "The farm village of the pope who opened the Second Vatican Council."
+   "The farm village in the hills near Bergamo where Pope St. John XXIII was born. His birth house and his summer home are kept as places of prayer."
   ],
   "history": [
-   "Angelo Giuseppe Roncalli was born here on 25 November 1881, the fourth of thirteen children of a sharecropping family. He became patriarch of Venice and, in 1958, Pope John XXIII. He called the Second Vatican Council and died in 1963. He was canonized in 2014.",
-   "The village added his name to its own. His body lies in St. Peter’s Basilica in Rome. This is the place of his childhood and of the summers he kept returning to, and the villagers still call him the Good Pope."
+   "Angelo Giuseppe Roncalli was born here on 25 November 1881, the fourth of thirteen children of a sharecropping family, and baptized the same day. He became a priest in 1904 and served as secretary to the bishop of Bergamo, as a chaplain in the First World War, and as a papal diplomat in Bulgaria, Turkey, and France. In 1953 he became patriarch of Venice.",
+   "He was elected pope in 1958 and took the name John XXIII. He called the Second Vatican Council, opened it on 11 October 1962, and died on 3 June 1963. He was declared a saint in 2014. The village added his name to its own."
   ],
-  "relics": [],
-  "art": [],
-  "visit": []
+  "relics": [
+   "His body lies in St. Peter’s Basilica in Rome. Here are the places of his life: the house where he was born, the church where he was baptized, and Ca’ Maitino, where he spent his summers for many years. In 2018 his body was brought back to the village for a few weeks.",
+   "Ca’ Maitino keeps his personal belongings, gathered by his secretary, Archbishop Loris Capovilla."
+  ],
+  "art": [
+   "The old church of Santa Maria in Brusicco, where he was baptized, and the Romanesque abbey of Sant’Egidio at Fontanella, which he loved, are near the village.",
+   "The village is simple, with farmhouses and orchards. Its beauty is the beauty of the countryside he never forgot."
+  ],
+  "visit": [
+   "Begin at the birth house, then walk to Ca’ Maitino and the Garden of Peace. His feast is 11 October, the anniversary of the Council’s opening, and the village fills with pilgrims.",
+   "Bergamo, with its cathedral and seminary where he studied, is half an hour away."
+  ],
+  "where": "In the hills west of Bergamo, in the hamlet of Brusicco. The birth house, the baptism church, and Ca’ Maitino are all in the village.",
+  "written": true
  },
  "gianna-molla": {
   "overview": [
@@ -2486,18 +2632,26 @@ export const sections = {
  },
  "popolo": {
   "overview": [
-   "The first church pilgrims met on entering Rome from the north, with two Caravaggios and Raphael’s Chigi Chapel."
+   "The church beside Rome’s northern gate, for centuries the first church pilgrims saw in the city. It holds an ancient icon of Mary, two paintings by Caravaggio, and a chapel designed by Raphael."
   ],
   "history": [
-   "Pope Paschal II built a chapel here in 1099. The legend says he cut down a walnut tree haunted by demons, which grew over the tomb of Nero. The church stood beside the northern gate, where the Via Flaminia enters the city, so for centuries it was the first church most pilgrims saw in Rome. It is still served by the Augustinians."
+   "Pope Paschal II built a chapel here in 1099, paid for by the people of Rome, so the name may mean “of the people.” The legend says he cut down a walnut tree haunted by demons, which grew over the tomb of Nero. Pope Gregory IX moved the icon of Mary here in 1235.",
+   "Pope Sixtus IV rebuilt the church from 1472 to 1477. Bramante later extended the choir. The Augustinian friars have served it for centuries, and Martin Luther stayed in their convent on his visit to Rome in 1510 and 1511. Bernini remodelled the façade and interior for Pope Alexander VII in the 1650s."
   ],
   "relics": [
-   "Go slowly and bring a coin for the light boxes in the side chapels. The icon of the Madonna del Popolo, venerated here since the Middle Ages, sits above the high altar. It is a working parish church, so keep to the sides during Mass."
+   "The icon of the Madonna del Popolo, above the high altar, has been venerated here since the 13th century. Legend credited it to St. Luke, as it did many old icons of Mary. It is still carried in procession in times of need.",
+   "The church is also full of Renaissance tombs. Andrea Sansovino carved the tombs of two cardinals in the choir, and the banker Agostino Chigi lies in the chapel Raphael designed for him."
   ],
   "art": [
-   "The art is famous. In the Cerasi Chapel, left of the high altar, Caravaggio’s Conversion of St. Paul and Crucifixion of St. Peter (1601) face each other across a tiny space, with Annibale Carracci’s Assumption between them. Raphael designed the Chigi Chapel, and Bernini later finished it with the statues of Habakkuk and Daniel. Pinturicchio painted the Della Rovere Chapel."
+   "In the Cerasi Chapel, left of the high altar, Caravaggio’s Conversion of St. Paul and Crucifixion of St. Peter (1601) face each other across a tiny space. Annibale Carracci’s Assumption hangs between them.",
+   "Raphael designed the Chigi Chapel in 1513, including the dome mosaic of God the Creator surrounded by the planets. Bernini finished it more than a century later with the statues of Habakkuk and Daniel. Pinturicchio painted the Della Rovere Chapel and the choir vault."
   ],
-  "visit": []
+  "visit": [
+   "Go slowly and bring a coin for the light boxes in the side chapels. It is a working parish church, so keep to the sides during Mass.",
+   "Pilgrims walking the Via Francigena enter Rome along the old Via Flaminia, and this church is a fitting first stop. From here the Via del Corso runs straight toward the heart of the city."
+  ],
+  "where": "On the north side of Piazza del Popolo, just inside the Porta del Popolo. Metro A, Flaminio.",
+  "written": true
  },
  "santa-sabina": {
   "overview": [
@@ -2521,22 +2675,26 @@ export const sections = {
  },
  "angeli-martiri": {
   "overview": [
-   "Michelangelo turned the great hall of Diocletian’s baths into a church for the angels and the martyrs."
+   "Michelangelo turned the great hall of Diocletian’s baths into a church for the angels and for the Christian martyrs. It is the vastest interior in Rome after St. Peter’s."
   ],
   "history": [
-   "The Baths of Diocletian were finished in 306, and tradition says Christian slaves were forced to build them. In 1561 Pope Pius IV gave the ruins to the Carthusians and dedicated them to the angels and the martyrs.",
-   "Inside, the scale is Roman: the transept is over 90 metres long and the granite columns are ancient."
+   "The Baths of Diocletian were finished in 306, and tradition says Christian slaves were forced to build them. In the 16th century a Sicilian priest, Antonio del Duca, had a vision of angels in the ruins and spent years asking for a church here. In 1561 Pope Pius IV gave the ruins to the Carthusians and dedicated them to the angels and the martyrs.",
+   "Michelangelo, in his late eighties, adapted the cold-bath hall into a church. He died in 1564 and his pupils finished the work. Luigi Vanvitelli remodelled the interior in the 18th century. The Carthusians stayed until 1873."
   ],
   "relics": [
-   "Pius IV is buried in the apse."
+   "The church is a memorial to the martyrs said to have built the baths, rather than a shrine of one body. Pope Pius IV is buried in the apse, as are the painters Carlo Maratta and Salvator Rosa.",
+   "Today it is the church of state occasions in Italy, where national funerals and Masses for the armed forces are held."
   ],
   "art": [
-   "Michelangelo, in his late eighties, adapted the cold-bath hall into a church. He died in 1564 and his pupils finished the work.",
-   "Several huge altarpieces moved here from St. Peter’s hang in the transept. A bronze meridian line set into the floor in 1702 still marks noon when the sun falls through a hole in the wall."
+   "The transept is over 90 metres long, and eight of its red granite columns are ancient. Several huge altarpieces moved here from St. Peter’s hang in the transept, among them Domenichino’s Martyrdom of St. Sebastian. Houdon’s statue of St. Bruno, founder of the Carthusians, stands at the entrance.",
+   "A bronze meridian line set into the floor in 1702 by Francesco Bianchini still marks noon when the sun falls through a hole in the wall. The bronze doors are by Igor Mitoraj."
   ],
   "visit": [
-   "Pilgrims often pause here between Termini and the city centre. The size invites silence, and the church remains Italy’s place for state funerals and national Masses."
-  ]
+   "Pilgrims often pause here between Termini and the city centre. The size invites silence. Come shortly before noon to watch the sun reach the meridian.",
+   "Next door, the National Roman Museum in the Baths shows the rest of Diocletian’s building."
+  ],
+  "where": "On Piazza della Repubblica, a short walk from Termini station. The plain brick front is the ruined wall of the baths.",
+  "written": true
  },
  "trastevere": {
   "overview": [
@@ -2626,39 +2784,49 @@ export const sections = {
  },
  "santa-croce-florence": {
   "overview": [
-   "The great Franciscan church of Florence, with Giotto’s Life of St. Francis and the tombs of Michelangelo and Galileo."
+   "The great Franciscan church of Florence, with Giotto’s Life of St. Francis and the tombs of Michelangelo, Galileo, and many other famous Italians."
   ],
   "history": [
-   "Tradition says St. Francis founded a small house here. The present church was begun in 1294, probably to a design by Arnolfo di Cambio, and is the largest Franciscan church in the world. Its plan is a T, the Tau cross that Francis used as his signature.",
-   "The Bardi Chapel shows the life of St. Francis, including his death among the friars. The Peruzzi Chapel shows the two St. Johns."
+   "Tradition says St. Francis founded a small house here. The present church was begun in 1294, probably to a design by Arnolfo di Cambio. It is the largest Franciscan church in the world. Its plan is a T, the Tau cross that Francis used as his signature. Pope Eugene IV consecrated it in 1443.",
+   "The marble façade was added only in 1857 to 1863. The flood of November 1966 filled the church with water and mud and badly damaged its art. The friars still live in the convent."
   ],
   "relics": [
-   "Michelangelo, Galileo, Machiavelli, and Rossini are buried here, and there is a monument to Dante."
+   "The church holds the tombs of Michelangelo, by Vasari, of Galileo, of Machiavelli, and of Rossini, among many others. There is a monument to Dante, though he is buried in Ravenna. People call it the Temple of Italy’s Glories.",
+   "It is not a shrine of a saint’s body. It is here as the Franciscan church of Florence, and for the Life of St. Francis on its walls."
   ],
   "art": [
-   "In the chapels right of the high altar are Giotto’s frescoes. Cimabue’s Crucifix, badly damaged in the 1966 flood, is displayed restored in the convent buildings. Brunelleschi’s Pazzi Chapel is in the cloister.",
-   "Pause at the Bardi Chapel, where Giotto painted Francis receiving the stigmata above the door."
+   "In the chapels right of the high altar are Giotto’s frescoes. The Bardi Chapel shows the life of St. Francis, including his death among the friars. The Peruzzi Chapel shows the two St. Johns. Taddeo Gaddi, Giotto’s pupil, painted the Baroncelli Chapel.",
+   "Donatello carved the gilded Annunciation in the right aisle and the wooden crucifix in the Bardi di Vernio Chapel. Cimabue’s Crucifix, badly damaged in the 1966 flood, is displayed restored in the convent. Brunelleschi’s Pazzi Chapel stands in the cloister."
   ],
   "visit": [
-   "Many come for the tombs, but the church was built for preaching and penance. The friars still celebrate Mass here daily."
-  ]
+   "Many come for the tombs, but the church was built for preaching and penance. Pause at the Bardi Chapel, where Giotto painted Francis receiving the stigmata above the door. The friars still celebrate Mass here daily, and you may enter free for worship.",
+   "Take time in the cloisters and the Pazzi Chapel, which are part of the visit."
+  ],
+  "where": "On Piazza Santa Croce, about 800 metres southeast of the Duomo. There is an entry fee for visitors, with the entrance on the north side.",
+  "written": true
  },
  "santa-maria-novella": {
   "overview": [
-   "The Dominicans’ church in Florence, home to Masaccio’s Trinity and Giotto’s Crucifix."
+   "The great Dominican church of Florence, beside the main railway station. Its walls hold some of the most important paintings of the early Renaissance."
   ],
   "history": [
-   "The Dominicans came to Florence in 1221 and began this church in the 1270s. It was consecrated in 1420.",
-   "Christ hangs on the cross with the Father behind him, above a skeleton and the words: I was what you are, and what I am you will be."
+   "The Dominicans came to Florence in 1221 and took over a small church here. They began the present basilica in the 1270s and finished it in the next century. Pope Martin V, then living in the convent, consecrated it in 1420. Pope Eugene IV stayed here in turn while the Council of Florence met in 1439, seeking to reunite the Eastern and Western Churches.",
+   "Leon Battista Alberti completed the marble façade in 1470, paid for by the Rucellai family. The friars still live in the convent and serve the church."
   ],
-  "relics": [],
+  "relics": [
+   "Joseph II, Patriarch of Constantinople, who came to the Council and died in Florence in 1439, is buried in the church, with a fresco of him beside his tomb.",
+   "The chapels are the burial places of great Florentine families: the Strozzi, the Tornabuoni, the Rucellai, and the Gondi. The church has no single shrine. It is here as a church of preaching and teaching."
+  ],
   "art": [
-   "Leon Battista Alberti finished the green and white marble façade in 1470. From the pulpit, designed by Brunelleschi, a friar preached against Galileo in 1614.",
-   "Masaccio’s Holy Trinity, painted around 1427 on the left wall, is the first great painting to use true perspective. Giotto’s painted Crucifix hangs in the middle of the nave. Ghirlandaio frescoed the main chapel with the lives of Mary and John the Baptist, and the Spanish Chapel in the cloister shows the Dominicans as the Lord’s dogs guarding the flock."
+   "Masaccio’s Holy Trinity, painted around 1427, is the first great painting to use true perspective. Christ hangs on the cross with the Father behind him, above a skeleton and the words: I was what you are, and what I am you will be. Giotto’s painted Crucifix hangs in the middle of the nave.",
+   "Ghirlandaio frescoed the main chapel with the lives of Mary and John the Baptist, filled with Florentines of his day. Filippino Lippi painted the Strozzi Chapel. Brunelleschi’s wooden crucifix hangs in the Gondi Chapel. In the cloister, the Spanish Chapel shows the Dominicans, the Domini canes, as the Lord’s dogs guarding the flock."
   ],
   "visit": [
-   "This was a preachers’ church, and its art teaches. Stand before the Trinity and read it from the bottom up, from death to the Father."
-  ]
+   "Stand before the Trinity and read it from the bottom up, from death to the Father. Then visit the cloisters and the Spanish Chapel. The old friars’ pharmacy, around the corner, has been running for centuries.",
+   "It is a good first stop on arriving in Florence by train, since the station is just across the square."
+  ],
+  "where": "On Piazza Santa Maria Novella, opposite the main railway station. The visitors’ entrance is on the side facing the station. There is an entry fee.",
+  "written": true
  },
  "san-lorenzo-florence": {
   "overview": [
@@ -2680,18 +2848,26 @@ export const sections = {
  },
  "san-miniato": {
   "overview": [
-   "A Romanesque jewel above Florence, built over the grave of its first martyr. The monks still sing Vespers in chant."
+   "A Romanesque basilica on the hill above Florence, built over the grave of the city’s first martyr. Its green and white marble front looks down on the whole city, and Benedictine monks still sing the evening office here."
   ],
   "history": [
-   "Minias was, by tradition, an Armenian soldier martyred under Emperor Decius around 250. The legend says that after he was beheaded he carried his head across the Arno and up this hill to the place where he wished to be buried. Bishop Hildebrand began the present church in 1013. Its green and white marble front can be seen from all over the city."
+   "By tradition Minias was a soldier, perhaps from the East, martyred under Emperor Decius around 250. The legend says that after he was beheaded he carried his head across the Arno and up this hill to the place where he wished to be buried. A small shrine stood here early on.",
+   "Bishop Hildebrand began the present church in 1013 and gave it to Benedictine monks. The façade, with its geometric marble inlay, took shape over the following century and more. Since 1373 the Olivetan Benedictines have lived here. In the siege of 1529 to 1530 the hill was fortified, and Michelangelo had the bell tower wrapped in mattresses against cannon fire."
   ],
   "relics": [
-   "Inside, the raised choir sits above a crypt full of slender columns, where the altar holds what tradition calls the bones of Minias. Some scholars think they were taken to Metz earlier. The apse mosaic of 1297 shows Christ between Mary and Minias. The Chapel of the Cardinal of Portugal is a perfect Renaissance tomb chapel with a Luca della Robbia ceiling."
+   "The crypt, under the raised choir, is a forest of slender columns. Its altar holds what tradition calls the bones of Minias. Some historians think his relics were taken to Metz in the 10th century, so the claim here rests on local tradition.",
+   "Off the left aisle, the Chapel of the Cardinal of Portugal holds the tomb of Cardinal James of Lusitania, who died in Florence in 1459. The cemetery around the church, the Porte Sante, is one of the city’s most beautiful."
   ],
-  "art": [],
+  "art": [
+   "The nave floor has marble panels of 1207 with lions, doves, and a zodiac. The marble pulpit and choir screen are from the same years. In the apse, a mosaic of 1297 shows Christ enthroned between Mary and Minias.",
+   "The Chapel of the Cardinal of Portugal (1460s) is a complete Renaissance work: Antonio Rossellino’s tomb, a ceiling of glazed terracotta by Luca della Robbia, and paintings by Alesso Baldovinetti and the Pollaiuolo brothers. The sacristy has frescoes of the life of St. Benedict by Spinello Aretino."
+  ],
   "visit": [
-   "Olivetan Benedictine monks live here and sing Vespers in Gregorian chant each evening. Come in the late afternoon, then walk out to the terrace and the cemetery for the view over Florence at dusk."
-  ]
+   "Come in the late afternoon. The monks sing Vespers in Gregorian chant, and the church fills slowly with quiet listeners. Check the time at the door or on the abbey’s website, since it shifts with the seasons.",
+   "Afterwards walk out onto the terrace and watch the light go down over Florence. On the way up, stop at San Salvatore al Monte, the simple Franciscan church just below."
+  ],
+  "where": "On the hill above Piazzale Michelangelo, south of the Arno. A long staircase climbs from Viale Galileo. Bus 12 or 13 stops nearby. Entry is free.",
+  "written": true
  },
  "carmine-florence": {
   "overview": [
@@ -2712,54 +2888,72 @@ export const sections = {
  },
  "salute": {
   "overview": [
-   "Venice’s great thank-offering to Mary for the end of the plague of 1630."
+   "Venice’s great domed church at the mouth of the Grand Canal, built in thanks to Mary for the end of the plague of 1630."
   ],
   "history": [
-   "In 1630 plague killed about a third of the people of Venice. The Senate vowed a church to the Virgin if the city was spared. Baldassare Longhena, then about thirty, won the design, and he worked on it for the rest of his life. It was consecrated in 1687. More than a million wooden piles were driven to hold up the great octagon and its domes.",
-   "Every 21 November, the Festa della Salute, a temporary bridge of boats is laid across the Grand Canal."
+   "In 1630 plague killed about a third of the people of Venice. The Senate vowed a church to the Virgin if the city was spared, and promised to visit it each year. Baldassare Longhena, then about thirty, won the design and worked on it for the rest of his life.",
+   "More than a million wooden piles were driven to hold up the great octagon and its domes. The church was consecrated in 1687, five years after Longhena’s death."
   ],
-  "relics": [],
+  "relics": [
+   "Over the high altar is a Byzantine icon brought from Crete in 1669 by Francesco Morosini, after the island fell to the Ottomans. It is known as the Mesopanditissa, the Madonna della Salute.",
+   "The church has no tomb of a saint. It is a votive church, a whole city’s thanksgiving in stone."
+  ],
   "art": [
-   "Over the high altar is a Byzantine icon brought from Crete in 1669, known as the Mesopanditissa. The sculpture group around it shows Venice kneeling before Mary while she drives the Plague away. The sacristy has paintings by Titian and Tintoretto’s Wedding at Cana."
+   "The sculpture group around the icon, by Josse de Corte, shows Venice kneeling before Mary while she drives the Plague away. Outside, giant scrolls carry the dome, and statues crown the roofline.",
+   "The sacristy has paintings by Titian, including St. Mark enthroned and three ceiling scenes from the Old Testament, and Tintoretto’s Wedding at Cana."
   ],
   "visit": [
-   "Venetians walk over it to light a candle and give thanks for their health. It is one of the most heartfelt local pilgrimages in Italy."
-  ]
+   "Every 21 November, the Festa della Salute, a temporary bridge of boats is laid across the Grand Canal. Venetians walk over it to light a candle and give thanks for their health. It is one of the most heartfelt local pilgrimages in Italy.",
+   "On other days, sit under the dome for a while. The sacristy has its own small fee."
+  ],
+  "where": "At the mouth of the Grand Canal, on the Dorsoduro side, across the water from St. Mark’s. Vaporetto 1 to Salute.",
+  "written": true
  },
  "zanipolo": {
   "overview": [
-   "The Dominicans’ vast church in Venice, burial place of 25 doges."
+   "The vast brick Gothic church of the Dominicans in Venice, called Zanipolo by Venetians. Twenty-five doges are buried here, and it keeps a relic of St. Catherine of Siena."
   ],
   "history": [
-   "The Dominicans began this brick Gothic church in the 13th century and it was consecrated in 1430. It honours John and Paul, two Roman martyrs, not the apostles."
+   "In 1234 Doge Jacopo Tiepolo gave the Dominicans marshy land here, and they began a church soon after. The present building rose from the 1330s and was consecrated in 1430. It honours John and Paul, two Roman martyrs of the 4th century, not the apostles. Tiepolo himself lies in a sarcophagus on the façade.",
+   "From the 15th century the funerals of the doges were held here, and many chose to be buried here. A fire in 1867 destroyed the Rosary Chapel and great paintings by Titian and Bellini that had been moved into it. The friars still serve the church."
   ],
   "relics": [
-   "From the 15th century the funerals of the doges were held here, and 25 of them are buried inside, many in grand wall tombs.",
-   "The chief relic is a foot of St. Catherine of Siena, kept in a chapel. In the south aisle is the Madonna della Pace, a Byzantine image long venerated by Venetians. Giovanni and Gentile Bellini are buried here.",
-   "It feels like a city’s memorial, but it is also a living friary. Stop at Catherine’s relic and remember that this Dominican laywoman advised popes."
+   "The chief relic is a foot of St. Catherine of Siena, kept in its own chapel. Her body is in Rome and her head in Siena.",
+   "The walls are lined with the tombs of doges, among them Pietro Mocenigo’s by Pietro Lombardo and Andrea Vendramin’s by Tullio Lombardo. An urn holds the skin of Marcantonio Bragadin, the Venetian commander flayed by the Ottomans at Famagusta in 1571. Giovanni and Gentile Bellini are buried here."
   ],
   "art": [
-   "Giovanni Bellini’s polyptych of St. Vincent Ferrer is on the right side, and the Rosary Chapel has ceiling paintings by Veronese."
+   "Giovanni Bellini’s polyptych of St. Vincent Ferrer is on the right side. The rebuilt Rosary Chapel has ceiling paintings by Veronese. In the south aisle is the Madonna della Pace, a Byzantine image long venerated by Venetians.",
+   "Outside, Verrocchio’s bronze horseman, the condottiero Bartolomeo Colleoni, stands on the square. Beside the church, the marble front of the Scuola Grande di San Marco, now the city hospital, is a masterpiece of the Lombardo family."
   ],
-  "visit": []
+  "visit": [
+   "It feels like a city’s memorial, but it is also a living friary. Stop at Catherine’s relic and remember that this Dominican laywoman advised popes.",
+   "Her feast, 29 April, is kept here with special solemnity. Combine the visit with St. Mark’s, a fifteen-minute walk away."
+  ],
+  "where": "On Campo Santi Giovanni e Paolo in Castello, beside the hospital. Vaporetto to Ospedale or Fondamente Nove. There is an entry fee.",
+  "written": true
  },
  "san-giorgio-maggiore": {
   "overview": [
-   "Palladio’s white Benedictine church on its own island, where a pope was elected in 1800."
+   "Palladio’s white Benedictine church on its own island, facing St. Mark’s across the water. Monks still pray here, and a conclave was held here in 1800."
   ],
   "history": [
-   "In 1799 and 1800, with Rome occupied by the French, the cardinals met in the monastery and elected Pope Pius VII."
+   "Benedictine monks have lived on this island since 982. Andrea Palladio designed the present church in 1566, with a front of white Istrian stone. It was finished in 1610, after his death. The bell tower was rebuilt after it collapsed in 1773.",
+   "In 1799 and 1800, with Rome occupied by the French, the cardinals met in the monastery and elected Pope Pius VII. Since 1951 much of the monastery has belonged to the Giorgio Cini Foundation, while a small Benedictine community keeps the church."
   ],
   "relics": [
-   "Benedictine monks have lived on this island since 982. Relics of St. Stephen the first martyr have been kept here since the 12th century, and each 26 December the doges used to come by boat for his feast."
+   "Relics of St. Stephen the first martyr were brought here from Constantinople in 1110. Each 26 December the doges used to come by boat for his feast. The claim rests on that medieval tradition.",
+   "Several doges are buried in the church."
   ],
   "art": [
-   "Andrea Palladio designed the present church in 1566, with a front of white Istrian stone. It was finished in 1610, after his death.",
-   "On either side of the sanctuary hang two late paintings by Tintoretto, The Last Supper and The Gathering of the Manna, both about the Eucharist."
+   "On either side of the sanctuary hang two late paintings by Tintoretto, The Last Supper and The Gathering of the Manna, both about the Eucharist. The monks’ choir behind the altar has carved stalls telling the life of St. Benedict.",
+   "Veronese’s Wedding at Cana was painted for the refectory here and taken to Paris by Napoleon in 1797. A full-size facsimile now hangs in its original place in the Cini Foundation."
   ],
   "visit": [
-   "The monks still pray the Divine Office here. Go up the bell tower for the best view of Venice, then come back down for a few minutes before Tintoretto’s Last Supper, painted to be seen from the altar rail."
-  ]
+   "The monks still pray the Divine Office here. Go up the bell tower for the best view of Venice, then come back down for a few minutes before Tintoretto’s Last Supper, painted to be seen from the altar rail.",
+   "Join the monks for Sunday Mass if you can. The Cini Foundation offers guided tours of the cloisters."
+  ],
+  "where": "On the island of San Giorgio, facing St. Mark’s across the basin. Vaporetto 2 to San Giorgio. A lift goes up the bell tower.",
+  "written": true
  },
  "torcello": {
   "overview": [
@@ -2781,17 +2975,26 @@ export const sections = {
  },
  "grazie-milan": {
   "overview": [
-   "The Dominican church in Milan whose refectory holds Leonardo’s Last Supper."
+   "The Dominican church in Milan whose refectory holds Leonardo’s Last Supper. The church itself, with Bramante’s great dome, is often skipped and worth a visit."
   ],
   "history": [
-   "Francesco Sforza, Duke of Milan, founded a Dominican church here on the site of a chapel of Our Lady of Graces. The Gothic nave was finished around 1469. Duke Ludovico Sforza then had Bramante build the huge domed tribune, meant as a family mausoleum.",
-   "Visits to the Last Supper last about fifteen minutes. Use them to look, not to photograph. Then step into the church, which many tourists skip, and pray in the tribune."
+   "Francesco Sforza, Duke of Milan, gave the Dominicans land here in the 1460s, around a chapel with an image of Our Lady of Graces. The Gothic nave was finished around 1469. Duke Ludovico Sforza then had the old choir pulled down and Bramante built the huge domed tribune, meant as a family mausoleum.",
+   "Allied bombs hit the convent in August 1943. The refectory roof fell, but the wall of the Last Supper, protected by sandbags, survived. The church and the Last Supper are a UNESCO World Heritage Site, and the Dominicans still live here."
   ],
-  "relics": [],
+  "relics": [
+   "The church takes its name from the image of Our Lady of Graces, still honoured in its chapel on the left side.",
+   "Beatrice d’Este, Ludovico’s young wife, was buried here in 1497. Her tomb effigy, with Ludovico’s, was later moved to the Certosa di Pavia."
+  ],
   "art": [
-   "Between 1495 and 1498 Leonardo da Vinci painted The Last Supper on the wall of the friars’ dining hall. It shows the moment Christ says that one of them will betray him. Leonardo used an experimental technique that soon began to flake, and the painting survived war bombing in 1943 behind sandbags. It was restored from 1978 to 1999. In the church, the Chapel of the Holy Crown has Passion frescoes by Gaudenzio Ferrari."
+   "Between 1495 and 1498 Leonardo da Vinci painted The Last Supper on the wall of the friars’ dining hall. It shows the moment Christ says that one of them will betray him. Leonardo used an experimental technique that soon began to flake. It was restored from 1978 to 1999. On the opposite wall is Montorfano’s Crucifixion of 1495.",
+   "In the church, the Chapel of the Holy Crown has Passion frescoes by Gaudenzio Ferrari. Bramante’s tribune and the small cloister beside it are among his finest work."
   ],
-  "visit": []
+  "visit": [
+   "Visits to the Last Supper last about fifteen minutes and must be booked well ahead. Use them to look, not to photograph. Then step into the church and pray in the tribune.",
+   "Remember that the friars ate beneath this painting every day. It was made to be looked at during a meal, as a sermon on the Eucharist."
+  ],
+  "where": "On Corso Magenta, west of the centre. Metro Conciliazione or Cadorna. The Last Supper is in the refectory to the left of the church, with its own entrance.",
+  "written": true
  },
  "eustorgio": {
   "overview": [
@@ -2812,21 +3015,25 @@ export const sections = {
  },
  "modena": {
   "overview": [
-   "A Romanesque masterpiece built over the tomb of Modena’s patron saint, St. Geminianus."
+   "A Romanesque cathedral on Modena’s main square, built over the tomb of its patron St. Geminianus. With its tower, the Ghirlandina, and the Piazza Grande it is a UNESCO World Heritage Site."
   ],
   "history": [
-   "Geminianus was bishop of Modena in the 4th century. The building was consecrated in 1184. Cathedral, tower, and square are a UNESCO World Heritage Site."
+   "Geminianus was bishop of Modena in the 4th century and was remembered for his care of the city. In 1099 the townspeople began a new cathedral over his grave. An inscription names the architect Lanfranco and praises the sculptor Wiligelmo.",
+   "The saint’s body was moved into the new crypt in 1106, in the presence of Countess Matilda of Canossa. The cathedral was consecrated in 1184. The Ghirlandina, the city’s symbol, was finished in the early 14th century."
   ],
   "relics": [
-   "The crypt holds the saint’s remains and Guido Mazzoni’s painted terracotta Nativity of 1480, the Madonna della Pappa."
+   "The body of St. Geminianus lies in the crypt, beneath the raised choir. On his feast, 31 January, the faithful come down to pray at the tomb, and the body is shown to the people."
   ],
   "art": [
-   "In 1099 the townspeople began a new cathedral over his grave, designed by the architect Lanfranco. His body was moved into the new crypt in 1106 in the presence of Countess Matilda of Canossa.",
-   "On the façade the sculptor Wiligelmo carved the story of Genesis, from Creation to Noah, among the first great sculpture cycles of the Middle Ages. Inside, a marble screen by Anselmo da Campione shows the Passion."
+   "On the façade Wiligelmo carved the story of Genesis, from the Creation to Noah, one of the earliest great cycles of Romanesque sculpture. The Porta della Pescheria on the north side has an arch carved with knights attacking a castle. It is the oldest known sculpture of the legend of King Arthur.",
+   "Inside, a marble screen by Anselmo da Campione and his workshop shows the Passion, and lions hold up the pulpit. In the crypt stands Guido Mazzoni’s painted terracotta Nativity of 1480, known as the Madonna della Pappa."
   ],
   "visit": [
-   "On 31 January, the feast of San Geminiano, the city fills with a fair and the crypt is crowded with people who come to pray at their patron’s tomb."
-  ]
+   "Come on 31 January, when Modena keeps its patron’s feast with a fair in the streets and a crowd at the tomb. On other days go down to the crypt first, then walk around the outside to read the stories carved on the doors.",
+   "The cathedral museums, next door, keep the carved slabs of the Metope that once crowned the roof."
+  ],
+  "where": "On Piazza Grande in the centre of Modena, beside the Ghirlandina tower. The crypt is reached by steps under the raised choir.",
+  "written": true
  },
  "ferrara": {
   "overview": [
@@ -3012,35 +3219,49 @@ export const sections = {
  },
  "siena-duomo": {
   "overview": [
-   "Siena’s striped cathedral, with its marble pavement, Pisano’s pulpit, and the Madonna to whom the city vowed itself."
+   "Siena’s striped cathedral on the city’s highest point, given to the Virgin Mary. It has an inlaid marble floor, Nicola Pisano’s pulpit, and the Madonna to whom Siena vowed itself."
   ],
   "history": [
-   "Siena built its cathedral between 1215 and 1263 in black and white stripes, the colours of the city. In 1339 it began a far larger nave that would have made this only the transept. The Black Death of 1348 stopped the work, and the unfinished wall, the Facciatone, still stands to the right. On the eve of the battle of Montaperti in 1260 the Sienese dedicated their city to the Virgin, and they still honour her as their queen."
+   "Siena built its cathedral between about 1215 and 1263, in bands of black and white marble, the colours of the city. Giovanni Pisano designed the lower façade. In 1339 the city began a far larger nave that would have turned this church into the transept. The Black Death of 1348 stopped the work, and the unfinished wall, the Facciatone, still stands.",
+   "On the eve of the battle of Montaperti in 1260 the Sienese gave their city to the Virgin. They won, and ever since they have honoured her as their queen. Both of Siena’s Palio horse races are held in her honour."
   ],
-  "relics": [],
+  "relics": [
+   "In the Chigi Chapel, built by Bernini for Pope Alexander VII, hangs the Madonna del Voto. The city renews its dedication to her in moments of danger.",
+   "In the round Chapel of St. John the Baptist a reliquary holds a relic of the arm of John the Baptist, given by Pope Pius II, a native of Siena, in 1464. The head of St. Catherine of Siena is in the church of San Domenico, across town."
+  ],
   "art": [
-   "The floor is inlaid with 56 marble scenes, sibyls and Bible stories, made over two centuries. Most are covered for protection and shown uncovered for some weeks each year. Nicola Pisano carved the octagonal pulpit in 1265 to 1268. The Piccolomini Library glows with Pinturicchio’s frescoes of the life of Pope Pius II. The Chigi Chapel, by Bernini, houses the Madonna del Voto."
+   "The floor is inlaid with 56 marble scenes of sibyls, virtues, and Bible stories, made over two centuries. Most are covered for protection and shown uncovered for some weeks each year. Nicola Pisano carved the octagonal pulpit between 1265 and 1268, with his son Giovanni and Arnolfo di Cambio.",
+   "The Piccolomini Library glows with Pinturicchio’s frescoes of the life of Pope Pius II. Donatello’s bronze St. John the Baptist stands in the Baptist’s chapel, and young Michelangelo carved four saints for the Piccolomini Altar. Duccio’s Maestà, carried here in triumph in 1311, is now in the cathedral museum."
   ],
   "visit": [
-   "Check when the pavement is uncovered, usually late summer to autumn. Before you leave, pray at the Madonna del Voto, where the city still brings its candles."
-  ]
+   "Check when the floor is uncovered, usually from late summer to autumn. On the evening of 14 August the city offers candles to Mary here, on the eve of the Assumption.",
+   "Before you leave, pray at the Madonna del Voto, where the Sienese still bring their candles. Then climb the Facciatone, through the museum, for the view."
+  ],
+  "where": "On Piazza del Duomo, on the highest point of Siena. A combined ticket covers the cathedral, library, crypt, baptistery, and museum.",
+  "written": true
  },
  "pisa-duomo": {
   "overview": [
-   "The great Romanesque cathedral on Pisa’s Field of Miracles, where the city’s patron St. Ranieri lies."
+   "The great Romanesque cathedral on Pisa’s Field of Miracles, with the Leaning Tower as its bell tower. Inside lies St. Ranieri, the merchant turned hermit who is the city’s patron."
   ],
   "history": [
-   "Pisa began its cathedral in 1064, paid for with spoils from a naval victory, and Pope Gelasius II consecrated it in 1118. Its white marble, arcades, and inlaid stone became the model for Pisan Romanesque. The bronze door of San Ranieri, facing the tower, was cast by Bonanno Pisano around 1180."
+   "Pisa began its cathedral in 1064, paid for with spoils from a naval raid on Muslim Palermo. The architect Buscheto is buried in the façade, and his epitaph is still there. Pope Gelasius II consecrated the church in 1118. Rainaldo lengthened the nave and built the façade in the 12th century.",
+   "Its white marble, tiers of arcades, and inlaid stone became the model for Pisan Romanesque across Tuscany and Sardinia. A fire in 1595 destroyed much of the interior, which was rebuilt with the gilded ceiling you see today."
   ],
   "relics": [
-   "St. Ranieri, a merchant who became a hermit and died in 1160, lies in a silver urn in his own chapel."
+   "Ranieri Scacceri was a Pisan merchant who gave his goods away, lived as a hermit in the Holy Land, and came home to preach. He died in 1160. His body lies in a silver urn in his chapel at the end of the left transept.",
+   "In the right transept is the tomb of Emperor Henry VII, who died near Siena in 1313, carved by Tino di Camaino."
   ],
   "art": [
-   "Giovanni Pisano carved the great pulpit between 1302 and 1310, with the life of Christ in deep, dramatic relief. Cimabue made the figure of St. John in the apse mosaic. A bronze lamp in the nave is linked to the story of Galileo watching it swing."
+   "Giovanni Pisano carved the pulpit between 1302 and 1310, with the life of Christ in deep, crowded relief. It was dismantled after the fire and only put back together in 1926. Cimabue made the figure of St. John in the apse mosaic in 1302, his last known work.",
+   "The bronze door of San Ranieri, facing the tower, was cast by Bonanno Pisano around 1180, with small, vivid scenes of the life of Christ. It survived the fire. The bronze lamp in the nave is called Galileo’s lamp. The story says he timed its swing during Mass, though this lamp was hung a few years after he would have watched another."
   ],
   "visit": [
-   "On the evening of 16 June, the Luminara, thousands of candles line the Arno for the eve of San Ranieri’s feast. Inside the cathedral, step away from the crowds to his chapel."
-  ]
+   "Most visitors come for the tower. Go into the cathedral and walk past the pulpit to Ranieri’s chapel, where it is quieter. The Baptistery and the Camposanto, the monumental cemetery, complete the square.",
+   "On the evening of 16 June, the Luminara, thousands of small lights line the palaces along the Arno for the eve of San Ranieri’s feast. On 17 June the city holds a rowing regatta in his honour."
+  ],
+  "where": "On the Piazza dei Miracoli, beside the Leaning Tower and the Baptistery. Entry is free but needs a timed ticket from the ticket office on the square.",
+  "written": true
  },
  "perugia-duomo": {
   "overview": [
