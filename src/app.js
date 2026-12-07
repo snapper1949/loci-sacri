@@ -804,6 +804,19 @@ const tripPlan = (() => {
       }
     });
   }
+  const dayTripPlaces = trip.stops.map((stop) => (stop.dayTrips || []).map(() => []));
+  for (const place of places) {
+    if (cityOf.has(place.id)) continue;
+    trip.stops.forEach((stop, i) => {
+      (stop.dayTrips || []).forEach((day, j) => {
+        if (cityOf.has(place.id)) return;
+        if (kmBetween([day.lat, day.lng], [place.lat, place.lng]) <= day.radius) {
+          cityOf.set(place.id, `${i}-${j}`);
+          dayTripPlaces[i][j].push(place);
+        }
+      });
+    });
+  }
   const legPlaces = trip.legs.map(() => []);
   for (const place of places) {
     if (cityOf.has(place.id)) continue;
@@ -820,7 +833,7 @@ const tripPlan = (() => {
   }
   legPlaces.forEach((list) => list.sort((a, b) => a.along - b.along));
   const ids = new Set([...cityOf.keys(), ...legPlaces.flat().map((x) => x.place.id)]);
-  return { cityPlaces, legPlaces, ids };
+  return { cityPlaces, dayTripPlaces, legPlaces, ids };
 })();
 
 const tripLayer = L.layerGroup();
@@ -834,16 +847,26 @@ trip.stops.forEach((stop, i) => {
   const marker = L.marker([stop.lat, stop.lng], {
     icon: L.divIcon({
       className: "trip-stop-shell",
-      html: `<span class="trip-stop${stop.major ? "" : " is-minor"}">${i + 1}</span>`,
-      iconSize: stop.major ? [28, 28] : [22, 22],
-      iconAnchor: stop.major ? [14, 14] : [11, 11],
+      html: `<span class="trip-stop">${i + 1}</span>`,
+      iconSize: [28, 28],
+      iconAnchor: [14, 14],
     }),
     title: stop.name,
-    zIndexOffset: stop.major ? 1000 : 900,
+    zIndexOffset: 1000,
   });
   marker.bindTooltip(`${i + 1}. ${stop.name}`, { direction: "top", offset: [0, -12] });
   marker.on("click", () => focusStop(i));
   tripLayer.addLayer(marker);
+  (stop.dayTrips || []).forEach((day) => {
+    const dot = L.marker([day.lat, day.lng], {
+      icon: L.divIcon({ className: "trip-stop-shell", html: '<span class="trip-stop is-minor"></span>', iconSize: [16, 16], iconAnchor: [8, 8] }),
+      title: day.name,
+      zIndexOffset: 900,
+    });
+    dot.bindTooltip(`${day.name} · day trip from ${stop.name}`, { direction: "top", offset: [0, -8] });
+    dot.on("click", () => focusPoint(day.lat, day.lng));
+    tripLayer.addLayer(dot);
+  });
 });
 
 function driveTime(minutes) {
@@ -886,8 +909,8 @@ function renderTrip() {
   const total = trip.legs.reduce((sum, leg) => sum + leg.km, 0);
   const minutes = trip.legs.reduce((sum, leg) => sum + leg.minutes, 0);
   const sub = document.createElement("p");
-  const majors = trip.stops.filter((stop) => stop.major).length;
-  sub.textContent = `${majors} main stops and ${trip.stops.length - majors} stops on the way, from Rome to Lucca. About ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road.`;
+  const days = trip.stops.reduce((sum, stop) => sum + (stop.dayTrips || []).length, 0);
+  sub.textContent = `${trip.stops.length} stops from Rome to Lucca, about ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road. Plus ${days} day trips from the stops.`;
   const all = document.createElement("button");
   all.type = "button";
   all.className = "trip-all";
@@ -898,7 +921,7 @@ function renderTrip() {
 
   trip.stops.forEach((stop, i) => {
     const city = document.createElement("section");
-    city.className = stop.major ? "trip-city" : "trip-city is-minor";
+    city.className = "trip-city";
     const title = document.createElement("button");
     title.type = "button";
     title.className = "trip-city-title";
@@ -906,12 +929,6 @@ function renderTrip() {
     const name = document.createElement("span");
     name.textContent = stop.name;
     title.append(name);
-    if (!stop.major) {
-      const tag = document.createElement("span");
-      tag.className = "trip-tag";
-      tag.textContent = "Stop on the way";
-      title.append(tag);
-    }
     title.addEventListener("click", () => focusStop(i));
     const note = document.createElement("p");
     note.className = "trip-note";
@@ -926,6 +943,40 @@ function renderTrip() {
       box.append(summary);
       for (const place of here) box.append(tripCard(place));
       city.append(box);
+    }
+    const dayTrips = stop.dayTrips || [];
+    if (dayTrips.length) {
+      const label = document.createElement("p");
+      label.className = "trip-along";
+      label.textContent = dayTrips.length === 1 ? "Day trip" : "Day trips";
+      city.append(label);
+      dayTrips.forEach((day, j) => {
+        const box = document.createElement("section");
+        box.className = "trip-day";
+        const dayTitle = document.createElement("button");
+        dayTitle.type = "button";
+        dayTitle.className = "trip-day-title";
+        dayTitle.textContent = day.name;
+        dayTitle.addEventListener("click", () => focusPoint(day.lat, day.lng));
+        const facts = document.createElement("p");
+        facts.className = "trip-leg-facts";
+        facts.textContent = `From ${stop.name} · about ${day.km} km, ${driveTime(day.minutes)} each way`;
+        const dayNote = document.createElement("p");
+        dayNote.className = "trip-note";
+        dayNote.textContent = day.note;
+        box.append(dayTitle, facts, dayNote);
+        const there = tripPlan.dayTripPlaces[i][j];
+        if (there.length) {
+          const list = document.createElement("details");
+          list.className = "trip-places";
+          const summary = document.createElement("summary");
+          summary.textContent = `${there.length} ${there.length === 1 ? "place" : "places"} in ${day.name}`;
+          list.append(summary);
+          for (const place of there) list.append(tripCard(place));
+          box.append(list);
+        }
+        city.append(box);
+      });
     }
     tripEl.append(city);
 
@@ -991,12 +1042,15 @@ function focusLeg(i) {
   map.fitBounds(legLines[i].getBounds(), { padding: [40, 40], animate: !reduceMotion() });
 }
 
-function focusStop(i) {
-  const stop = trip.stops[i];
+function focusPoint(lat, lng) {
   showOnMapIfMobile();
   map.invalidateSize();
-  if (reduceMotion()) map.setView([stop.lat, stop.lng], 13);
-  else map.flyTo([stop.lat, stop.lng], 13, { duration: 0.8 });
+  if (reduceMotion()) map.setView([lat, lng], 13);
+  else map.flyTo([lat, lng], 13, { duration: 0.8 });
+}
+
+function focusStop(i) {
+  focusPoint(trip.stops[i].lat, trip.stops[i].lng);
 }
 
 function showModePanels() {

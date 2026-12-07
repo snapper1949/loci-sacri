@@ -3778,5 +3778,22 @@ export const sections = {
   ],
   "where": "In the old town of Città di Castello, on Largo Santa Veronica Giuliani, a short walk from the cathedral.",
   "written": true
+ },
+ "bonaventure-bagnoregio": {
+  "overview": [
+   "The home town of St. Bonaventure, the Franciscan theologian called the Seraphic Doctor. Its co-cathedral keeps his arm, the only relic of him that survives."
+  ],
+  "history": [
+   "Giovanni di Fidanza was born in 1221 at Civita di Bagnoregio. He entered the Franciscans in 1243, studied at the University of Paris, and became Minister General of the order. Pope Gregory X made him a cardinal and called him to the Second Council of Lyon, where he died in 1274.",
+   "He was canonized in 1482 by Pope Sixtus IV, and in 1588 Pope Sixtus V named him a Doctor of the Church."
+  ],
+  "relics": [
+   "In 1562 Huguenots captured Lyon and burned his body in the public square. The only surviving relic is his arm and hand, by tradition the hand with which he wrote his Commentary on the Sentences. It is kept in Bagnoregio, in the church of St. Nicholas, now the co-cathedral of Saints Nicholas, Donatus and Bonaventure."
+  ],
+  "visit": [
+   "Pray at the relic in the co-cathedral, then walk out to Civita. The old town stands alone on a hill of clay that is slowly eroding, reached only by a long pedestrian bridge built in 1965. There is a fee to cross. Bonaventure’s feast is 15 July."
+  ],
+  "where": "The co-cathedral is on Piazza Cavour in Bagnoregio. Civita di Bagnoregio is about 1.5 km east, on foot over the bridge. Orvieto is about 30 minutes away.",
+  "written": true
  }
 };

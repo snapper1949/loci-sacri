@@ -139,4 +139,19 @@ export const tripPlaces = [
       "She died here on 9 July 1727 and was canonized in 1839. Her body stayed incorrupt for some years but was later damaged by a flood. Her relics now rest in a lifelike figure in the monastery church.",
     ],
   },
+  {
+    id: "bonaventure-bagnoregio",
+    name: "Co-Cathedral of San Nicola, Bagnoregio", italianName: "Concattedrale dei Santi Nicola, Donato e Bonaventura",
+    city: "Bagnoregio", region: "Lazio", country: "Italy", lat: 42.6263, lng: 12.0948,
+    era: "Bonaventure born 1221; died 1274", kinds: ["relics", "history"], certainty: "tradition",
+    saints: ["St. Bonaventure"],
+    aliases: ["bonaventure", "bonaventura", "civita di bagnoregio", "seraphic doctor", "giovanni di fidanza"],
+    relic: "The arm and hand of St. Bonaventure, his only surviving relic",
+    summary: "St. Bonaventure’s home town keeps the arm with which, by tradition, he wrote. Civita, his birthplace, stands on its eroding hill nearby.",
+    where: "In Bagnoregio’s main town, on Piazza Cavour. Civita di Bagnoregio is about 1.5 km east, reached only on foot over a long footbridge.",
+    account: [
+      "Giovanni di Fidanza was born in 1221 at Civita di Bagnoregio, the old hill town now joined to the world only by a footbridge. He became a Franciscan, studied and taught at Paris, led the order as Minister General, and was made a cardinal. He died in 1274 at the Second Council of Lyon. He was canonized in 1482 and named a Doctor of the Church, the Seraphic Doctor.",
+      "His body was burned by Huguenots at Lyon in 1562. The only surviving relic is his arm and hand, by tradition the hand with which he wrote his Commentary on the Sentences. It is kept here in Bagnoregio, in the church of St. Nicholas, now a co-cathedral also dedicated to him.",
+    ],
+  },
 ];

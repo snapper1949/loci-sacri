@@ -750,11 +750,12 @@ button { cursor: pointer; }
 .trip-card .card-title { font-size: 20px; }
 .trip-card .card-summary { font-size: 15px; }
 .trip-stop-shell { background: none; border: 0; }
-.trip-stop.is-minor { width: 22px; height: 22px; font-size: 11px; border-radius: 50%; background: var(--white); color: var(--burgundy-deep); box-shadow: 0 0 0 2px var(--gold-bright), 0 2px 6px rgba(0,0,0,.3); }
-.trip-city.is-minor { background: transparent; border-style: dashed; padding-top: 10px; }
-.trip-city.is-minor .trip-city-title { font-size: 20px; flex-wrap: wrap; }
-.trip-city.is-minor .trip-num { width: 22px; height: 22px; font-size: 11px; border-radius: 50%; background: var(--white); box-shadow: inset 0 0 0 2px var(--gold-bright); }
-.trip-tag { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.trip-stop.is-minor { width: 16px; height: 16px; border-radius: 50%; background: var(--white); box-shadow: 0 0 0 3px var(--gold-bright), 0 2px 6px rgba(0,0,0,.3); }
+.trip-all, .trip-day-title { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+.trip-day { margin: 8px 0 10px; padding: 10px 12px 4px; border: 1px dashed var(--gold-bright); border-radius: 10px; }
+.trip-day-title { font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--burgundy-deep); }
+.trip-day-title::after { content: "  ›"; color: var(--gold); }
+.trip-day .card { width: 100%; margin: 0; padding-left: 4px; padding-right: 4px; }
 .view-detail .modes, .view-detail .trip { display: none; }
 
 /* Place page sections */

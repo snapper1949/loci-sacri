@@ -242,6 +242,11 @@ export const media = {
 
 /** Further sources checked for specific facts, beyond the encyclopedia and the shrine's own site. */
 export const extraRefs = {
+  "bonaventure-bagnoregio": [
+    ["Wikipedia (English): Bonaventure", "https://en.wikipedia.org/wiki/Bonaventure"],
+    ["Wikipedia (English): Civita di Bagnoregio", "https://en.wikipedia.org/wiki/Civita_di_Bagnoregio"],
+    ["Wikipedia (English): Bagnoregio", "https://en.wikipedia.org/wiki/Bagnoregio"],
+  ],
   "veronica-giuliani": [
     ["Wikipedia (English): Veronica Giuliani", "https://en.wikipedia.org/wiki/Veronica_Giuliani"],
   ],
