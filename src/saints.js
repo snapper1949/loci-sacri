@@ -1447,5 +1447,694 @@ export const saints = [
     "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100303.html"
    ]
   ]
+ },
+ {
+  "id": "francis-of-paola",
+  "name": "St. Francis of Paola",
+  "italian": "San Francesco di Paola",
+  "dates": "1416–1507",
+  "feast": "2 April",
+  "title": "Hermit, founder of the Minims, patron of Calabria",
+  "match": [
+   "St. Francis of Paola"
+  ],
+  "history": [
+   "Francis was born at Paola in Calabria in 1416. As a boy he spent a year in a Franciscan friary, and after a pilgrimage to Assisi and Rome he withdrew as a hermit to a cave near his home town.",
+   "Followers gathered around him, and they became the Order of Minims, the least of all, who kept a perpetual Lenten fast. Stories of his miracles spread; the best known says he crossed the Strait of Messina on his cloak.",
+   "In 1483, at the request of Pope Sixtus IV, he went to France to the dying King Louis XI. He stayed in France for the rest of his life, near the royal court, and died at Plessis-lès-Tours on 2 April 1507. He was canonized in 1519. Pius XII named him patron of Italian seafarers."
+  ],
+  "location": [
+   "He was buried in France, but in 1562 Huguenot soldiers opened the tomb and burned the body. The bones that were saved were later brought back to Calabria. They are kept in the Sanctuary of St. Francis of Paola, built over his first hermitage, with the cave, a spring, and the bridge of the stories."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Francis of Paola",
+    "https://en.wikipedia.org/wiki/Francis_of_Paola"
+   ]
+  ]
+ },
+ {
+  "id": "bridget",
+  "name": "St. Bridget of Sweden",
+  "italian": "Santa Brigida di Svezia",
+  "dates": "c. 1304–1373",
+  "feast": "23 July",
+  "title": "Mystic, founder of the Bridgettines, patron of Europe",
+  "match": [
+   "St. Bridget of Sweden"
+  ],
+  "history": [
+   "Bridget was born around 1304 into a noble Swedish family and married at thirteen to Ulf Gudmarsson, with whom she had eight children, among them St. Catherine of Sweden. She served for a time at the royal court.",
+   "After her husband died, she devoted herself to prayer and recorded the revelations she said she received from Christ. She founded a new religious order, the Order of the Most Holy Saviour, the Bridgettines, with its mother house at Vadstena.",
+   "In the Holy Year of 1350 she came to Rome as a pilgrim and stayed for the rest of her life, urging the popes to return from Avignon and serving the poor and pilgrims. She died in Rome on 23 July 1373, after a pilgrimage to the Holy Land, and was canonized in 1391. John Paul II named her a patron of Europe in 1999."
+  ],
+  "location": [
+   "Her body was taken back to Sweden and rests at Vadstena. In Rome, the Casa di Santa Brigida on Piazza Farnese keeps the rooms where she lived and died, cared for by Bridgettine sisters."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bridget of Sweden",
+    "https://en.wikipedia.org/wiki/Bridget_of_Sweden"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on St. Bridget (27 October 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101027.html"
+   ]
+  ]
+ },
+ {
+  "id": "frances-of-rome",
+  "name": "St. Frances of Rome",
+  "italian": "Santa Francesca Romana",
+  "dates": "1384–1440",
+  "feast": "9 March",
+  "title": "Wife, mother, founder of the Oblates of Tor de’ Specchi",
+  "match": [
+   "St. Frances of Rome"
+  ],
+  "history": [
+   "Frances was born in Rome in 1384 into a noble family. She wanted to be a nun, but at twelve she was married to Lorenzo Ponziani, and she lived as a devoted wife and mother for forty years.",
+   "In years of war, plague, and famine in Rome she nursed the sick and gave away food and clothes from her household. In 1425 she founded a community of laywomen, the Oblates of Mary, who lived in the world under the Benedictine rule of the Olivetans, and in 1433 they began living together at Tor de’ Specchi, where the community still exists. She said she was accompanied by her guardian angel, whom she could see.",
+   "She joined the community after her husband’s death, and died in Rome on 9 March 1440. She was canonized in 1608. Pius XI named her patron of motorists, because of the angel who lit her way."
+  ],
+  "location": [
+   "Her body is in the confessio of the church of Santa Francesca Romana, also called Santa Maria Nova, on the edge of the Roman Forum. Her house at Tor de’ Specchi, near the Capitol, opens to visitors on her feast."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Frances of Rome",
+    "https://en.wikipedia.org/wiki/Frances_of_Rome"
+   ]
+  ]
+ },
+ {
+  "id": "maximilian-kolbe",
+  "name": "St. Maximilian Kolbe",
+  "italian": "San Massimiliano Maria Kolbe",
+  "dates": "1894–1941",
+  "feast": "14 August",
+  "title": "Franciscan priest, martyr of Auschwitz",
+  "match": [
+   "St. Maximilian Kolbe"
+  ],
+  "history": [
+   "Rajmund Kolbe was born in Poland in 1894 and joined the Conventual Franciscans, taking the name Maximilian. In 1917, while studying in Rome, he founded the Militia of the Immaculata, a movement to spread devotion to Mary. He was ordained in Rome in 1918.",
+   "Back in Poland he built Niepokalanów, a great friary near Warsaw with its own printing presses and radio station, and he founded another in Nagasaki, Japan. After the German invasion he sheltered refugees, among them many Jews. He was arrested in 1941 and sent to Auschwitz.",
+   "When a prisoner escaped, the guards chose ten men to starve to death. Kolbe offered to take the place of one of them, Franciszek Gajowniczek, who had a wife and children. He died on 14 August 1941. John Paul II canonized him in 1982 as a martyr of charity; Gajowniczek was present."
+  ],
+  "location": [
+   "There is no tomb: his body was burned at Auschwitz. In Rome, he celebrated his first Mass at the altar of the Miraculous Madonna in Sant’Andrea delle Fratte, where Mary had appeared to Alphonse Ratisbonne in 1842, and a plaque there remembers him."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Maximilian Kolbe",
+    "https://en.wikipedia.org/wiki/Maximilian_Kolbe"
+   ]
+  ]
+ },
+ {
+  "id": "bakhita",
+  "name": "St. Josephine Bakhita",
+  "italian": "Santa Giuseppina Bakhita",
+  "dates": "c. 1869–1947",
+  "feast": "8 February",
+  "title": "Canossian sister, once enslaved, patron of Sudan",
+  "match": [
+   "St. Josephine Bakhita"
+  ],
+  "history": [
+   "Bakhita was born in Darfur, in today’s Sudan, around 1869. As a child she was kidnapped by slave traders, who gave her the name Bakhita, “fortunate.” She was sold several times and suffered cruel treatment, including being scarred with a blade.",
+   "In 1883 she was bought by the Italian consul and later given to an Italian family, the Michielis, who took her to Italy as a nanny. In Venice she came to know the Canossian Sisters. When the family wanted to take her back to Africa, she refused, and in 1889 an Italian court ruled that she was free, as slavery was not recognized in Italy. She was baptized in 1890 and took her vows as a Canossian sister in 1896.",
+   "She spent most of her life at the convent at Schio, near Vicenza, as cook, sacristan, and doorkeeper, loved by the townspeople as their Madre Moretta. She died on 8 February 1947 and was canonized in 2000."
+  ],
+  "location": [
+   "Her body is in the church of the Canossian convent in Schio, where she lived for more than forty years."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Josephine Bakhita",
+    "https://en.wikipedia.org/wiki/Josephine_Bakhita"
+   ],
+   [
+    "Vatican: Benedict XVI, Spe salvi (2007), on Bakhita",
+    "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html"
+   ]
+  ]
+ },
+ {
+  "id": "gianna",
+  "name": "St. Gianna Beretta Molla",
+  "italian": "Santa Gianna Beretta Molla",
+  "dates": "1922–1962",
+  "feast": "28 April",
+  "title": "Physician, wife and mother",
+  "match": [
+   "St. Gianna Beretta Molla"
+  ],
+  "history": [
+   "Gianna Beretta was born in Magenta, near Milan, in 1922, the tenth of thirteen children. She studied medicine and surgery and opened a practice at Mesero, specializing in paediatrics, while active in Catholic Action and caring for the poor.",
+   "In 1955 she married Pietro Molla, an engineer, and they had three children. During her fourth pregnancy, in 1961, a tumour was found in her uterus. She chose an operation that would save the child rather than one that would have ended the pregnancy.",
+   "Her daughter Gianna Emanuela was born on 21 April 1962. Gianna died a week later, on 28 April, at thirty-nine. John Paul II canonized her in 2004, with her husband and that daughter present."
+  ],
+  "location": [
+   "She is buried in the family tomb in the cemetery of Mesero, west of Milan, which pilgrims visit, together with the nearby places of her life in Magenta and Ponte Nuovo."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gianna Beretta Molla",
+    "https://en.wikipedia.org/wiki/Gianna_Beretta_Molla"
+   ]
+  ]
+ },
+ {
+  "id": "alphonsus",
+  "name": "St. Alphonsus Liguori",
+  "italian": "Sant’Alfonso Maria de’ Liguori",
+  "dates": "1696–1787",
+  "feast": "1 August",
+  "title": "Founder of the Redemptorists, Doctor of the Church",
+  "match": [
+   "St. Alphonsus Liguori"
+  ],
+  "history": [
+   "Alphonsus Liguori was born near Naples in 1696 into a noble family and became a brilliant lawyer at a young age. After losing an important case through what he saw as his own mistake, he left the law, and was ordained a priest in 1726.",
+   "He preached missions among the poor of the countryside around Naples, and in 1732 founded the Congregation of the Most Holy Redeemer, the Redemptorists, to serve them. His books on moral theology, written with mercy for the penitent, and his popular devotional works, such as The Glories of Mary, were read everywhere. He also wrote the Neapolitan Christmas carol Tu scendi dalle stelle.",
+   "He was bishop of Sant’Agata dei Goti for thirteen years, then returned to his community at Pagani, where he died on 1 August 1787, at ninety. He was canonized in 1839 and declared a Doctor of the Church in 1871."
+  ],
+  "location": [
+   "His relics are in the Basilica of St. Alphonsus at Pagani, near Salerno, beneath a lifelike wooden figure of the saint; the figure is a statue, not his body. The rooms where he lived his last years are next to the church."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Alphonsus Liguori",
+    "https://en.wikipedia.org/wiki/Alphonsus_Liguori"
+   ]
+  ]
+ },
+ {
+  "id": "gemma",
+  "name": "St. Gemma Galgani",
+  "italian": "Santa Gemma Galgani",
+  "dates": "1878–1903",
+  "feast": "11 April",
+  "title": "Mystic of Lucca",
+  "match": [
+   "St. Gemma Galgani"
+  ],
+  "history": [
+   "Gemma Galgani was born in 1878 near Lucca, the daughter of a pharmacist. Her mother died when she was a child, and her father lost his fortune and died when she was nineteen. In poor health, she was taken in by the Giannini family of Lucca.",
+   "She wished to become a Passionist nun but was refused because of her health. She said she saw her guardian angel and Christ, and from 1899 marks like the stigmata appeared on her hands and feet. Her spiritual director, the Passionist Germano Ruoppolo, recorded her experiences and later wrote her life.",
+   "She died of tuberculosis on 11 April 1903, Holy Saturday, at twenty-five. She was canonized in 1940."
+  ],
+  "location": [
+   "Her body rests in a bronze urn under the high altar of the Sanctuary of St. Gemma in Lucca, in the Passionist monastery. Her heart is kept in Madrid."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gemma Galgani",
+    "https://en.wikipedia.org/wiki/Gemma_Galgani"
+   ]
+  ]
+ },
+ {
+  "id": "celestine-v",
+  "name": "St. Celestine V",
+  "italian": "San Celestino V, Pietro da Morrone",
+  "dates": "1215–1296",
+  "feast": "19 May",
+  "title": "Hermit and pope",
+  "match": [
+   "St. Peter Celestine",
+   "St. Celestine V"
+  ],
+  "history": [
+   "Pietro Angelerio was born around 1215 in Molise, the eleventh of twelve children of a farming family. He became a Benedictine monk and then a hermit on Mount Morrone above Sulmona. Disciples gathered, and they became the Celestines.",
+   "In 1294, after more than two years without a pope, the cardinals elected this old hermit, then about eighty. He was crowned as Celestine V at L’Aquila, in the church of Collemaggio he had founded, and issued there the Bull of Pardon, which still draws pilgrims each August. Overwhelmed by the office, he resigned after five months, the first pope to do so of his own free will.",
+   "His successor, Boniface VIII, kept him confined in the castle of Fumone, where he died in 1296. He was canonized in 1313."
+  ],
+  "location": [
+   "His body is in the Basilica of Santa Maria di Collemaggio in L’Aquila, where Benedict XVI laid his pallium on the tomb in 2009, after the earthquake. Sulmona Cathedral and the hermitages of Mount Morrone keep memories of his life."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pope Celestine V",
+    "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+   ]
+  ]
+ },
+ {
+  "id": "pius-v",
+  "name": "St. Pius V",
+  "italian": "San Pio V",
+  "dates": "1504–1572",
+  "feast": "30 April",
+  "title": "Dominican pope of the Counter-Reformation",
+  "match": [
+   "St. Pius V"
+  ],
+  "history": [
+   "Antonio Ghislieri was born in 1504 at Bosco, in Piedmont, into a poor family, and joined the Dominicans as Michele. He taught theology and served the Roman Inquisition, became a bishop and cardinal, and was elected pope in 1566, taking the name Pius V.",
+   "He put the decrees of the Council of Trent into practice. He published the Roman Catechism, the reformed Breviary, and in 1570 the Roman Missal, used in the Latin Church for four centuries. He lived as austerely as a friar.",
+   "He organized the Holy League against the Ottoman fleet, which won the battle of Lepanto on 7 October 1571; he gave thanks by instituting a feast of Our Lady of Victory, later Our Lady of the Rosary. He died on 1 May 1572 and was canonized in 1712."
+  ],
+  "location": [
+   "His tomb is in the Sistine Chapel of Santa Maria Maggiore in Rome, built by his successor Sixtus V. His body lies in a gilded urn, with a silver mask over the face."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pope Pius V",
+    "https://en.wikipedia.org/wiki/Pope_Pius_V"
+   ]
+  ]
+ },
+ {
+  "id": "clement",
+  "name": "St. Clement of Rome",
+  "italian": "San Clemente I",
+  "dates": "died c. 99",
+  "feast": "23 November",
+  "title": "Pope and martyr",
+  "match": [
+   "St. Clement"
+  ],
+  "history": [
+   "Clement is listed as the fourth bishop of Rome, after Peter, Linus, and Anacletus. His letter to the Church of Corinth, written around the end of the 1st century to settle a dispute there, is one of the oldest Christian writings outside the New Testament.",
+   "A later legend says he was exiled to Crimea, worked among the prisoners in the mines, and was drowned with an anchor around his neck."
+  ],
+  "location": [
+   "In the 9th century Cyril and Methodius brought relics believed to be his from Crimea to Rome. They were placed in the church named after him, San Clemente, near the Colosseum, and lie under the high altar of the upper church."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pope Clement I",
+    "https://en.wikipedia.org/wiki/Pope_Clement_I"
+   ]
+  ]
+ },
+ {
+  "id": "cyril",
+  "name": "St. Cyril",
+  "italian": "San Cirillo",
+  "dates": "826/827–869",
+  "feast": "14 February",
+  "title": "Apostle of the Slavs, patron of Europe",
+  "match": [
+   "St. Cyril"
+  ],
+  "history": [
+   "Cyril, born Constantine, and his elder brother Methodius were Greeks of Thessalonica. In 863 the Byzantine emperor sent them as missionaries to Great Moravia, in the lands of today’s Czech Republic and Slovakia. To preach and celebrate the liturgy in the language of the people, they created an alphabet for the Slavonic tongue, the Glagolitic, and translated the scriptures.",
+   "Their use of Slavonic in the liturgy was opposed, and they came to Rome, where Pope Adrian II approved their work. Cyril became a monk in Rome and died there on 14 February 869. Methodius went back as archbishop and died in 885. John Paul II named the brothers patrons of Europe in 1980."
+  ],
+  "location": [
+   "Cyril was buried in the Basilica of San Clemente in Rome, the church of the martyr pope whose relics he and his brother had brought to Rome. His shrine in the lower church is covered with plaques of thanks from Slavic nations."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saints Cyril and Methodius",
+    "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius"
+   ],
+   [
+    "Vatican: John Paul II, Slavorum Apostoli (1985)",
+    "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_19850602_slavorum-apostoli.html"
+   ]
+  ]
+ },
+ {
+  "id": "callixtus",
+  "name": "St. Callixtus I",
+  "italian": "San Callisto I",
+  "dates": "died c. 222",
+  "feast": "14 October",
+  "title": "Pope and martyr",
+  "match": [
+   "St. Callixtus",
+   "St. Callixtus I"
+  ],
+  "history": [
+   "Callixtus was a slave in his youth, and his early life was troubled: according to his rival Hippolytus, he lost money entrusted to him and was sentenced to the mines of Sardinia. Freed, he became a deacon under Pope Zephyrinus, who put him in charge of the Christian cemetery on the Appian Way that now bears his name.",
+   "He was elected pope around 217. Hippolytus attacked him for being too lenient in receiving sinners back into the Church, but Callixtus held to mercy. He died around 222, probably killed in a riot in Trastevere, and is honoured as a martyr."
+  ],
+  "location": [
+   "The Catacombs of St. Callixtus on the Appian Way, with the Crypt of the Popes, were the cemetery he organized. He himself was buried elsewhere, on the Via Aurelia, and his relics now lie under the high altar of Santa Maria in Trastevere."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pope Callixtus I",
+    "https://en.wikipedia.org/wiki/Pope_Callixtus_I"
+   ]
+  ]
+ },
+ {
+  "id": "camillus",
+  "name": "St. Camillus de Lellis",
+  "italian": "San Camillo de Lellis",
+  "dates": "1550–1614",
+  "feast": "14 July",
+  "title": "Founder of the Camillians, patron of the sick and nurses",
+  "match": [
+   "St. Camillus de Lellis"
+  ],
+  "history": [
+   "Camillus was born in 1550 at Bucchianico in the Abruzzo. He became a soldier of fortune and a gambler, and lost everything. In 1575 he was converted while working for the Capuchins, but a wound in his leg that would not heal kept him from joining them.",
+   "As a patient and then a worker at the hospital of San Giacomo in Rome he saw how badly the sick were treated. With the encouragement of Philip Neri, he became a priest and in 1584 founded a community devoted to the sick, the Ministers of the Sick, the Camillians, who wear a red cross on their habit.",
+   "He died in Rome on 14 July 1614 and was canonized in 1746. He is patron of the sick, of hospitals, and of nurses."
+  ],
+  "location": [
+   "His body lies in the church of Santa Maria Maddalena, near the Pantheon in Rome, the mother house of his order, where his rooms can also be seen."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Camillus de Lellis",
+    "https://en.wikipedia.org/wiki/Camillus_de_Lellis"
+   ]
+  ]
+ },
+ {
+  "id": "joseph-calasanz",
+  "name": "St. Joseph Calasanz",
+  "italian": "San Giuseppe Calasanzio",
+  "dates": "1557–1648",
+  "feast": "25 August",
+  "title": "Founder of the Piarists and of free schools",
+  "match": [
+   "St. Joseph Calasanz"
+  ],
+  "history": [
+   "Joseph Calasanz was born in Aragon, in Spain, in 1557 and ordained a priest in 1583. He came to Rome in 1592, and was struck by the poor children of Trastevere growing up without any schooling.",
+   "In 1597 he opened what is often called the first free public school in Europe, in rooms by the church of Santa Dorotea. The work grew into the Order of the Poor Clerics Regular of the Mother of God of the Pious Schools, the Piarists, devoted to teaching. Galileo was among his friends, and he sent teachers to study with him.",
+   "In old age he was betrayed by members of his own order, and in 1646 the Piarists were reduced almost to nothing. He died in Rome on 25 August 1648, at ninety, and the order was later restored. He was canonized in 1767, and Pius XII named him patron of Christian schools."
+  ],
+  "location": [
+   "His body is venerated under the altar of San Pantaleo in Rome, near Piazza Navona, the Piarist church beside the house where he lived and died."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Joseph Calasanz",
+    "https://en.wikipedia.org/wiki/Joseph_Calasanz"
+   ]
+  ]
+ },
+ {
+  "id": "paul-of-the-cross",
+  "name": "St. Paul of the Cross",
+  "italian": "San Paolo della Croce",
+  "dates": "1694–1775",
+  "feast": "19 October",
+  "title": "Founder of the Passionists",
+  "match": [
+   "St. Paul of the Cross"
+  ],
+  "history": [
+   "Paolo Francesco Danei was born at Ovada, in Piedmont, in 1694, into a family of merchants. At twenty-six, after a period of retreat, he felt called to found a community devoted to the Passion of Christ, and wrote its rule in forty days of prayer.",
+   "With his brother John Baptist he lived as a hermit on Monte Argentario in Tuscany and preached missions in the poorest parts of central Italy. The Congregation of the Passion, the Passionists, grew slowly and was approved by Benedict XIV in 1741. He also founded Passionist nuns.",
+   "He spent his last years in Rome, where Clement XIV gave the order the church and monastery of Saints John and Paul on the Caelian hill. He died there on 18 October 1775 and was canonized in 1867."
+  ],
+  "location": [
+   "His body lies in a chapel of the Basilica of Saints John and Paul on the Caelian Hill in Rome, the Passionists’ mother house, built over the Roman house venerated as that of the martyrs John and Paul."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Paul of the Cross",
+    "https://en.wikipedia.org/wiki/Paul_of_the_Cross"
+   ]
+  ]
+ },
+ {
+  "id": "labre",
+  "name": "St. Benedict Joseph Labre",
+  "italian": "San Benedetto Giuseppe Labre",
+  "dates": "1748–1783",
+  "feast": "16 April",
+  "title": "Pilgrim and beggar, patron of the homeless",
+  "match": [
+   "St. Benedict Joseph Labre"
+  ],
+  "history": [
+   "Benedict Joseph Labre was born in 1748 in the north of France, the eldest of fifteen children of a shopkeeper. He tried to enter several monasteries, Carthusian and Trappist, and was turned away or sent away each time as unsuited.",
+   "He became instead a pilgrim, walking thousands of miles in rags to the great shrines of Europe: Loreto, Assisi, Santiago, Einsiedeln, and many others. He lived on alms, gave away what he did not need, and prayed for hours before the Blessed Sacrament. In his last years he lived in Rome, sleeping in the ruins of the Colosseum, and Romans called him the beggar of the Forty Hours.",
+   "He collapsed on the steps of Santa Maria ai Monti and died in a nearby house on 16 April 1783, in Holy Week, at thirty-five. Children ran through the streets crying that the saint was dead. He was canonized in 1881."
+  ],
+  "location": [
+   "His body lies in Santa Maria ai Monti in Rome, the parish church where he prayed, under the altar of his chapel on the left. The room where he died, in a house on Via dei Serpenti nearby, is a small shrine."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Benedict Joseph Labre",
+    "https://en.wikipedia.org/wiki/Benedict_Joseph_Labre"
+   ]
+  ]
+ },
+ {
+  "id": "john-berchmans",
+  "name": "St. John Berchmans",
+  "italian": "San Giovanni Berchmans",
+  "dates": "1599–1621",
+  "feast": "13 August",
+  "title": "Jesuit student, patron of altar servers",
+  "match": [
+   "St. John Berchmans"
+  ],
+  "history": [
+   "John Berchmans was born in 1599 at Diest, in Flanders, the son of a shoemaker. Drawn to the priesthood from childhood, he joined the Jesuits at Mechelen in 1616.",
+   "He was sent to Rome to study philosophy at the Roman College. He was known for doing ordinary things with great care, and said that his greatest penance was the common life. In 1621 he fell ill with a fever and died on 13 August, at twenty-two, holding his crucifix, rosary, and rule book. He was canonized in 1888 and is a patron of altar servers and students."
+  ],
+  "location": [
+   "His body rests in Sant’Ignazio in Rome, the church of the Roman College, in the same transept as his fellow Jesuit student Aloysius Gonzaga."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): John Berchmans",
+    "https://en.wikipedia.org/wiki/John_Berchmans"
+   ]
+  ]
+ },
+ {
+  "id": "leopold-mandic",
+  "name": "St. Leopold Mandić",
+  "italian": "San Leopoldo Mandić",
+  "dates": "1866–1942",
+  "feast": "12 May",
+  "title": "Capuchin confessor of Padua",
+  "match": [
+   "St. Leopold Mandić"
+  ],
+  "history": [
+   "Bogdan Mandić was born in 1866 at Herceg Novi, on the Bay of Kotor in today’s Montenegro, the twelfth child of a Croatian family. He joined the Capuchins in Italy, taking the name Leopold, and was ordained in Venice in 1890.",
+   "He was very short, frail, and had a speech defect, and his hope of working for the reunion of the Eastern churches with Rome was never granted. Instead he spent more than thirty years in Padua, in a tiny cell at the Capuchin friary, hearing confessions for up to fifteen hours a day. He called this his East.",
+   "He died on 30 July 1942. When bombs destroyed the friary church in 1944, his cell was left standing, as he was remembered to have predicted. He was canonized in 1983. Pope Francis made him a patron of confessors for the Jubilee of Mercy in 2016."
+  ],
+  "location": [
+   "His tomb is in the Capuchin Sanctuary of St. Leopold Mandić in Padua, on Piazzale Santa Croce, where the cell in which he heard confessions can still be seen."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Leopold Mandić",
+    "https://en.wikipedia.org/wiki/Leopold_Mandi%C4%87"
+   ]
+  ]
+ },
+ {
+  "id": "moscati",
+  "name": "St. Giuseppe Moscati",
+  "italian": "San Giuseppe Moscati",
+  "dates": "1880–1927",
+  "feast": "16 November",
+  "title": "Physician and scientist of Naples",
+  "match": [
+   "St. Giuseppe Moscati"
+  ],
+  "history": [
+   "Giuseppe Moscati was born in 1880 at Benevento and grew up in Naples, where his father was a judge. He studied medicine at the university of Naples and became a doctor at the Hospital of the Incurables and a professor and researcher, especially in physiological chemistry.",
+   "He cared for the poor without charge and often left money in their prescriptions. During the eruption of Vesuvius in 1906 he helped evacuate patients from a hospital at Torre del Greco just before the roof collapsed, and he worked through the cholera epidemic of 1911. He saw his medicine as a work of faith and went to Mass daily.",
+   "He died suddenly on 12 April 1927, at forty-six, after seeing patients that morning. He was canonized by John Paul II in 1987, the first modern doctor to be declared a saint."
+  ],
+  "location": [
+   "His body is in a chapel of the church of the Gesù Nuovo in Naples. Next to it are rooms with his consulting room furniture and the votive offerings of the many who pray for healing."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Giuseppe Moscati",
+    "https://en.wikipedia.org/wiki/Giuseppe_Moscati"
+   ]
+  ]
+ },
+ {
+  "id": "gerard-majella",
+  "name": "St. Gerard Majella",
+  "italian": "San Gerardo Maiella",
+  "dates": "1726–1755",
+  "feast": "16 October",
+  "title": "Redemptorist brother, patron of mothers",
+  "match": [
+   "St. Gerard Majella"
+  ],
+  "history": [
+   "Gerard Majella was born in 1726 at Muro Lucano in Basilicata, the son of a tailor, and became a tailor himself. Turned away by the Capuchins because of his poor health, he was received in 1749 by the Redemptorists of Alphonsus Liguori as a lay brother.",
+   "He served as tailor, porter, and gardener, and his humility, obedience, and gifts of prayer became famous across the south. Many miracles were told of him. Once, falsely accused of a grave sin, he kept silent until the accuser retracted.",
+   "He died of tuberculosis at Caposele on 16 October 1755, at twenty-nine. He was canonized in 1904. A story that he blessed a mother in childbirth made him the patron of expectant mothers."
+  ],
+  "location": [
+   "His tomb is in the basilica of the Sanctuary of Materdomini at Caposele, in the hills of Irpinia, one of the most visited shrines of southern Italy."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gerard Majella",
+    "https://en.wikipedia.org/wiki/Gerard_Majella"
+   ]
+  ]
+ },
+ {
+  "id": "bartolo-longo",
+  "name": "St. Bartolo Longo",
+  "italian": "San Bartolo Longo",
+  "dates": "1841–1926",
+  "feast": "5 October",
+  "title": "Lawyer, founder of the Shrine of Pompeii",
+  "match": [
+   "St. Bartolo Longo"
+  ],
+  "history": [
+   "Bartolo Longo was born in 1841 at Latiano in Apulia. As a law student in Naples he drifted from the faith into spiritualism, and by his own account took part in séances. With the help of friends, among them a Dominican priest, he came back to the Church and became a Dominican tertiary.",
+   "Sent to manage property in the valley of Pompeii, he found the people poor and without religious instruction. He began teaching the rosary, and in 1875 brought an old painting of Our Lady of the Rosary there. With the Countess Marianna De Fusco, whom he later married, he built a great shrine for it and founded orphanages for the children of prisoners.",
+   "He died at Pompeii on 5 October 1926. He was beatified in 1980 and canonized by Pope Leo XIV on 19 October 2025."
+  ],
+  "location": [
+   "His tomb is in the Shrine of the Virgin of the Rosary of Pompeii, the basilica he built, beside the painting he brought there."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bartolo Longo",
+    "https://en.wikipedia.org/wiki/Bartolo_Longo"
+   ]
+  ]
+ },
+ {
+  "id": "gabriel",
+  "name": "St. Gabriel of Our Lady of Sorrows",
+  "italian": "San Gabriele dell’Addolorata",
+  "dates": "1838–1862",
+  "feast": "27 February",
+  "title": "Passionist student, patron of youth",
+  "match": [
+   "St. Gabriel of Our Lady of Sorrows"
+  ],
+  "history": [
+   "Francesco Possenti was born in Assisi in 1838 and baptized in the same font as St. Francis. His father was a government official, and the family moved to Spoleto. A lively young man who loved dancing and the theatre, he twice promised in illness to become a religious and did not.",
+   "During a procession of an icon of Our Lady in Spoleto in 1856, he felt she was calling him, and he joined the Passionists, taking the name Gabriel of Our Lady of Sorrows. He was a cheerful, devoted student for the priesthood.",
+   "He died of tuberculosis at the monastery of Isola del Gran Sasso on 27 February 1862, at twenty-three, before he could be ordained. He was canonized in 1920 and is a patron of young people and of the Abruzzo."
+  ],
+  "location": [
+   "His body rests in the Sanctuary of St. Gabriel at Isola del Gran Sasso, beneath the Gran Sasso mountains, one of the most visited shrines in Italy. A large modern church stands beside the old one."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gabriel of Our Lady of Sorrows",
+    "https://en.wikipedia.org/wiki/Gabriel_of_Our_Lady_of_Sorrows"
+   ]
+  ]
+ },
+ {
+  "id": "nicholas-tolentino",
+  "name": "St. Nicholas of Tolentino",
+  "italian": "San Nicola da Tolentino",
+  "dates": "c. 1245–1305",
+  "feast": "10 September",
+  "title": "Augustinian friar, patron of souls in Purgatory",
+  "match": [
+   "St. Nicholas of Tolentino"
+  ],
+  "history": [
+   "Nicholas was born around 1245 at Sant’Angelo in Pontano, in the Marche. Tradition says his parents had prayed for a child at the shrine of St. Nicholas in Bari. He joined the Augustinian friars as a boy.",
+   "He spent the last thirty years of his life at Tolentino, preaching, hearing confessions, and visiting the sick and poor. He prayed especially for the dead, and became the patron of the souls in Purgatory. The blessed bread of St. Nicholas, given to the sick, comes from a story that Mary told him to eat bread dipped in water when he was ill.",
+   "He died on 10 September 1305 and was canonized in 1446, the first Augustinian to be declared a saint."
+  ],
+  "location": [
+   "His body lies in the Basilica of St. Nicholas in Tolentino, whose Cappellone is covered with 14th-century frescoes of his life. The shrine also keeps relics of his arms."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Nicholas of Tolentino",
+    "https://en.wikipedia.org/wiki/Nicholas_of_Tolentino"
+   ]
+  ]
+ },
+ {
+  "id": "margaret-cortona",
+  "name": "St. Margaret of Cortona",
+  "italian": "Santa Margherita da Cortona",
+  "dates": "1247–1297",
+  "feast": "22 February",
+  "title": "Penitent, Franciscan tertiary",
+  "match": [
+   "St. Margaret of Cortona"
+  ],
+  "history": [
+   "Margaret was born in 1247 at Laviano, near Cortona. At seventeen she ran away with a young nobleman from Montepulciano and lived with him for nine years, unmarried, and they had a son. When he was murdered and she found his body, she returned home, was turned away by her father, and went with her son to Cortona.",
+   "There she placed herself under the guidance of the Franciscan friars and became a tertiary, living in harsh penance and serving the sick. She founded a hospital for the poor and a confraternity to support it. She said that Christ spoke to her, and her confessor recorded her words.",
+   "She died on 22 February 1297 and was canonized in 1728."
+  ],
+  "location": [
+   "Her body lies in a silver and glass urn in the Basilica of St. Margaret, high above Cortona on the hill where she lived her last years."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Margaret of Cortona",
+    "https://en.wikipedia.org/wiki/Margaret_of_Cortona"
+   ]
+  ]
+ },
+ {
+  "id": "angela-foligno",
+  "name": "St. Angela of Foligno",
+  "italian": "Sant’Angela da Foligno",
+  "dates": "1248–1309",
+  "feast": "4 January",
+  "title": "Mystic, Franciscan tertiary",
+  "match": [
+   "St. Angela of Foligno"
+  ],
+  "history": [
+   "Angela was born in Foligno, in Umbria, in 1248, into a wealthy family, and married young. She lived, by her own account, a worldly life. Around 1285 she was converted, and within a few years her mother, her husband, and her sons all died.",
+   "She gave away her goods and joined the Franciscan Third Order. On a pilgrimage to Assisi in 1291 she had an intense experience of God, and she dictated her visions and spiritual journey to her confessor, Brother Arnaldo. The resulting Book of Blessed Angela became a classic of Christian mysticism, and disciples gathered around her as their teacher.",
+   "She died on 4 January 1309. Pope Francis declared her a saint by equivalent canonization in 2013."
+  ],
+  "location": [
+   "Her body lies in the church of San Francesco in Foligno."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Angela of Foligno",
+    "https://en.wikipedia.org/wiki/Angela_of_Foligno"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on Angela of Foligno (13 October 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101013.html"
+   ]
+  ]
+ },
+ {
+  "id": "clare-montefalco",
+  "name": "St. Clare of Montefalco",
+  "italian": "Santa Chiara da Montefalco",
+  "dates": "c. 1268–1308",
+  "feast": "17 August",
+  "title": "Augustinian abbess and mystic",
+  "match": [
+   "St. Clare of Montefalco"
+  ],
+  "history": [
+   "Clare was born at Montefalco, in Umbria, around 1268, and as a child joined her elder sister Giovanna in a small community of women living in prayer and penance. The community later took the Augustinian rule, and Clare became its abbess when Giovanna died in 1291.",
+   "She was known for her wisdom and her devotion to the Passion, and theologians and churchmen came to consult her. She said that Christ had told her he had planted his cross in her heart.",
+   "She died in August 1308. Her sisters opened her body and reported that they found in her heart the shape of a crucifix and the instruments of the Passion. She was canonized in 1881."
+  ],
+  "location": [
+   "Her body and her heart are kept in the church of the Augustinian monastery of St. Clare of the Cross in Montefalco, where she lived and died."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Clare of Montefalco",
+    "https://en.wikipedia.org/wiki/Clare_of_Montefalco"
+   ]
+  ]
  }
 ];
