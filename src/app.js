@@ -835,8 +835,8 @@ trip.stops.forEach((stop, i) => {
     icon: L.divIcon({
       className: "trip-stop-shell",
       html: `<span class="trip-stop">${i + 1}</span>`,
-      iconSize: [26, 26],
-      iconAnchor: [13, 13],
+      iconSize: [28, 28],
+      iconAnchor: [14, 14],
     }),
     title: stop.name,
     zIndexOffset: 1000,

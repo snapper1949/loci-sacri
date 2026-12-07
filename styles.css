@@ -702,7 +702,8 @@ button { cursor: pointer; }
   font-weight: 600;
   flex: none;
 }
-.trip-stop { box-shadow: 0 0 0 3px var(--paper), 0 2px 8px rgba(0,0,0,.3); }
+.trip-num, .trip-stop { border-radius: 7px; background: var(--gold-bright); color: var(--burgundy-deep); }
+.trip-stop { width: 28px; height: 28px; font-size: 14px; box-shadow: 0 0 0 2px var(--white), 0 2px 8px rgba(0,0,0,.35); }
 .trip-note {
   margin: 6px 0 8px;
   font-family: var(--text);
