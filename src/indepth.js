@@ -8,7 +8,7 @@ export const inDepth = {
    {
     "id": "grave",
     "kicker": "Why here",
-    "title": "The apostle’s grave",
+    "title": "The Apostle’s Grave",
     "photo": [
      "Vatican Necropolis tomb.jpg",
      "Blue_439",
@@ -71,7 +71,7 @@ export const inDepth = {
    {
     "id": "building",
     "kicker": "1506–1626",
-    "title": "Building the new basilica",
+    "title": "Building the New Basilica",
     "photo": [
      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
      "SRP1998",
@@ -105,7 +105,7 @@ export const inDepth = {
    {
     "id": "square",
     "kicker": "Bernini, 17th century",
-    "title": "St. Peter’s Square and the colonnade",
+    "title": "St. Peter’s Square and the Colonnade",
     "photo": [
      "St Peter's Square, Vatican City - April 2007.jpg",
      "Diliff",
@@ -135,7 +135,7 @@ export const inDepth = {
    {
     "id": "obelisk",
     "kicker": "The silent witness",
-    "title": "The Vatican obelisk",
+    "title": "The Vatican Obelisk",
     "photo": [
      "Vatican Obelisk, St. Peter’s Square.jpg",
      "Apaleutos25",
@@ -164,7 +164,7 @@ export const inDepth = {
    {
     "id": "facade",
     "kicker": "Maderno, 1607–1614",
-    "title": "The façade, the loggia and the bells",
+    "title": "The Façade, the Loggia and the Bells",
     "photo": [
      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
      "Alvesgaspar",
@@ -194,7 +194,7 @@ export const inDepth = {
    {
     "id": "doors",
     "kicker": "The narthex",
-    "title": "The portico, the Navicella and the Holy Door",
+    "title": "The Portico, the Navicella and the Holy Door",
     "photo": [
      "Porta Santa San Pietro Vaticano.jpg",
      "Piero.paoletti",
@@ -224,7 +224,7 @@ export const inDepth = {
    {
     "id": "nave",
     "kicker": "Maderno, 1607–1615",
-    "title": "The nave and the bronze St. Peter",
+    "title": "The Nave and the Bronze St. Peter",
     "photo": [
      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
      "Antoine Taveneaux",
@@ -313,7 +313,7 @@ export const inDepth = {
    {
     "id": "dome",
     "kicker": "Michelangelo and della Porta",
-    "title": "The dome",
+    "title": "The Dome",
     "photo": [
      "Vatican St. Peter cupola bgiu.JPG",
      "Bogdan Giușcă",
@@ -348,7 +348,7 @@ export const inDepth = {
    {
     "id": "piers",
     "kicker": "The crossing",
-    "title": "The four piers and their relics",
+    "title": "The Four Piers and Their Relics",
     "photo": [
      "0 Statue de Saint Longin par Gian Lorenzo Bernini - Basilique St-Pierre - Vatican.jpg",
      "Jean-Pol Grandmont",
@@ -377,7 +377,7 @@ export const inDepth = {
    {
     "id": "baldachin",
     "kicker": "Bernini, 1623–1634",
-    "title": "The baldachin over the tomb",
+    "title": "The Baldachin over the Tomb",
     "photo": [
      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
      "Jebulon",
@@ -411,7 +411,7 @@ export const inDepth = {
    {
     "id": "confessio",
     "kicker": "At the heart",
-    "title": "The Confession and the papal altar",
+    "title": "The Confession and the Papal Altar",
     "paras": [
      "In front of the papal altar, two curving marble stairways lead down to the Confession, named for Peter’s confession of faith, which led to his martyrdom. Maderno designed it so that cardinals and pilgrims could come down to the level of the old basilica, close to the apostle’s grave. Its steps are remains of the old church, and 95 bronze lamps burn around its balustrade.",
      "At its back is the Niche of the Pallia, directly over the tomb. A bronze urn given by Benedict XIV holds the pallia, white stoles embroidered with black crosses, woven from the wool of lambs blessed on the feast of St. Agnes. In 1836 Gregory XVI granted a perpetual privilege allowing any Catholic priest to celebrate Mass at the altar of the Confession."
@@ -460,7 +460,7 @@ export const inDepth = {
    {
     "id": "tombs",
     "kicker": "Popes, queens and kings",
-    "title": "The great tombs",
+    "title": "The Great Tombs",
     "photo": [
      "Tomb of Pope Alexander VII by Bernini, St. Peter's Basilica (48466379271).jpg",
      "Gary Todd",
@@ -490,7 +490,7 @@ export const inDepth = {
    {
     "id": "baptistery",
     "kicker": "The left aisle",
-    "title": "The baptistery",
+    "title": "The Baptistery",
     "paras": [
      "The first chapel on the left as you enter is the baptistery, designed by Carlo Fontana for Pope Innocent XII. Its font is carved from the lid of a purple porphyry sarcophagus that once held the remains of the emperor Hadrian, crowned with a gilt-bronze Lamb of God. It replaced an earlier font made from the sarcophagus of Probus, a fourth-century prefect of Rome."
     ],
@@ -537,7 +537,7 @@ export const inDepth = {
    {
     "id": "necropolis",
     "kicker": "The Scavi",
-    "title": "The necropolis and Peter’s tomb",
+    "title": "The Necropolis and Peter’s Tomb",
     "photo": [
      "Vatican Necropolis tomb.jpg",
      "Blue_439",
@@ -572,7 +572,7 @@ export const inDepth = {
    {
     "id": "visit",
     "kicker": "Practical",
-    "title": "Visiting as a pilgrim",
+    "title": "Visiting as a Pilgrim",
     "paras": [
      "The basilica is open every day from 7 a.m. to 7 p.m. from late October to late March, and to 8 p.m. in summer. You can enter the basilica without a reservation, through the security checks run by the Italian State Police in the right-hand colonnade as you face the church. There is a separate path for people coming to pray or to Mass. Dress for a church: no very short clothing, no sleeveless tops, no hats. The basilica asks visitors to keep silence, to keep phones silent, and not to take photographs, so as not to disturb those who pray.",
      "Masses are said through the morning: on weekdays at the Altar of St. Joseph from 7 a.m. and at the Altar of the Chair at 11, noon, 5 and 6 p.m. Confessions are heard every day from 7 a.m. to 12:30 p.m. (to 1 p.m. on Sundays) and from 4 to 7 p.m.",
