@@ -379,11 +379,11 @@ L.control
   .addTo(map);
 
 const esriBase = L.tileLayer(
-  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
   { maxZoom: 16, maxNativeZoom: 16 }
 );
 const esriLabels = L.tileLayer(
-  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
   { maxZoom: 16, maxNativeZoom: 16, pane: "shadowPane" }
 );
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 });
@@ -838,7 +838,7 @@ const tripPlan = (() => {
 
 const tripLayer = L.layerGroup();
 const legLines = trip.legs.map((leg, i) =>
-  L.polyline(leg.path, { color: "#7a1f2b", weight: 4, opacity: 0.75, lineJoin: "round", interactive: true })
+  L.polyline(leg.path, { color: "#d4ae62", weight: 4, opacity: 0.85, lineJoin: "round", interactive: true })
     .bindTooltip(`${leg.from} to ${leg.to}`, { sticky: true })
     .on("click", () => focusLeg(i))
 );

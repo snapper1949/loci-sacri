@@ -472,7 +472,7 @@ button { cursor: pointer; }
 
 .stage { position: relative; min-width: 0; min-height: 0; }
 
-#map { height: 100%; width: 100%; background: #d9d3c8; }
+#map { height: 100%; width: 100%; background: #262422; }
 
 .reset-view {
   position: absolute;
@@ -558,13 +558,13 @@ button { cursor: pointer; }
   border: 2px solid var(--gold-bright);
   font-size: 13px;
   font-weight: 600;
-  box-shadow: 0 8px 18px rgba(48, 28, 16, 0.2);
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.35), 0 8px 18px rgba(0, 0, 0, 0.4);
 }
 
 .dock { display: none; }
 
 .leaflet-tile-pane {
-  filter: sepia(0.22) saturate(0.45) contrast(0.96) brightness(1.02);
+  filter: sepia(0.18) saturate(0.7) brightness(1.05);
 }
 
 /* Churches from Wikidata */
