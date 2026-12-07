@@ -63,11 +63,9 @@ self.addEventListener("fetch", (event) => {
         const cachedLater = new Promise((resolve) => setTimeout(resolve, 4000)).then(() =>
           cache.match(request, { ignoreSearch: true })
         );
-        try {
-          return await Promise.any([network, cachedLater.then((c) => c || network)]);
-        } catch {
-          return (await cache.match(request, { ignoreSearch: true })) || Response.error();
-        }
+        const fromCache = () => cache.match(request, { ignoreSearch: true });
+        const networkOrCache = network.catch(async () => (await fromCache()) || Response.error());
+        return Promise.race([networkOrCache, cachedLater.then((c) => c || networkOrCache)]);
       })
     );
     return;
