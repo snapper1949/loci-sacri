@@ -2831,5 +2831,1360 @@ export const saints = [
     "https://en.wikipedia.org/wiki/Conrad_of_Piacenza"
    ]
   ]
+ },
+ {
+  "id": "stephen-hungary",
+  "name": "St. Stephen of Hungary",
+  "italian": "Santo Stefano d’Ungheria",
+  "dates": "c. 975 – 1038",
+  "feast": "16 August (20 August in Hungary)",
+  "title": "First king of Hungary",
+  "match": [
+   "St. Stephen of Hungary"
+  ],
+  "history": [
+   "Stephen was born in Esztergom and became the last grand prince of the Hungarians in 997 and the first king of Hungary in 1000 or 1001, crowned with a crown sent by Pope Sylvester II. He set up archbishoprics, bishoprics and Benedictine monasteries, so that the Church in Hungary grew up independent of the prelates of the Holy Roman Empire.",
+   "His kingdom opened a land route for pilgrims, and he founded hostels for them in Constantinople, Jerusalem, Ravenna and Rome. He died on 15 August 1038, having outlived all his children, and was buried in his basilica at Székesfehérvár. Pope Gregory VII allowed his canonization in 1083, together with his son Emeric and Bishop Gerard of Csanád. In Hungary his feast, 20 August, is also the national holiday of the founding of the state."
+  ],
+  "location": [
+   "In Rome his name is joined to the round church of Santo Stefano Rotondo on the Caelian Hill, which is dedicated both to St. Stephen the first martyr and to St. Stephen of Hungary, and is Hungary’s national church in Rome."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Stephen I of Hungary",
+    "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary"
+   ],
+   [
+    "Wikipedia (English): Santo Stefano Rotondo",
+    "https://en.wikipedia.org/wiki/Santo_Stefano_Rotondo"
+   ]
+  ]
+ },
+ {
+  "id": "zeno",
+  "name": "St. Zeno of Verona",
+  "italian": "San Zeno",
+  "dates": "c. 300 – 371 or 380",
+  "feast": "12 April (21 May in Verona)",
+  "title": "Bishop of Verona",
+  "match": [
+   "St. Zeno",
+   "St. Zeno of Verona"
+  ],
+  "history": [
+   "Zeno came from Mauretania in North Africa and became the eighth bishop of Verona in the fourth century. His sermons survive, and through them we know a pastor who preached on baptism and charity, reformed the agape meal and forbade loud wailing at funerals. Tradition says he built the first basilica of Verona, near the site of the present cathedral.",
+   "His church in its present place was endowed in the early ninth century by Charlemagne and his son Pepin, King of Italy, and on 21 May 807 his relics were moved to a new marble crypt. Verona still keeps that day as a second feast besides 12 April. He is often shown with a fish hanging from his crozier."
+  ],
+  "location": [
+   "His body lies in the crypt of the Basilica of San Zeno in Verona, one of the great Romanesque churches of northern Italy, with twelfth-century bronze doors and a tall porch. The cathedral of Pistoia is also dedicated to him."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Zeno of Verona",
+    "https://en.wikipedia.org/wiki/Zeno_of_Verona"
+   ]
+  ]
+ },
+ {
+  "id": "apollinaris",
+  "name": "St. Apollinaris",
+  "italian": "Sant’Apollinare",
+  "dates": "died c. 2nd century (tradition)",
+  "feast": "20 July",
+  "title": "First bishop of Ravenna, martyr",
+  "match": [
+   "St. Apollinaris"
+  ],
+  "history": [
+   "The Roman Martyrology describes Apollinaris as a bishop who, according to tradition, spread the riches of Christ among the nations and honoured the Church of Classe near Ravenna by a glorious martyrdom. His legend makes him a Syrian from Antioch, sent by St. Peter, who was beaten and driven out many times and died of his wounds at Classe after foretelling that the Church would triumph.",
+   "His cult spread early: Popes Symmachus and Honorius I encouraged it in Rome, and King Clovis dedicated a church to him near Dijon. His memorial in the General Roman Calendar is 20 July. Ravenna and the older calendar keep 23 July, which is now the feast of St. Bridget of Sweden."
+  ],
+  "location": [
+   "The basilica of Sant’Apollinare in Classe, outside Ravenna, stands over the place venerated as his tomb, and tradition sets his relics beneath the high altar. Its apse mosaic shows him as a shepherd among his sheep."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Apollinaris of Ravenna",
+    "https://en.wikipedia.org/wiki/Apollinaris_of_Ravenna"
+   ]
+  ]
+ },
+ {
+  "id": "vitalis",
+  "name": "St. Vitalis",
+  "italian": "San Vitale",
+  "dates": "died c. 304",
+  "feast": "4 November (with Agricola)",
+  "title": "Martyr of Bologna",
+  "match": [
+   "St. Vitalis"
+  ],
+  "history": [
+   "Vitalis and Agricola are the first martyrs of Bologna, said to have died about 304 in the persecution of Diocletian. In the legend Vitalis was the slave of Agricola, a Christian citizen who brought him to the faith, and the two became deeply attached. Vitalis suffered first, in the amphitheatre.",
+   "What we know of them comes from St. Ambrose. In 392 or 393 Bishop Eusebius of Bologna found their relics in a Jewish burial ground in the city and gave them Christian burial, with Ambrose present. Ambrose took some of the relics to Milan and to Florence, and the cult spread through the West."
+  ],
+  "location": [
+   "In Bologna the church of Santi Vitale e Agricola, within the Santo Stefano complex, keeps their memory and their traditional tombs. The great church of San Vitale in Ravenna bears the name of a martyr Vitalis venerated there, whom a separate legend makes the father of Gervasius and Protasius; it is best known for its sixth-century mosaics."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saints Vitalis and Agricola",
+    "https://en.wikipedia.org/wiki/Saints_Vitalis_and_Agricola"
+   ],
+   [
+    "Vatican News: Saints of 4 November",
+    "https://www.vaticannews.va/en/saints/11/04.html"
+   ]
+  ]
+ },
+ {
+  "id": "agricola",
+  "name": "St. Agricola",
+  "italian": "Sant’Agricola",
+  "dates": "died c. 304",
+  "feast": "4 November (with Vitalis)",
+  "title": "Martyr of Bologna",
+  "match": [
+   "St. Agricola"
+  ],
+  "history": [
+   "Agricola was a Christian citizen of Bologna who, according to the legend, converted his slave Vitalis. After Vitalis was executed in the amphitheatre, the authorities tortured Agricola but could not make him give up his faith, and he was crucified. Their death is placed about 304, in the persecution of Diocletian.",
+   "Their story rests on the writings of St. Ambrose, who was present when Bishop Eusebius of Bologna found the martyrs’ relics in 392 or 393 and reburied them. Ambrose carried part of the relics, the blood, and the nails of the martyrdom to Florence, where he preached on the occasion."
+  ],
+  "location": [
+   "The church of Santi Vitale e Agricola in the Santo Stefano complex in Bologna is the place of their memory and traditional tombs."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saints Vitalis and Agricola",
+    "https://en.wikipedia.org/wiki/Saints_Vitalis_and_Agricola"
+   ],
+   [
+    "Vatican News: Saints of 4 November",
+    "https://www.vaticannews.va/en/saints/11/04.html"
+   ]
+  ]
+ },
+ {
+  "id": "zenobius",
+  "name": "St. Zenobius",
+  "italian": "San Zanobi",
+  "dates": "337 – 417",
+  "feast": "25 May",
+  "title": "First bishop of Florence",
+  "match": [
+   "St. Zenobius"
+  ],
+  "history": [
+   "Zenobius is honoured as the first bishop of Florence. Born to a noble Florentine family, he became known to St. Ambrose as a preacher, in the later fourth century. Legends of his miracles, especially the raising of dead children, made him one of the city’s best-loved patrons.",
+   "He was first buried in the basilica of San Lorenzo. In the ninth century Bishop Andrea moved his body to the cathedral of Santa Reparata, on whose site the present cathedral was built. Tradition says that as the bier passed the Baptistery it touched a dead elm, which burst into leaf in the middle of winter; a column near the Baptistery recalls it."
+  ],
+  "location": [
+   "His relics are in Florence Cathedral, in the central chapel at the far end, inside a bronze shrine by Lorenzo Ghiberti made around 1440, with panels of his miracles."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Zenobius of Florence",
+    "https://en.wikipedia.org/wiki/Zenobius_of_Florence"
+   ]
+  ]
+ },
+ {
+  "id": "petronius",
+  "name": "St. Petronius",
+  "italian": "San Petronio",
+  "dates": "died c. 450",
+  "feast": "4 October",
+  "title": "Bishop and patron of Bologna",
+  "match": [
+   "St. Petronius"
+  ],
+  "history": [
+   "Petronius was elected bishop of Bologna about 432. He built the church of Santo Stefano, laid out in imitation of the shrines on Golgotha and over the Holy Sepulchre in Jerusalem, so that the people of Bologna could make a pilgrimage at home.",
+   "A legendary life appeared in the twelfth century, and his relics were found in 1141. The city made him its patron, and in 1390 it began the vast basilica of San Petronio on the main square, planned on a huge scale and never finished."
+  ],
+  "location": [
+   "The Basilica of San Petronio on Piazza Maggiore in Bologna keeps his head, moved there from Santo Stefano in 2000. Santo Stefano, the complex he founded, is a few minutes’ walk away."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Petronius of Bologna",
+    "https://en.wikipedia.org/wiki/Petronius_of_Bologna"
+   ]
+  ]
+ },
+ {
+  "id": "geminianus",
+  "name": "St. Geminianus",
+  "italian": "San Geminiano",
+  "dates": "died 397",
+  "feast": "31 January",
+  "title": "Bishop and patron of Modena",
+  "match": [
+   "St. Geminianus"
+  ],
+  "history": [
+   "Geminianus was bishop of Modena in the fourth century and took part in the council St. Ambrose held at Milan in 390. He probably died on 31 January 397. Already in the fifth century a church had been built over his tomb, outside the old Roman town.",
+   "When the present cathedral was raised over it, his body was moved and recognized in 1106 before Pope Paschal II and Matilda of Canossa, and recognized again by Pope Lucius III on 12 July 1184."
+  ],
+  "location": [
+   "His body lies in the crypt of Modena Cathedral, under the raised choir. On his feast, 31 January, the people of Modena come down to pray at the tomb, and the body is shown."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Geminianus",
+    "https://en.wikipedia.org/wiki/Geminianus"
+   ]
+  ]
+ },
+ {
+  "id": "abundius",
+  "name": "St. Abundius",
+  "italian": "Sant’Abbondio",
+  "dates": "early 5th century – 469",
+  "feast": "2 April (31 August in the diocese of Como)",
+  "title": "Bishop of Como",
+  "match": [
+   "St. Abundius"
+  ],
+  "history": [
+   "Abundius was born at Thessalonica and became the fourth bishop of Como around 448. He was at the Council of Constantinople in 448, and at Chalcedon in 451 he represented Pope Leo the Great and took an active part against the Eutychian heresy. In 452 he took part in the Council of Milan against the same error. He is one of those to whom the Te Deum has been attributed."
+  ],
+  "location": [
+   "The Romanesque basilica of Sant’Abbondio, outside the old walls of Como, was consecrated by Pope Urban II in 1095. His relics are kept beneath its main altar."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Abundius",
+    "https://en.wikipedia.org/wiki/Abundius"
+   ],
+   [
+    "Diocese of Como: Sant’Abbondio (31 August)",
+    "https://liturgia.diocesidicomo.it/wp-content/uploads/sites/7/2025/08/3108-Agiografia-Abbondio.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "eustorgius",
+  "name": "St. Eustorgius",
+  "italian": "Sant’Eustorgio",
+  "dates": "died c. 349",
+  "feast": "18 September",
+  "title": "Bishop of Milan",
+  "match": [
+   "St. Eustorgius"
+  ],
+  "history": [
+   "Eustorgius was bishop of Milan from 343 to about 349. Tradition says he went to Constantinople to have his election confirmed by the emperor, who gave him the relics of the Magi, and that he brought them back to Milan. His cult in the city was strong, with five churches dedicated to him by the fourteenth century.",
+   "He was perhaps buried in the cemetery outside the Roman walls on the road to Pavia, where the basilica named after him now stands."
+  ],
+  "location": [
+   "The Basilica of Sant’Eustorgio in Milan keeps the great stone sarcophagus of the Magi in its right transept. Frederick Barbarossa took the relics to Cologne in 1164, and some fragments were returned in 1903. The church also holds the marble tomb of St. Peter of Verona."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Eustorgius I",
+    "https://en.wikipedia.org/wiki/Eustorgius_I"
+   ]
+  ]
+ },
+ {
+  "id": "gervasius-protasius",
+  "name": "Sts. Gervasius and Protasius",
+  "italian": "Santi Gervasio e Protasio",
+  "dates": "martyrs, probably 2nd century",
+  "feast": "19 June",
+  "title": "Martyrs, patrons of Milan",
+  "match": [
+   "St. Gervasius",
+   "St. Protasius"
+  ],
+  "history": [
+   "Gervasius and Protasius are martyrs of Milan, probably of the second century. Their later acts make them twin sons of martyrs, but those acts are of uncertain date. What is certain is that in 386 St. Ambrose found their bodies in Milan and placed them under the altar of his new basilica.",
+   "Their feast, 19 June, marks that translation. They are the patron saints of Milan, and are shown with the scourge, the club and the sword."
+  ],
+  "location": [
+   "Their bodies rest in the Basilica of Sant’Ambrogio in Milan, in the crypt beneath the altar, beside the body of St. Ambrose himself."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gervasius and Protasius",
+    "https://en.wikipedia.org/wiki/Gervasius_and_Protasius"
+   ]
+  ]
+ },
+ {
+  "id": "john-paul-martyrs",
+  "name": "Sts. John and Paul",
+  "italian": "Santi Giovanni e Paolo",
+  "dates": "died 4th century",
+  "feast": "26 June",
+  "title": "Roman martyrs",
+  "match": [
+   "St. John and St. Paul",
+   "Sts. John and Paul of Rome"
+  ],
+  "history": [
+   "John and Paul were Roman martyrs put to death on 26 June under Julian the Apostate (361–363); the exact year is uncertain. Already in the fifth century their tomb was venerated in rooms of an ancient house on the Caelian Hill.",
+   "In the later fourth century the senator Byzantius and his son Pammachius, a friend of St. Jerome, turned that house into a Christian basilica, recorded as the titulus Byzantii and later the titulus Pammachii. The church kept the memory of the two martyrs, who were named in the Roman Canon of the Mass."
+  ],
+  "location": [
+   "The basilica of Santi Giovanni e Paolo on the Caelian Hill in Rome stands over the Roman houses where their tomb was honoured. The Passionists serve it, and St. Paul of the Cross is buried there. The great Dominican church of Santi Giovanni e Paolo in Venice bears their name."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): John and Paul",
+    "https://en.wikipedia.org/wiki/John_and_Paul"
+   ]
+  ]
+ },
+ {
+  "id": "nereus-achilleus",
+  "name": "Sts. Nereus and Achilleus",
+  "italian": "Santi Nereo e Achilleo",
+  "dates": "martyrs, early 4th century or earlier",
+  "feast": "12 May",
+  "title": "Roman martyrs",
+  "match": [
+   "St. Nereus",
+   "St. Achilleus"
+  ],
+  "history": [
+   "Nereus and Achilleus were Roman martyrs buried in the Catacomb of Domitilla on the Via Ardeatina. The oldest account of them is an inscription by Pope Damasus, which tells how the two, as soldiers, threw down their arms and were martyred for Christ.",
+   "A basilica was built over their grave in the later fourth century. It was abandoned in the ninth century and found again by Giovanni Battista de Rossi in 1874; one of the columns of its altar canopy shows the beheading of a martyr, carved with the name of Achilleus. Their feast is 12 May."
+  ],
+  "location": [
+   "The underground basilica of Nereus and Achilleus can be visited in the Catacombs of Domitilla on Via delle Sette Chiese in Rome. Their relics were later moved to the church of Santi Nereo e Achilleo near the Baths of Caracalla."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Nereus and Achilleus",
+    "https://en.wikipedia.org/wiki/Nereus_and_Achilleus"
+   ]
+  ]
+ },
+ {
+  "id": "primus-felician",
+  "name": "Sts. Primus and Felician",
+  "italian": "Santi Primo e Feliciano",
+  "dates": "died c. 297",
+  "feast": "9 June",
+  "title": "Roman martyrs",
+  "match": [
+   "Sts. Primus and Felician"
+  ],
+  "history": [
+   "Primus and Felician were martyrs buried at the fourteenth milestone of the Via Nomentana, near Nomentum, the present Mentana. The Martyrologium Hieronymianum lists them on 9 June, which remains their feast. Their legend makes them brothers who served the poor and were beheaded in old age."
+  ],
+  "location": [
+   "In 648 Pope Theodore moved their relics into Rome, to the round church of Santo Stefano Rotondo on the Caelian Hill, where a seventh-century mosaic in their chapel still watches over them."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Primus and Felician",
+    "https://en.wikipedia.org/wiki/Primus_and_Felician"
+   ],
+   [
+    "Wikipedia (English): Santo Stefano Rotondo",
+    "https://en.wikipedia.org/wiki/Santo_Stefano_Rotondo"
+   ]
+  ]
+ },
+ {
+  "id": "hermagoras",
+  "name": "Sts. Hermagoras and Fortunatus",
+  "italian": "Santi Ermagora e Fortunato",
+  "dates": "died c. 305",
+  "feast": "12 July",
+  "title": "First bishop of Aquileia and his deacon",
+  "match": [
+   "St. Hermagoras",
+   "Sts. Hermagoras and Fortunatus",
+   "St. Fortunatus"
+  ],
+  "history": [
+   "Hermagoras is held to be the first bishop of Aquileia. Tradition says St. Mark chose him to lead the young Christian community there and St. Peter consecrated him, and that he and his deacon Fortunatus were beheaded. Historians think he was probably a bishop or lector of the later third or early fourth century, and that the apostolic origin was added later.",
+   "Their feast, 12 July, is recorded in the Roman Martyrology and in the Church of Aquileia. They are venerated across Friuli, Slovenia and Carinthia, where Hermagoras is known as Mohor."
+  ],
+  "location": [
+   "The Basilica of Aquileia, whose fourth-century mosaic floor is still walked on, has twelfth-century frescoes in its crypt, one of which shows Hermagoras with St. Peter. The basilica of Sant’Eufemia in Grado, the rival patriarchate, also claimed their relics. Udine Cathedral, seat of the archdiocese that succeeded Aquileia, keeps them as patrons."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Hermagoras of Aquileia",
+    "https://en.wikipedia.org/wiki/Hermagoras_of_Aquileia"
+   ]
+  ]
+ },
+ {
+  "id": "justina",
+  "name": "St. Justina of Padua",
+  "italian": "Santa Giustina",
+  "dates": "died c. 304",
+  "feast": "7 October",
+  "title": "Virgin martyr of Padua",
+  "match": [
+   "St. Justina"
+  ],
+  "history": [
+   "Justina is the martyr of Padua. Her cult is early: in the sixth century the Paduans dedicated a church to her, and she appears among the virgin martyrs in the mosaics of Sant’Apollinare Nuovo in Ravenna and of the Euphrasian Basilica in Poreč. In the seventh century Venantius Fortunatus urged travellers to visit her relics at Padua.",
+   "A forged document of 1117 claimed that her relics had been found again and that she had been baptized by Prosdocimus, the first bishop. Her feast, 7 October, fell at the end of the grape harvest."
+  ],
+  "location": [
+   "The Benedictine Basilica of Santa Giustina in Padua keeps her tomb, together with the body venerated as St. Luke, and Paolo Veronese’s Martyrdom of St. Justina over the high altar. Piacenza Cathedral, dedicated to her, keeps relics of her in its crypt."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Justina of Padua",
+    "https://en.wikipedia.org/wiki/Justina_of_Padua"
+   ]
+  ]
+ },
+ {
+  "id": "praxedes",
+  "name": "St. Praxedes",
+  "italian": "Santa Prassede",
+  "dates": "died 165 (tradition)",
+  "feast": "21 July",
+  "title": "Roman virgin",
+  "match": [
+   "St. Praxedes"
+  ],
+  "history": [
+   "Tradition makes Praxedes the daughter of Pudens, the Roman Christian named by St. Paul in 2 Timothy 4:21, and sister of Pudentiana. With her sister she cared for the poor and for persecuted Christians, hid them in her house, visited them in prison and buried the martyrs. She is said to have been buried with her father in the Catacomb of Priscilla on the Via Salaria.",
+   "Her veneration began in the fourth century, and she is named in the seventh-century guides to the martyrs’ graves. Her feast is 21 July."
+  ],
+  "location": [
+   "The church of Santa Prassede near Santa Maria Maggiore was rebuilt by Pope Paschal I in the ninth century, who brought there the bones of many martyrs from the catacombs. The two women offering crowns to Christ in the apse mosaic are probably Praxedes and Pudentiana. The church also keeps a column venerated as the pillar of the scourging."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Praxedes",
+    "https://en.wikipedia.org/wiki/Praxedes"
+   ]
+  ]
+ },
+ {
+  "id": "pudentiana",
+  "name": "St. Pudentiana",
+  "italian": "Santa Pudenziana",
+  "dates": "early Church (tradition)",
+  "feast": "formerly 19 May",
+  "title": "Roman virgin",
+  "match": [
+   "St. Pudentiana"
+  ],
+  "history": [
+   "According to her acts, Pudentiana was a Roman virgin of the early Church, daughter of St. Pudens and sister of Praxedes. With her sister and Pope Pius I she is said to have set up a baptistery in their father’s house, and she died at sixteen and was buried beside him in the Catacomb of Priscilla.",
+   "Historians note that the old church called the Ecclesia Pudentiana, the church of Pudens, may have been mistaken for the name of a saint. Her commemoration stood in the General Roman Calendar on 19 May until the revision of 1969."
+  ],
+  "location": [
+   "The Basilica of Santa Pudenziana on Via Urbana in Rome stands on the site that tradition identifies as the house of Pudens, where St. Peter is said to have stayed. Its apse mosaic, from around the end of the fourth century, is among the oldest Christian mosaics in Rome."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pudentiana",
+    "https://en.wikipedia.org/wiki/Pudentiana"
+   ],
+   [
+    "Wikipedia (English): Santa Pudenziana",
+    "https://en.wikipedia.org/wiki/Santa_Pudenziana"
+   ]
+  ]
+ },
+ {
+  "id": "pudens",
+  "name": "St. Pudens",
+  "italian": "San Pudente",
+  "dates": "1st century",
+  "feast": "19 May (Dominican Martyrology)",
+  "title": "Roman Christian, friend of the apostles",
+  "match": [
+   "St. Pudens"
+  ],
+  "history": [
+   "Pudens is a Roman Christian named by St. Paul in 2 Timothy 4:21. Tradition makes him a senator who was baptized by St. Peter, a guest in his parents’ house, and the father of Novatus and Timotheus and, in legend, of Praxedes and Pudentiana. It says he was martyred under Nero and buried in the Catacomb of Priscilla on the Via Salaria.",
+   "The acts of the synod of Pope Symmachus in 499 record a titulus Pudentis, a church also known as the ecclesia Pudentiana."
+  ],
+  "location": [
+   "The Basilica of Santa Pudenziana in Rome stands where tradition places his house, the first meeting place of Roman Christians under St. Peter."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Pudens",
+    "https://en.wikipedia.org/wiki/Saint_Pudens"
+   ]
+  ]
+ },
+ {
+  "id": "sabina",
+  "name": "St. Sabina",
+  "italian": "Santa Sabina",
+  "dates": "died c. 119 or 126",
+  "feast": "29 August",
+  "title": "Roman martyr",
+  "match": [
+   "St. Sabina"
+  ],
+  "history": [
+   "Sabina was a wealthy Roman widow, according to her legend, who came to the faith through the example of her Syrian slave Serapia. When Serapia was denounced and beheaded, Sabina buried her in the family tomb. She was then accused herself and martyred in Rome, around 126. Her memory is kept on 29 August."
+  ],
+  "location": [
+   "In 430 her relics were moved to the Aventine Hill, to the new basilica of Santa Sabina on the site of her house. The church, with its cypress-wood doors carved around 430, was given to St. Dominic in the thirteenth century and is still the Dominicans’ mother house. Her relics lie beneath the altar."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sabina (saint)",
+    "https://en.wikipedia.org/wiki/Sabina_(saint)"
+   ],
+   [
+    "Wikipedia (English): Santa Sabina",
+    "https://en.wikipedia.org/wiki/Santa_Sabina"
+   ]
+  ]
+ },
+ {
+  "id": "julia",
+  "name": "St. Julia of Corsica",
+  "italian": "Santa Giulia",
+  "dates": "died c. 439",
+  "feast": "22 May",
+  "title": "Virgin martyr of Corsica",
+  "match": [
+   "St. Julia"
+  ],
+  "history": [
+   "Julia was a Christian of Carthage, according to her story, who was sold as a slave after the Vandal conquest and died for her faith on Corsica, being crucified at Cap Corse. Her story survives only late, but her feast day, the place of martyrdom and the history of her relics form a consistent tradition. She and St. Devota are the patron saints of Corsica, and her feast is 22 May."
+  ],
+  "location": [
+   "Her relics were brought to Brescia in the eighth century, to the royal monastery founded by King Desiderius and Queen Ansa. The former church of Santa Giulia is now part of the city museum, with the church of San Salvatore, and belongs to the UNESCO site of the Lombards in Italy."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Julia of Corsica",
+    "https://en.wikipedia.org/wiki/Julia_of_Corsica"
+   ],
+   [
+    "Wikipedia (English): Santa Giulia Museum",
+    "https://en.wikipedia.org/wiki/Santa_Giulia_Museum"
+   ]
+  ]
+ },
+ {
+  "id": "christina",
+  "name": "St. Christina of Bolsena",
+  "italian": "Santa Cristina",
+  "dates": "3rd century",
+  "feast": "24 July",
+  "title": "Virgin martyr of Bolsena",
+  "match": [
+   "St. Christina of Bolsena"
+  ],
+  "history": [
+   "Christina is venerated as a virgin martyr of the third century. Her life is poorly attested, and some versions of her legend place her at Tyre in Phoenicia. At Bolsena, though, excavations found catacombs with an early church and the tomb of a female martyr, and inscriptions show that a martyr named Christina was already honoured there as a saint by the end of the fourth century. A sixth-century mosaic in Sant’Apollinare Nuovo in Ravenna shows a St. Christina among the procession of virgins.",
+   "The 1969 revision removed her from the General Roman Calendar, because nothing is known of her apart from her name and her burial at Bolsena, but the Roman Martyrology still lists her: “At Bolsena in Tuscany, Saint Christina, Virgin and Martyr.”"
+  ],
+  "location": [
+   "The Basilica of Santa Cristina in Bolsena, on the lake of the same name, is built over her catacomb and tomb. It is also the church of the Miracle of Bolsena of 1263, when the Host bled during the Mass of a doubting priest; the altar of the miracle is there, and the corporal is in Orvieto Cathedral. Toffia, Palermo and Venice also claim relics of her."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Christina of Bolsena",
+    "https://en.wikipedia.org/wiki/Christina_of_Bolsena"
+   ]
+  ]
+ },
+ {
+  "id": "zechariah",
+  "name": "St. Zechariah",
+  "italian": "San Zaccaria",
+  "dates": "1st century BC",
+  "feast": "23 September (with Elizabeth)",
+  "title": "Father of John the Baptist",
+  "match": [
+   "St. Zechariah"
+  ],
+  "history": [
+   "Zechariah was a Jewish priest of the course of Abia in the days of King Herod, husband of Elizabeth, a relative of the Virgin Mary. The Gospel of Luke tells how the angel Gabriel announced to him in the Temple that his wife, though old, would bear a son, how he was struck dumb for doubting, and how his speech returned when he named the child John. His song of praise, the Benedictus (Luke 1:67–79), is sung every morning in the Church’s prayer.",
+   "The Catholic Church commemorates him with Elizabeth on 23 September."
+  ],
+  "location": [
+   "Venice claims his relics in the church of San Zaccaria, where the body venerated as Zechariah lies in an urn on the second altar on the right, together with relics of St. Athanasius. Other places, including Constantinople, have also claimed them."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Zechariah (New Testament figure)",
+    "https://en.wikipedia.org/wiki/Zechariah_(New_Testament_figure)"
+   ]
+  ]
+ },
+ {
+  "id": "longinus",
+  "name": "St. Longinus",
+  "italian": "San Longino",
+  "dates": "1st century",
+  "feast": "16 October (Roman Martyrology)",
+  "title": "Soldier of the lance",
+  "match": [
+   "St. Longinus"
+  ],
+  "history": [
+   "Longinus is the name tradition gives to the Roman soldier who pierced the side of Jesus with a lance on the cross, as told in the Gospel of John. The name first appears in the apocryphal Gospel of Nicodemus. Some versions identify him with the centurion who said that Jesus was the Son of God, and later legend says he became a Christian after the Crucifixion.",
+   "The Roman Martyrology remembers him on 16 October, without calling him a martyr: “At Jerusalem, commemoration of Saint Longinus, who is venerated as the soldier opening the side of the crucified Lord with a lance.” Before 1969 his day in the Roman Rite was 15 March."
+  ],
+  "location": [
+   "Mantua tells that Longinus brought earth soaked with the blood of Christ to the city and buried it there. The relic, kept in two gold vessels called the Sacri Vasi, is in the crypt of the Basilica of Sant’Andrea, which was built to house it."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Longinus",
+    "https://en.wikipedia.org/wiki/Longinus"
+   ]
+  ]
+ },
+ {
+  "id": "magnus",
+  "name": "St. Magnus of Anagni",
+  "italian": "San Magno",
+  "dates": "3rd century (tradition)",
+  "feast": "19 August",
+  "title": "Bishop and martyr, patron of Anagni",
+  "match": [
+   "St. Magnus of Anagni"
+  ],
+  "history": [
+   "Magnus, called Magnus of Trani or of Anagni, is venerated as patron of Anagni in Lazio, together with St. Secundina. The Roman Martyrology of 1583 called him bishop and martyr of Anagni; the revised Martyrology classes him as a martyr of Lazio, of Fabrateria Vetus. Legend also ties him to the church of Santi Michele e Magno in Rome.",
+   "His feast is kept on 19 August at Anagni and many other places."
+  ],
+  "location": [
+   "Anagni Cathedral keeps his relics in its crypt, whose twelfth- and thirteenth-century frescoes of Genesis, the prophets and the doctors have earned it the name of the Sistine Chapel of the Middle Ages."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Magnus of Anagni",
+    "https://en.wikipedia.org/wiki/Magnus_of_Anagni"
+   ]
+  ]
+ },
+ {
+  "id": "rufinus",
+  "name": "St. Rufinus of Assisi",
+  "italian": "San Rufino",
+  "dates": "legendary early bishop",
+  "feast": "",
+  "title": "First bishop and patron of Assisi",
+  "match": [
+   "St. Rufinus"
+  ],
+  "history": [
+   "According to legend Rufinus was the first bishop of Assisi and a martyr. He came from Anatolia with his son to preach, converted Assisi, and was arrested by the proconsul Aspasius, tortured and drowned in the Chiascio river near Costano. The sources are an eleventh-century sermon of St. Peter Damian and a fourteenth-century Passio, and his acts are considered legendary. He may be the same as the bishop of the Marsi named in the Roman Martyrology on 11 August.",
+   "His body was buried near where it was found, and, according to Peter Damian, moved to Assisi in the eighth century."
+  ],
+  "location": [
+   "His remains lie in a Roman sarcophagus under the main altar of the Cathedral of San Rufino in Assisi, the third church built over them. The cathedral also keeps the font where St. Francis and St. Clare were baptized."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Rufinus of Assisi",
+    "https://en.wikipedia.org/wiki/Rufinus_of_Assisi"
+   ]
+  ]
+ },
+ {
+  "id": "vigilius",
+  "name": "St. Vigilius of Trent",
+  "italian": "San Vigilio",
+  "dates": "c. 353 – 405",
+  "feast": "26 June",
+  "title": "Bishop and patron of Trent",
+  "match": [
+   "St. Vigilius"
+  ],
+  "history": [
+   "Vigilius was chosen bishop of Trent in 380, probably consecrated by St. Ambrose or by Valerian of Aquileia, and Ambrose treated him with fatherly care. He worked to bring Arians and pagans to the Nicene faith and is said to have founded thirty parishes. In 397 three missionaries sent by Ambrose to help him, Sisinnius, Martyrius and Alexander, were killed at Sanzeno; Vigilius forgave their killers and sent their relics to St. John Chrysostom and to Milan.",
+   "A much later tradition says that he was stoned to death in the Rendena valley in 405 after throwing a statue of Saturn into the Sarca river. Pope Benedict XIV called him the first martyr canonized by a pope."
+  ],
+  "location": [
+   "He was buried in the church he had built in Trent for the martyrs of Anaunia, which became Trento Cathedral, the Cattedrale di San Vigilio. The remains of the early Christian basilica can be seen beneath the floor. Santa Maria Maggiore, where the Council of Trent met, is close by."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Vigilius of Trent",
+    "https://en.wikipedia.org/wiki/Vigilius_of_Trent"
+   ],
+   [
+    "Wikipedia (English): Trento Cathedral",
+    "https://en.wikipedia.org/wiki/Trento_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "ursus",
+  "name": "St. Ursus of Aosta",
+  "italian": "Sant’Orso",
+  "dates": "6th century",
+  "feast": "1 February",
+  "title": "Priest of Aosta",
+  "match": [
+   "St. Ursus"
+  ],
+  "history": [
+   "Ursus was an evangelist of the sixth century, once thought to be Irish, whom historians now place as a native of the Aosta Valley. He became a monk at the abbey of San Giusto in Aosta and archdeacon to Bishop Jucundus. He built the church of San Lorenzo, which became the collegiate church of Sant’Orso, and opposed Arianism.",
+   "The Fiera di Sant’Orso is held in Aosta every year on 30 and 31 January, just before his feast."
+  ],
+  "location": [
+   "The Collegiate of Sant’Orso in Aosta keeps his traditional tomb in the crypt. The priory complex around it includes a tall Romanesque tower."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Ursus of Aosta",
+    "https://en.wikipedia.org/wiki/Ursus_of_Aosta"
+   ]
+  ]
+ },
+ {
+  "id": "gratus",
+  "name": "St. Gratus of Aosta",
+  "italian": "San Grato",
+  "dates": "died c. 470",
+  "feast": "7 September",
+  "title": "Bishop and patron of Aosta",
+  "match": [
+   "St. Gratus"
+  ],
+  "history": [
+   "Gratus was a priest when he signed the acts of the synod of Milan in 451, representing Bishop Eustasius of Aosta, in the letter to Pope Leo the Great condemning the heresy of Eutyches. He became bishop of Aosta after 451, and around 470 presided over the translation of relics in the city, including those of Innocent, a martyr of the Theban Legion.",
+   "His cult spread in the twelfth and thirteenth centuries, and he was invoked against floods, drought, hail and pests of the fields. His feast is 7 September."
+  ],
+  "location": [
+   "His relics were moved from the church of San Lorenzo to the Collegiate of Sant’Orso in Aosta, where some still lie in a gold and silver reliquary. He is the patron of Aosta, whose cathedral keeps a rich treasury."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gratus of Aosta",
+    "https://en.wikipedia.org/wiki/Gratus_of_Aosta"
+   ]
+  ]
+ },
+ {
+  "id": "cyriacus",
+  "name": "St. Cyriacus of Ancona",
+  "italian": "San Ciriaco",
+  "dates": "died c. 360",
+  "feast": "4 May",
+  "title": "Bishop and patron of Ancona",
+  "match": [
+   "St. Cyriacus"
+  ],
+  "history": [
+   "Judas Cyriacus is the patron saint of Ancona. He is honoured as a bishop of Ancona killed during a pilgrimage to the Holy Land. Ancona’s tradition identified him with the legendary Judas Kyriakos who helped the Empress Helena find the True Cross, and his acts make him suffer under the emperor Julian.",
+   "The Empress Galla Placidia is said to have given his relics to Ancona. His feast in the Catholic Church is 4 May."
+  ],
+  "location": [
+   "The Cathedral of San Ciriaco stands on the Guasco hill above Ancona’s harbour, and keeps his traditional tomb in the crypt."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Judas Cyriacus",
+    "https://en.wikipedia.org/wiki/Judas_Cyriacus"
+   ]
+  ]
+ },
+ {
+  "id": "ephysius",
+  "name": "St. Ephysius",
+  "italian": "Sant’Efisio",
+  "dates": "died c. 303",
+  "feast": "1 May (Cagliari)",
+  "title": "Martyr, patron of Cagliari",
+  "match": [
+   "St. Ephysius"
+  ],
+  "history": [
+   "Ephysius is a martyr of Sardinia of whom nothing is known except his martyrdom, placed around 303. According to tradition he was beheaded at Nora, near the present Pula. He is the patron of Cagliari, where his relics lie and where he is especially loved."
+  ],
+  "location": [
+   "The Feast of Sant’Efisio on 1 May is the greatest religious event in Cagliari. His statue is drawn by oxen in a procession of folk groups in traditional dress from the church of Sant’Efisio in Cagliari to Nora, about 35 km away, and back, some 70 km over four days, one of the longest processions in Italy."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Ephysius",
+    "https://en.wikipedia.org/wiki/Ephysius"
+   ]
+  ]
+ },
+ {
+  "id": "gavinus",
+  "name": "Sts. Gavinus, Protus and Januarius",
+  "italian": "San Gavino",
+  "dates": "died 304",
+  "feast": "30 May (Roman Martyrology)",
+  "title": "Martyr of Porto Torres",
+  "match": [
+   "St. Gavinus",
+   "St. Protus"
+  ],
+  "history": [
+   "Gavinus is one of the Martyrs of Torres, with the bishop Protus and the deacon Januarius. According to the legend he was a Roman soldier who was put to death in 304, in the persecution of Diocletian, at Porto Torres, on the orders of the governor Barbarus. The earliest passio dates from the twelfth century and says that the three refused to sacrifice to the gods and were beheaded."
+  ],
+  "location": [
+   "The eleventh-century Basilica of San Gavino in Porto Torres, built by Comita, judge of Torres, holds the relics of the three martyrs, found in its crypt in 1614. Gavinus is one of the patron saints of Sassari."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gavinus",
+    "https://en.wikipedia.org/wiki/Gavinus"
+   ]
+  ]
+ },
+ {
+  "id": "antiochus",
+  "name": "St. Antiochus of Sulcis",
+  "italian": "Sant’Antioco",
+  "dates": "died c. 127 (tradition)",
+  "feast": "",
+  "title": "Martyr of Sulcis",
+  "match": [
+   "St. Antiochus"
+  ],
+  "history": [
+   "According to his legend Antiochus was a physician under the emperor Hadrian who converted many people in Cappadocia and Galatia and was exiled to the mines on the island then called Plumbaria, off south-west Sardinia. There he converted his jailer Cyriacus and built a small underground oratory, for which he was put to death. The Roman Martyrology places his martyrdom around the fourth century."
+  ],
+  "location": [
+   "The church in the town of Sant’Antioco was dedicated to him in the fifth century, over his tomb in the catacomb beneath. Rebuilt many times, the basilica still stands over the rock-cut tombs of the early Christian community, which can be visited."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Antiochus of Sulcis",
+    "https://en.wikipedia.org/wiki/Antiochus_of_Sulcis"
+   ]
+  ]
+ },
+ {
+  "id": "minias",
+  "name": "St. Minias",
+  "italian": "San Miniato",
+  "dates": "died 250",
+  "feast": "",
+  "title": "First martyr of Florence",
+  "match": [
+   "St. Minias"
+  ],
+  "history": [
+   "Minias is venerated as the first Christian martyr of Florence. Legend makes him an Armenian prince serving in the Roman army who became a hermit near Florence and was brought before the emperor Decius in 250. He survived many torments and was beheaded near the present Piazza della Signoria, but the story says he picked up his head, crossed the Arno and returned to his hermitage on the hill. Historians think there may indeed have been a martyr of this name near the Arno."
+  ],
+  "location": [
+   "The Basilica of San Miniato al Monte, begun by Bishop Alibrando in 1013 on the hill above the Arno, keeps the bones tradition calls his in the altar of its crypt. Some historians think his relics were taken to Metz in the tenth century."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Minias of Florence",
+    "https://en.wikipedia.org/wiki/Minias_of_Florence"
+   ]
+  ]
+ },
+ {
+  "id": "heliodorus",
+  "name": "St. Heliodorus of Altino",
+  "italian": "Sant’Eliodoro",
+  "dates": "died c. 410",
+  "feast": "",
+  "title": "First bishop of Altino",
+  "match": [
+   "St. Heliodorus"
+  ],
+  "history": [
+   "Heliodorus was born in Dalmatia and, like Chromatius, was a disciple of Bishop Valerian of Aquileia. He went with St. Jerome on his journey to the Holy Land and appears in Jerome’s letters. He became the first bishop of Altinum, opposed Arianism, and attended the anti-Arian Council of Aquileia in 381.",
+   "A later legend says he withdrew as a hermit to an island in the lagoon, and that St. Liberalis of Treviso died trying to bring him back."
+  ],
+  "location": [
+   "His relics were carried from Altino to Torcello during the barbarian invasions, and rest in a Roman sarcophagus under the high altar of the Cathedral of Santa Maria Assunta."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Heliodorus of Altino",
+    "https://en.wikipedia.org/wiki/Heliodorus_of_Altino"
+   ]
+  ]
+ },
+ {
+  "id": "bernard-parma",
+  "name": "St. Bernard of Parma",
+  "italian": "San Bernardo degli Uberti",
+  "dates": "c. 1060 – 1133",
+  "feast": "",
+  "title": "Abbot, cardinal and bishop of Parma",
+  "match": [
+   "St. Bernard of Parma"
+  ],
+  "history": [
+   "Bernard came from the noble Uberti family of Florence and became a Vallombrosan monk and abbot. He served as papal legate in several Italian regions in the struggles between popes and secular rulers, and was a close adviser of Countess Matilda of Canossa. He was bishop of Parma from 1106 and a cardinal. Some sources say he was once dragged from the cathedral altar by his opponents.",
+   "He died in his sleep on 4 December 1133. Miracles were reported so often at his tomb that Pope Innocent II named him a saint on 3 December 1139, only six years after his death."
+  ],
+  "location": [
+   "He was buried in Parma Cathedral, and his tomb is in the crypt."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bernardo degli Uberti",
+    "https://en.wikipedia.org/wiki/Bernardo_degli_Uberti"
+   ]
+  ]
+ },
+ {
+  "id": "daniel-padua",
+  "name": "St. Daniel of Padua",
+  "italian": "San Daniele",
+  "dates": "died 168 (tradition)",
+  "feast": "3 January",
+  "title": "Deacon and martyr of Padua",
+  "match": [
+   "St. Daniel of Padua"
+  ],
+  "history": [
+   "Daniel is venerated as the deacon of St. Prosdocimus, the first bishop of Padua. Said to be of Jewish descent, he helped Prosdocimus spread the faith in the region, and was martyred by being dragged by a horse. He is shown as a deacon holding a towel and basin, signs of service."
+  ],
+  "location": [
+   "His relics, translated on 3 January 1064, lie in Padua Cathedral, the Basilica Cattedrale di Santa Maria Assunta, which also allows veneration of the bodies of St. Leoninus and St. Gregory Barbarigo."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Daniel of Padua",
+    "https://en.wikipedia.org/wiki/Daniel_of_Padua"
+   ],
+   [
+    "Wikipedia (English): Padua Cathedral",
+    "https://en.wikipedia.org/wiki/Padua_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "alexander-bergamo",
+  "name": "St. Alexander of Bergamo",
+  "italian": "Sant’Alessandro",
+  "dates": "died c. 303",
+  "feast": "",
+  "title": "Martyr, patron of Bergamo",
+  "match": [
+   "St. Alexander of Bergamo"
+  ],
+  "history": [
+   "Alexander is the patron saint of Bergamo. He may have been a Roman soldier or a resident of Bergamo who was tortured and killed for refusing to give up his faith; the details are uncertain. Later stories make him a centurion and standard-bearer of the Theban Legion who survived its decimation at Agaunum and was put to death at Bergamo about 303."
+  ],
+  "location": [
+   "Bergamo Cathedral, in the upper town, is dedicated to him. There was also a basilica of Sant’Alessandro on the site believed to be his place of martyrdom, until the Venetians demolished it in 1561 for military reasons."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Alexander of Bergamo",
+    "https://en.wikipedia.org/wiki/Alexander_of_Bergamo"
+   ],
+   [
+    "Wikipedia (English): Bergamo Cathedral",
+    "https://en.wikipedia.org/wiki/Bergamo_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "justus",
+  "name": "St. Justus of Trieste",
+  "italian": "San Giusto",
+  "dates": "died 293",
+  "feast": "2 November (kept 3 November)",
+  "title": "Martyr, patron of Trieste",
+  "match": [
+   "St. Justus"
+  ],
+  "history": [
+   "According to his passio, Justus was a citizen of Trieste known for his works of charity. Accused of being a Christian, he refused to sacrifice to the Roman gods and was condemned to death by drowning. Local tradition says he was thrown from a boat into the Gulf of Trieste, off the present promontory of Sant’Andrea, on 2 November 293.",
+   "That night the priest Sebastian learned in a dream that the body had washed ashore despite its weights, and the Christians found and buried it near the shore. His feast falls on 2 November and is usually kept on the 3rd."
+  ],
+  "location": [
+   "In the Middle Ages his body was moved to a chapel beside the church of Mary Mother of God, which grew into the Cathedral of San Giusto on the hill of Trieste. The apse mosaic shows Christ between Justus and Servulus."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Justus of Trieste",
+    "https://en.wikipedia.org/wiki/Justus_of_Trieste"
+   ]
+  ]
+ },
+ {
+  "id": "servulus",
+  "name": "St. Servulus of Trieste",
+  "italian": "San Servolo",
+  "dates": "died 284",
+  "feast": "",
+  "title": "Martyr, co-patron of Trieste",
+  "match": [
+   "St. Servulus"
+  ],
+  "history": [
+   "Servulus is the second patron of Trieste after St. Justus. Tradition says he withdrew as a young man to a cave in the Karst above the city to pray and fast, living on the water that dripped from the rock, and that he was martyred in 284."
+  ],
+  "location": [
+   "The cave, called Sveta jama, the Holy Cave, is near the village of Socerb (San Servolo), just across the border in Slovenia, and can be visited at set hours. In the Cathedral of San Giusto in Trieste, the right apse shows Christ Pantocrator flanked by Justus and Servulus."
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italian): Grotta di San Servolo",
+    "https://it.wikipedia.org/wiki/Grotta_di_San_Servolo"
+   ],
+   [
+    "Wikipedia (English): Socerb",
+    "https://en.wikipedia.org/wiki/Socerb"
+   ],
+   [
+    "Wikipedia (Italian): Cattedrale di San Giusto (Trieste)",
+    "https://it.wikipedia.org/wiki/Cattedrale_di_San_Giusto_(Trieste)"
+   ]
+  ]
+ },
+ {
+  "id": "ranieri",
+  "name": "St. Ranieri",
+  "italian": "San Ranieri",
+  "dates": "c. 1115/1117 – 1160",
+  "feast": "17 June",
+  "title": "Patron of Pisa and of travellers",
+  "match": [
+   "St. Ranieri"
+  ],
+  "history": [
+   "Ranieri was the son of a prosperous Pisan merchant and shipowner, and in his youth a travelling musician. Moved by a holy man named Alberto at the monastery of San Vito in Pisa, he became a devout Christian. In 1146 he became a merchant to pay his passage to the Holy Land, where he gave up his wealth and lived seven years as a beggar, visiting the holy places.",
+   "He came home to Pisa and lived as a penitent and preacher, and died in 1160. His body was carried in triumph through the city to the cathedral. In 1632 Pisa chose him as patron of the city and diocese, His feast is 17 June."
+  ],
+  "location": [
+   "Since 1689 his body has rested in a silver urn on the altar of his chapel in Pisa Cathedral, at the end of the left transept."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Rainerius",
+    "https://en.wikipedia.org/wiki/Rainerius"
+   ]
+  ]
+ },
+ {
+  "id": "herculanus",
+  "name": "St. Herculanus of Perugia",
+  "italian": "Sant’Ercolano",
+  "dates": "died 549",
+  "feast": "7 November (also 1 March)",
+  "title": "Bishop and martyr, patron of Perugia",
+  "match": [
+   "St. Herculanus"
+  ],
+  "history": [
+   "Herculanus was bishop of Perugia. St. Gregory the Great, in his Dialogues, tells that he was martyred when Totila, king of the Ostrogoths, took Perugia in 549. During the siege he is said to have fed the last sack of grain to the last lamb, to make the enemy think the city had food to spare. Gregory writes that forty days after his head was cut off it was found reunited to his body."
+  ],
+  "location": [
+   "Perugia Cathedral was dedicated from the start to San Lorenzo and Sant’Ercolano. The present building was begun in 1345 and completed in 1490."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Herculanus of Perugia",
+    "https://en.wikipedia.org/wiki/Herculanus_of_Perugia"
+   ],
+   [
+    "Wikipedia (English): Perugia Cathedral",
+    "https://en.wikipedia.org/wiki/Perugia_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "donatus",
+  "name": "St. Donatus of Arezzo",
+  "italian": "San Donato",
+  "dates": "died 362 (tradition)",
+  "feast": "7 August",
+  "title": "Bishop and patron of Arezzo",
+  "match": [
+   "St. Donatus of Arezzo"
+  ],
+  "history": [
+   "Donatus is the patron saint of Arezzo and held to be one of its early bishops. A Passio written by a later bishop of Arezzo, Severinus, is of doubtful history: it calls him a martyr, while the ancient sources call him a bishop and confessor. An early account of him was already known to Gregory the Great. Tradition says he came from Nicomedia and was martyred on 7 August 362, under Julian the Apostate."
+  ],
+  "location": [
+   "The first cathedral of Arezzo stood on the Pionta hill over his burial place. The present Arezzo Cathedral is still dedicated to him and to St. Peter, and its high altar is the great fourteenth-century carved Arca di San Donato, though his relics were later moved away. Some were taken to Santa Maria e San Donato on Murano in 1125."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Donatus of Arezzo",
+    "https://en.wikipedia.org/wiki/Donatus_of_Arezzo"
+   ],
+   [
+    "Wikipedia (English): Arezzo Cathedral",
+    "https://en.wikipedia.org/wiki/Arezzo_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "crescentinus",
+  "name": "St. Crescentinus",
+  "italian": "San Crescentino",
+  "dates": "died 303",
+  "feast": "1 June",
+  "title": "Soldier martyr, patron of Urbino",
+  "match": [
+   "St. Crescentinus"
+  ],
+  "history": [
+   "Crescentinus is said to have been a Roman soldier who became a Christian and fled the persecution of Diocletian to Umbria, to Thifernum Tiberinum, now Città di Castello. Legend says he killed a dragon there, which led to the conversion of the Tiber valley, and that he was beheaded. He is shown on horseback slaying a dragon, like St. George."
+  ],
+  "location": [
+   "Blessed Mainard, bishop of Urbino, brought his relics to the city in 1068 for the cathedral. Urbino still carries his statue in procession on 1 June, and Urbino Cathedral keeps him as patron."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Crescentinus",
+    "https://en.wikipedia.org/wiki/Crescentinus"
+   ]
+  ]
+ },
+ {
+  "id": "columba-sens",
+  "name": "St. Columba of Sens",
+  "italian": "Santa Colomba",
+  "dates": "died 273",
+  "feast": "31 December",
+  "title": "Virgin martyr of Sens",
+  "match": [
+   "St. Columba of Sens"
+  ],
+  "history": [
+   "Columba was born to a noble pagan family in Galicia in the north-west of Spain and went to Gaul as a young woman to escape being denounced as a Christian. At Sens the emperor Aurelian wanted her to marry his son; when she refused she was imprisoned, saved from burning by a she-bear and a sudden rain, and finally beheaded.",
+   "A chapel and later the Abbey of Sens were built over her relics, and she was venerated throughout France. Her feast is 31 December."
+  ],
+  "location": [
+   "Rimini Cathedral, the Tempio Malatestiano, is dedicated to her, under the name Santa Colomba. Leon Battista Alberti refashioned it around 1450 for Sigismondo Pandolfo Malatesta."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Columba of Sens",
+    "https://en.wikipedia.org/wiki/Columba_of_Sens"
+   ],
+   [
+    "Wikipedia (English): Tempio Malatestiano",
+    "https://en.wikipedia.org/wiki/Tempio_Malatestiano"
+   ]
+  ]
+ },
+ {
+  "id": "sigismund",
+  "name": "St. Sigismund",
+  "italian": "San Sigismondo",
+  "dates": "died 524",
+  "feast": "",
+  "title": "King of the Burgundians, martyr",
+  "match": [
+   "St. Sigismund"
+  ],
+  "history": [
+   "Sigismund was converted from Arianism by Avitus of Vienne and in 515 founded the monastery of St. Maurice at Agaune in the Valais. He became King of the Burgundians the next year. In 517, persuaded by his second wife, he had his son Sigeric killed. Defeated by the sons of Clovis, he was captured by Chlodomer, king of Orléans, and in 524 was executed with his wife and children and thrown into a well.",
+   "His body was recovered in 535 and buried at Agaune. He was invoked against fever, and his cult spread to France, Switzerland and Italy, with relics at Milan and Imola. In 1366 the emperor Charles IV took relics to Prague, and he became a patron of Bohemia."
+  ],
+  "location": [
+   "In the Tempio Malatestiano in Rimini, Sigismondo Pandolfo Malatesta dedicated a chapel to his name saint, the patron of soldiers, decorated with sculpture by Agostino di Duccio."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sigismund of Burgundy",
+    "https://en.wikipedia.org/wiki/Sigismund_of_Burgundy"
+   ],
+   [
+    "Wikipedia (English): Tempio Malatestiano",
+    "https://en.wikipedia.org/wiki/Tempio_Malatestiano"
+   ]
+  ]
+ },
+ {
+  "id": "sabinus-canosa",
+  "name": "St. Sabinus of Canosa",
+  "italian": "San Sabino",
+  "dates": "461 – 566",
+  "feast": "9 February",
+  "title": "Bishop of Canosa",
+  "match": [
+   "St. Sabinus of Canosa"
+  ],
+  "history": [
+   "Sabinus was bishop of Canosa di Puglia from 514. He went twice to Constantinople as a papal envoy against the Monophysite heresy, in 525 for Pope John I and in 536 with Pope Agapitus I, who died on the journey. He took part in a Roman synod in 531 and was a great builder of churches. Gregory the Great records that he was a friend of St. Benedict and visited him at Montecassino.",
+   "He died on 9 February 566, after 52 years as bishop."
+  ],
+  "location": [
+   "His relics were moved to Canosa Cathedral in the eighth century. After the Saracens destroyed the town, St. Angelarius took them to Bari in 844, and they lie in the crypt of Bari Cathedral, the Cattedrale di San Sabino, with the icon of the Madonna Odegitria."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sabinus of Canosa",
+    "https://en.wikipedia.org/wiki/Sabinus_of_Canosa"
+   ]
+  ]
+ },
+ {
+  "id": "leucius",
+  "name": "St. Leucius of Brindisi",
+  "italian": "San Leucio",
+  "dates": "died c. 180 (tradition)",
+  "feast": "",
+  "title": "First bishop of Brindisi",
+  "match": [
+   "St. Leucius"
+  ],
+  "history": [
+   "Leucius was a missionary from Alexandria in Egypt who, according to tradition, founded the Church of Brindisi as its first bishop in 165. He became known when he promised rain during a drought to those who would believe, and the rain came. He built churches of St. Mary and St. John the Baptist and is said to have died a martyr in 180."
+  ],
+  "location": [
+   "His relics were kept for a time in a chapel below Trani Cathedral, the underground church of San Leucio, which survives with its faded frescoes beneath the Romanesque cathedral of St. Nicholas the Pilgrim. Brindisi later recovered part of them, and its cathedral keeps an altar in his honour. The sources disagree on the dates of the transfers."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Leucius of Brindisi",
+    "https://en.wikipedia.org/wiki/Leucius_of_Brindisi"
+   ],
+   [
+    "Wikipedia (English): Trani Cathedral",
+    "https://en.wikipedia.org/wiki/Trani_Cathedral"
+   ]
+  ]
+ },
+ {
+  "id": "orontius",
+  "name": "St. Orontius of Lecce",
+  "italian": "Sant’Oronzo",
+  "dates": "1st century (tradition)",
+  "feast": "26 August",
+  "title": "First bishop and patron of Lecce",
+  "match": [
+   "St. Orontius"
+  ],
+  "history": [
+   "Orontius is honoured as the first bishop of Lecce. A twelfth-century legend says he was a citizen of Rudiae, converted with his nephew Fortunatus by Justus, a disciple of St. Paul shipwrecked on the Salento coast. He went to Corinth, met St. Paul, and returned as bishop, and was beheaded near Lecce on 26 August under Nero. Hagiographers consider the account unreliable.",
+   "He is patron of Lecce and of Ostuni, and is invoked for rain. A three-day festival is held in both towns from 25 to 27 August."
+  ],
+  "location": [
+   "Lecce Cathedral, rebuilt by Giuseppe Zimbalo from 1659, has his statue over the main portal and an altar dedicated to him."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Orontius of Lecce",
+    "https://en.wikipedia.org/wiki/Orontius_of_Lecce"
+   ]
+  ]
+ },
+ {
+  "id": "gerland",
+  "name": "St. Gerland of Agrigento",
+  "italian": "San Gerlando",
+  "dates": "died 1100",
+  "feast": "25 February",
+  "title": "Bishop of Agrigento",
+  "match": [
+   "St. Gerland"
+  ],
+  "history": [
+   "Gerland was probably a native of Besançon and a relative of the Norman Count Roger I of Sicily. After the Saracens were driven out, Roger called him in 1088 (or 1093) to be the first bishop of Agrigento, to rebuild the Church on the island. He fortified the castle and built a cathedral dedicated to the Virgin Mary. He died on 25 February 1100 and was canonized in 1159, when his relics were translated."
+  ],
+  "location": [
+   "His relics are in a silver urn in Agrigento Cathedral, which has been dedicated to him since its rebuilding by Bishop Bertaldo di Labro in 1305."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gerland of Agrigento",
+    "https://en.wikipedia.org/wiki/Gerland_of_Agrigento"
+   ]
+  ]
+ },
+ {
+  "id": "gerard-potenza",
+  "name": "St. Gerard of Potenza",
+  "italian": "San Gerardo",
+  "dates": "died 1119",
+  "feast": "30 October",
+  "title": "Bishop and patron of Potenza",
+  "match": [
+   "St. Gerard of Potenza"
+  ],
+  "history": [
+   "Gerard was born in Piacenza to the noble della Porta family. He travelled south in search of holy places and settled in Potenza, where he became bishop and served for eight years until his death in 1119. He was recognised as a saint after his death."
+  ],
+  "location": [
+   "His relics rest in a sarcophagus in Potenza Cathedral, which is dedicated to him. His feast is 30 October, and 30 May, the day of the translation of his relics in 1250, is also kept; on 29 May the city honours him with the Parade of the Turks."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gerard of Potenza",
+    "https://en.wikipedia.org/wiki/Gerard_of_Potenza"
+   ]
+  ]
+ },
+ {
+  "id": "pamphilus",
+  "name": "St. Pamphilus of Sulmona",
+  "italian": "San Panfilo",
+  "dates": "died c. 700",
+  "feast": "28 April",
+  "title": "Bishop and patron of Sulmona",
+  "match": [
+   "St. Pamphilus of Sulmona"
+  ],
+  "history": [
+   "Pamphilus was born in Abruzzo around the middle of the seventh century, the son of a pagan father who disowned him when he became a Christian. He was elected bishop of Sulmona and Corfinio in 682 and worked to bring the Lombards to the faith. Accused of Arianism by his clergy, he was cleared by Pope Sergius I, who gave him alms for the poor of his diocese. He died at Corfinio around 700."
+  ],
+  "location": [
+   "His remains are in Sulmona Cathedral, which is dedicated to him, in the Romanesque crypt with its medieval bishop’s chair."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pamphilus of Sulmona",
+    "https://en.wikipedia.org/wiki/Pamphilus_of_Sulmona"
+   ]
+  ]
+ },
+ {
+  "id": "fortunatus-todi",
+  "name": "St. Fortunatus of Todi",
+  "italian": "San Fortunato",
+  "dates": "died 537",
+  "feast": "",
+  "title": "Bishop and patron of Todi",
+  "match": [
+   "St. Fortunatus of Todi"
+  ],
+  "history": [
+   "Fortunatus came to Italy as a hermit and, because of his miracles, was urged by the clergy and people of Todi to become their bishop in 528, after his predecessor Callistus had been killed by the Goths. Tradition says he saved the city from being sacked by the Ostrogoths. He was praised by Pope Gregory the Great."
+  ],
+  "location": [
+   "The Franciscan church of San Fortunato in Todi is dedicated to him and holds his relics in the crypt, together with the tomb of the poet Jacopone da Todi."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Fortunatus of Todi",
+    "https://en.wikipedia.org/wiki/Fortunatus_of_Todi"
+   ]
+  ]
+ },
+ {
+  "id": "domninus",
+  "name": "St. Domninus of Fidenza",
+  "italian": "San Donnino",
+  "dates": "died 304 (tradition)",
+  "feast": "9 October",
+  "title": "Martyr of Fidenza",
+  "match": [
+   "St. Domninus"
+  ],
+  "history": [
+   "The Hieronymian Martyrology names Domninus on 9 October but gives nothing more. His legend makes him a native of Parma and chamberlain of the emperor Maximian, keeper of the imperial crown, who became a Christian and fled. He was caught and beheaded on the banks of the Stirone, and is said to have carried his head to the place where the cathedral now stands."
+  ],
+  "location": [
+   "Fidenza, long called Borgo San Donnino, grew up around his shrine on the Via Francigena. His relics are enshrined in the crypt of Fidenza Cathedral, whose twelfth-century façade carries a frieze of his life."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Domninus of Fidenza",
+    "https://en.wikipedia.org/wiki/Domninus_of_Fidenza"
+   ]
+  ]
  }
 ];
