@@ -12,6 +12,13 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
     <meta name="theme-color" content="#4a1522" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = t;
+        if (t === "dark") document.querySelector('meta[name="theme-color"]').setAttribute("content", "#1c1917");
+      } catch (e) {}
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Loci Sacri" />
@@ -32,12 +39,13 @@
       rel="stylesheet"
       href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
     />
-    <link rel="stylesheet" href="styles.css?v=20" />
+    <link rel="stylesheet" href="styles.css?v=21" />
   </head>
   <body>
     <div class="app view-places" id="app">
       <aside class="panel" id="panel">
         <header class="mast">
+          <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
           <p class="eyebrow">Chapter I · Italy</p>
           <h1>Loci Sacri</h1>
           <p class="lede">
@@ -107,7 +115,7 @@
       crossorigin=""
     ></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-    <script type="module" src="src/app.js?v=20"></script>
+    <script type="module" src="src/app.js?v=21"></script>
     <script>
       if ("serviceWorker" in navigator && location.protocol === "https:") {
         navigator.serviceWorker.register("sw.js").catch(() => {});

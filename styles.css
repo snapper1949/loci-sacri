@@ -1,5 +1,6 @@
 :root {
   --paper: #f4efe6;
+  --on-accent: #f4efe6;
   --paper-deep: #ebe3d4;
   --ink: #221c17;
   --ink-soft: #5e564c;
@@ -132,7 +133,7 @@ button { cursor: pointer; }
 
 .filters button[aria-pressed="true"] {
   background: var(--burgundy-deep);
-  color: var(--paper);
+  color: var(--on-accent);
 }
 
 .filters button:hover { border-color: var(--line); }
@@ -513,7 +514,7 @@ button { cursor: pointer; }
 
 .leaflet-tooltip {
   background: var(--burgundy-deep);
-  color: var(--paper);
+  color: var(--on-accent);
   border: 0;
   border-radius: 999px;
   padding: 5px 9px;
@@ -554,7 +555,7 @@ button { cursor: pointer; }
   height: 38px;
   border-radius: 50%;
   background: var(--burgundy-deep);
-  color: var(--paper);
+  color: var(--on-accent);
   border: 2px solid var(--gold-bright);
   font-size: 13px;
   font-weight: 600;
@@ -638,7 +639,7 @@ button { cursor: pointer; }
 .modes button[aria-pressed="true"] {
   background: var(--burgundy-deep);
   border-color: var(--burgundy-deep);
-  color: var(--paper);
+  color: var(--on-accent);
 }
 .modes button:focus-visible { outline: 2px solid var(--burgundy); outline-offset: 2px; }
 
@@ -696,7 +697,7 @@ button { cursor: pointer; }
   height: 26px;
   border-radius: 50%;
   background: var(--burgundy-deep);
-  color: var(--paper);
+  color: var(--on-accent);
   font-family: var(--sans);
   font-size: 13px;
   font-weight: 600;
@@ -850,7 +851,7 @@ button { cursor: pointer; }
     font-weight: 600;
   }
 
-  .dock button[aria-pressed="true"] { color: var(--paper); }
+  .dock button[aria-pressed="true"] { color: var(--on-accent); }
 
   .mast { padding: 22px 20px 4px; }
   .mast h1 { font-size: 40px; }
@@ -887,5 +888,67 @@ button { cursor: pointer; }
 .hist-refs a { color: var(--burgundy); }
 .hist-pin-shell { background: none; border: 0; }
 .hist-pin { display: inline-grid; place-items: center; min-width: 44px; height: 22px; padding: 0 6px; border-radius: 6px; background: var(--white); color: var(--burgundy-deep); border: 1.5px solid var(--burgundy); font-family: var(--sans); font-size: 11px; font-weight: 600; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
-.hist-pin.is-active { background: var(--burgundy-deep); color: var(--paper); border-color: var(--gold-bright); }
+.hist-pin.is-active { background: var(--burgundy-deep); color: var(--on-accent); border-color: var(--gold-bright); }
 @media (max-width: 860px) { .hist-body { padding-left: 12px; } .hist-year { width: 64px; } }
+
+/* Theme switch */
+.mast { position: relative; }
+.theme-toggle {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.theme-toggle:hover { color: var(--ink); }
+.theme-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.theme-toggle svg { width: 14px; height: 14px; }
+
+/* Dark mode */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1c1917;
+  --paper-deep: #141211;
+  --ink: #f4efe6;
+  --ink-soft: #c9c2b8;
+  --line: rgba(244, 239, 230, 0.14);
+  --white: #292524;
+  --burgundy: #e6c886;
+  --burgundy-deep: #7a1f2b;
+  --gold: #cfaa62;
+  --gold-bright: #d4af37;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
+}
+:root[data-theme="dark"] .panel { border-right-color: var(--line); }
+:root[data-theme="dark"] .search input::placeholder { color: #8f877d; }
+:root[data-theme="dark"] .card:hover,
+:root[data-theme="dark"] .hist-event > summary:hover { background: rgba(255, 255, 255, 0.05); }
+:root[data-theme="dark"] .card[aria-current="true"] { background: rgba(255, 255, 255, 0.08); }
+:root[data-theme="dark"] .callout { background: rgba(255, 255, 255, 0.06); }
+:root[data-theme="dark"] #map { background: #262422; }
+:root[data-theme="dark"] .reset-view { border-color: var(--line); color: var(--ink); }
+:root[data-theme="dark"] .leaflet-control-zoom a { color: var(--ink) !important; }
+:root[data-theme="dark"] .leaflet-control-attribution { background: rgba(20, 18, 17, 0.85) !important; }
+:root[data-theme="dark"] .church-hint { background: rgba(28, 25, 23, 0.94); }
+:root[data-theme="dark"] .badge,
+:root[data-theme="dark"] .badge.church { color: #fff; }
+:root[data-theme="dark"] .badge.tradition { color: #1c1917; }
+:root[data-theme="dark"] .pin-dot { background: #8a2a3b; box-shadow: 0 0 0 2px #f3e6c8, 0 0 0 3px #8a2a3b; }
+:root[data-theme="dark"] .trip-head h2,
+:root[data-theme="dark"] .trip-leg-title,
+:root[data-theme="dark"] .trip-day-title,
+:root[data-theme="dark"] .hist-era h3,
+:root[data-theme="dark"] .section h3 { color: var(--ink); }
+:root[data-theme="dark"] .trip-stop.is-minor { background: #f4efe6; }
+:root[data-theme="dark"] .hist-pin { color: var(--ink); border-color: var(--gold-bright); }
+:root[data-theme="dark"] .leaflet-tile-pane { filter: sepia(0.18) saturate(0.7) brightness(1.05); }
+.trip:focus, .list:focus, .detail:focus { outline: none; }

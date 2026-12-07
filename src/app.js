@@ -382,12 +382,15 @@ L.control
   .addAttribution('Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ')
   .addTo(map);
 
+const TILE_URL = (shade, kind) =>
+  `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${shade}_Gray_${kind}/MapServer/tile/{z}/{y}/{x}`;
+const isDark = () => document.documentElement.dataset.theme === "dark";
 const esriBase = L.tileLayer(
-  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  TILE_URL(isDark() ? "Dark" : "Light", "Base"),
   { maxZoom: 16, maxNativeZoom: 16 }
 );
 const esriLabels = L.tileLayer(
-  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+  TILE_URL(isDark() ? "Dark" : "Light", "Reference"),
   { maxZoom: 16, maxNativeZoom: 16, pane: "shadowPane" }
 );
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 });
@@ -402,6 +405,40 @@ esriBase.on("tileerror", () => {
 });
 esriBase.addTo(map);
 esriLabels.addTo(map);
+
+function routeColor() {
+  return isDark() ? "#d4af37" : "#7a1f2b";
+}
+
+const themeBtn = document.querySelector("#theme-toggle");
+const MOON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 14.5A8.5 8.5 0 0 1 9.5 3a.5.5 0 0 0-.6-.6A9.5 9.5 0 1 0 21.6 15.1a.5.5 0 0 0-.6-.6z"/></svg>';
+const SUN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>';
+function paintThemeButton() {
+  const dark = isDark();
+  themeBtn.innerHTML = `${dark ? SUN : MOON}<span>${dark ? "Light" : "Dark"}</span>`;
+  themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+}
+function applyTheme(theme, { save = true } = {}) {
+  document.documentElement.dataset.theme = theme;
+  if (save) {
+    try { localStorage.setItem("theme", theme); } catch {}
+  }
+  const shade = theme === "dark" ? "Dark" : "Light";
+  if (!fellBack) {
+    esriBase.setUrl(TILE_URL(shade, "Base"));
+    esriLabels.setUrl(TILE_URL(shade, "Reference"));
+  }
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#1c1917" : "#4a1522");
+  if (typeof legLines !== "undefined") legLines.forEach((line) => line.setStyle({ color: routeColor() }));
+  paintThemeButton();
+}
+themeBtn.addEventListener("click", () => applyTheme(isDark() ? "light" : "dark"));
+paintThemeButton();
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (event) => {
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch {}
+  if (!saved) applyTheme(event.matches ? "dark" : "light", { save: false });
+});
 
 const cluster = L.markerClusterGroup({
   showCoverageOnHover: false,
@@ -843,7 +880,7 @@ const tripPlan = (() => {
 
 const tripLayer = L.layerGroup();
 const legLines = trip.legs.map((leg, i) =>
-  L.polyline(leg.path, { color: "#7a1f2b", weight: 4, opacity: 0.75, lineJoin: "round", interactive: true })
+  L.polyline(leg.path, { color: routeColor(), weight: 4, opacity: 0.75, lineJoin: "round", interactive: true })
     .bindTooltip(`${leg.from} to ${leg.to}`, { sticky: true })
     .on("click", () => focusLeg(i))
 );
