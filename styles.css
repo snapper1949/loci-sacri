@@ -11,9 +11,9 @@
   --moss: #2f4a40;
   --white: #fbf8f3;
   --shadow: 0 18px 50px rgba(48, 28, 16, 0.12);
-  --serif: "Fraunces", "Iowan Old Style", Palatino, serif;
-  --text: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --serif: "Cinzel", "Trajan Pro", "Iowan Old Style", Palatino, serif;
+  --text: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+  --sans: "Source Sans 3", "Source Sans Pro", "Segoe UI", sans-serif;
   --panel: 440px;
   --dock: 0px;
 }
