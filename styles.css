@@ -1098,8 +1098,12 @@ button { cursor: pointer; }
   text-decoration: none;
   font-size: 14px;
   line-height: 1.3;
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: baseline;
+  break-inside: avoid;
 }
-.deep-toc a::before { content: counter(ch, decimal-leading-zero) "  "; color: var(--gold); font-size: 12px; }
+.deep-toc a::before { content: counter(ch, decimal-leading-zero); color: var(--gold); font-size: 12px; }
 .deep-toc a:hover { color: var(--burgundy); }
 .deep-toc a.is-current { color: var(--burgundy); border-left-color: var(--burgundy); font-weight: 600; }
 .deep-head h2 {
