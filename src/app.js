@@ -528,7 +528,7 @@ function nearCuratedPlace(church) {
 
 function churchStyle(active) {
   return active
-    ? { radius: 8, color: "#4a1522", weight: 2, fillColor: "#c6a56a", fillOpacity: 1 }
+    ? { radius: 8, color: "#0f2c5b", weight: 2, fillColor: "#d4af37", fillOpacity: 1 }
     : { radius: 5, color: "#fbf8f3", weight: 1.5, fillColor: "#2f4a40", fillOpacity: 0.9 };
 }
 
@@ -838,7 +838,7 @@ const tripPlan = (() => {
 
 const tripLayer = L.layerGroup();
 const legLines = trip.legs.map((leg, i) =>
-  L.polyline(leg.path, { color: "#d4ae62", weight: 4, opacity: 0.85, lineJoin: "round", interactive: true })
+  L.polyline(leg.path, { color: "#d4af37", weight: 4, opacity: 0.85, lineJoin: "round", interactive: true })
     .bindTooltip(`${leg.from} to ${leg.to}`, { sticky: true })
     .on("click", () => focusLeg(i))
 );
