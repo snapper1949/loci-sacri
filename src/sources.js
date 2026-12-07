@@ -242,6 +242,9 @@ export const media = {
 
 /** Further sources checked for specific facts, beyond the encyclopedia and the shrine's own site. */
 export const extraRefs = {
+  "veronica-giuliani": [
+    ["Wikipedia (English): Veronica Giuliani", "https://en.wikipedia.org/wiki/Veronica_Giuliani"],
+  ],
   "todi-fortunato": [
     ["Wikipedia (English): Jacopone da Todi", "https://en.wikipedia.org/wiki/Jacopone_da_Todi"],
   ],

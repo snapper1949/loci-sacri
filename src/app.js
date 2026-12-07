@@ -834,12 +834,12 @@ trip.stops.forEach((stop, i) => {
   const marker = L.marker([stop.lat, stop.lng], {
     icon: L.divIcon({
       className: "trip-stop-shell",
-      html: `<span class="trip-stop">${i + 1}</span>`,
-      iconSize: [28, 28],
-      iconAnchor: [14, 14],
+      html: `<span class="trip-stop${stop.major ? "" : " is-minor"}">${i + 1}</span>`,
+      iconSize: stop.major ? [28, 28] : [22, 22],
+      iconAnchor: stop.major ? [14, 14] : [11, 11],
     }),
     title: stop.name,
-    zIndexOffset: 1000,
+    zIndexOffset: stop.major ? 1000 : 900,
   });
   marker.bindTooltip(`${i + 1}. ${stop.name}`, { direction: "top", offset: [0, -12] });
   marker.on("click", () => focusStop(i));
@@ -886,7 +886,8 @@ function renderTrip() {
   const total = trip.legs.reduce((sum, leg) => sum + leg.km, 0);
   const minutes = trip.legs.reduce((sum, leg) => sum + leg.minutes, 0);
   const sub = document.createElement("p");
-  sub.textContent = `${trip.stops.length} stops from Rome to Lucca. About ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road.`;
+  const majors = trip.stops.filter((stop) => stop.major).length;
+  sub.textContent = `${majors} main stops and ${trip.stops.length - majors} stops on the way, from Rome to Lucca. About ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road.`;
   const all = document.createElement("button");
   all.type = "button";
   all.className = "trip-all";
@@ -897,7 +898,7 @@ function renderTrip() {
 
   trip.stops.forEach((stop, i) => {
     const city = document.createElement("section");
-    city.className = "trip-city";
+    city.className = stop.major ? "trip-city" : "trip-city is-minor";
     const title = document.createElement("button");
     title.type = "button";
     title.className = "trip-city-title";
@@ -905,6 +906,12 @@ function renderTrip() {
     const name = document.createElement("span");
     name.textContent = stop.name;
     title.append(name);
+    if (!stop.major) {
+      const tag = document.createElement("span");
+      tag.className = "trip-tag";
+      tag.textContent = "Stop on the way";
+      title.append(tag);
+    }
     title.addEventListener("click", () => focusStop(i));
     const note = document.createElement("p");
     note.className = "trip-note";

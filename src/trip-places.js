@@ -124,4 +124,19 @@ export const tripPlaces = [
       "In the Chapel of the Most Precious Blood are kept a relic venerated as the Blood of Christ and a relic of St. Andrew. The church also holds the painted Crucifix of Maestro Guglielmo, dated 1138, the oldest dated Tuscan crucifix and a key work of Romanesque painting.",
     ],
   },
+  {
+    id: "veronica-giuliani",
+    name: "Monastery of St. Veronica Giuliani", italianName: "Monastero delle Cappuccine di Santa Veronica Giuliani",
+    city: "Città di Castello", region: "Umbria", country: "Italy", lat: 43.4607, lng: 12.2386,
+    era: "Died 1727", kinds: ["remains", "history"], certainty: "documented",
+    saints: ["St. Veronica Giuliani"],
+    aliases: ["veronica giuliani", "capuchin poor clares", "cappuccine", "stigmata", "citta di castello"],
+    relic: "The relics of St. Veronica Giuliani, in a lifelike figure, in the monastery where she lived for fifty years",
+    summary: "The Capuchin Poor Clares’ monastery where the mystic St. Veronica Giuliani lived, received the stigmata, and is buried.",
+    where: "In the old town of Città di Castello, on Largo Santa Veronica Giuliani. The nuns still live here; the church is open to visitors.",
+    account: [
+      "Orsola Giuliani was born in 1660 at Mercatello sul Metauro and entered this monastery of Capuchin Poor Clares in 1677, taking the name Veronica. She lived here for fifty years, as novice mistress for thirty-four years and abbess for eleven. The marks of the crown of thorns appeared on her forehead in 1694, and the five wounds in 1697.",
+      "She died here on 9 July 1727 and was canonized in 1839. Her body stayed incorrupt for some years but was later damaged by a flood. Her relics now rest in a lifelike figure in the monastery church.",
+    ],
+  },
 ];

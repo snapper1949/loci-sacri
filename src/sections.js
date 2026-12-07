@@ -3761,5 +3761,22 @@ export const sections = {
   ],
   "where": "In the old center of Sarzana, just off the A12 near La Spezia, about an hour from Lucca.",
   "written": true
+ },
+ "veronica-giuliani": {
+  "overview": [
+   "The monastery of Capuchin Poor Clares in Città di Castello, where St. Veronica Giuliani lived for fifty years as a nun and mystic, and where her relics are kept."
+  ],
+  "history": [
+   "Orsola Giuliani was born in 1660 at Mercatello sul Metauro. At seventeen, in 1677, she entered this monastery and took the name Veronica, in memory of the Passion of Christ. She worked in the kitchen, the infirmary, and the sacristy, then served as novice mistress for thirty-four years and abbess for eleven.",
+   "The marks of the crown of thorns appeared on her forehead in 1694, and the five wounds on her body in 1697. Her bishop tested her strictly, and she accepted it with humility. She died here on 9 July 1727 and was canonized by Pope Gregory XVI in 1839."
+  ],
+  "relics": [
+   "Her body remained incorrupt for some years but was later damaged by a flood. Her relics now rest in a lifelike figure in the monastery church, where the Capuchin Poor Clares still live and pray."
+  ],
+  "visit": [
+   "Pray at her shrine in the church. Her feast is 9 July. The nuns live in enclosure, so respect the quiet of the place."
+  ],
+  "where": "In the old town of Città di Castello, on Largo Santa Veronica Giuliani, a short walk from the cathedral.",
+  "written": true
  }
 };
