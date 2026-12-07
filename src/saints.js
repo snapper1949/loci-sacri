@@ -2136,5 +2136,700 @@ export const saints = [
     "https://en.wikipedia.org/wiki/Clare_of_Montefalco"
    ]
   ]
+ },
+ {
+  "id": "veronica-giuliani",
+  "name": "St. Veronica Giuliani",
+  "italian": "Santa Veronica Giuliani",
+  "dates": "1660–1727",
+  "feast": "9 July",
+  "title": "Capuchin Poor Clare abbess and mystic",
+  "match": [
+   "St. Veronica Giuliani"
+  ],
+  "history": [
+   "Orsola Giuliani was born in 1660 at Mercatello sul Metauro, in the Marche. Against her father’s wishes she entered the monastery of the Capuchin Poor Clares at Città di Castello in 1677, taking the name Veronica.",
+   "She lived there for fifty years, serving as novice mistress and, from 1716, as abbess. In 1697 she reported receiving the stigmata, and Church authorities examined her closely. At the command of her confessors she kept a diary of her spiritual life, which runs to thousands of pages and is one of the great documents of Italian mysticism.",
+   "She died on 9 July 1727 and was canonized by Pope Gregory XVI in 1839."
+  ],
+  "location": [
+   "Her relics rest in a lifelike figure in the church of her monastery in Città di Castello, where her cell and her heart are also kept."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Veronica Giuliani",
+    "https://en.wikipedia.org/wiki/Veronica_Giuliani"
+   ]
+  ]
+ },
+ {
+  "id": "rose-viterbo",
+  "name": "St. Rose of Viterbo",
+  "italian": "Santa Rosa da Viterbo",
+  "dates": "c. 1233–1251",
+  "feast": "4 September",
+  "title": "Franciscan tertiary, patron of Viterbo",
+  "match": [
+   "St. Rose of Viterbo"
+  ],
+  "history": [
+   "Rose was born in Viterbo around 1233 into a poor family. After a serious illness as a child she joined the Franciscan Third Order and began preaching in the streets, calling the people to penance and loyalty to the pope at a time when Viterbo was held by the emperor Frederick II.",
+   "She and her family were exiled from the city. She foretold the emperor’s death, which came in December 1250, and returned to Viterbo. She asked to enter a Poor Clare convent there but was refused because she had no dowry. She died young, around 1251, and was canonized in 1457."
+  ],
+  "location": [
+   "Her body is in the Shrine of St. Rose in Viterbo. Every 3 September the porters of Viterbo carry the Macchina di Santa Rosa, a lighted tower some thirty metres high, through the dark streets of the city to her church."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Rose of Viterbo",
+    "https://en.wikipedia.org/wiki/Rose_of_Viterbo"
+   ]
+  ]
+ },
+ {
+  "id": "catherine-genoa",
+  "name": "St. Catherine of Genoa",
+  "italian": "Santa Caterina da Genova",
+  "dates": "1447–1510",
+  "feast": "15 September",
+  "title": "Mystic, servant of the sick",
+  "match": [
+   "St. Catherine of Genoa"
+  ],
+  "history": [
+   "Caterina Fieschi was born in Genoa in 1447 into one of the city’s great families. At sixteen she was married to Giuliano Adorno, a man of careless and violent life, and for years she was deeply unhappy.",
+   "In 1473, making her confession, she experienced an overwhelming sense of God’s love and of her own sin, and was converted. She began working in the great Pammatone hospital of Genoa, caring for the sick, and later became its director; she nursed the sick through the plagues of 1497 and 1501. Her husband was also converted and joined her in this work.",
+   "Her teaching, written down by her disciples, includes a Treatise on Purgatory that describes it as a fire of God’s love. She died on 15 September 1510 and was canonized in 1737."
+  ],
+  "location": [
+   "Her body is in the church of the Santissima Annunziata di Portoria in Genoa, the church that served the old hospital where she worked."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catherine of Genoa",
+    "https://en.wikipedia.org/wiki/Catherine_of_Genoa"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on St. Catherine of Genoa (12 January 2011)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110112.html"
+   ]
+  ]
+ },
+ {
+  "id": "catherine-bologna",
+  "name": "St. Catherine of Bologna",
+  "italian": "Santa Caterina de’ Vigri da Bologna",
+  "dates": "1413–1463",
+  "feast": "9 March",
+  "title": "Poor Clare abbess, painter and writer",
+  "match": [
+   "St. Catherine of Bologna"
+  ],
+  "history": [
+   "Caterina de’ Vigri was born in Bologna in 1413 and grew up as a lady-in-waiting at the court of the Este in Ferrara, where she received a fine education. At fourteen she left the court and joined a community of women in Ferrara that later became a convent of Poor Clares.",
+   "In 1456 she was sent back to Bologna to found a new convent, Corpus Domini, and was its first abbess. She painted, played music, and wrote The Seven Spiritual Weapons, a book of advice on the spiritual life.",
+   "She died on 9 March 1463 and was buried without a coffin, as she had asked. Weeks later the body was exhumed and found flexible. She was canonized in 1712 and is a patron of artists."
+  ],
+  "location": [
+   "Her body sits upright in the Chapel of the Saint at the church of Corpus Domini in Bologna, where it has been kept for more than five centuries."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catherine of Bologna",
+    "https://en.wikipedia.org/wiki/Catherine_of_Bologna"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on St. Catherine of Bologna (29 December 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101229.html"
+   ]
+  ]
+ },
+ {
+  "id": "catherine-ricci",
+  "name": "St. Catherine de’ Ricci",
+  "italian": "Santa Caterina de’ Ricci",
+  "dates": "1522–1590",
+  "feast": "2 February",
+  "title": "Dominican prioress and mystic",
+  "match": [
+   "St. Catherine de’ Ricci"
+  ],
+  "history": [
+   "Alessandra de’ Ricci was born in Florence in 1522 into a merchant family. At thirteen she entered the Dominican convent of San Vincenzo in Prato, taking the name Catherine, and became its prioress while still young.",
+   "For about twelve years, every week from Thursday noon to Friday afternoon, she was said to relive the Passion of Christ in ecstasy, and crowds came to see her until the sisters asked for prayers to stop it. She was a capable administrator and corresponded with leading figures of her time, among them Philip Neri.",
+   "She died on 2 February 1590 and was canonized in 1746."
+  ],
+  "location": [
+   "Her body is kept in the church of the Monastery of San Vincenzo in Prato, where she lived for more than fifty years."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catherine de’ Ricci",
+    "https://en.wikipedia.org/wiki/Catherine_de%27_Ricci"
+   ]
+  ]
+ },
+ {
+  "id": "pazzi",
+  "name": "St. Mary Magdalene de’ Pazzi",
+  "italian": "Santa Maria Maddalena de’ Pazzi",
+  "dates": "1566–1607",
+  "feast": "25 May",
+  "title": "Carmelite mystic of Florence",
+  "match": [
+   "St. Mary Magdalene de’ Pazzi"
+  ],
+  "history": [
+   "Caterina de’ Pazzi was born in Florence in 1566, into one of the city’s noblest families. At sixteen she entered the Carmelite convent of Santa Maria degli Angeli, taking the name Mary Magdalene.",
+   "She experienced long ecstasies, during which she spoke aloud; her sisters wrote down her words, which fill several volumes. She went through five years of spiritual desolation, served as novice mistress, and urged reform of the Church, writing letters to the pope and cardinals.",
+   "After years of illness she died on 25 May 1607, at forty-one. She was canonized in 1669."
+  ],
+  "location": [
+   "Her body rests in the Carmelite monastery dedicated to her in Florence, on Borgo Pinti, where the sisters moved after her death. The chapter house of the old convent there has Perugino’s great fresco of the Crucifixion."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Mary Magdalene de’ Pazzi",
+    "https://en.wikipedia.org/wiki/Mary_Magdalene_de%27_Pazzi"
+   ]
+  ]
+ },
+ {
+  "id": "agnes-montepulciano",
+  "name": "St. Agnes of Montepulciano",
+  "italian": "Sant’Agnese Segni da Montepulciano",
+  "dates": "1268–1317",
+  "feast": "20 April",
+  "title": "Dominican prioress",
+  "match": [
+   "St. Agnes of Montepulciano"
+  ],
+  "history": [
+   "Agnes Segni was born in 1268 near Montepulciano in Tuscany, and as a girl joined a community of women there known from their coarse habit as the Sisters of the Sack. She became abbess of a new convent at Proceno while still very young.",
+   "In 1306 the people of Montepulciano called her home, and she founded a convent there under the Dominican rule. Stories of her visions and miracles spread widely. She died on 20 April 1317 and was canonized in 1726."
+  ],
+  "location": [
+   "Her body lies in the church of Sant’Agnese in Montepulciano. Catherine of Siena, who admired her, visited her tomb, and both Sienese and Montepulciano tradition say she took a relic of the foot."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Agnes of Montepulciano",
+    "https://en.wikipedia.org/wiki/Agnes_of_Montepulciano"
+   ]
+  ]
+ },
+ {
+  "id": "antoninus",
+  "name": "St. Antoninus of Florence",
+  "italian": "Sant’Antonino Pierozzi",
+  "dates": "1389–1459",
+  "feast": "10 May",
+  "title": "Dominican, archbishop of Florence",
+  "match": [
+   "St. Antoninus of Florence"
+  ],
+  "history": [
+   "Antonino Pierozzi was born in Florence in 1389, the son of a notary. He joined the Dominicans of the reform movement at Fiesole and became prior of several houses. As vicar of the reformed Dominicans he helped establish the convent of San Marco in Florence, rebuilt with the support of Cosimo de’ Medici and painted by Fra Angelico.",
+   "In 1446 Pope Eugene IV made him archbishop of Florence. He lived simply, gave his income to the poor, and founded the Buonomini di San Martino, a confraternity that still helps families in need. His Summa of moral theology addressed the questions of a merchant city, including fair prices and lending.",
+   "He died on 2 May 1459 and was canonized in 1523."
+  ],
+  "location": [
+   "His body lies in the church of San Marco in Florence, beside the convent he founded, now the museum of Fra Angelico’s frescoes."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Antoninus of Florence",
+    "https://en.wikipedia.org/wiki/Antoninus_of_Florence"
+   ]
+  ]
+ },
+ {
+  "id": "zita",
+  "name": "St. Zita",
+  "italian": "Santa Zita",
+  "dates": "c. 1212–1272",
+  "feast": "27 April",
+  "title": "Domestic servant, patron of Lucca and of servants",
+  "match": [
+   "St. Zita"
+  ],
+  "history": [
+   "Zita was born at Monte Sagrati, near Lucca, around 1212 into a poor family. At twelve she went to work as a servant in the house of the Fatinelli, wealthy weavers of Lucca, and stayed with them for the rest of her life.",
+   "She worked hard, prayed, and gave food to the poor, at first mistrusted by the other servants and by her employers, and in the end trusted with the running of the house. A well-known story says that when her master caught her carrying bread out to the poor, the bread in her apron had turned into flowers. She died on 27 April 1272 and was canonized in 1696."
+  ],
+  "location": [
+   "Her body, which the shrine presents as incorrupt, lies in a glass case in the Basilica of San Frediano in Lucca. On her feast the people of Lucca bring flowers to the church."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Zita",
+    "https://en.wikipedia.org/wiki/Zita"
+   ]
+  ]
+ },
+ {
+  "id": "galgano",
+  "name": "St. Galgano",
+  "italian": "San Galgano Guidotti",
+  "dates": "1148–1181",
+  "feast": "3 December",
+  "title": "Knight turned hermit",
+  "match": [
+   "St. Galgano"
+  ],
+  "history": [
+   "Galgano Guidotti was born in 1148 at Chiusdino, south of Siena. As a young knight he lived a violent and worldly life. His legend says that St. Michael the Archangel appeared to him in visions and led him to the hill of Montesiepi.",
+   "The legend says he gave up his life as a knight and, as a sign, drove his sword into the rock, where it stuck like a cross. He lived there as a hermit for less than a year and died on 3 December 1181. He was canonized in 1185, one of the first saints for whom a formal canonization process survives."
+  ],
+  "location": [
+   "The round chapel of Montesiepi was built over his hermitage, and the sword is still in the rock under a protective cover; studies of the metal have found it consistent with the 12th century. Below the hill stand the roofless ruins of the great Cistercian abbey of San Galgano."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Galgano Guidotti",
+    "https://en.wikipedia.org/wiki/Galgano_Guidotti"
+   ]
+  ]
+ },
+ {
+  "id": "angela-merici",
+  "name": "St. Angela Merici",
+  "italian": "Sant’Angela Merici",
+  "dates": "1474–1540",
+  "feast": "27 January",
+  "title": "Founder of the Ursulines",
+  "match": [
+   "St. Angela Merici"
+  ],
+  "history": [
+   "Angela Merici was born in 1474 at Desenzano on Lake Garda. Orphaned young, she joined the Franciscan Third Order and devoted herself to teaching girls the faith, convinced that families and society would be renewed through the education of women.",
+   "She settled in Brescia, made pilgrimages to the Holy Land and to Rome, and in 1535 founded the Company of St. Ursula: consecrated women who lived in their own homes, prayed, and taught. It was the first teaching order of women, and grew into the Ursulines.",
+   "She died in Brescia on 27 January 1540 and was canonized in 1807."
+  ],
+  "location": [
+   "Her body is in the church of Sant’Angela Merici in Brescia, the former church of Sant’Afra, where she was buried. Her birthplace, Desenzano, keeps the house where she was born."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Angela Merici",
+    "https://en.wikipedia.org/wiki/Angela_Merici"
+   ]
+  ]
+ },
+ {
+  "id": "cottolengo",
+  "name": "St. Joseph Cottolengo",
+  "italian": "San Giuseppe Benedetto Cottolengo",
+  "dates": "1786–1842",
+  "feast": "30 April",
+  "title": "Priest, founder of the Little House of Divine Providence",
+  "match": [
+   "St. Joseph Cottolengo"
+  ],
+  "history": [
+   "Joseph Benedict Cottolengo was born in 1786 at Bra, in Piedmont, the eldest of twelve children, and was ordained a priest in 1811. As a canon in Turin he was shaken by the death of a sick pregnant woman, a traveller, whom the hospitals had refused.",
+   "In 1832 he opened the Little House of Divine Providence in the Valdocco district of Turin, for the sick and disabled whom no one else would take. He trusted entirely in Providence, keeping no accounts and no reserves, and the work grew into a city within the city. He founded religious congregations of men and women to serve in it.",
+   "He died at Chieri on 30 April 1842 and was canonized in 1934."
+  ],
+  "location": [
+   "His tomb is in the church of the Little House of Divine Providence, the Cottolengo, in Turin, which still cares for thousands of people."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Giuseppe Benedetto Cottolengo",
+    "https://en.wikipedia.org/wiki/Giuseppe_Benedetto_Cottolengo"
+   ]
+  ]
+ },
+ {
+  "id": "cafasso",
+  "name": "St. Joseph Cafasso",
+  "italian": "San Giuseppe Cafasso",
+  "dates": "1811–1860",
+  "feast": "23 June",
+  "title": "Priest, teacher of priests, apostle of prisoners",
+  "match": [
+   "St. Joseph Cafasso"
+  ],
+  "history": [
+   "Joseph Cafasso was born in 1811 at Castelnuovo d’Asti, the same village as John Bosco, and was ordained in 1833. He taught moral theology at the Institute of St. Francis of Assisi in Turin, a college for young priests, and became its rector.",
+   "He was a much sought confessor, and the spiritual guide of John Bosco, whom he helped begin his work. He visited the prisons of Turin and accompanied about sixty condemned men to the gallows, earning the name of priest of the gallows.",
+   "He died on 23 June 1860 and was canonized in 1947. He is a patron of prisoners and of prison chaplains."
+  ],
+  "location": [
+   "He is buried in the Sanctuary of the Consolata in Turin, the city’s great Marian shrine, close to the Convitto where he taught."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Joseph Cafasso",
+    "https://en.wikipedia.org/wiki/Joseph_Cafasso"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on St. Joseph Cafasso (30 June 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100630.html"
+   ]
+  ]
+ },
+ {
+  "id": "homobonus",
+  "name": "St. Homobonus",
+  "italian": "Sant’Omobono Tucenghi",
+  "dates": "died 1197",
+  "feast": "13 November",
+  "title": "Merchant, patron of Cremona and of tailors",
+  "match": [
+   "St. Homobonus"
+  ],
+  "history": [
+   "Homobonus Tucenghi was a tailor and cloth merchant of Cremona. Married and successful in business, he was known for his honesty and for giving generously to the poor, and he worked to make peace between the city’s factions.",
+   "He died on 13 November 1197 while kneeling at Mass in the church of Sant’Egidio. The people of Cremona and their bishop pressed for his canonization, and Innocent III declared him a saint in 1199, unusually fast, and unusually for a married layman who had stayed in his trade."
+  ],
+  "location": [
+   "His body is venerated in the crypt of Cremona Cathedral, of which he is co-patron."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Homobonus",
+    "https://en.wikipedia.org/wiki/Homobonus"
+   ]
+  ]
+ },
+ {
+  "id": "roch",
+  "name": "St. Roch",
+  "italian": "San Rocco",
+  "dates": "14th century",
+  "feast": "16 August",
+  "title": "Pilgrim, protector against plague",
+  "match": [
+   "St. Roch"
+  ],
+  "history": [
+   "Roch was born at Montpellier in the south of France. Historians place his life in the 14th century, though the dates are uncertain. His legend, written down in the following century, says that he gave away his inheritance and set out on pilgrimage to Rome, and that in plague-stricken Italian towns, Acquapendente among them, he nursed the sick and healed many by making the sign of the cross.",
+   "He caught the plague himself and withdrew into a forest to die, where a dog brought him bread each day until he recovered. Returning home, he was taken for a spy and imprisoned, and died in prison unrecognized. He became one of the saints most called on against plague, and is shown with a pilgrim’s staff, a sore on his leg, and his dog."
+  ],
+  "location": [
+   "Venice obtained his body from Voghera in 1485, and it rests in the church of San Rocco, beside the Scuola Grande di San Rocco, whose halls Tintoretto covered with paintings."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Roch",
+    "https://en.wikipedia.org/wiki/Saint_Roch"
+   ]
+  ]
+ },
+ {
+  "id": "john-gualbert",
+  "name": "St. John Gualbert",
+  "italian": "San Giovanni Gualberto",
+  "dates": "c. 985–1073",
+  "feast": "12 July",
+  "title": "Founder of the Vallombrosans",
+  "match": [
+   "St. John Gualberto"
+  ],
+  "history": [
+   "John Gualbert was born in Florence around 985 into a noble family. When his brother Ugo was murdered, he set out for revenge. He found the killer in Florence, but it was Good Friday, and when the man begged for mercy with his arms spread like a cross, John forgave him. Praying afterward at the church of San Miniato, he saw the crucifix bow its head to him.",
+   "He became a Benedictine monk at San Miniato, then left to seek a stricter life, and in the forest of Vallombrosa, in the hills east of Florence, founded a community under the Rule of St. Benedict that became the Vallombrosan Order. He fought simony, the buying of Church offices, in Florence.",
+   "He died at the abbey of Passignano on 12 July 1073 and was canonized by Celestine III in 1193."
+  ],
+  "location": [
+   "His tomb is in the Abbey of Passignano, among the vineyards of the Chianti. The Abbey of Vallombrosa, in its forest above the Arno valley, is the mother house of his order."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): John Gualbert",
+    "https://en.wikipedia.org/wiki/John_Gualbert"
+   ]
+  ]
+ },
+ {
+  "id": "ubald",
+  "name": "St. Ubald of Gubbio",
+  "italian": "Sant’Ubaldo",
+  "dates": "c. 1084–1160",
+  "feast": "16 May",
+  "title": "Bishop and patron of Gubbio",
+  "match": [
+   "St. Ubald of Gubbio"
+  ],
+  "history": [
+   "Ubald Baldassini was born in Gubbio, in Umbria, around 1084, into a noble family. Orphaned young, he was raised by his uncle, the bishop, became a canon of the cathedral, and was ordained around 1114. He reformed the life of the cathedral clergy.",
+   "Around 1129 the people of Gubbio obtained him as their bishop. He was known for his gentleness and patience, and for his courage: tradition says that in 1155 he went out to meet Frederick Barbarossa and persuaded him to spare Gubbio. He died in 1160, after two years of painful illness, and was canonized in 1192."
+  ],
+  "location": [
+   "His body is in the Basilica of Sant’Ubaldo on Monte Ingino above Gubbio. Every 15 May, the eve of his feast, the city holds the Corsa dei Ceri, a race in which teams carry three huge wooden pillars topped with statues of saints up the mountain to his basilica."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Ubald",
+    "https://en.wikipedia.org/wiki/Ubald"
+   ]
+  ]
+ },
+ {
+  "id": "nilus",
+  "name": "St. Nilus of Rossano",
+  "italian": "San Nilo di Rossano",
+  "dates": "910–1005",
+  "feast": "26 September",
+  "title": "Greek abbot, founder of Grottaferrata",
+  "match": [
+   "St. Nilus of Rossano"
+  ],
+  "history": [
+   "Nilus was born in 910 at Rossano in Calabria, then part of the Byzantine world, into a Greek-speaking family. For a time he was married and had a daughter. After a serious illness he became a monk of the Byzantine tradition and spent many years as a hermit and abbot in Calabria, the great figure of Italo-Greek monasticism.",
+   "Saracen raids drove him and his monks north, to Monte Cassino, which gave them a monastery, and then to Gaeta. In 1004, in old age, he founded a new monastery near Tusculum, at Grottaferrata in the hills south-east of Rome. He died the next year, in 1005."
+  ],
+  "location": [
+   "His disciple Bartholomew completed the Abbey of Grottaferrata, where Nilus is buried. Its monks still celebrate in the Byzantine rite, in full communion with Rome, and keep a famous library of Greek manuscripts."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Nilus the Younger",
+    "https://en.wikipedia.org/wiki/Nilus_the_Younger"
+   ]
+  ]
+ },
+ {
+  "id": "bruno",
+  "name": "St. Bruno",
+  "italian": "San Bruno",
+  "dates": "c. 1030–1101",
+  "feast": "6 October",
+  "title": "Founder of the Carthusians",
+  "match": [
+   "St. Bruno"
+  ],
+  "history": [
+   "Bruno was born in Cologne around 1030 and became a canon and a celebrated teacher at the cathedral school of Reims, where one of his pupils was the future Pope Urban II. After a clash with a corrupt archbishop, he left to seek a life of solitude.",
+   "In 1084, with six companions, he founded a hermitage in the mountains of the Chartreuse, near Grenoble, which gave its name to the Carthusians. In 1090 Urban II called him to Rome as an adviser. Bruno soon asked leave to withdraw again, and the Norman count Roger gave him land in the forests of Calabria, where he founded a new hermitage."
+  ],
+  "location": [
+   "He died in Calabria on 6 October 1101. The Charterhouse of Serra San Bruno, near the place of his death, keeps relics of the saint, and Carthusian monks still live there in silence. A museum lets visitors see how they live."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bruno of Cologne",
+    "https://en.wikipedia.org/wiki/Bruno_of_Cologne"
+   ]
+  ]
+ },
+ {
+  "id": "william-vercelli",
+  "name": "St. William of Vercelli",
+  "italian": "San Guglielmo da Vercelli",
+  "dates": "1085–1142",
+  "feast": "25 June",
+  "title": "Hermit, founder of Montevergine",
+  "match": [
+   "St. William of Vercelli"
+  ],
+  "history": [
+   "William was born in 1085 into a noble family of Vercelli in Piedmont. Orphaned young, he went as a pilgrim to Santiago de Compostela, wearing an iron band around his body. Setting out next for Jerusalem, he reached southern Italy, where he was beaten and robbed, and took it as a sign that God wanted him to stay.",
+   "He lived as a hermit on Monte Partenio near Avellino, and disciples gathered there. He founded there the monastery of Montevergine, with its church of the Virgin, the origin of the shrine and of a congregation of monks. With the support of King Roger II of Sicily he founded other houses in the south, and died at Goleto on 25 June 1142."
+  ],
+  "location": [
+   "The Sanctuary of Montevergine, high above Mercogliano, keeps his memory and the great icon of the Madonna that draws pilgrims from all over Campania. His relics are venerated there."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): William of Montevergine",
+    "https://en.wikipedia.org/wiki/William_of_Montevergine"
+   ]
+  ]
+ },
+ {
+  "id": "otranto-martyrs",
+  "name": "The Martyrs of Otranto",
+  "italian": "Santi Martiri di Otranto",
+  "dates": "died 1480",
+  "feast": "14 August",
+  "title": "Antonio Primaldo and companions, martyrs",
+  "match": [
+   "The martyrs of Otranto"
+  ],
+  "history": [
+   "In the summer of 1480 an Ottoman army under Gedik Ahmed Pasha landed in Apulia and besieged Otranto, at the heel of Italy. The city fell after about two weeks.",
+   "According to the traditional account, the surviving men of the city were told to renounce Christianity, and led by an old tailor, Antonio Primaldo, they refused. On 14 August 1480 some 800 of them were beheaded on a hill outside the city. The Ottomans held Otranto until 1481. Benedict XVI recognized the martyrdom, and Pope Francis canonized Antonio Primaldo and his companions on 12 May 2013."
+  ],
+  "location": [
+   "The skulls and bones of the martyrs are kept in tall glass cases in a chapel of Otranto Cathedral, the same church whose floor is covered by a great 12th-century mosaic. The hill of the martyrdom, the Colle dei Martiri, has a shrine."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Martyrs of Otranto",
+    "https://en.wikipedia.org/wiki/Martyrs_of_Otranto"
+   ]
+  ]
+ },
+ {
+  "id": "andrew-corsini",
+  "name": "St. Andrew Corsini",
+  "italian": "Sant’Andrea Corsini",
+  "dates": "1302–1373/74",
+  "feast": "4 February",
+  "title": "Carmelite friar, bishop of Fiesole",
+  "match": [
+   "St. Andrew Corsini"
+  ],
+  "history": [
+   "Andrew Corsini was born in Florence on 30 November 1302 into the noble Corsini family. He lived a wild youth until a rebuke from his mother sent him to the church of the Carmine, where he resolved to join the Carmelite friars.",
+   "He studied in Paris and served his order in Florence. In 1349 he was made bishop of Fiesole, against his wishes, and lived in poverty, caring for the poor and making peace between quarrelling families and cities. He died on 6 January 1373 or 1374, and was canonized by Urban VIII in 1629."
+  ],
+  "location": [
+   "His body lies in the Corsini Chapel of the Basilica of Santa Maria del Carmine in Florence, the church where he was converted, in the opposite transept from the Brancacci Chapel."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Andrew Corsini",
+    "https://en.wikipedia.org/wiki/Andrew_Corsini"
+   ]
+  ]
+ },
+ {
+  "id": "peter-verona",
+  "name": "St. Peter of Verona",
+  "italian": "San Pietro da Verona, San Pietro Martire",
+  "dates": "1205–1252",
+  "feast": "6 April (29 April in older calendars)",
+  "title": "Dominican preacher and martyr",
+  "match": [
+   "St. Peter of Verona"
+  ],
+  "history": [
+   "Peter was born in Verona in 1205 into a family that may have sympathized with the Cathar heresy. As a student in Bologna he met St. Dominic and joined the Dominicans. He became a celebrated preacher across northern Italy and was appointed inquisitor in Lombardy.",
+   "On 6 April 1252, on the road from Como to Milan, he was attacked by an assassin hired by heretics and struck on the head with a billhook; tradition says he wrote the first words of the Creed in his own blood as he died. He was canonized eleven months later, in 1253, the fastest canonization in history."
+  ],
+  "location": [
+   "His body lies in the marble Arca of St. Peter Martyr, carved by Giovanni di Balduccio, in the Portinari Chapel of Sant’Eustorgio in Milan, the Dominican church that also keeps the empty tomb of the Magi."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Peter of Verona",
+    "https://en.wikipedia.org/wiki/Peter_of_Verona"
+   ]
+  ]
+ },
+ {
+  "id": "gregory-barbarigo",
+  "name": "St. Gregory Barbarigo",
+  "italian": "San Gregorio Barbarigo",
+  "dates": "1625–1697",
+  "feast": "18 June",
+  "title": "Cardinal, bishop of Bergamo and Padua",
+  "match": [
+   "St. Gregory Barbarigo"
+  ],
+  "history": [
+   "Gregorio Barbarigo was born in Venice in 1625 into a patrician family. As a young man he accompanied the Venetian envoy to the peace congress of Münster, where he met the papal nuncio, the future Pope Alexander VII, who encouraged him toward the priesthood.",
+   "He became bishop of Bergamo and a cardinal, and in 1664 bishop of Padua, which he led for more than thirty years. Following Charles Borromeo’s example, he visited every parish, reformed the seminary, gave it a printing press for Greek and Eastern languages, and worked for union with the Eastern churches.",
+   "He died on 18 June 1697. He was beatified in 1761 and canonized in 1960 by John XXIII, who had admired him since his own youth in Bergamo."
+  ],
+  "location": [
+   "His body is in Padua Cathedral, of which he was bishop."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gregorio Barbarigo",
+    "https://en.wikipedia.org/wiki/Gregorio_Barbarigo"
+   ]
+  ]
+ },
+ {
+  "id": "anselm-lucca",
+  "name": "St. Anselm of Lucca",
+  "italian": "Sant’Anselmo da Baggio",
+  "dates": "1036–1086",
+  "feast": "18 March",
+  "title": "Bishop of Lucca, patron of Mantua",
+  "match": [
+   "St. Anselm of Lucca"
+  ],
+  "history": [
+   "Anselm was born in 1036 and was the nephew of another Anselm, bishop of Lucca, who became Pope Alexander II. In 1073 he succeeded his uncle as bishop of Lucca.",
+   "He was a close ally of Pope Gregory VII in the Investiture Controversy, the struggle over whether emperors could appoint bishops, and the spiritual adviser of Countess Matilda of Canossa. When he tried to reform the canons of his cathedral, they rebelled, and the emperor Henry IV’s party drove him out of Lucca. He compiled an important collection of Church law. He died in Mantua on 18 March 1086."
+  ],
+  "location": [
+   "He is buried in Mantua Cathedral and is the city’s patron saint."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Anselm of Lucca",
+    "https://en.wikipedia.org/wiki/Anselm_of_Lucca"
+   ]
+  ]
+ },
+ {
+  "id": "nicholas-pilgrim",
+  "name": "St. Nicholas the Pilgrim",
+  "italian": "San Nicola il Pellegrino",
+  "dates": "1075–1094",
+  "feast": "2 June",
+  "title": "Greek pilgrim, patron of Trani",
+  "match": [
+   "St. Nicholas the Pilgrim"
+  ],
+  "history": [
+   "Nicholas was born in 1075 at Steiri in Boeotia, Greece, and grew up a shepherd. He repeated the prayer Kyrie eleison, Lord have mercy, without ceasing, which made people think him mad; even the monks of Hosios Loukas sent him away.",
+   "At nineteen he set out on pilgrimage to Rome. He crossed to Otranto and wandered through Apulia carrying a cross, followed by children to whom he gave fruit, and was often mocked and beaten. He fell ill at Trani and died there on 2 June 1094. Many miracles were reported at his grave, and Pope Urban II canonized him in 1098."
+  ],
+  "location": [
+   "The people of Trani began their great cathedral by the sea for his body, and it lies in the crypt."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Nicholas the Pilgrim",
+    "https://en.wikipedia.org/wiki/Nicholas_the_Pilgrim"
+   ]
+  ]
+ },
+ {
+  "id": "cathal",
+  "name": "St. Cataldus",
+  "italian": "San Cataldo",
+  "dates": "7th century",
+  "feast": "10 May",
+  "title": "Irish monk and bishop, patron of Taranto",
+  "match": [
+   "St. Cathal (Cataldo)"
+  ],
+  "history": [
+   "Cataldus, or Cathal, was an Irish monk of the 7th century, born in Munster, who studied and taught at the monastic school of Lismore. He is believed to have been consecrated a bishop in Ireland.",
+   "Tradition says he went on pilgrimage to Jerusalem and, on the way home, was shipwrecked near Taranto in southern Italy. The people asked him to lead their church, and he became their bishop. Many miracles were later credited to him, among them protection from plague and floods."
+  ],
+  "location": [
+   "When his tomb was opened during the rebuilding of Taranto Cathedral, a small gold cross was found with the body. His relics are in the richly decorated Cappellone di San Cataldo in Taranto Cathedral."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Cataldus",
+    "https://en.wikipedia.org/wiki/Cataldus"
+   ]
+  ]
+ },
+ {
+  "id": "conrad",
+  "name": "St. Conrad of Piacenza",
+  "italian": "San Corrado Confalonieri",
+  "dates": "c. 1290–1351",
+  "feast": "19 February",
+  "title": "Hermit, patron of Noto",
+  "match": [
+   "St. Conrad Confalonieri"
+  ],
+  "history": [
+   "Conrad Confalonieri was born into one of the leading families of Piacenza, perhaps at Calendasco, and married young. The story told of him is that, while hunting, he had brush set alight to drive out game, and the fire spread and destroyed fields and woods. An innocent man was accused and condemned, and Conrad confessed, paid for the damage with his fortune, and, with his wife’s agreement, they both entered religious life.",
+   "He became a Franciscan tertiary and, after a pilgrimage, settled in Sicily, where he lived for about forty years as a hermit near Noto, in prayer and penance. He died on 19 February 1351. Leo X allowed his cult at Noto in 1515."
+  ],
+  "location": [
+   "His body is kept in a silver urn in Noto Cathedral, and is carried through the city on his feast. The hermitage where he lived is in the hills outside the town."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Conrad of Piacenza",
+    "https://en.wikipedia.org/wiki/Conrad_of_Piacenza"
+   ]
+  ]
  }
 ];
