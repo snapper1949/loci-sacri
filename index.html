@@ -32,7 +32,7 @@
       rel="stylesheet"
       href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
     />
-    <link rel="stylesheet" href="styles.css?v=19" />
+    <link rel="stylesheet" href="styles.css?v=20" />
   </head>
   <body>
     <div class="app view-places" id="app">
@@ -49,6 +49,7 @@
         <nav class="modes" aria-label="Sections">
           <button type="button" data-mode="places" aria-pressed="true">All places</button>
           <button type="button" data-mode="trip" aria-pressed="false">Our trip</button>
+          <button type="button" data-mode="history" aria-pressed="false">History</button>
         </nav>
 
         <div class="tools" id="tools">
@@ -72,6 +73,7 @@
 
         <div class="list" id="list" role="list"></div>
         <div class="trip" id="trip" hidden></div>
+        <div class="trip history" id="history" hidden></div>
         <article class="detail" id="detail" hidden></article>
 
         <footer class="key">
@@ -105,7 +107,7 @@
       crossorigin=""
     ></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-    <script type="module" src="src/app.js?v=19"></script>
+    <script type="module" src="src/app.js?v=20"></script>
     <script>
       if ("serviceWorker" in navigator && location.protocol === "https:") {
         navigator.serviceWorker.register("sw.js").catch(() => {});

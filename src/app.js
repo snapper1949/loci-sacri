@@ -3,6 +3,7 @@ import { photoFor, referencesFor } from "./sources.js";
 import { sections as placeSections } from "./sections.js";
 import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
 import { trip } from "./trip.js";
+import { historyEras, historyEvents } from "./history.js";
 
 const app = document.querySelector("#app");
 const listEl = document.querySelector("#list");
@@ -15,6 +16,7 @@ const keyToggle = document.querySelector("#key-toggle");
 const keyBody = document.querySelector("#key-body");
 const resetBtn = document.querySelector("#reset-view");
 const tripEl = document.querySelector("#trip");
+const histEl = document.querySelector("#history");
 
 const state = {
   query: "",
@@ -56,6 +58,7 @@ function filtered() {
   return indexed
     .filter(({ place, text }) => {
       if (state.mode === "trip" && !tripPlan.ids.has(place.id)) return false;
+      if (state.mode === "history" && !historyIds.has(place.id)) return false;
       if (state.kind !== "all" && !place.kinds.includes(state.kind)) return false;
       if (state.region !== "all" && place.region !== state.region) return false;
       if (query && !text.includes(query)) return false;
@@ -252,7 +255,7 @@ function renderDetail(place) {
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
-  back.textContent = state.mode === "trip" ? "Back to the trip" : "All places";
+  back.textContent = backLabel();
   back.addEventListener("click", () => clearSelection());
 
   const title = document.createElement("h2");
@@ -301,6 +304,7 @@ function renderDetail(place) {
   listEl.hidden = true;
   toolsEl.hidden = true;
   tripEl.hidden = true;
+  histEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${place.name} — Loci Sacri`;
 }
@@ -312,8 +316,8 @@ function clearSelection({ updateHash = true } = {}) {
   detailEl.hidden = true;
   detailEl.replaceChildren();
   showModePanels();
-  document.title = state.mode === "trip" ? "Our trip — Loci Sacri" : "Loci Sacri — Relics and church history of Italy";
-  const wanted = state.mode === "trip" ? "#trip" : "";
+  document.title = modeTitle();
+  const wanted = modeHash(state.mode);
   if (updateHash && location.hash !== wanted) {
     history.pushState(null, "", location.pathname + location.search + wanted);
   }
@@ -665,7 +669,7 @@ async function renderChurch(church) {
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
-  back.textContent = state.mode === "trip" ? "Back to the trip" : "All places";
+  back.textContent = backLabel();
   back.addEventListener("click", () => clearSelection());
 
   const title = document.createElement("h2");
@@ -699,6 +703,7 @@ async function renderChurch(church) {
   listEl.hidden = true;
   toolsEl.hidden = true;
   tripEl.hidden = true;
+  histEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${church.name} — Loci Sacri`;
 
@@ -1053,11 +1058,174 @@ function focusStop(i) {
   focusPoint(trip.stops[i].lat, trip.stops[i].lng);
 }
 
+
+/* History: major moments of Catholic history in Italy */
+const MODE_HASH = { places: "", trip: "#trip", history: "#history" };
+function modeHash(mode) {
+  return MODE_HASH[mode] ?? "";
+}
+function modeTitle() {
+  if (state.mode === "trip") return "Our trip — Loci Sacri";
+  if (state.mode === "history") return "History — Loci Sacri";
+  return "Loci Sacri — Relics and church history of Italy";
+}
+function backLabel() {
+  if (state.mode === "trip") return "Back to the trip";
+  if (state.mode === "history") return "Back to history";
+  return "All places";
+}
+
+function eventPoint(event) {
+  if (typeof event.lat === "number") return [event.lat, event.lng];
+  const place = byId.get(event.places[0]);
+  return [place.lat, place.lng];
+}
+
+const historyIds = new Set(historyEvents.flatMap((event) => event.places).filter((id) => byId.has(id)));
+const historyLayer = L.layerGroup();
+const historyMarkers = new Map();
+historyEvents.forEach((event) => {
+  const marker = L.marker(eventPoint(event), {
+    icon: L.divIcon({
+      className: "hist-pin-shell",
+      html: `<span class="hist-pin">${String(Math.floor(event.year))}</span>`,
+      iconSize: [44, 22],
+      iconAnchor: [22, 11],
+    }),
+    title: event.title,
+    zIndexOffset: 1000,
+  });
+  marker.bindTooltip(`${event.label} · ${event.title}`, { direction: "top", offset: [0, -10] });
+  marker.on("click", () => openEvent(event.id, { fly: false }));
+  historyMarkers.set(event.id, marker);
+  historyLayer.addLayer(marker);
+});
+
+function renderHistory() {
+  histEl.replaceChildren();
+  const head = document.createElement("div");
+  head.className = "trip-head";
+  const h = document.createElement("h2");
+  h.textContent = "History";
+  const sub = document.createElement("p");
+  sub.textContent = `${historyEvents.length} moments in the story of the Church that happened in Italy, from the martyrdom of Peter to the election of Leo XIV. Tap one to see where it happened.`;
+  head.append(h, sub);
+  histEl.append(head);
+  for (const [key, name, span] of historyEras) {
+    const events = historyEvents.filter((event) => event.era === key);
+    if (!events.length) continue;
+    const era = document.createElement("section");
+    era.className = "hist-era";
+    const title = document.createElement("h3");
+    title.textContent = name;
+    const when = document.createElement("p");
+    when.className = "hist-span";
+    when.textContent = span;
+    era.append(title, when);
+    for (const event of events) era.append(historyCard(event));
+    histEl.append(era);
+  }
+}
+
+function historyCard(event) {
+  const box = document.createElement("details");
+  box.className = "hist-event";
+  box.id = `ev-${event.id}`;
+  const summary = document.createElement("summary");
+  const year = document.createElement("span");
+  year.className = "hist-year";
+  year.textContent = event.label;
+  const text = document.createElement("span");
+  text.className = "hist-head";
+  const title = document.createElement("span");
+  title.className = "hist-title";
+  title.textContent = event.title;
+  const where = document.createElement("span");
+  where.className = "hist-where";
+  where.textContent = event.where;
+  text.append(title, where);
+  summary.append(year, text);
+  box.append(summary);
+
+  const body = document.createElement("div");
+  body.className = "hist-body";
+  const p = document.createElement("p");
+  p.textContent = event.text;
+  body.append(p);
+  if (event.certainty === "tradition") {
+    const tag = document.createElement("p");
+    tag.className = "hist-note";
+    tag.textContent = "Parts of this story rest on tradition rather than on records from the time.";
+    body.append(tag);
+  }
+  const linked = event.places.map((id) => byId.get(id)).filter(Boolean);
+  if (linked.length) {
+    const label = document.createElement("p");
+    label.className = "trip-along";
+    label.textContent = linked.length === 1 ? "Visit" : "Visit these places";
+    body.append(label);
+    for (const place of linked) body.append(tripCard(place));
+  }
+  if (event.refs?.length) {
+    const refs = document.createElement("p");
+    refs.className = "hist-refs";
+    refs.append("Sources: ");
+    event.refs.forEach(([name, url], i) => {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = name.replace(/^Wikipedia: /, "");
+      if (i) refs.append(" · ");
+      refs.append(a);
+    });
+    if (event.refs.some(([name]) => name.startsWith("Wikipedia"))) refs.append(" (Wikipedia)");
+    body.append(refs);
+  }
+  box.append(body);
+  box.addEventListener("toggle", () => {
+    if (box.open) {
+      highlightEvent(event.id);
+      if (!box.dataset.quiet) focusEvent(event);
+      delete box.dataset.quiet;
+    }
+  });
+  return box;
+}
+
+function highlightEvent(id) {
+  historyMarkers.forEach((marker, key) => {
+    const el = marker.getElement()?.querySelector(".hist-pin");
+    if (el) el.classList.toggle("is-active", key === id);
+    marker.setZIndexOffset(key === id ? 2000 : 1000);
+  });
+}
+
+function focusEvent(event) {
+  const point = eventPoint(event);
+  showOnMapIfMobile();
+  map.invalidateSize();
+  if (reduceMotion()) map.setView(point, 12);
+  else map.flyTo(point, 12, { duration: 0.8 });
+}
+
+function openEvent(id, { fly = true } = {}) {
+  if (state.mode !== "history") setMode("history");
+  const box = histEl.querySelector(`#ev-${CSS.escape(id)}`);
+  if (!box) return;
+  if (window.matchMedia("(max-width: 860px)").matches) setMobileView("places");
+  if (!fly) box.dataset.quiet = "1";
+  if (box.open) highlightEvent(id);
+  box.open = true;
+  box.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
+}
+
 function showModePanels() {
-  const tripMode = state.mode === "trip";
-  listEl.hidden = tripMode;
-  toolsEl.hidden = tripMode;
-  tripEl.hidden = !tripMode;
+  const placesMode = state.mode === "places";
+  listEl.hidden = !placesMode;
+  toolsEl.hidden = !placesMode;
+  tripEl.hidden = state.mode !== "trip";
+  histEl.hidden = state.mode !== "history";
 }
 
 function setMode(mode, { updateHash = true } = {}) {
@@ -1067,6 +1235,7 @@ function setMode(mode, { updateHash = true } = {}) {
     button.setAttribute("aria-pressed", button.dataset.mode === mode ? "true" : "false");
   });
   app.classList.toggle("mode-trip", mode === "trip");
+  app.classList.toggle("mode-history", mode === "history");
   if (mode === "trip") {
     if (!tripEl.childElementCount) renderTrip();
     tripLayer.addTo(map);
@@ -1074,14 +1243,20 @@ function setMode(mode, { updateHash = true } = {}) {
     map.removeLayer(tripLayer);
     state.leg = null;
   }
+  if (mode === "history") {
+    if (!histEl.childElementCount) renderHistory();
+    historyLayer.addTo(map);
+  } else {
+    map.removeLayer(historyLayer);
+  }
   if (state.selectedId || state.churchId) clearSelection({ updateHash });
   else {
     showModePanels();
     if (updateHash) {
-      const wanted = mode === "trip" ? "#trip" : "";
+      const wanted = modeHash(mode);
       if (location.hash !== wanted) history.pushState(null, "", location.pathname + location.search + wanted);
     }
-    document.title = mode === "trip" ? "Our trip — Loci Sacri" : "Loci Sacri — Relics and church history of Italy";
+    document.title = modeTitle();
     renderList();
     syncMarkers();
   }
@@ -1089,6 +1264,8 @@ function setMode(mode, { updateHash = true } = {}) {
   if (mode === "trip") {
     highlightLeg();
     map.fitBounds(L.featureGroup(legLines).getBounds(), { padding: [30, 30], animate: !reduceMotion() });
+  } else if (mode === "history") {
+    map.fitBounds(L.latLngBounds(historyEvents.map(eventPoint)), { padding: [40, 40], animate: !reduceMotion() });
   } else {
     showItaly();
   }
@@ -1160,12 +1337,12 @@ document.querySelectorAll(".dock button").forEach((button) => {
 
 window.addEventListener("hashchange", () => {
   const id = location.hash.replace("#", "");
-  if (id === "trip") {
-    if (state.mode !== "trip" || state.selectedId || state.churchId) setMode("trip", { updateHash: false });
+  if (id === "trip" || id === "history") {
+    if (state.mode !== id || state.selectedId || state.churchId) setMode(id, { updateHash: false });
     return;
   }
   if (!id) {
-    if (state.mode === "trip") setMode("places", { updateHash: false });
+    if (state.mode !== "places") setMode("places", { updateHash: false });
     else if (state.selectedId || state.churchId) clearSelection({ updateHash: false });
     return;
   }
@@ -1179,7 +1356,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 const initial = location.hash.replace("#", "");
-if (initial === "trip") setMode("trip", { updateHash: false });
+if (initial === "trip" || initial === "history") setMode(initial, { updateHash: false });
 else if (byId.has(initial)) selectPlace(initial, { fly: true });
 else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
 

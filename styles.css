@@ -864,3 +864,28 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+
+/* History */
+.modes button { padding-left: 6px; padding-right: 6px; }
+.hist-era { margin: 18px 0 0; }
+.hist-era h3 { margin: 0 12px; font-family: var(--serif); font-size: 21px; font-weight: 600; color: var(--burgundy-deep); }
+.hist-span { margin: 2px 12px 8px; font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.hist-event { border-top: 1px solid var(--line); }
+.hist-event > summary { display: flex; gap: 12px; align-items: baseline; padding: 12px; cursor: pointer; list-style: none; }
+.hist-event > summary::-webkit-details-marker { display: none; }
+.hist-event > summary:hover { background: rgba(255, 252, 246, 0.7); }
+.hist-event[open] > summary { background: var(--white); }
+.hist-year { flex: none; width: 76px; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--burgundy); }
+.hist-head { display: flex; flex-direction: column; gap: 2px; }
+.hist-title { font-family: var(--text); font-size: 19px; font-weight: 500; line-height: 1.2; color: var(--ink); }
+.hist-where { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); }
+.hist-body { padding: 4px 12px 14px 100px; background: var(--white); }
+.hist-body > p { margin: 0 0 10px; font-family: var(--text); font-size: 17px; line-height: 1.45; color: var(--ink); }
+.hist-body .hist-note { font-size: 15px; font-style: italic; color: var(--ink-soft); }
+.hist-body .card { width: 100%; margin: 0; padding-left: 0; padding-right: 0; }
+.hist-body .hist-refs { margin-top: 10px; font-family: var(--sans); font-size: 12px; line-height: 1.5; color: var(--ink-soft); }
+.hist-refs a { color: var(--burgundy); }
+.hist-pin-shell { background: none; border: 0; }
+.hist-pin { display: inline-grid; place-items: center; min-width: 44px; height: 22px; padding: 0 6px; border-radius: 6px; background: var(--white); color: var(--burgundy-deep); border: 1.5px solid var(--burgundy); font-family: var(--sans); font-size: 11px; font-weight: 600; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.hist-pin.is-active { background: var(--burgundy-deep); color: var(--paper); border-color: var(--gold-bright); }
+@media (max-width: 860px) { .hist-body { padding-left: 12px; } .hist-year { width: 64px; } }
