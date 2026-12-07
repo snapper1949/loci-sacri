@@ -1,5 +1,5 @@
 import { places, kindLabels, certaintyLabels } from "./data.js";
-import { photoFor, referencesFor } from "./sources.js";
+import { photoFor, referencesFor, commonsPhoto as commonsCredit } from "./sources.js";
 import { sections as placeSections } from "./sections.js";
 import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
 import { trip } from "./trip.js";
@@ -169,25 +169,28 @@ function externalLink(text, href) {
 }
 
 function photoFigure(place) {
-  const photo = photoFor(place.id);
+  return figureFor(photoFor(place.id), place.name);
+}
+
+function figureFor(photo, alt, extraClass = "", label = "Photo") {
   if (!photo) return null;
   const figure = document.createElement("figure");
-  figure.className = "photo";
+  figure.className = extraClass ? `photo ${extraClass}` : "photo";
   const frame = document.createElement("div");
   frame.className = "photo-frame";
   const img = document.createElement("img");
   img.src = photo.src;
-  img.alt = place.name;
+  img.alt = alt;
   img.loading = "lazy";
   img.decoding = "async";
   img.addEventListener("error", () => {
-    frame.replaceChildren(externalLink("View the photo on Wikimedia Commons", photo.page));
+    frame.replaceChildren(externalLink("View the image on Wikimedia Commons", photo.page));
     frame.classList.add("is-missing");
   });
   frame.append(img);
   const caption = document.createElement("figcaption");
   caption.append(
-    document.createTextNode("Photo: "),
+    document.createTextNode(`${label}: `),
     externalLink(photo.by, photo.page),
     document.createTextNode(" · "),
     externalLink(photo.license, photo.licenseUrl),
@@ -1345,7 +1348,26 @@ function renderSaints() {
       const summary = document.createElement("span");
       summary.className = "card-summary";
       summary.textContent = saint.title;
-      card.append(kicker, title, summary);
+      const thumb = commonsCredit(saint.photo, 160);
+      if (thumb) {
+        const img = document.createElement("img");
+        img.className = "saint-thumb";
+        img.src = thumb.src;
+        img.alt = "";
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.addEventListener("error", () => {
+          img.remove();
+          card.classList.remove("has-thumb");
+        });
+        const text = document.createElement("span");
+        text.className = "saint-card-text";
+        text.append(kicker, title, summary);
+        card.classList.add("has-thumb");
+        card.append(img, text);
+      } else {
+        card.append(kicker, title, summary);
+      }
       card.addEventListener("click", () => openSaint(saint.id, { fromList: true }));
       card.dataset.text = fold([saint.name, saint.italian, saint.title, ...saint.match].join(" "));
       return card;
@@ -1411,7 +1433,10 @@ function renderSaintPost(saint) {
 
   const nodes = [back, title];
   if (saint.italian) nodes.push(italian);
-  nodes.push(meta, toggle, ...blocks);
+  nodes.push(meta);
+  const figure = figureFor(commonsCredit(saint.photo), saint.name, "portrait", "Image");
+  if (figure) nodes.push(figure);
+  nodes.push(toggle, ...blocks);
   if (saint.refs?.length) {
     const section = document.createElement("section");
     section.className = "refs";

@@ -974,3 +974,37 @@ button { cursor: pointer; }
 .saint-places { margin-top: 14px; }
 .saint-places .card { width: 100%; margin: 0; padding-left: 4px; padding-right: 4px; }
 .view-detail .saints { display: none; }
+
+/* Saint images */
+.photo.portrait .photo-frame {
+  aspect-ratio: auto;
+  display: flex;
+  justify-content: center;
+  max-height: 520px;
+}
+.photo.portrait .photo-frame img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+}
+.saint-card.has-thumb {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+.saint-thumb {
+  width: 64px;
+  height: 80px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
+  background: var(--paper-deep);
+}
+.saint-card-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}

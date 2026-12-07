@@ -530,12 +530,16 @@ const wiki = (lang, title) => `https://${lang}.wikipedia.org/wiki/${encodeURICom
 
 /** Photo for a place, or null. */
 export function photoFor(id) {
-  const m = media[id];
+  return commonsPhoto(media[id]);
+}
+
+/** Photo from a [Commons file, author, license] entry, or null. */
+export function commonsPhoto(m, width = 960) {
   if (!m) return null;
   const [file, by, license] = m;
   const page = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file)}`;
   return {
-    src: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=960`,
+    src: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${width}`,
     page,
     by: by || "Wikimedia Commons contributor",
     license,

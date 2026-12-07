@@ -17,6 +17,11 @@ export const saints = [
    "Madonna del Pilerio",
    "Mary and the martyrs"
   ],
+  "photo": [
+   "Madonna Advocata.png",
+   "Asia",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Mary was a Jewish woman of Nazareth in Galilee, the wife of Joseph and the mother of Jesus. The Gospels tell of the Annunciation, when the angel Gabriel announced that she would bear a son, of the birth at Bethlehem, and of her presence at Cana, at the foot of the Cross, and with the apostles at Pentecost.",
    "The Council of Ephesus in 431 gave her the title Theotokos, Mother of God, and the Council of Chalcedon in 451 confirmed it. The Catholic Church later defined two more teachings about her as dogma: the Immaculate Conception, proclaimed by Pius IX in 1854, and the Assumption of her body and soul into heaven, proclaimed by Pius XII in 1950.",
@@ -50,6 +55,11 @@ export const saints = [
   "title": "Founder of the Franciscans, patron of Italy",
   "match": [
    "St. Francis of Assisi"
+  ],
+  "photo": [
+   "StFrancis part.jpg",
+   "Parzi",
+   "Public domain"
   ],
   "history": [
    "Francis was born in Assisi in 1181 or 1182, the son of a wealthy cloth merchant, Pietro di Bernardone, and was baptized Giovanni. As a young man he went to war against Perugia, was taken prisoner, and came home changed. Praying before the crucifix of San Damiano, he heard Christ ask him to rebuild his house. When his father took him before the bishop, Francis gave back even his clothes and left to live in poverty.",
@@ -85,6 +95,11 @@ export const saints = [
   "match": [
    "St. Peter"
   ],
+  "photo": [
+   "St. Peter (portrayed as a Roman consul).jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Simon, son of John, was a fisherman of Galilee, called by Jesus with his brother Andrew. Jesus named him Cephas, Peter, the rock, and the Gospels show him as the leader and spokesman of the Twelve: the one who confessed Jesus as the Christ, who denied him three times on the night of the Passion, and to whom the risen Christ said, “Feed my sheep.”",
    "After Pentecost he led the Church in Jerusalem, and later tradition places him at Antioch and then at Rome. Catholic tradition holds him to be the first Bishop of Rome, the first pope.",
@@ -119,6 +134,11 @@ export const saints = [
   "match": [
    "St. Paul"
   ],
+  "photo": [
+   "Fresco of Saint Paul at Ephesus.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Paul, born Saul in Tarsus, was a Jew, a Pharisee, and a Roman citizen. He first persecuted the followers of Jesus, until on the road to Damascus the risen Christ appeared to him and he was converted.",
    "He became the great missionary of the early Church, founding communities across Asia Minor and Greece, and his letters to them make up a large part of the New Testament. Arrested in Jerusalem, he appealed to Caesar and was taken to Rome as a prisoner, surviving a shipwreck on Malta on the way. The Acts of the Apostles ends with him in Rome, under house arrest, preaching openly.",
@@ -150,6 +170,11 @@ export const saints = [
    "St. Clare",
    "St. Clare of Assisi"
   ],
+  "photo": [
+   "SDamiano-Clara.jpg",
+   "Gunnar Bach Pedersen",
+   "Public domain"
+  ],
   "history": [
    "Clare was born in Assisi in 1194 into the noble Offreduccio family. Moved by the preaching of Francis, she left home on the night after Palm Sunday, in 1211 or 1212, and at the Porziuncola Francis cut her hair and gave her a rough habit.",
    "She settled at San Damiano, the church Francis had rebuilt, and other women joined her, among them her sister Agnes and later her mother. They became the Order of Poor Ladies, the Poor Clares. Clare led the community at San Damiano for more than forty years, defending its right to live in complete poverty.",
@@ -180,6 +205,11 @@ export const saints = [
   "match": [
    "St. Anthony of Padua"
   ],
+  "photo": [
+   "Francisco de Zurbarán - Sto Antonio de Padua.jpg",
+   "Francisco de Zurbarán",
+   "Public domain"
+  ],
   "history": [
    "Anthony was born Fernando Martins in Lisbon in 1195 and became an Augustinian canon. When the bodies of Franciscan friars martyred in Morocco were brought back to Portugal in 1220, he joined the Franciscans, took the name Anthony, and set out for Africa himself.",
    "Illness and a storm brought him instead to Italy. His gift as a preacher was discovered by chance at an ordination in Forlì, and Francis entrusted him with teaching theology to the friars. He preached in Italy and southern France and spent his last years in Padua.",
@@ -208,6 +238,11 @@ export const saints = [
   "title": "Capuchin friar and confessor",
   "match": [
    "St. Pio of Pietrelcina"
+  ],
+  "photo": [
+   "Padre Pio portraitFXD.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Francesco Forgione was born in Pietrelcina, near Benevento, on 25 May 1887, and joined the Capuchins at fifteen, taking the name Pio. He was ordained a priest in 1910.",
@@ -239,6 +274,11 @@ export const saints = [
   "match": [
    "St. Catherine of Siena"
   ],
+  "photo": [
+   "Giovanni Battista Tiepolo 096.jpg",
+   "Giovanni Battista Tiepolo",
+   "Public domain"
+  ],
   "history": [
    "Catherine Benincasa was born in Siena on 25 March 1347, one of the youngest of a large family of dyers. As a girl she refused marriage, and she joined the Mantellate, laywomen of the Dominican Third Order, living in prayer at home and serving the sick and poor.",
    "A circle of followers formed around her, and she wrote hundreds of letters to popes, rulers, and ordinary people. She went to Avignon in 1376 and urged Gregory XI to bring the papacy back to Rome, which he did the next year. Her book, the Dialogue, records her teaching on God’s providence and love.",
@@ -268,6 +308,11 @@ export const saints = [
   "title": "Father of Western monasticism, patron of Europe",
   "match": [
    "St. Benedict"
+  ],
+  "photo": [
+   "Memling, Trittico di Benedetto Portinari, San Benedetto.jpg",
+   "Hans Memling",
+   "Public domain"
   ],
   "history": [
    "Benedict was born at Nursia, today’s Norcia in Umbria, around 480. Almost all we know of him comes from the second book of the Dialogues of Pope Gregory the Great. Sent to study in Rome, he left the city to live as a hermit in a cave at Subiaco.",
@@ -299,6 +344,11 @@ export const saints = [
   "match": [
    "St. Scholastica"
   ],
+  "photo": [
+   "Kleinmariazell - Altar Scholastica 2.jpg",
+   "Johann Baptist Wenzel Bergl",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Scholastica was the sister of Benedict, and a 9th-century tradition makes them twins. Gregory the Great’s Dialogues say she was consecrated to God from childhood and lived near Monte Cassino, where Benedict visited her once a year.",
    "Gregory tells of their last meeting: when Benedict rose to leave at nightfall, Scholastica prayed, and a storm broke that kept him with her all night, talking of heavenly things. Three days later, from his window, Benedict saw her soul rise to heaven like a dove. She is traditionally regarded as the foundress of the Benedictine nuns."
@@ -323,6 +373,11 @@ export const saints = [
   "title": "Founder of the Order of Preachers",
   "match": [
    "St. Dominic"
+  ],
+  "photo": [
+   "SaintDominic.jpg",
+   "Claudio Coello",
+   "Public domain"
   ],
   "history": [
    "Dominic de Guzmán was born at Caleruega in Castile in 1170 and became a canon of the cathedral of Osma. Travelling through southern France with his bishop, he met the Cathar heresy and decided that it had to be answered by preachers who were poor, learned, and persuasive.",
@@ -354,6 +409,11 @@ export const saints = [
   "match": [
    "St. Thomas Aquinas"
   ],
+  "photo": [
+   "St-thomas-aquinasFXD.jpg",
+   "Carlo Crivelli",
+   "Public domain"
+  ],
   "history": [
    "Thomas was born around 1225 at Roccasecca, the castle of the counts of Aquino, between Rome and Naples. His family sent him as a boy to Monte Cassino, but at the university of Naples he joined the Dominicans. His family held him captive for about a year to stop him, and in the end let him go.",
    "He studied under Albert the Great and taught in Paris, at Orvieto and Rome in the service of the popes, and in Naples. His Summa Theologiae and Summa contra Gentiles joined faith and reason in one system. At Urban IV’s request he wrote the texts for the new feast of Corpus Christi.",
@@ -382,6 +442,11 @@ export const saints = [
   "title": "Bishop of Hippo, Doctor of the Church",
   "match": [
    "St. Augustine of Hippo"
+  ],
+  "photo": [
+   "Saint Augustine by Philippe de Champaigne.jpg",
+   "Philippe de Champaigne",
+   "Public domain"
   ],
   "history": [
    "Augustine was born on 13 November 354 at Thagaste in North Africa, the son of a pagan father and a Christian mother, Monica. A brilliant student of rhetoric, he spent years searching among the philosophies of his time and followed the Manichaeans.",
@@ -412,6 +477,11 @@ export const saints = [
   "match": [
    "St. Monica"
   ],
+  "photo": [
+   "Monica of Hippo by Gozzoli.jpg",
+   "Benozzo Gozzoli",
+   "Public domain"
+  ],
   "history": [
    "Monica was born in North Africa, at Thagaste, and was married young to a pagan, Patricius, whose temper she bore patiently and who was baptized before he died. Her eldest son Augustine broke her heart by abandoning the faith, and for years she prayed and wept for him.",
    "A bishop told her, in words Augustine records in the Confessions, that the son of so many tears could not be lost. She followed him to Italy, to Rome and to Milan, and saw him baptized by Ambrose at Easter 387. That autumn, at Ostia, waiting for a ship home, mother and son shared a moment of prayer at a window over the garden that Augustine describes as a foretaste of heaven. She fell ill a few days later and died there, far from home, saying it did not matter where her body lay."
@@ -439,6 +509,11 @@ export const saints = [
   "title": "Bishop of Milan, Doctor of the Church",
   "match": [
    "St. Ambrose"
+  ],
+  "photo": [
+   "AmbroseOfMilan (cropped).jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Ambrose was born at Trier, the son of a Roman official, and followed his father into public service. He was the imperial governor at Milan when, in 374, the city’s bishop died and the people, divided over the election, called for Ambrose. He was not yet baptized. Within a week he was baptized, ordained, and consecrated bishop.",
@@ -469,6 +544,11 @@ export const saints = [
   "match": [
    "St. Mark"
   ],
+  "photo": [
+   "Codexaureus 21.jpg",
+   "Scriptorium of Lorsch Abbey",
+   "Public domain"
+  ],
   "history": [
    "Tradition identifies Mark, author of the second Gospel, with John Mark of the Acts of the Apostles, who travelled with Paul and Barnabas, and with the companion whom Peter calls “my son.” Early writers say he wrote down Peter’s preaching in Rome.",
    "He is remembered as the founder and first bishop of the Church of Alexandria in Egypt, where tradition says he was martyred. His symbol is the winged lion."
@@ -493,6 +573,11 @@ export const saints = [
   "title": "Evangelist, patron of physicians and painters",
   "match": [
    "St. Luke"
+  ],
+  "photo": [
+   "Codexaureus 23.jpg",
+   "Scriptorium of Lorsch Abbey",
+   "Public domain"
   ],
   "history": [
    "Luke wrote the third Gospel and the Acts of the Apostles. Paul calls him “the beloved physician” and a fellow worker, and the passages of Acts written as “we” suggest that he travelled with Paul.",
@@ -522,6 +607,11 @@ export const saints = [
   "match": [
    "St. Matthew"
   ],
+  "photo": [
+   "Codexaureus 17.jpg",
+   "Scriptorium of Lorsch Abbey",
+   "Public domain"
+  ],
   "history": [
    "Matthew was a tax collector at Capernaum when Jesus called him from his customs booth with the words “Follow me.” He became one of the Twelve, and the Church has long held him to be the author of the first Gospel.",
    "Ancient traditions differ about where he preached and died, naming Ethiopia, Persia, and other lands. He is usually honoured as a martyr. Caravaggio’s paintings of his calling and martyrdom hang in San Luigi dei Francesi in Rome."
@@ -545,6 +635,11 @@ export const saints = [
   "title": "Apostle, brother of St. Peter",
   "match": [
    "St. Andrew"
+  ],
+  "photo": [
+   "Rubens apostel andreas grt.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
   ],
   "history": [
    "Andrew was a fisherman of Bethsaida and the brother of Simon Peter. John’s Gospel says he was a disciple of John the Baptist and the first to follow Jesus, and that he brought his brother to him.",
@@ -570,6 +665,11 @@ export const saints = [
   "match": [
    "St. Thomas the Apostle"
   ],
+  "photo": [
+   "Thomas the Apostle. Detail of the mosaic in the Basilica of San Vitale. Ravena, Italy.jpg",
+   "Richard Mortel",
+   "CC BY 2.0"
+  ],
   "history": [
    "Thomas, called Didymus, the twin, was one of the Twelve. John’s Gospel tells how he doubted the resurrection until he could touch the wounds, and then confessed the risen Jesus: “My Lord and my God.”",
    "Ancient tradition says he preached in Parthia and in India, where the Saint Thomas Christians of Kerala trace their origin to him, and that he was martyred near Chennai. His body was later venerated at Edessa in Syria."
@@ -593,6 +693,11 @@ export const saints = [
   "title": "Apostle",
   "match": [
    "St. Bartholomew"
+  ],
+  "photo": [
+   "Rubens apostel bartolomeus grt.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
   ],
   "history": [
    "Bartholomew is named among the Twelve in all three first Gospels and in Acts. Many scholars identify him with Nathanael, whom Philip brought to Jesus in John’s Gospel and whom Jesus called a true Israelite in whom there is no deceit.",
@@ -618,6 +723,11 @@ export const saints = [
   "match": [
    "St. Philip the Apostle"
   ],
+  "photo": [
+   "Rubens apostel philippus.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
+  ],
   "history": [
    "Philip came from Bethsaida, the town of Andrew and Peter. In John’s Gospel he brings Nathanael to Jesus, is asked how to feed the five thousand, and at the Last Supper says, “Lord, show us the Father.”",
    "Tradition says he preached in Asia Minor and died at Hierapolis in Phrygia, where archaeologists working there announced in 2011 that they had found a tomb they believed was his. He shares his feast with James the Less."
@@ -641,6 +751,11 @@ export const saints = [
   "title": "Apostle",
   "match": [
    "St. James the Less"
+  ],
+  "photo": [
+   "Rubens apostel jakobus mindere grt.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
   ],
   "history": [
    "James, son of Alphaeus, is named among the Twelve. Western tradition has usually identified him with James “the brother of the Lord,” who led the Church in Jerusalem, spoke at the council of the apostles in Acts, and is traditionally the author of the Letter of James. Many scholars today treat them as two people.",
@@ -670,6 +785,11 @@ export const saints = [
   "match": [
    "St. James the Greater"
   ],
+  "photo": [
+   "Peter Paul Rubens - St James the Apostle - WGA20192.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
+  ],
   "history": [
    "James, son of Zebedee and brother of John, was a fisherman called with his brother from their nets. With Peter and John he was one of the three disciples closest to Jesus, present at the Transfiguration and in Gethsemane.",
    "He was the first of the Twelve to die for the faith: Acts records that King Herod Agrippa had him put to death by the sword in Jerusalem, around 44. Spanish tradition says he had preached in Spain and that his body was carried there, to Compostela, which became one of the great pilgrimages of Christendom."
@@ -694,6 +814,11 @@ export const saints = [
   "match": [
    "St. John the Baptist"
   ],
+  "photo": [
+   "Accademia - St John the Baptist by Titian Cat314.jpg",
+   "Titian",
+   "Public domain"
+  ],
   "history": [
    "John was the son of the priest Zechariah and of Elizabeth, a relative of Mary. He lived in the desert and preached repentance by the river Jordan, baptizing those who came to him. He baptized Jesus, and pointed him out to his own disciples as the Lamb of God.",
    "He rebuked Herod Antipas for marrying his brother’s wife, Herodias, and was imprisoned and beheaded. The Gospels and the historian Josephus both record his death. The Church keeps the feast of his birth on 24 June, one of the few saints whose birthday is celebrated."
@@ -717,6 +842,11 @@ export const saints = [
   "title": "Husband of Mary, patron of the universal Church",
   "match": [
    "St. Joseph"
+  ],
+  "photo": [
+   "Guido Reni - St Joseph with the Infant Jesus - WGA19304.jpg",
+   "Guido Reni",
+   "Public domain"
   ],
   "history": [
    "Joseph was a carpenter of Nazareth, of the house of David, betrothed to Mary. Matthew’s Gospel tells how an angel spoke to him in dreams: to take Mary as his wife, to flee with the child to Egypt, and to return. Luke tells of the journey to Bethlehem and of finding the boy Jesus in the Temple. After that he disappears from the Gospels, and tradition holds that he died before Jesus began his public ministry.",
@@ -746,6 +876,11 @@ export const saints = [
   "match": [
    "St. Michael the Archangel"
   ],
+  "photo": [
+   "GuidoReni MichaelDefeatsSatan.jpg",
+   "Guido Reni",
+   "Public domain"
+  ],
   "history": [
    "Michael is one of the archangels named in scripture. The Book of Daniel calls him the great prince who protects God’s people, the Letter of Jude names him an archangel, and the Book of Revelation shows him leading the angels in battle against the dragon.",
    "Christians have long called on him as protector against evil. The Church keeps his feast on 29 September with the archangels Gabriel and Raphael."
@@ -773,6 +908,11 @@ export const saints = [
   "title": "Bishop of Myra, wonderworker",
   "match": [
    "St. Nicholas"
+  ],
+  "photo": [
+   "Jaroslav Čermák (1831 - 1878) - Sv. Mikuláš (cropped).jpg",
+   "Jaroslav Čermák",
+   "Public domain"
   ],
   "history": [
    "Nicholas was bishop of Myra in Lycia, on the south coast of today’s Turkey, in the 4th century. Very little is known for certain about his life, but stories of his charity spread early: the best known tells how he secretly threw bags of gold through a poor man’s window so that his three daughters could marry, which made him the model of the secret gift-giver behind Santa Claus.",
@@ -803,6 +943,11 @@ export const saints = [
   "match": [
    "St. Lawrence"
   ],
+  "photo": [
+   "Lawrence-before-Valerianus.jpg",
+   "Fra Angelico",
+   "Public domain"
+  ],
   "history": [
    "Lawrence was one of the seven deacons of the Church of Rome under Pope Sixtus II, in charge of its goods and of help for the poor. In August 258, during the persecution of the emperor Valerian, Sixtus was beheaded, and Lawrence was martyred a few days later, on 10 August.",
    "The story told from the 4th century onward, by Ambrose and the poet Prudentius, says that when the prefect ordered him to hand over the Church’s treasures, he gathered the poor and the sick and presented them as the treasure of the Church. He was then roasted on a gridiron, and is said to have joked, “Turn me over, I’m done on this side.” Many historians think he was in fact beheaded, as Sixtus was. He became one of the most honoured martyrs of Rome."
@@ -828,6 +973,11 @@ export const saints = [
   "match": [
    "St. Stephen"
   ],
+  "photo": [
+   "Saint Stephen (Carlo Crivelli).jpg",
+   "Carlo Crivelli",
+   "Public domain"
+  ],
   "history": [
    "Stephen was one of the seven men chosen by the apostles in Jerusalem to serve the community, a deacon, described in Acts as full of faith and the Holy Spirit. Accused before the Sanhedrin of blasphemy, he gave a long speech retelling the history of Israel, and was dragged out of the city and stoned.",
    "Acts says he died praying for his killers, and that a young man named Saul, the future Paul, looked after the cloaks of those who stoned him. He is honoured as the protomartyr, the first to die for Christ."
@@ -851,6 +1001,11 @@ export const saints = [
   "title": "Virgin and martyr of Syracuse",
   "match": [
    "St. Lucy"
+  ],
+  "photo": [
+   "Niccolò di Segna - Saint Lucy - Walters 37756.jpg",
+   "Niccolò di Segna",
+   "Public domain"
   ],
   "history": [
    "Lucy was a young Christian of Syracuse in Sicily who died in the persecution of Diocletian, around 304. The account of her martyrdom, written later, says she gave her dowry to the poor, was denounced by the man she had been promised to, and was condemned. Guards could not move her, and she was killed with a sword.",
@@ -876,6 +1031,11 @@ export const saints = [
   "match": [
    "St. Agatha"
   ],
+  "photo": [
+   "Sant'agata, VII-inizio VIII secolo ca., forse da s.m. antiqua (roma, coll. priv.).jpg",
+   "Sailko",
+   "CC BY 3.0"
+  ],
   "history": [
    "Agatha was a young Christian woman of Catania in Sicily, martyred in the persecution of the emperor Decius around 251. Her story, written later, says she refused the governor Quintianus, who had her tortured, her breasts cut off, and rolled over burning coals. She died in prison.",
    "She is named in the Roman Canon of the Mass. A year after her death, the story goes, her veil stopped a flow of lava from Etna, and Catania has called on her against the volcano ever since."
@@ -899,6 +1059,11 @@ export const saints = [
   "title": "Virgin and martyr of Rome",
   "match": [
    "St. Agnes"
+  ],
+  "photo": [
+   "2872-saint-agnes-domenichino.jpg",
+   "Domenichino",
+   "Public domain"
   ],
   "history": [
    "Agnes was a girl of twelve or thirteen martyred in Rome, probably in the persecution of Diocletian around 304. St. Ambrose wrote about her within a century of her death, praising a child who chose to die rather than give up her faith and her consecration to Christ.",
@@ -924,6 +1089,11 @@ export const saints = [
   "match": [
    "St. Cecilia"
   ],
+  "photo": [
+   "Guercino - St. Cecilia - Google Art Project.jpg",
+   "Guercino",
+   "Public domain"
+  ],
   "history": [
    "Cecilia was a Roman noblewoman martyred probably in the 3rd century. Her story, written in the 5th century, says she was married to a pagan, Valerian, but kept her vow of virginity; Valerian and his brother Tiburtius became Christians and died as martyrs. Condemned in turn, she survived an attempt to suffocate her in the steam of her bath, and lived three days after a botched beheading.",
    "The account says that at her wedding, while the musicians played, she sang to God in her heart. From this she became the patron of music and musicians. She is named in the Roman Canon of the Mass."
@@ -948,6 +1118,11 @@ export const saints = [
   "match": [
    "St. Sebastian"
   ],
+  "photo": [
+   "St. Sebastian by Sodoma.jpg",
+   "Il Sodoma",
+   "Public domain"
+  ],
   "history": [
    "Sebastian was a Christian martyred in Rome under Diocletian. His legend, written in the 5th century, makes him an officer of the emperor’s guard who secretly encouraged Christians in prison. Discovered, he was tied to a post and shot with arrows, but survived; Irene, a Christian widow, nursed him, and when he confronted the emperor again he was clubbed to death.",
    "He was called on against the plague, and Renaissance painters made the young man pierced with arrows one of the most painted saints in Italy."
@@ -971,6 +1146,11 @@ export const saints = [
   "title": "Martyr",
   "match": [
    "St. Valentine"
+  ],
+  "photo": [
+   "Matija Bradaška - Sv. Valentin.jpg",
+   "Matija Bradaška",
+   "Public domain"
   ],
   "history": [
    "Early martyr lists record a Valentine martyred in Rome and buried on the Via Flaminia on 14 February, and a Valentine, bishop of Terni, martyred and honoured on the same day. Historians still debate whether they were one man or two. Their legends say Valentine healed the sick, converted those who came to him, and was beheaded.",
@@ -999,6 +1179,11 @@ export const saints = [
   "exclude": [
    "san-gavino"
   ],
+  "photo": [
+   "Saint Januarius.jpg",
+   "Louis Finson",
+   "Public domain"
+  ],
   "history": [
    "Januarius was a bishop of Benevento martyred in the persecution of Diocletian. His legend says he went to visit imprisoned Christians near Pozzuoli, was arrested, thrown to wild beasts which would not touch him, and beheaded at the Solfatara, near Pozzuoli, around 305.",
    "Naples made him its patron. Ampoules said to hold his dried blood have been kept there for centuries, and the first written record of the blood turning liquid dates from 1389. The Church has never made the liquefaction an article of faith, but the city waits for it each year and takes its failure as a bad omen."
@@ -1023,6 +1208,11 @@ export const saints = [
   "match": [
    "St. Rosalia"
   ],
+  "photo": [
+   "Anthony van Dyck - Saint Rosalie.jpg",
+   "Anthony van Dyck",
+   "Public domain"
+  ],
   "history": [
    "Rosalia was a young noblewoman of Norman Palermo, said to have been related to the court of King Roger II, who left the world to live as a hermit, first near Bivona and then in a cave on Monte Pellegrino above the city. She died there, alone, probably in the 1160s.",
    "In 1624, while the plague was raging, remains identified as hers were found in the cave. They were carried through Palermo, the plague ended, and the city made her its patron. The Festino, her great festival, is held every July."
@@ -1046,6 +1236,11 @@ export const saints = [
   "title": "Empress, mother of Constantine",
   "match": [
    "St. Helena"
+  ],
+  "photo": [
+   "Elena Colosseo Rome Italy.jpg",
+   "Jebulon",
+   "CC0"
   ],
   "history": [
    "Helena was born in humble circumstances, perhaps in Bithynia in Asia Minor, and became the companion of the Roman officer Constantius Chlorus. Their son Constantine became emperor and, after 312, the first Christian emperor. He gave his mother the title of Augusta.",
@@ -1075,6 +1270,11 @@ export const saints = [
   "match": [
    "St. George"
   ],
+  "photo": [
+   "Martorell - Sant Jordi.jpg",
+   "Bernat Martorell",
+   "Public domain"
+  ],
   "history": [
    "George was a soldier martyred in the persecution of Diocletian, probably at Lydda in Palestine, where his tomb was honoured from early times. Little else is known for certain about him.",
    "The story of George slaying a dragon to free a princess became popular in the West from the 11th century, spread by the crusaders and by the Golden Legend. He became the patron of knights, of England, and of many Italian cities, among them Genoa, Ferrara, and Reggio Calabria."
@@ -1103,6 +1303,11 @@ export const saints = [
   "match": [
    "St. Rita of Cascia"
   ],
+  "photo": [
+   "Santa Rita da Cascia.jpg",
+   "Roscini Claudio",
+   "Public domain"
+  ],
   "history": [
    "Rita was born at Roccaporena, near Cascia in Umbria, in 1381. Her parents married her young to Paolo Mancini, a man of violent temper, and they had two sons. After many years her husband was murdered in a feud, and Rita forgave his killers and prayed that her sons would not take revenge. Both sons died soon after.",
    "Widowed and alone, she asked to enter the Augustinian convent of St. Mary Magdalene in Cascia. Tradition says that, praying before a crucifix, she received a wound on her forehead, as from a thorn of Christ’s crown, which she bore until her death.",
@@ -1127,6 +1332,11 @@ export const saints = [
   "title": "Founder of the Jesuits",
   "match": [
    "St. Ignatius of Loyola"
+  ],
+  "photo": [
+   "Ignatius Loyola.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Íñigo López de Loyola was born in the Basque country of Spain in 1491 and became a soldier. In 1521 a cannonball shattered his leg at the siege of Pamplona. During his long recovery he read the lives of Christ and the saints, and resolved to give his life to God.",
@@ -1153,6 +1363,11 @@ export const saints = [
   "match": [
    "St. Francis Xavier"
   ],
+  "photo": [
+   "Franciscus de Xabier.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Francis Xavier was born at the castle of Javier in Navarre in 1506. A student in Paris, he shared lodgings with Ignatius of Loyola and became one of the first seven Jesuits.",
    "In 1541 he sailed for Asia at the request of the King of Portugal. From Goa he worked in India, Malacca, and the Maluku Islands, and in 1549 he reached Japan, the first Christian missionary there. He baptized many thousands.",
@@ -1177,6 +1392,11 @@ export const saints = [
   "title": "Founder of the Oratory, apostle of Rome",
   "match": [
    "St. Philip Neri"
+  ],
+  "photo": [
+   "FNeri.gif",
+   "Sebastiano Conca",
+   "Public domain"
   ],
   "history": [
    "Philip Neri was born in Florence in 1515 and came to Rome as a young man, where he lived poorly, studied, and spent nights praying in the catacombs. He began talking about God with anyone he met in the streets and shops, and organized care for pilgrims and the sick.",
@@ -1203,6 +1423,11 @@ export const saints = [
   "match": [
    "St. Charles Borromeo"
   ],
+  "photo": [
+   "Carlo Borromeo.jpg",
+   "Giovanni Ambrogio Figino",
+   "Public domain"
+  ],
   "history": [
    "Charles Borromeo was born in 1538 at Arona on Lake Maggiore, into a noble family. His uncle became Pope Pius IV, who made him a cardinal at twenty-one and gave him a leading role in Rome, where he helped bring the Council of Trent to its close and prepare its catechism.",
    "In 1565 he went to live in his diocese of Milan, then rare for a bishop. He put the Council’s reforms into practice: he founded seminaries, visited every parish, reformed the clergy and religious houses, and set up schools of Christian doctrine. During the plague of 1576 to 1577 he stayed in the city, organized care for the sick, and gave away his goods.",
@@ -1228,6 +1453,11 @@ export const saints = [
   "match": [
    "St. Aloysius Gonzaga"
   ],
+  "photo": [
+   "The Vocation of Saint Aloysius Gonzaga.PNG",
+   "Guercino",
+   "Public domain"
+  ],
   "history": [
    "Aloysius Gonzaga was born in 1568 at the castle of Castiglione delle Stiviere, the eldest son of a marquis of the Gonzaga family, and was raised for a military and courtly career. Against his father’s will he decided to give up his inheritance, and in 1585 he renounced it in favour of his brother and entered the Jesuit novitiate in Rome.",
    "His spiritual director was Robert Bellarmine. In 1591, when plague and famine struck Rome, he worked in the hospitals carrying and nursing the sick, caught the disease, and died on 21 June, aged twenty-three. He was canonized in 1726 and is the patron of young people and students."
@@ -1251,6 +1481,11 @@ export const saints = [
   "title": "Founder of the Salesians",
   "match": [
    "St. John Bosco"
+  ],
+  "photo": [
+   "Don Bosco @ Torino, 1880 (original).jpg",
+   "Attributed to Carlo Felice Deasti",
+   "Public domain"
   ],
   "history": [
    "John Bosco was born in 1815 in a poor farming family at Becchi, near Castelnuovo d’Asti, in Piedmont. His father died when he was two. A dream at the age of nine convinced him that he was called to win boys over by gentleness and kindness.",
@@ -1277,6 +1512,11 @@ export const saints = [
   "match": [
    "St. Dominic Savio"
   ],
+  "photo": [
+   "Life of Dominic Savio (page 6 crop).jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Dominic Savio was born in 1842 at Riva, near Chieri in Piedmont. At twelve he entered John Bosco’s oratory in Turin, where his cheerfulness and prayer stood out. On his first communion day he wrote, “Death, but not sin.”",
    "He founded among the boys a group called the Company of the Immaculate Conception. He fell ill and died at home in Mondonio on 9 March 1857, at fourteen. Don Bosco wrote his life. Pius XII canonized him in 1954, one of the youngest non-martyrs to be declared a saint."
@@ -1301,6 +1541,11 @@ export const saints = [
   "match": [
    "St. Maria Goretti"
   ],
+  "photo": [
+   "Maria Goretti.jpg",
+   "Giuseppe Brovelli-Soffredini",
+   "Public domain"
+  ],
   "history": [
    "Maria Goretti was born in 1890 at Corinaldo in the Marche, into a poor farming family that moved to the Pontine Marshes south of Rome to work the land. Her father died of malaria, and the family shared a house at Le Ferriere with another family, the Serenellis.",
    "On 5 July 1902 Alessandro Serenelli, aged twenty, tried to rape her. She resisted, and he stabbed her many times. She died the next day in hospital at Nettuno, after forgiving him. Alessandro, in prison, later repented, and after his release asked her mother’s forgiveness. Pius XII canonized her in 1950 before a vast crowd, with her mother present."
@@ -1324,6 +1569,11 @@ export const saints = [
   "title": "Pope who called the Second Vatican Council",
   "match": [
    "St. John XXIII"
+  ],
+  "photo": [
+   "Ioannes XXIII, by De Agostini, 1958–1963.jpg",
+   "De Agostini Editore",
+   "Public domain"
   ],
   "history": [
    "Angelo Giuseppe Roncalli was born on 25 November 1881 at Sotto il Monte, near Bergamo, the fourth of thirteen children of sharecroppers. Ordained in 1904, he served as secretary to the bishop of Bergamo and as an army chaplain in the First World War.",
@@ -1354,6 +1604,11 @@ export const saints = [
   "match": [
    "St. Carlo Acutis"
   ],
+  "photo": [
+   "Covent Garden, Corpus Christi Catholic Church, Carlo Acutis memorial.jpg",
+   "AndyScott",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Carlo Acutis was born in London on 3 May 1991 to Italian parents and grew up in Milan. From childhood he went to daily Mass and called the Eucharist his “highway to heaven.”",
    "He was gifted with computers and taught himself programming. He built websites for his parish and created an exhibition on the Eucharistic miracles of the world, which has since travelled to thousands of parishes. He helped the poor of his neighbourhood.",
@@ -1378,6 +1633,11 @@ export const saints = [
   "title": "Young layman, mountaineer, friend of the poor",
   "match": [
    "St. Pier Giorgio Frassati"
+  ],
+  "photo": [
+   "PierGiorgioFrassati-Présentation.jpg",
+   "Luciana Frassati",
+   "Public domain"
   ],
   "history": [
    "Pier Giorgio Frassati was born in Turin on 6 April 1901. His father, Alfredo, founded the newspaper La Stampa and became a senator and ambassador; his family was not devout. Pier Giorgio, an engineering student, went to Mass daily, joined the Society of St. Vincent de Paul, and spent his allowance on the poor of Turin, often without his family knowing.",
@@ -1404,6 +1664,11 @@ export const saints = [
   "match": [
    "St. Bernardine of Siena"
   ],
+  "photo": [
+   "Saint Bernardino of Siena.PNG",
+   "Jacopo Bellini",
+   "Public domain"
+  ],
   "history": [
    "Bernardine was born in 1380 at Massa Marittima, of a noble Sienese family, and was orphaned young. During the plague of 1400 he ran the hospital of Santa Maria della Scala in Siena. Soon after he joined the Franciscans of the Observant reform.",
    "He became the most famous preacher of his age, walking across Italy and drawing crowds to the town squares. He spread devotion to the Holy Name of Jesus, showing a tablet with the letters IHS in a radiant sun, and preached against usury, gambling, and the feuds between factions. He refused three bishoprics.",
@@ -1428,6 +1693,11 @@ export const saints = [
   "title": "Franciscan, Doctor of the Church, the Seraphic Doctor",
   "match": [
    "St. Bonaventure"
+  ],
+  "photo": [
+   "François, Claude (dit Frère Luc) - Saint Bonaventure.jpg",
+   "Claude François",
+   "Public domain"
   ],
   "history": [
    "Bonaventure was born Giovanni di Fidanza at Bagnoregio, near Viterbo, in 1221. Tradition says that as a sick child he was healed through the prayers of St. Francis. He joined the Franciscans and studied and taught at the university of Paris, where he was a contemporary of Thomas Aquinas.",
@@ -1458,6 +1728,11 @@ export const saints = [
   "match": [
    "St. Francis of Paola"
   ],
+  "photo": [
+   "Francis of Paola by Giovanni Domenico Tiepolo.jpg",
+   "Giovanni Domenico Tiepolo",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Francis was born at Paola in Calabria in 1416. As a boy he spent a year in a Franciscan friary, and after a pilgrimage to Assisi and Rome he withdrew as a hermit to a cave near his home town.",
    "Followers gathered around him, and they became the Order of Minims, the least of all, who kept a perpetual Lenten fast. Stories of his miracles spread; the best known says he crossed the Strait of Messina on his cloak.",
@@ -1482,6 +1757,11 @@ export const saints = [
   "title": "Mystic, founder of the Bridgettines, patron of Europe",
   "match": [
    "St. Bridget of Sweden"
+  ],
+  "photo": [
+   "Heliga Birgitta på ett altarskåp i Salems kyrka retouched.png",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Bridget was born around 1304 into a noble Swedish family and married at thirteen to Ulf Gudmarsson, with whom she had eight children, among them St. Catherine of Sweden. She served for a time at the royal court.",
@@ -1512,6 +1792,11 @@ export const saints = [
   "match": [
    "St. Frances of Rome"
   ],
+  "photo": [
+   "AntoniazzoRomano.jpg",
+   "Antoniazzo Romano",
+   "Public domain"
+  ],
   "history": [
    "Frances was born in Rome in 1384 into a noble family. She wanted to be a nun, but at twelve she was married to Lorenzo Ponziani, and she lived as a devoted wife and mother for forty years.",
    "In years of war, plague, and famine in Rome she nursed the sick and gave away food and clothes from her household. In 1425 she founded a community of laywomen, the Oblates of Mary, who lived in the world under the Benedictine rule of the Olivetans, and in 1433 they began living together at Tor de’ Specchi, where the community still exists. She said she was accompanied by her guardian angel, whom she could see.",
@@ -1537,6 +1822,11 @@ export const saints = [
   "match": [
    "St. Maximilian Kolbe"
   ],
+  "photo": [
+   "Fr.Maximilian Kolbe in 1936.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Rajmund Kolbe was born in Poland in 1894 and joined the Conventual Franciscans, taking the name Maximilian. In 1917, while studying in Rome, he founded the Militia of the Immaculata, a movement to spread devotion to Mary. He was ordained in Rome in 1918.",
    "Back in Poland he built Niepokalanów, a great friary near Warsaw with its own printing presses and radio station, and he founded another in Nagasaki, Japan. After the German invasion he sheltered refugees, among them many Jews. He was arrested in 1941 and sent to Auschwitz.",
@@ -1561,6 +1851,11 @@ export const saints = [
   "title": "Canossian sister, once enslaved, patron of Sudan",
   "match": [
    "St. Josephine Bakhita"
+  ],
+  "photo": [
+   "Bakhita Szent Jozefina.jpeg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Bakhita was born in Darfur, in today’s Sudan, around 1869. As a child she was kidnapped by slave traders, who gave her the name Bakhita, “fortunate.” She was sold several times and suffered cruel treatment, including being scarred with a blade.",
@@ -1591,6 +1886,11 @@ export const saints = [
   "match": [
    "St. Gianna Beretta Molla"
   ],
+  "photo": [
+   "Gianna Beretta Molla.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Gianna Beretta was born in Magenta, near Milan, in 1922, the tenth of thirteen children. She studied medicine and surgery and opened a practice at Mesero, specializing in paediatrics, while active in Catholic Action and caring for the poor.",
    "In 1955 she married Pietro Molla, an engineer, and they had three children. During her fourth pregnancy, in 1961, a tumour was found in her uterus. She chose an operation that would save the child rather than one that would have ended the pregnancy.",
@@ -1616,6 +1916,11 @@ export const saints = [
   "match": [
    "St. Alphonsus Liguori"
   ],
+  "photo": [
+   "Liguori.jpg",
+   "Unknown author",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Alphonsus Liguori was born near Naples in 1696 into a noble family and became a brilliant lawyer at a young age. After losing an important case through what he saw as his own mistake, he left the law, and was ordained a priest in 1726.",
    "He preached missions among the poor of the countryside around Naples, and in 1732 founded the Congregation of the Most Holy Redeemer, the Redemptorists, to serve them. His books on moral theology, written with mercy for the penitent, and his popular devotional works, such as The Glories of Mary, were read everywhere. He also wrote the Neapolitan Christmas carol Tu scendi dalle stelle.",
@@ -1640,6 +1945,11 @@ export const saints = [
   "title": "Mystic of Lucca",
   "match": [
    "St. Gemma Galgani"
+  ],
+  "photo": [
+   "Gemma Galgani - Originalfoto (Detail) 2.jpg",
+   "Unknown photographer",
+   "Public domain"
   ],
   "history": [
    "Gemma Galgani was born in 1878 near Lucca, the daughter of a pharmacist. Her mother died when she was a child, and her father lost his fortune and died when she was nineteen. In poor health, she was taken in by the Giannini family of Lucca.",
@@ -1667,6 +1977,11 @@ export const saints = [
    "St. Peter Celestine",
    "St. Celestine V"
   ],
+  "photo": [
+   "Celestine V Castel Nuovo Napoli n02.jpg",
+   "Niccolò di Tommaso",
+   "Public domain"
+  ],
   "history": [
    "Pietro Angelerio was born around 1215 in Molise, the eleventh of twelve children of a farming family. He became a Benedictine monk and then a hermit on Mount Morrone above Sulmona. Disciples gathered, and they became the Celestines.",
    "In 1294, after more than two years without a pope, the cardinals elected this old hermit, then about eighty. He was crowned as Celestine V at L’Aquila, in the church of Collemaggio he had founded, and issued there the Bull of Pardon, which still draws pilgrims each August. Overwhelmed by the office, he resigned after five months, the first pope to do so of his own free will.",
@@ -1691,6 +2006,11 @@ export const saints = [
   "title": "Dominican pope of the Counter-Reformation",
   "match": [
    "St. Pius V"
+  ],
+  "photo": [
+   "Bartolomeo Passarotti - Pius V.jpg",
+   "Bartolomeo Passarotti and workshop",
+   "Public domain"
   ],
   "history": [
    "Antonio Ghislieri was born in 1504 at Bosco, in Piedmont, into a poor family, and joined the Dominicans as Michele. He taught theology and served the Roman Inquisition, became a bishop and cardinal, and was elected pope in 1566, taking the name Pius V.",
@@ -1717,6 +2037,11 @@ export const saints = [
   "match": [
    "St. Clement"
   ],
+  "photo": [
+   "Clemens Romanus.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Clement is listed as the fourth bishop of Rome, after Peter, Linus, and Anacletus. His letter to the Church of Corinth, written around the end of the 1st century to settle a dispute there, is one of the oldest Christian writings outside the New Testament.",
    "A later legend says he was exiled to Crimea, worked among the prisoners in the mines, and was drowned with an anchor around his neck."
@@ -1740,6 +2065,11 @@ export const saints = [
   "title": "Apostle of the Slavs, patron of Europe",
   "match": [
    "St. Cyril"
+  ],
+  "photo": [
+   "Sv Kiril Metodij Zahari Zograf Trojanski mon 1848.jpg",
+   "Zahari Zograf",
+   "Public domain"
   ],
   "history": [
    "Cyril, born Constantine, and his elder brother Methodius were Greeks of Thessalonica. In 863 the Byzantine emperor sent them as missionaries to Great Moravia, in the lands of today’s Czech Republic and Slovakia. To preach and celebrate the liturgy in the language of the people, they created an alphabet for the Slavonic tongue, the Glagolitic, and translated the scriptures.",
@@ -1770,6 +2100,11 @@ export const saints = [
    "St. Callixtus",
    "St. Callixtus I"
   ],
+  "photo": [
+   "Fresco of Pope Callixtus I - Basilica of Saint Paul Outside the Walls (Before 1823).jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Callixtus was a slave in his youth, and his early life was troubled: according to his rival Hippolytus, he lost money entrusted to him and was sentenced to the mines of Sardinia. Freed, he became a deacon under Pope Zephyrinus, who put him in charge of the Christian cemetery on the Appian Way that now bears his name.",
    "He was elected pope around 217. Hippolytus attacked him for being too lenient in receiving sinners back into the Church, but Callixtus held to mercy. He died around 222, probably killed in a riot in Trastevere, and is honoured as a martyr."
@@ -1793,6 +2128,11 @@ export const saints = [
   "title": "Founder of the Camillians, patron of the sick and nurses",
   "match": [
    "St. Camillus de Lellis"
+  ],
+  "photo": [
+   "Lellis2.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Camillus was born in 1550 at Bucchianico in the Abruzzo. He became a soldier of fortune and a gambler, and lost everything. In 1575 he was converted while working for the Capuchins, but a wound in his leg that would not heal kept him from joining them.",
@@ -1819,6 +2159,11 @@ export const saints = [
   "match": [
    "St. Joseph Calasanz"
   ],
+  "photo": [
+   "San José de Calasanz (Museo del Prado).jpg",
+   "Francisco Jover y Casanova",
+   "Public domain"
+  ],
   "history": [
    "Joseph Calasanz was born in Aragon, in Spain, in 1557 and ordained a priest in 1583. He came to Rome in 1592, and was struck by the poor children of Trastevere growing up without any schooling.",
    "In 1597 he opened what is often called the first free public school in Europe, in rooms by the church of Santa Dorotea. The work grew into the Order of the Poor Clerics Regular of the Mother of God of the Pious Schools, the Piarists, devoted to teaching. Galileo was among his friends, and he sent teachers to study with him.",
@@ -1843,6 +2188,11 @@ export const saints = [
   "title": "Founder of the Passionists",
   "match": [
    "St. Paul of the Cross"
+  ],
+  "photo": [
+   "Paul de la croix.jpg",
+   "Plet philippe",
+   "Public domain"
   ],
   "history": [
    "Paolo Francesco Danei was born at Ovada, in Piedmont, in 1694, into a family of merchants. At twenty-six, after a period of retreat, he felt called to found a community devoted to the Passion of Christ, and wrote its rule in forty days of prayer.",
@@ -1869,6 +2219,11 @@ export const saints = [
   "match": [
    "St. Benedict Joseph Labre"
   ],
+  "photo": [
+   "BJLABRE1.jpg",
+   "Photo: Musaraigne",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Benedict Joseph Labre was born in 1748 in the north of France, the eldest of fifteen children of a shopkeeper. He tried to enter several monasteries, Carthusian and Trappist, and was turned away or sent away each time as unsuited.",
    "He became instead a pilgrim, walking thousands of miles in rags to the great shrines of Europe: Loreto, Assisi, Santiago, Einsiedeln, and many others. He lived on alms, gave away what he did not need, and prayed for hours before the Blessed Sacrament. In his last years he lived in Rome, sleeping in the ruins of the Colosseum, and Romans called him the beggar of the Forty Hours.",
@@ -1894,6 +2249,11 @@ export const saints = [
   "match": [
    "St. John Berchmans"
   ],
+  "photo": [
+   "Ян Берхманс.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "John Berchmans was born in 1599 at Diest, in Flanders, the son of a shoemaker. Drawn to the priesthood from childhood, he joined the Jesuits at Mechelen in 1616.",
    "He was sent to Rome to study philosophy at the Roman College. He was known for doing ordinary things with great care, and said that his greatest penance was the common life. In 1621 he fell ill with a fever and died on 13 August, at twenty-two, holding his crucifix, rosary, and rule book. He was canonized in 1888 and is a patron of altar servers and students."
@@ -1917,6 +2277,11 @@ export const saints = [
   "title": "Capuchin confessor of Padua",
   "match": [
    "St. Leopold Mandić"
+  ],
+  "photo": [
+   "San Leopoldo Mandic (3x4 cropped).jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Bogdan Mandić was born in 1866 at Herceg Novi, on the Bay of Kotor in today’s Montenegro, the twelfth child of a Croatian family. He joined the Capuchins in Italy, taking the name Leopold, and was ordained in Venice in 1890.",
@@ -1943,6 +2308,11 @@ export const saints = [
   "match": [
    "St. Giuseppe Moscati"
   ],
+  "photo": [
+   "San Giuseppe Moscati.jpg",
+   "Inviaggio",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Giuseppe Moscati was born in 1880 at Benevento and grew up in Naples, where his father was a judge. He studied medicine at the university of Naples and became a doctor at the Hospital of the Incurables and a professor and researcher, especially in physiological chemistry.",
    "He cared for the poor without charge and often left money in their prescriptions. During the eruption of Vesuvius in 1906 he helped evacuate patients from a hospital at Torre del Greco just before the roof collapsed, and he worked through the cholera epidemic of 1911. He saw his medicine as a work of faith and went to Mass daily.",
@@ -1967,6 +2337,11 @@ export const saints = [
   "title": "Redemptorist brother, patron of mothers",
   "match": [
    "St. Gerard Majella"
+  ],
+  "photo": [
+   "Герардо Майелла.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Gerard Majella was born in 1726 at Muro Lucano in Basilicata, the son of a tailor, and became a tailor himself. Turned away by the Capuchins because of his poor health, he was received in 1749 by the Redemptorists of Alphonsus Liguori as a lay brother.",
@@ -1993,6 +2368,11 @@ export const saints = [
   "match": [
    "St. Bartolo Longo"
   ],
+  "photo": [
+   "Bartolo-Longo.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Bartolo Longo was born in 1841 at Latiano in Apulia. As a law student in Naples he drifted from the faith into spiritualism, and by his own account took part in séances. With the help of friends, among them a Dominican priest, he came back to the Church and became a Dominican tertiary.",
    "Sent to manage property in the valley of Pompeii, he found the people poor and without religious instruction. He began teaching the rosary, and in 1875 brought an old painting of Our Lady of the Rosary there. With the Countess Marianna De Fusco, whom he later married, he built a great shrine for it and founded orphanages for the children of prisoners.",
@@ -2017,6 +2397,11 @@ export const saints = [
   "title": "Passionist student, patron of youth",
   "match": [
    "St. Gabriel of Our Lady of Sorrows"
+  ],
+  "photo": [
+   "Gabriel7.jpg",
+   "Passionist Fathers",
+   "Public domain"
   ],
   "history": [
    "Francesco Possenti was born in Assisi in 1838 and baptized in the same font as St. Francis. His father was a government official, and the family moved to Spoleto. A lively young man who loved dancing and the theatre, he twice promised in illness to become a religious and did not.",
@@ -2043,6 +2428,11 @@ export const saints = [
   "match": [
    "St. Nicholas of Tolentino"
   ],
+  "photo": [
+   "Ritratto di San Nicola da Tolentino.jpg",
+   "Bolognese school",
+   "Public domain"
+  ],
   "history": [
    "Nicholas was born around 1245 at Sant’Angelo in Pontano, in the Marche. Tradition says his parents had prayed for a child at the shrine of St. Nicholas in Bari. He joined the Augustinian friars as a boy.",
    "He spent the last thirty years of his life at Tolentino, preaching, hearing confessions, and visiting the sick and poor. He prayed especially for the dead, and became the patron of the souls in Purgatory. The blessed bread of St. Nicholas, given to the sick, comes from a story that Mary told him to eat bread dipped in water when he was ill.",
@@ -2068,6 +2458,11 @@ export const saints = [
   "match": [
    "St. Margaret of Cortona"
   ],
+  "photo": [
+   "Calvi J. A. Estasi di santa Margherita.jpg",
+   "Jacopo Alessandro Calvi",
+   "Public domain"
+  ],
   "history": [
    "Margaret was born in 1247 at Laviano, near Cortona. At seventeen she ran away with a young nobleman from Montepulciano and lived with him for nine years, unmarried, and they had a son. When he was murdered and she found his body, she returned home, was turned away by her father, and went with her son to Cortona.",
    "There she placed herself under the guidance of the Franciscan friars and became a tertiary, living in harsh penance and serving the sick. She founded a hospital for the poor and a confraternity to support it. She said that Christ spoke to her, and her confessor recorded her words.",
@@ -2092,6 +2487,11 @@ export const saints = [
   "title": "Mystic, Franciscan tertiary",
   "match": [
    "St. Angela of Foligno"
+  ],
+  "photo": [
+   "Angela of Foligno 1.jpg",
+   "17th-century print",
+   "Public domain"
   ],
   "history": [
    "Angela was born in Foligno, in Umbria, in 1248, into a wealthy family, and married young. She lived, by her own account, a worldly life. Around 1285 she was converted, and within a few years her mother, her husband, and her sons all died.",
@@ -2122,6 +2522,11 @@ export const saints = [
   "match": [
    "St. Clare of Montefalco"
   ],
+  "photo": [
+   "Saint Clare of Montefalco.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Clare was born at Montefalco, in Umbria, around 1268, and as a child joined her elder sister Giovanna in a small community of women living in prayer and penance. The community later took the Augustinian rule, and Clare became its abbess when Giovanna died in 1291.",
    "She was known for her wisdom and her devotion to the Passion, and theologians and churchmen came to consult her. She said that Christ had told her he had planted his cross in her heart.",
@@ -2146,6 +2551,11 @@ export const saints = [
   "title": "Capuchin Poor Clare abbess and mystic",
   "match": [
    "St. Veronica Giuliani"
+  ],
+  "photo": [
+   "Verónica Giuliani.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Orsola Giuliani was born in 1660 at Mercatello sul Metauro, in the Marche. Against her father’s wishes she entered the monastery of the Capuchin Poor Clares at Città di Castello in 1677, taking the name Veronica.",
@@ -2172,6 +2582,11 @@ export const saints = [
   "match": [
    "St. Rose of Viterbo"
   ],
+  "photo": [
+   "Santarosaviterbo.gif",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Rose was born in Viterbo around 1233 into a poor family. After a serious illness as a child she joined the Franciscan Third Order and began preaching in the streets, calling the people to penance and loyalty to the pope at a time when Viterbo was held by the emperor Frederick II.",
    "She and her family were exiled from the city. She foretold the emperor’s death, which came in December 1250, and returned to Viterbo. She asked to enter a Poor Clare convent there but was refused because she had no dowry. She died young, around 1251, and was canonized in 1457."
@@ -2195,6 +2610,11 @@ export const saints = [
   "title": "Mystic, servant of the sick",
   "match": [
    "St. Catherine of Genoa"
+  ],
+  "photo": [
+   "Saint Catherine of Genoa. Painting..jpg",
+   "Denys3200",
+   "CC BY-SA 4.0"
   ],
   "history": [
    "Caterina Fieschi was born in Genoa in 1447 into one of the city’s great families. At sixteen she was married to Giuliano Adorno, a man of careless and violent life, and for years she was deeply unhappy.",
@@ -2225,6 +2645,11 @@ export const saints = [
   "match": [
    "St. Catherine of Bologna"
   ],
+  "photo": [
+   "Saint Catherine of Bologna with Three Donors by the Master of the Baroncelli Portraits.jpg",
+   "Master of the Baroncelli Portraits",
+   "Public domain"
+  ],
   "history": [
    "Caterina de’ Vigri was born in Bologna in 1413 and grew up as a lady-in-waiting at the court of the Este in Ferrara, where she received a fine education. At fourteen she left the court and joined a community of women in Ferrara that later became a convent of Poor Clares.",
    "In 1456 she was sent back to Bologna to found a new convent, Corpus Domini, and was its first abbess. She painted, played music, and wrote The Seven Spiritual Weapons, a book of advice on the spiritual life.",
@@ -2254,6 +2679,11 @@ export const saints = [
   "match": [
    "St. Catherine de’ Ricci"
   ],
+  "photo": [
+   "Catherine-de-ricci.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Alessandra de’ Ricci was born in Florence in 1522 into a merchant family. At thirteen she entered the Dominican convent of San Vincenzo in Prato, taking the name Catherine, and became its prioress while still young.",
    "For about twelve years, every week from Thursday noon to Friday afternoon, she was said to relive the Passion of Christ in ecstasy, and crowds came to see her until the sisters asked for prayers to stop it. She was a capable administrator and corresponded with leading figures of her time, among them Philip Neri.",
@@ -2278,6 +2708,11 @@ export const saints = [
   "title": "Carmelite mystic of Florence",
   "match": [
    "St. Mary Magdalene de’ Pazzi"
+  ],
+  "photo": [
+   "Santa Madalena de Pazzi, séc. XVII - Josefa de Óbidos (MNAA, 208 Min.).png",
+   "Josefa de Óbidos",
+   "Public domain"
   ],
   "history": [
    "Caterina de’ Pazzi was born in Florence in 1566, into one of the city’s noblest families. At sixteen she entered the Carmelite convent of Santa Maria degli Angeli, taking the name Mary Magdalene.",
@@ -2304,6 +2739,11 @@ export const saints = [
   "match": [
    "St. Agnes of Montepulciano"
   ],
+  "photo": [
+   "Sant'Agnese Segni, 1507, 01 (cropped).jpg",
+   "Sailko",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Agnes Segni was born in 1268 near Montepulciano in Tuscany, and as a girl joined a community of women there known from their coarse habit as the Sisters of the Sack. She became abbess of a new convent at Proceno while still very young.",
    "In 1306 the people of Montepulciano called her home, and she founded a convent there under the Dominican rule. Stories of her visions and miracles spread widely. She died on 20 April 1317 and was canonized in 1726."
@@ -2327,6 +2767,11 @@ export const saints = [
   "title": "Dominican, archbishop of Florence",
   "match": [
    "St. Antoninus of Florence"
+  ],
+  "photo": [
+   "Sant'antonino pierozzi (cropped).jpg",
+   "Sailko",
+   "CC BY-SA 4.0"
   ],
   "history": [
    "Antonino Pierozzi was born in Florence in 1389, the son of a notary. He joined the Dominicans of the reform movement at Fiesole and became prior of several houses. As vicar of the reformed Dominicans he helped establish the convent of San Marco in Florence, rebuilt with the support of Cosimo de’ Medici and painted by Fra Angelico.",
@@ -2353,6 +2798,11 @@ export const saints = [
   "match": [
    "St. Zita"
   ],
+  "photo": [
+   "Lille Hospice comt Vuez Ste Zite.JPG",
+   "Arnould de Vuez",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Zita was born at Monte Sagrati, near Lucca, around 1212 into a poor family. At twelve she went to work as a servant in the house of the Fatinelli, wealthy weavers of Lucca, and stayed with them for the rest of her life.",
    "She worked hard, prayed, and gave food to the poor, at first mistrusted by the other servants and by her employers, and in the end trusted with the running of the house. A well-known story says that when her master caught her carrying bread out to the poor, the bread in her apron had turned into flowers. She died on 27 April 1272 and was canonized in 1696."
@@ -2377,6 +2827,11 @@ export const saints = [
   "match": [
    "St. Galgano"
   ],
+  "photo": [
+   "Pietro di giovanni d'ambrogio, adorazione dei pastori tra i ss. galgano e agostino, da. agostino, 12.JPG",
+   "Sailko",
+   "CC BY 3.0"
+  ],
   "history": [
    "Galgano Guidotti was born in 1148 at Chiusdino, south of Siena. As a young knight he lived a violent and worldly life. His legend says that St. Michael the Archangel appeared to him in visions and led him to the hill of Montesiepi.",
    "The legend says he gave up his life as a knight and, as a sign, drove his sword into the rock, where it stuck like a cross. He lived there as a hermit for less than a year and died on 3 December 1181. He was canonized in 1185, one of the first saints for whom a formal canonization process survives."
@@ -2400,6 +2855,11 @@ export const saints = [
   "title": "Founder of the Ursulines",
   "match": [
    "St. Angela Merici"
+  ],
+  "photo": [
+   "Saint Angela Merici.jpg",
+   "Pietro Calzavacca",
+   "Public domain"
   ],
   "history": [
    "Angela Merici was born in 1474 at Desenzano on Lake Garda. Orphaned young, she joined the Franciscan Third Order and devoted herself to teaching girls the faith, convinced that families and society would be renewed through the education of women.",
@@ -2426,6 +2886,11 @@ export const saints = [
   "match": [
    "St. Joseph Cottolengo"
   ],
+  "photo": [
+   "Giuseppe Benedetto Cottolengo.jpg",
+   "Agostino Cottolengo",
+   "Public domain"
+  ],
   "history": [
    "Joseph Benedict Cottolengo was born in 1786 at Bra, in Piedmont, the eldest of twelve children, and was ordained a priest in 1811. As a canon in Turin he was shaken by the death of a sick pregnant woman, a traveller, whom the hospitals had refused.",
    "In 1832 he opened the Little House of Divine Providence in the Valdocco district of Turin, for the sick and disabled whom no one else would take. He trusted entirely in Providence, keeping no accounts and no reserves, and the work grew into a city within the city. He founded religious congregations of men and women to serve in it.",
@@ -2450,6 +2915,11 @@ export const saints = [
   "title": "Priest, teacher of priests, apostle of prisoners",
   "match": [
    "St. Joseph Cafasso"
+  ],
+  "photo": [
+   "Giuseppe Cafasso.jpg",
+   "Enrico Reffo",
+   "Public domain"
   ],
   "history": [
    "Joseph Cafasso was born in 1811 at Castelnuovo d’Asti, the same village as John Bosco, and was ordained in 1833. He taught moral theology at the Institute of St. Francis of Assisi in Turin, a college for young priests, and became its rector.",
@@ -2480,6 +2950,11 @@ export const saints = [
   "match": [
    "St. Homobonus"
   ],
+  "photo": [
+   "Omobono lianori.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Homobonus Tucenghi was a tailor and cloth merchant of Cremona. Married and successful in business, he was known for his honesty and for giving generously to the poor, and he worked to make peace between the city’s factions.",
    "He died on 13 November 1197 while kneeling at Mass in the church of Sant’Egidio. The people of Cremona and their bishop pressed for his canonization, and Innocent III declared him a saint in 1199, unusually fast, and unusually for a married layman who had stayed in his trade."
@@ -2504,6 +2979,11 @@ export const saints = [
   "match": [
    "St. Roch"
   ],
+  "photo": [
+   "Saint Roch MET EP14.jpg",
+   "Francesco Francia",
+   "CC0"
+  ],
   "history": [
    "Roch was born at Montpellier in the south of France. Historians place his life in the 14th century, though the dates are uncertain. His legend, written down in the following century, says that he gave away his inheritance and set out on pilgrimage to Rome, and that in plague-stricken Italian towns, Acquapendente among them, he nursed the sick and healed many by making the sign of the cross.",
    "He caught the plague himself and withdrew into a forest to die, where a dog brought him bread each day until he recovered. Returning home, he was taken for a spy and imprisoned, and died in prison unrecognized. He became one of the saints most called on against plague, and is shown with a pilgrim’s staff, a sore on his leg, and his dog."
@@ -2527,6 +3007,11 @@ export const saints = [
   "title": "Founder of the Vallombrosans",
   "match": [
    "St. John Gualberto"
+  ],
+  "photo": [
+   "Santa Trinita, Neri di bicci, San giovanni gualberto (dettaglio)2.jpg",
+   "Unknown author",
+   "CC BY 2.5"
   ],
   "history": [
    "John Gualbert was born in Florence around 985 into a noble family. When his brother Ugo was murdered, he set out for revenge. He found the killer in Florence, but it was Good Friday, and when the man begged for mercy with his arms spread like a cross, John forgave him. Praying afterward at the church of San Miniato, he saw the crucifix bow its head to him.",
@@ -2553,6 +3038,11 @@ export const saints = [
   "match": [
    "St. Ubald of Gubbio"
   ],
+  "photo": [
+   "UbaldoGubbio.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Ubald Baldassini was born in Gubbio, in Umbria, around 1084, into a noble family. Orphaned young, he was raised by his uncle, the bishop, became a canon of the cathedral, and was ordained around 1114. He reformed the life of the cathedral clergy.",
    "Around 1129 the people of Gubbio obtained him as their bishop. He was known for his gentleness and patience, and for his courage: tradition says that in 1155 he went out to meet Frederick Barbarossa and persuaded him to spare Gubbio. He died in 1160, after two years of painful illness, and was canonized in 1192."
@@ -2576,6 +3066,11 @@ export const saints = [
   "title": "Greek abbot, founder of Grottaferrata",
   "match": [
    "St. Nilus of Rossano"
+  ],
+  "photo": [
+   "San Nicodemo - Ritratto San Nilo.jpg",
+   "GJo",
+   "Public domain"
   ],
   "history": [
    "Nilus was born in 910 at Rossano in Calabria, then part of the Byzantine world, into a Greek-speaking family. For a time he was married and had a daughter. After a serious illness he became a monk of the Byzantine tradition and spent many years as a hermit and abbot in Calabria, the great figure of Italo-Greek monasticism.",
@@ -2601,6 +3096,11 @@ export const saints = [
   "match": [
    "St. Bruno"
   ],
+  "photo": [
+   "Nicolas Mignard-Saint Bruno.jpg",
+   "Nicolas Mignard",
+   "Public domain"
+  ],
   "history": [
    "Bruno was born in Cologne around 1030 and became a canon and a celebrated teacher at the cathedral school of Reims, where one of his pupils was the future Pope Urban II. After a clash with a corrupt archbishop, he left to seek a life of solitude.",
    "In 1084, with six companions, he founded a hermitage in the mountains of the Chartreuse, near Grenoble, which gave its name to the Carthusians. In 1090 Urban II called him to Rome as an adviser. Bruno soon asked leave to withdraw again, and the Norman count Roger gave him land in the forests of Calabria, where he founded a new hermitage."
@@ -2624,6 +3124,11 @@ export const saints = [
   "title": "Hermit, founder of Montevergine",
   "match": [
    "St. William of Vercelli"
+  ],
+  "photo": [
+   "StWilliam-FounderSaint.jpg",
+   "Giuseppe Prinzi",
+   "Public domain"
   ],
   "history": [
    "William was born in 1085 into a noble family of Vercelli in Piedmont. Orphaned young, he went as a pilgrim to Santiago de Compostela, wearing an iron band around his body. Setting out next for Jerusalem, he reached southern Italy, where he was beaten and robbed, and took it as a sign that God wanted him to stay.",
@@ -2649,6 +3154,11 @@ export const saints = [
   "match": [
    "The martyrs of Otranto"
   ],
+  "photo": [
+   "Otranto cathedral martyrs.jpg",
+   "Laurent Massoptier",
+   "CC BY 2.0"
+  ],
   "history": [
    "In the summer of 1480 an Ottoman army under Gedik Ahmed Pasha landed in Apulia and besieged Otranto, at the heel of Italy. The city fell after about two weeks.",
    "According to the traditional account, the surviving men of the city were told to renounce Christianity, and led by an old tailor, Antonio Primaldo, they refused. On 14 August 1480 some 800 of them were beheaded on a hill outside the city. The Ottomans held Otranto until 1481. Benedict XVI recognized the martyrdom, and Pope Francis canonized Antonio Primaldo and his companions on 12 May 2013."
@@ -2672,6 +3182,11 @@ export const saints = [
   "title": "Carmelite friar, bishop of Fiesole",
   "match": [
    "St. Andrew Corsini"
+  ],
+  "photo": [
+   "Guido Reni 039.jpg",
+   "Guido Reni",
+   "Public domain"
   ],
   "history": [
    "Andrew Corsini was born in Florence on 30 November 1302 into the noble Corsini family. He lived a wild youth until a rebuke from his mother sent him to the church of the Carmine, where he resolved to join the Carmelite friars.",
@@ -2697,6 +3212,11 @@ export const saints = [
   "match": [
    "St. Peter of Verona"
   ],
+  "photo": [
+   "SaintPeterTheMartyr.JPG",
+   "Pedro Berruguete",
+   "Public domain"
+  ],
   "history": [
    "Peter was born in Verona in 1205 into a family that may have sympathized with the Cathar heresy. As a student in Bologna he met St. Dominic and joined the Dominicans. He became a celebrated preacher across northern Italy and was appointed inquisitor in Lombardy.",
    "On 6 April 1252, on the road from Como to Milan, he was attacked by an assassin hired by heretics and struck on the head with a billhook; tradition says he wrote the first words of the Creed in his own blood as he died. He was canonized eleven months later, in 1253, the fastest canonization in history."
@@ -2720,6 +3240,11 @@ export const saints = [
   "title": "Cardinal, bishop of Bergamo and Padua",
   "match": [
    "St. Gregory Barbarigo"
+  ],
+  "photo": [
+   "Ermanno Stroiffi - Portrait of Gregorio Barbarigo.jpg",
+   "Ermanno Stroiffi",
+   "Public domain"
   ],
   "history": [
    "Gregorio Barbarigo was born in Venice in 1625 into a patrician family. As a young man he accompanied the Venetian envoy to the peace congress of Münster, where he met the papal nuncio, the future Pope Alexander VII, who encouraged him toward the priesthood.",
@@ -2746,6 +3271,11 @@ export const saints = [
   "match": [
    "St. Anselm of Lucca"
   ],
+  "photo": [
+   "Sant' Anselmo.jpg",
+   "Francesco Borgani",
+   "Public domain"
+  ],
   "history": [
    "Anselm was born in 1036 and was the nephew of another Anselm, bishop of Lucca, who became Pope Alexander II. In 1073 he succeeded his uncle as bishop of Lucca.",
    "He was a close ally of Pope Gregory VII in the Investiture Controversy, the struggle over whether emperors could appoint bishops, and the spiritual adviser of Countess Matilda of Canossa. When he tried to reform the canons of his cathedral, they rebelled, and the emperor Henry IV’s party drove him out of Lucca. He compiled an important collection of Church law. He died in Mantua on 18 March 1086."
@@ -2769,6 +3299,11 @@ export const saints = [
   "title": "Greek pilgrim, patron of Trani",
   "match": [
    "St. Nicholas the Pilgrim"
+  ],
+  "photo": [
+   "San Nicola Pellegrino.jpg",
+   "Pitichinaccio",
+   "Public domain"
   ],
   "history": [
    "Nicholas was born in 1075 at Steiri in Boeotia, Greece, and grew up a shepherd. He repeated the prayer Kyrie eleison, Lord have mercy, without ceasing, which made people think him mad; even the monks of Hosios Loukas sent him away.",
@@ -2794,6 +3329,11 @@ export const saints = [
   "match": [
    "St. Cathal (Cataldo)"
   ],
+  "photo": [
+   "Desciption- Statue of St. Cataldo bishop (Taranto) (Taranto).jpg",
+   "Asia",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Cataldus, or Cathal, was an Irish monk of the 7th century, born in Munster, who studied and taught at the monastic school of Lismore. He is believed to have been consecrated a bishop in Ireland.",
    "Tradition says he went on pilgrimage to Jerusalem and, on the way home, was shipwrecked near Taranto in southern Italy. The people asked him to lead their church, and he became their bishop. Many miracles were later credited to him, among them protection from plague and floods."
@@ -2818,6 +3358,11 @@ export const saints = [
   "match": [
    "St. Conrad Confalonieri"
   ],
+  "photo": [
+   "San Corado nella Cattedrale di Noto.jpg",
+   "Sailko",
+   "CC BY 2.5"
+  ],
   "history": [
    "Conrad Confalonieri was born into one of the leading families of Piacenza, perhaps at Calendasco, and married young. The story told of him is that, while hunting, he had brush set alight to drive out game, and the fire spread and destroyed fields and woods. An innocent man was accused and condemned, and Conrad confessed, paid for the damage with his fortune, and, with his wife’s agreement, they both entered religious life.",
    "He became a Franciscan tertiary and, after a pilgrimage, settled in Sicily, where he lived for about forty years as a hermit near Noto, in prayer and penance. He died on 19 February 1351. Leo X allowed his cult at Noto in 1515."
@@ -2841,6 +3386,11 @@ export const saints = [
   "title": "First king of Hungary",
   "match": [
    "St. Stephen of Hungary"
+  ],
+  "photo": [
+   "Portrayal of Stephen I, King of Hungary on the coronation pall.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Stephen was born in Esztergom and became the last grand prince of the Hungarians in 997 and the first king of Hungary in 1000 or 1001, crowned with a crown sent by Pope Sylvester II. He set up archbishoprics, bishoprics and Benedictine monasteries, so that the Church in Hungary grew up independent of the prelates of the Holy Roman Empire.",
@@ -2871,6 +3421,11 @@ export const saints = [
    "St. Zeno",
    "St. Zeno of Verona"
   ],
+  "photo": [
+   "San Zeno che ride - San Zeno - Verona 2016 (3).jpg",
+   "José Luiz",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Zeno came from Mauretania in North Africa and became the eighth bishop of Verona in the fourth century. His sermons survive, and through them we know a pastor who preached on baptism and charity, reformed the agape meal and forbade loud wailing at funerals. Tradition says he built the first basilica of Verona, near the site of the present cathedral.",
    "His church in its present place was endowed in the early ninth century by Charlemagne and his son Pepin, King of Italy, and on 21 May 807 his relics were moved to a new marble crypt. Verona still keeps that day as a second feast besides 12 April. He is often shown with a fish hanging from his crozier."
@@ -2895,6 +3450,11 @@ export const saints = [
   "match": [
    "St. Apollinaris"
   ],
+  "photo": [
+   "Saint Apollenaris.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "The Roman Martyrology describes Apollinaris as a bishop who, according to tradition, spread the riches of Christ among the nations and honoured the Church of Classe near Ravenna by a glorious martyrdom. His legend makes him a Syrian from Antioch, sent by St. Peter, who was beaten and driven out many times and died of his wounds at Classe after foretelling that the Church would triumph.",
    "His cult spread early: Popes Symmachus and Honorius I encouraged it in Rome, and King Clovis dedicated a church to him near Dijon. His memorial in the General Roman Calendar is 20 July. Ravenna and the older calendar keep 23 July, which is now the feast of St. Bridget of Sweden."
@@ -2918,6 +3478,11 @@ export const saints = [
   "title": "Martyr of Bologna",
   "match": [
    "St. Vitalis"
+  ],
+  "photo": [
+   "Saints Vitalis and Agricola.jpg",
+   "Petr Vodička",
+   "CC BY-SA 4.0"
   ],
   "history": [
    "Vitalis and Agricola are the first martyrs of Bologna, said to have died about 304 in the persecution of Diocletian. In the legend Vitalis was the slave of Agricola, a Christian citizen who brought him to the faith, and the two became deeply attached. Vitalis suffered first, in the amphitheatre.",
@@ -2947,6 +3512,11 @@ export const saints = [
   "match": [
    "St. Agricola"
   ],
+  "photo": [
+   "Saints Vitalis and Agricola.jpg",
+   "Petr Vodička",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Agricola was a Christian citizen of Bologna who, according to the legend, converted his slave Vitalis. After Vitalis was executed in the amphitheatre, the authorities tortured Agricola but could not make him give up his faith, and he was crucified. Their death is placed about 304, in the persecution of Diocletian.",
    "Their story rests on the writings of St. Ambrose, who was present when Bishop Eusebius of Bologna found the martyrs’ relics in 392 or 393 and reburied them. Ambrose carried part of the relics, the blood, and the nails of the martyrdom to Florence, where he preached on the occasion."
@@ -2975,6 +3545,11 @@ export const saints = [
   "match": [
    "St. Zenobius"
   ],
+  "photo": [
+   "Monte di giovanni detto del fora, mosaico di san zanobi benedicente, 1505-05 (cropped).JPG",
+   "Sailko",
+   "CC BY 3.0"
+  ],
   "history": [
    "Zenobius is honoured as the first bishop of Florence. Born to a noble Florentine family, he became known to St. Ambrose as a preacher, in the later fourth century. Legends of his miracles, especially the raising of dead children, made him one of the city’s best-loved patrons.",
    "He was first buried in the basilica of San Lorenzo. In the ninth century Bishop Andrea moved his body to the cathedral of Santa Reparata, on whose site the present cathedral was built. Tradition says that as the bier passed the Baptistery it touched a dead elm, which burst into leaf in the middle of winter; a column near the Baptistery recalls it."
@@ -2998,6 +3573,11 @@ export const saints = [
   "title": "Bishop and patron of Bologna",
   "match": [
    "St. Petronius"
+  ],
+  "photo": [
+   "Ubaldo Gandolfi - Saint Petronius of Bologna.jpg",
+   "Ubaldo Gandolfi",
+   "Public domain"
   ],
   "history": [
    "Petronius was elected bishop of Bologna about 432. He built the church of Santo Stefano, laid out in imitation of the shrines on Golgotha and over the Holy Sepulchre in Jerusalem, so that the people of Bologna could make a pilgrimage at home.",
@@ -3023,6 +3603,11 @@ export const saints = [
   "match": [
    "St. Geminianus"
   ],
+  "photo": [
+   "Saint Geminianus.jpg",
+   "Simone Martini",
+   "Public domain"
+  ],
   "history": [
    "Geminianus was bishop of Modena in the fourth century and took part in the council St. Ambrose held at Milan in 390. He probably died on 31 January 397. Already in the fifth century a church had been built over his tomb, outside the old Roman town.",
    "When the present cathedral was raised over it, his body was moved and recognized in 1106 before Pope Paschal II and Matilda of Canossa, and recognized again by Pope Lucius III on 12 July 1184."
@@ -3046,6 +3631,11 @@ export const saints = [
   "title": "Bishop of Como",
   "match": [
    "St. Abundius"
+  ],
+  "photo": [
+   "Gemonio San Pietro 12.JPG",
+   "Torsade de Pointes",
+   "CC0"
   ],
   "history": [
    "Abundius was born at Thessalonica and became the fourth bishop of Como around 448. He was at the Council of Constantinople in 448, and at Chalcedon in 451 he represented Pope Leo the Great and took an active part against the Eutychian heresy. In 452 he took part in the Council of Milan against the same error. He is one of those to whom the Te Deum has been attributed."
@@ -3074,6 +3664,11 @@ export const saints = [
   "match": [
    "St. Eustorgius"
   ],
+  "photo": [
+   "Sant Eustorgio di Milano.jpg",
+   "A ntv",
+   "CC BY-SA 3.0"
+  ],
   "history": [
    "Eustorgius was bishop of Milan from 343 to about 349. Tradition says he went to Constantinople to have his election confirmed by the emperor, who gave him the relics of the Magi, and that he brought them back to Milan. His cult in the city was strong, with five churches dedicated to him by the fourteenth century.",
    "He was perhaps buried in the cemetery outside the Roman walls on the road to Pavia, where the basilica named after him now stands."
@@ -3098,6 +3693,11 @@ export const saints = [
   "match": [
    "St. Gervasius",
    "St. Protasius"
+  ],
+  "photo": [
+   "Gervaseandprotase.jpg",
+   "Vies de saints, Paris (BnF Français 185)",
+   "Public domain"
   ],
   "history": [
    "Gervasius and Protasius are martyrs of Milan, probably of the second century. Their later acts make them twin sons of martyrs, but those acts are of uncertain date. What is certain is that in 386 St. Ambrose found their bodies in Milan and placed them under the altar of his new basilica.",
@@ -3124,6 +3724,11 @@ export const saints = [
    "St. John and St. Paul",
    "Sts. John and Paul of Rome"
   ],
+  "photo": [
+   "Augustins - Martirio di San Giovanni e San Paolo - Giovanni Francesco Barbieri, Il Guercino - 2004 1 53.jpg",
+   "Guercino (photo: Didier Descouens)",
+   "Public domain"
+  ],
   "history": [
    "John and Paul were Roman martyrs put to death on 26 June under Julian the Apostate (361–363); the exact year is uncertain. Already in the fifth century their tomb was venerated in rooms of an ancient house on the Caelian Hill.",
    "In the later fourth century the senator Byzantius and his son Pammachius, a friend of St. Jerome, turned that house into a Christian basilica, recorded as the titulus Byzantii and later the titulus Pammachii. The church kept the memory of the two martyrs, who were named in the Roman Canon of the Mass."
@@ -3149,6 +3754,11 @@ export const saints = [
    "St. Nereus",
    "St. Achilleus"
   ],
+  "photo": [
+   "Nereusachilleusdomitilla rubens.jpg",
+   "Peter Paul Rubens",
+   "Public domain"
+  ],
   "history": [
    "Nereus and Achilleus were Roman martyrs buried in the Catacomb of Domitilla on the Via Ardeatina. The oldest account of them is an inscription by Pope Damasus, which tells how the two, as soldiers, threw down their arms and were martyred for Christ.",
    "A basilica was built over their grave in the later fourth century. It was abandoned in the ninth century and found again by Giovanni Battista de Rossi in 1874; one of the columns of its altar canopy shows the beheading of a martyr, carved with the name of Achilleus. Their feast is 12 May."
@@ -3172,6 +3782,11 @@ export const saints = [
   "title": "Roman martyrs",
   "match": [
    "Sts. Primus and Felician"
+  ],
+  "photo": [
+   "Felicianusandprimus.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Primus and Felician were martyrs buried at the fourteenth milestone of the Via Nomentana, near Nomentum, the present Mentana. The Martyrologium Hieronymianum lists them on 9 June, which remains their feast. Their legend makes them brothers who served the poor and were beheaded in old age."
@@ -3202,6 +3817,11 @@ export const saints = [
    "Sts. Hermagoras and Fortunatus",
    "St. Fortunatus"
   ],
+  "photo": [
+   "Hermagoras and Fortunatus.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Hermagoras is held to be the first bishop of Aquileia. Tradition says St. Mark chose him to lead the young Christian community there and St. Peter consecrated him, and that he and his deacon Fortunatus were beheaded. Historians think he was probably a bishop or lector of the later third or early fourth century, and that the apostolic origin was added later.",
    "Their feast, 12 July, is recorded in the Roman Martyrology and in the Church of Aquileia. They are venerated across Friuli, Slovenia and Carinthia, where Hermagoras is known as Mohor."
@@ -3225,6 +3845,11 @@ export const saints = [
   "title": "Virgin martyr of Padua",
   "match": [
    "St. Justina"
+  ],
+  "photo": [
+   "Saint Justina of Padua MET DT236982.jpg",
+   "Bartolomeo Montagna",
+   "CC0"
   ],
   "history": [
    "Justina is the martyr of Padua. Her cult is early: in the sixth century the Paduans dedicated a church to her, and she appears among the virgin martyrs in the mosaics of Sant’Apollinare Nuovo in Ravenna and of the Euphrasian Basilica in Poreč. In the seventh century Venantius Fortunatus urged travellers to visit her relics at Padua.",
@@ -3250,6 +3875,11 @@ export const saints = [
   "match": [
    "St. Praxedes"
   ],
+  "photo": [
+   "SaintPraxedisJohannesVermeerPainting.jpg",
+   "Attributed to Johannes Vermeer",
+   "Public domain"
+  ],
   "history": [
    "Tradition makes Praxedes the daughter of Pudens, the Roman Christian named by St. Paul in 2 Timothy 4:21, and sister of Pudentiana. With her sister she cared for the poor and for persecuted Christians, hid them in her house, visited them in prison and buried the martyrs. She is said to have been buried with her father in the Catacomb of Priscilla on the Via Salaria.",
    "Her veneration began in the fourth century, and she is named in the seventh-century guides to the martyrs’ graves. Her feast is 21 July."
@@ -3273,6 +3903,11 @@ export const saints = [
   "title": "Roman virgin",
   "match": [
    "St. Pudentiana"
+  ],
+  "photo": [
+   "Pudentiana, detail of a mosaic in Santa Pudenziana.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "According to her acts, Pudentiana was a Roman virgin of the early Church, daughter of St. Pudens and sister of Praxedes. With her sister and Pope Pius I she is said to have set up a baptistery in their father’s house, and she died at sixteen and was buried beside him in the Catacomb of Priscilla.",
@@ -3302,6 +3937,11 @@ export const saints = [
   "match": [
    "St. Pudens"
   ],
+  "photo": [
+   "Menaion icon (17 c., TsAK) - April - 24 Pudens.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Pudens is a Roman Christian named by St. Paul in 2 Timothy 4:21. Tradition makes him a senator who was baptized by St. Peter, a guest in his parents’ house, and the father of Novatus and Timotheus and, in legend, of Praxedes and Pudentiana. It says he was martyred under Nero and buried in the Catacomb of Priscilla on the Via Salaria.",
    "The acts of the synod of Pope Symmachus in 499 record a titulus Pudentis, a church also known as the ecclesia Pudentiana."
@@ -3325,6 +3965,11 @@ export const saints = [
   "title": "Roman martyr",
   "match": [
    "St. Sabina"
+  ],
+  "photo": [
+   "Saint Sabina of Rome. Coloured etching. Wellcome V0033336.jpg",
+   "Wellcome Collection",
+   "CC BY 4.0"
   ],
   "history": [
    "Sabina was a wealthy Roman widow, according to her legend, who came to the faith through the example of her Syrian slave Serapia. When Serapia was denounced and beheaded, Sabina buried her in the family tomb. She was then accused herself and martyred in Rome, around 126. Her memory is kept on 29 August."
@@ -3353,6 +3998,11 @@ export const saints = [
   "match": [
    "St. Julia"
   ],
+  "photo": [
+   "Gabriel Max 1866 St Julia.jpg",
+   "Gabriel von Max",
+   "Public domain"
+  ],
   "history": [
    "Julia was a Christian of Carthage, according to her story, who was sold as a slave after the Vandal conquest and died for her faith on Corsica, being crucified at Cap Corse. Her story survives only late, but her feast day, the place of martyrdom and the history of her relics form a consistent tradition. She and St. Devota are the patron saints of Corsica, and her feast is 22 May."
   ],
@@ -3380,6 +4030,11 @@ export const saints = [
   "match": [
    "St. Christina of Bolsena"
   ],
+  "photo": [
+   "Ravensburg St Christina Hl Christina.jpg",
+   "Moriz Schlachter (photo: Andreas Praefcke)",
+   "Public domain"
+  ],
   "history": [
    "Christina is venerated as a virgin martyr of the third century. Her life is poorly attested, and some versions of her legend place her at Tyre in Phoenicia. At Bolsena, though, excavations found catacombs with an early church and the tomb of a female martyr, and inscriptions show that a martyr named Christina was already honoured there as a saint by the end of the fourth century. A sixth-century mosaic in Sant’Apollinare Nuovo in Ravenna shows a St. Christina among the procession of virgins.",
    "The 1969 revision removed her from the General Roman Calendar, because nothing is known of her apart from her name and her burial at Bolsena, but the Roman Martyrology still lists her: “At Bolsena in Tuscany, Saint Christina, Virgin and Martyr.”"
@@ -3403,6 +4058,11 @@ export const saints = [
   "title": "Father of John the Baptist",
   "match": [
    "St. Zechariah"
+  ],
+  "photo": [
+   "Ribera - Saint Zacharie, 1634, 1847.3 (cropped).jpg",
+   "Jusepe de Ribera",
+   "Public domain"
   ],
   "history": [
    "Zechariah was a Jewish priest of the course of Abia in the days of King Herod, husband of Elizabeth, a relative of the Virgin Mary. The Gospel of Luke tells how the angel Gabriel announced to him in the Temple that his wife, though old, would bear a son, how he was struck dumb for doubting, and how his speech returned when he named the child John. His song of praise, the Benedictus (Luke 1:67–79), is sung every morning in the Church’s prayer.",
@@ -3428,6 +4088,11 @@ export const saints = [
   "match": [
    "St. Longinus"
   ],
+  "photo": [
+   "Bernini Hl. Longinus Petersdom.jpg",
+   "Gian Lorenzo Bernini",
+   "Copyrighted free use"
+  ],
   "history": [
    "Longinus is the name tradition gives to the Roman soldier who pierced the side of Jesus with a lance on the cross, as told in the Gospel of John. The name first appears in the apocryphal Gospel of Nicodemus. Some versions identify him with the centurion who said that Jesus was the Son of God, and later legend says he became a Christian after the Crucifixion.",
    "The Roman Martyrology remembers him on 16 October, without calling him a martyr: “At Jerusalem, commemoration of Saint Longinus, who is venerated as the soldier opening the side of the crucified Lord with a lance.” Before 1969 his day in the Roman Rite was 15 March."
@@ -3451,6 +4116,11 @@ export const saints = [
   "title": "Bishop and martyr, patron of Anagni",
   "match": [
    "St. Magnus of Anagni"
+  ],
+  "photo": [
+   "Cattedrale di Anagni - 4211OP7478.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Magnus, called Magnus of Trani or of Anagni, is venerated as patron of Anagni in Lazio, together with St. Secundina. The Roman Martyrology of 1583 called him bishop and martyr of Anagni; the revised Martyrology classes him as a martyr of Lazio, of Fabrateria Vetus. Legend also ties him to the church of Santi Michele e Magno in Rome.",
@@ -3476,6 +4146,11 @@ export const saints = [
   "match": [
    "St. Rufinus"
   ],
+  "photo": [
+   "Saint Rufinus - San Rufino - Assisi 2016.jpg",
+   "José Luiz",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "According to legend Rufinus was the first bishop of Assisi and a martyr. He came from Anatolia with his son to preach, converted Assisi, and was arrested by the proconsul Aspasius, tortured and drowned in the Chiascio river near Costano. The sources are an eleventh-century sermon of St. Peter Damian and a fourteenth-century Passio, and his acts are considered legendary. He may be the same as the bishop of the Marsi named in the Roman Martyrology on 11 August.",
    "His body was buried near where it was found, and, according to Peter Damian, moved to Assisi in the eighth century."
@@ -3499,6 +4174,11 @@ export const saints = [
   "title": "Bishop and patron of Trent",
   "match": [
    "St. Vigilius"
+  ],
+  "photo": [
+   "Vigilius and companions-Naurizio.JPG",
+   "Paolo Naurizio",
+   "Public domain"
   ],
   "history": [
    "Vigilius was chosen bishop of Trent in 380, probably consecrated by St. Ambrose or by Valerian of Aquileia, and Ambrose treated him with fatherly care. He worked to bring Arians and pagans to the Nicene faith and is said to have founded thirty parishes. In 397 three missionaries sent by Ambrose to help him, Sisinnius, Martyrius and Alexander, were killed at Sanzeno; Vigilius forgave their killers and sent their relics to St. John Chrysostom and to Milan.",
@@ -3528,6 +4208,11 @@ export const saints = [
   "match": [
    "St. Ursus"
   ],
+  "photo": [
+   "UrsusofAosta.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Ursus was an evangelist of the sixth century, once thought to be Irish, whom historians now place as a native of the Aosta Valley. He became a monk at the abbey of San Giusto in Aosta and archdeacon to Bishop Jucundus. He built the church of San Lorenzo, which became the collegiate church of Sant’Orso, and opposed Arianism.",
    "The Fiera di Sant’Orso is held in Aosta every year on 30 and 31 January, just before his feast."
@@ -3551,6 +4236,11 @@ export const saints = [
   "title": "Bishop and patron of Aosta",
   "match": [
    "St. Gratus"
+  ],
+  "photo": [
+   "Gratusofaosta.jpg",
+   "Unknown author",
+   "Public domain"
   ],
   "history": [
    "Gratus was a priest when he signed the acts of the synod of Milan in 451, representing Bishop Eustasius of Aosta, in the letter to Pope Leo the Great condemning the heresy of Eutyches. He became bishop of Aosta after 451, and around 470 presided over the translation of relics in the city, including those of Innocent, a martyr of the Theban Legion.",
@@ -3576,6 +4266,11 @@ export const saints = [
   "match": [
    "St. Cyriacus"
   ],
+  "photo": [
+   "Diego de Borgraf - St. Judas Cyriacus.jpg",
+   "Diego de Borgraf",
+   "Public domain"
+  ],
   "history": [
    "Judas Cyriacus is the patron saint of Ancona. He is honoured as a bishop of Ancona killed during a pilgrimage to the Holy Land. Ancona’s tradition identified him with the legendary Judas Kyriakos who helped the Empress Helena find the True Cross, and his acts make him suffer under the emperor Julian.",
    "The Empress Galla Placidia is said to have given his relics to Ancona. His feast in the Catholic Church is 4 May."
@@ -3599,6 +4294,11 @@ export const saints = [
   "title": "Martyr, patron of Cagliari",
   "match": [
    "St. Ephysius"
+  ],
+  "photo": [
+   "Efisio.jpg",
+   "Giova81",
+   "CC BY-SA 3.0"
   ],
   "history": [
    "Ephysius is a martyr of Sardinia of whom nothing is known except his martyrdom, placed around 303. According to tradition he was beheaded at Nora, near the present Pula. He is the patron of Cagliari, where his relics lie and where he is especially loved."
@@ -3624,6 +4324,11 @@ export const saints = [
    "St. Gavinus",
    "St. Protus"
   ],
+  "photo": [
+   "San gavino, int., bottega romana, san gavino a cavallo, XVII sec.JPG",
+   "Sailko",
+   "CC BY 3.0"
+  ],
   "history": [
    "Gavinus is one of the Martyrs of Torres, with the bishop Protus and the deacon Januarius. According to the legend he was a Roman soldier who was put to death in 304, in the persecution of Diocletian, at Porto Torres, on the orders of the governor Barbarus. The earliest passio dates from the twelfth century and says that the three refused to sacrifice to the gods and were beheaded."
   ],
@@ -3646,6 +4351,11 @@ export const saints = [
   "title": "Martyr of Sulcis",
   "match": [
    "St. Antiochus"
+  ],
+  "photo": [
+   "Processione Sant'Antioco martire 2015.jpg",
+   "Alex10",
+   "CC BY-SA 4.0"
   ],
   "history": [
    "According to his legend Antiochus was a physician under the emperor Hadrian who converted many people in Cappadocia and Galatia and was exiled to the mines on the island then called Plumbaria, off south-west Sardinia. There he converted his jailer Cyriacus and built a small underground oratory, for which he was put to death. The Roman Martyrology places his martyrdom around the fourth century."
@@ -3670,6 +4380,11 @@ export const saints = [
   "match": [
    "St. Minias"
   ],
+  "photo": [
+   "Saint Miniato - Palazzo Abatellis - Palermo - Italy 2015.JPG",
+   "José Luiz",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Minias is venerated as the first Christian martyr of Florence. Legend makes him an Armenian prince serving in the Roman army who became a hermit near Florence and was brought before the emperor Decius in 250. He survived many torments and was beheaded near the present Piazza della Signoria, but the story says he picked up his head, crossed the Arno and returned to his hermitage on the hill. Historians think there may indeed have been a martyr of this name near the Arno."
   ],
@@ -3692,6 +4407,11 @@ export const saints = [
   "title": "First bishop of Altino",
   "match": [
    "St. Heliodorus"
+  ],
+  "photo": [
+   "Altar of Saint Heliodorus - Santa Maria Assunta (Torcello) - Venice 2016.jpg",
+   "José Luiz",
+   "CC BY-SA 4.0"
   ],
   "history": [
    "Heliodorus was born in Dalmatia and, like Chromatius, was a disciple of Bishop Valerian of Aquileia. He went with St. Jerome on his journey to the Holy Land and appears in Jerome’s letters. He became the first bishop of Altinum, opposed Arianism, and attended the anti-Arian Council of Aquileia in 381.",
@@ -3717,6 +4437,11 @@ export const saints = [
   "match": [
    "St. Bernard of Parma"
   ],
+  "photo": [
+   "Pietro Perugino 061.jpg",
+   "Pietro Perugino",
+   "Public domain"
+  ],
   "history": [
    "Bernard came from the noble Uberti family of Florence and became a Vallombrosan monk and abbot. He served as papal legate in several Italian regions in the struggles between popes and secular rulers, and was a close adviser of Countess Matilda of Canossa. He was bishop of Parma from 1106 and a cardinal. Some sources say he was once dragged from the cathedral altar by his opponents.",
    "He died in his sleep on 4 December 1133. Miracles were reported so often at his tomb that Pope Innocent II named him a saint on 3 December 1139, only six years after his death."
@@ -3740,6 +4465,11 @@ export const saints = [
   "title": "Deacon and martyr of Padua",
   "match": [
    "St. Daniel of Padua"
+  ],
+  "photo": [
+   "San Daniele Basilica del Santo.JPG",
+   "Alekjds",
+   "CC BY-SA 3.0"
   ],
   "history": [
    "Daniel is venerated as the deacon of St. Prosdocimus, the first bishop of Padua. Said to be of Jewish descent, he helped Prosdocimus spread the faith in the region, and was martyred by being dragged by a horse. He is shown as a deacon holding a towel and basin, signs of service."
@@ -3768,6 +4498,11 @@ export const saints = [
   "match": [
    "St. Alexander of Bergamo"
   ],
+  "photo": [
+   "Alexander-of-Bergamo-San Alessandro.jpg",
+   "Bernardino Luini",
+   "Public domain"
+  ],
   "history": [
    "Alexander is the patron saint of Bergamo. He may have been a Roman soldier or a resident of Bergamo who was tortured and killed for refusing to give up his faith; the details are uncertain. Later stories make him a centurion and standard-bearer of the Theban Legion who survived its decimation at Agaunum and was put to death at Bergamo about 303."
   ],
@@ -3795,6 +4530,11 @@ export const saints = [
   "match": [
    "St. Justus"
   ],
+  "photo": [
+   "San Giusto (cropped).jpg",
+   "Triestino",
+   "Public domain"
+  ],
   "history": [
    "According to his passio, Justus was a citizen of Trieste known for his works of charity. Accused of being a Christian, he refused to sacrifice to the Roman gods and was condemned to death by drowning. Local tradition says he was thrown from a boat into the Gulf of Trieste, off the present promontory of Sant’Andrea, on 2 November 293.",
    "That night the priest Sebastian learned in a dream that the body had washed ashore despite its weights, and the Christians found and buried it near the shore. His feast falls on 2 November and is usually kept on the 3rd."
@@ -3818,6 +4558,11 @@ export const saints = [
   "title": "Martyr, co-patron of Trieste",
   "match": [
    "St. Servulus"
+  ],
+  "photo": [
+   "Trieste, cattedrale di san giusto, interno, abside di san giusto, mosaici del 1210 ca. 04 servolo.jpg",
+   "Sailko",
+   "CC BY 3.0"
   ],
   "history": [
    "Servulus is the second patron of Trieste after St. Justus. Tradition says he withdrew as a young man to a cave in the Karst above the city to pray and fast, living on the water that dripped from the rock, and that he was martyred in 284."
@@ -3850,6 +4595,11 @@ export const saints = [
   "match": [
    "St. Ranieri"
   ],
+  "photo": [
+   "Andrea di Bonaiuto - Scenes from the Life of St Rainerus (detail) - WGA00312.jpg",
+   "Andrea di Bonaiuto",
+   "Public domain"
+  ],
   "history": [
    "Ranieri was the son of a prosperous Pisan merchant and shipowner, and in his youth a travelling musician. Moved by a holy man named Alberto at the monastery of San Vito in Pisa, he became a devout Christian. In 1146 he became a merchant to pay his passage to the Holy Land, where he gave up his wealth and lived seven years as a beggar, visiting the holy places.",
    "He came home to Pisa and lived as a penitent and preacher, and died in 1160. His body was carried in triumph through the city to the cathedral. In 1632 Pisa chose him as patron of the city and diocese, His feast is 17 June."
@@ -3873,6 +4623,11 @@ export const saints = [
   "title": "Bishop and martyr, patron of Perugia",
   "match": [
    "St. Herculanus"
+  ],
+  "photo": [
+   "Pietro Perugino cat48h.jpg",
+   "Pietro Perugino",
+   "Public domain"
   ],
   "history": [
    "Herculanus was bishop of Perugia. St. Gregory the Great, in his Dialogues, tells that he was martyred when Totila, king of the Ostrogoths, took Perugia in 549. During the siege he is said to have fed the last sack of grain to the last lamb, to make the enemy think the city had food to spare. Gregory writes that forty days after his head was cut off it was found reunited to his body."
@@ -3901,6 +4656,11 @@ export const saints = [
   "match": [
    "St. Donatus of Arezzo"
   ],
+  "photo": [
+   "Jose de Ribera -The Miracle of Saint Donatus.JPG",
+   "Jusepe de Ribera",
+   "Public domain"
+  ],
   "history": [
    "Donatus is the patron saint of Arezzo and held to be one of its early bishops. A Passio written by a later bishop of Arezzo, Severinus, is of doubtful history: it calls him a martyr, while the ancient sources call him a bishop and confessor. An early account of him was already known to Gregory the Great. Tradition says he came from Nicomedia and was martyred on 7 August 362, under Julian the Apostate."
   ],
@@ -3928,6 +4688,11 @@ export const saints = [
   "match": [
    "St. Crescentinus"
   ],
+  "photo": [
+   "Saint crescentinus mattrowe.JPG",
+   "Matt Rowe",
+   "Copyrighted free use"
+  ],
   "history": [
    "Crescentinus is said to have been a Roman soldier who became a Christian and fled the persecution of Diocletian to Umbria, to Thifernum Tiberinum, now Città di Castello. Legend says he killed a dragon there, which led to the conversion of the Tiber valley, and that he was beheaded. He is shown on horseback slaying a dragon, like St. George."
   ],
@@ -3950,6 +4715,11 @@ export const saints = [
   "title": "Virgin martyr of Sens",
   "match": [
    "St. Columba of Sens"
+  ],
+  "photo": [
+   "Saint Columba of Sens on colonnade photo.jpg",
+   "AlfvanBeem",
+   "CC0"
   ],
   "history": [
    "Columba was born to a noble pagan family in Galicia in the north-west of Spain and went to Gaul as a young woman to escape being denounced as a Christian. At Sens the emperor Aurelian wanted her to marry his son; when she refused she was imprisoned, saved from burning by a she-bear and a sudden rain, and finally beheaded.",
@@ -3979,6 +4749,11 @@ export const saints = [
   "match": [
    "St. Sigismund"
   ],
+  "photo": [
+   "St. Sigismund.jpg",
+   "Piero della Francesca (photo: Georges Jansoone)",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Sigismund was converted from Arianism by Avitus of Vienne and in 515 founded the monastery of St. Maurice at Agaune in the Valais. He became King of the Burgundians the next year. In 517, persuaded by his second wife, he had his son Sigeric killed. Defeated by the sons of Clovis, he was captured by Chlodomer, king of Orléans, and in 524 was executed with his wife and children and thrown into a well.",
    "His body was recovered in 535 and buried at Agaune. He was invoked against fever, and his cult spread to France, Switzerland and Italy, with relics at Milan and Imola. In 1366 the emperor Charles IV took relics to Prague, and he became a patron of Bohemia."
@@ -4007,6 +4782,11 @@ export const saints = [
   "match": [
    "St. Sabinus of Canosa"
   ],
+  "photo": [
+   "Busto di San Sabino (Cattedrale di San Sabino, Canosa di Puglia).JPG",
+   "Paola Liliana Buttiglione",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Sabinus was bishop of Canosa di Puglia from 514. He went twice to Constantinople as a papal envoy against the Monophysite heresy, in 525 for Pope John I and in 536 with Pope Agapitus I, who died on the journey. He took part in a Roman synod in 531 and was a great builder of churches. Gregory the Great records that he was a friend of St. Benedict and visited him at Montecassino.",
    "He died on 9 February 566, after 52 years as bishop."
@@ -4030,6 +4810,11 @@ export const saints = [
   "title": "First bishop of Brindisi",
   "match": [
    "St. Leucius"
+  ],
+  "photo": [
+   "Sleuciusofbrindisi.jpg",
+   "Oronzo Tiso",
+   "Public domain"
   ],
   "history": [
    "Leucius was a missionary from Alexandria in Egypt who, according to tradition, founded the Church of Brindisi as its first bishop in 165. He became known when he promised rain during a drought to those who would believe, and the rain came. He built churches of St. Mary and St. John the Baptist and is said to have died a martyr in 180."
@@ -4058,6 +4843,11 @@ export const saints = [
   "match": [
    "St. Orontius"
   ],
+  "photo": [
+   "Saint oronzo.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Orontius is honoured as the first bishop of Lecce. A twelfth-century legend says he was a citizen of Rudiae, converted with his nephew Fortunatus by Justus, a disciple of St. Paul shipwrecked on the Salento coast. He went to Corinth, met St. Paul, and returned as bishop, and was beheaded near Lecce on 26 August under Nero. Hagiographers consider the account unreliable.",
    "He is patron of Lecce and of Ostuni, and is invoked for rain. A three-day festival is held in both towns from 25 to 27 August."
@@ -4082,6 +4872,11 @@ export const saints = [
   "match": [
    "St. Gerland"
   ],
+  "photo": [
+   "San Gerlando Trapani Sicilia.jpg",
+   "Ambra75",
+   "CC BY-SA 4.0"
+  ],
   "history": [
    "Gerland was probably a native of Besançon and a relative of the Norman Count Roger I of Sicily. After the Saracens were driven out, Roger called him in 1088 (or 1093) to be the first bishop of Agrigento, to rebuild the Church on the island. He fortified the castle and built a cathedral dedicated to the Virgin Mary. He died on 25 February 1100 and was canonized in 1159, when his relics were translated."
   ],
@@ -4104,6 +4899,11 @@ export const saints = [
   "title": "Bishop and patron of Potenza",
   "match": [
    "St. Gerard of Potenza"
+  ],
+  "photo": [
+   "SanGerardoPotenza2.jpg",
+   "IlSistemone",
+   "CC BY-SA 3.0"
   ],
   "history": [
    "Gerard was born in Piacenza to the noble della Porta family. He travelled south in search of holy places and settled in Potenza, where he became bishop and served for eight years until his death in 1119. He was recognised as a saint after his death."
@@ -4128,6 +4928,11 @@ export const saints = [
   "match": [
    "St. Pamphilus of Sulmona"
   ],
+  "photo": [
+   "Statua di San Panfilo.jpg",
+   "Unknown author",
+   "Public domain"
+  ],
   "history": [
    "Pamphilus was born in Abruzzo around the middle of the seventh century, the son of a pagan father who disowned him when he became a Christian. He was elected bishop of Sulmona and Corfinio in 682 and worked to bring the Lombards to the faith. Accused of Arianism by his clergy, he was cleared by Pope Sergius I, who gave him alms for the poor of his diocese. He died at Corfinio around 700."
   ],
@@ -4151,6 +4956,11 @@ export const saints = [
   "match": [
    "St. Fortunatus of Todi"
   ],
+  "photo": [
+   "San Fortunato di Todi.jpg",
+   "C. Sergio",
+   "Public domain"
+  ],
   "history": [
    "Fortunatus came to Italy as a hermit and, because of his miracles, was urged by the clergy and people of Todi to become their bishop in 528, after his predecessor Callistus had been killed by the Goths. Tradition says he saved the city from being sacked by the Ostrogoths. He was praised by Pope Gregory the Great."
   ],
@@ -4173,6 +4983,11 @@ export const saints = [
   "title": "Martyr of Fidenza",
   "match": [
    "St. Domninus"
+  ],
+  "photo": [
+   "SanDonnino fidenza.jpg",
+   "Francesco Lucchi",
+   "Public domain"
   ],
   "history": [
    "The Hieronymian Martyrology names Domninus on 9 October but gives nothing more. His legend makes him a native of Parma and chamberlain of the emperor Maximian, keeper of the imperial crown, who became a Christian and fled. He was caught and beheaded on the banks of the Stirone, and is said to have carried his head to the place where the cathedral now stands."
