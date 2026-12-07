@@ -2,6 +2,7 @@ import { places, kindLabels, certaintyLabels } from "./data.js";
 import { photoFor, referencesFor } from "./sources.js";
 import { sections as placeSections } from "./sections.js";
 import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
+import { trip } from "./trip.js";
 
 const app = document.querySelector("#app");
 const listEl = document.querySelector("#list");
@@ -13,12 +14,15 @@ const regionEl = document.querySelector("#region");
 const keyToggle = document.querySelector("#key-toggle");
 const keyBody = document.querySelector("#key-body");
 const resetBtn = document.querySelector("#reset-view");
+const tripEl = document.querySelector("#trip");
 
 const state = {
   query: "",
   kind: "all",
   region: "all",
   selectedId: null,
+  mode: "places",
+  leg: null,
 };
 
 const byId = new Map(places.map((place) => [place.id, place]));
@@ -51,6 +55,7 @@ function filtered() {
   const query = fold(state.query.trim());
   return indexed
     .filter(({ place, text }) => {
+      if (state.mode === "trip" && !tripPlan.ids.has(place.id)) return false;
       if (state.kind !== "all" && !place.kinds.includes(state.kind)) return false;
       if (state.region !== "all" && place.region !== state.region) return false;
       if (query && !text.includes(query)) return false;
@@ -247,7 +252,7 @@ function renderDetail(place) {
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
-  back.textContent = "All places";
+  back.textContent = state.mode === "trip" ? "Back to the trip" : "All places";
   back.addEventListener("click", () => clearSelection());
 
   const title = document.createElement("h2");
@@ -295,6 +300,7 @@ function renderDetail(place) {
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
+  tripEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${place.name} — Loci Sacri`;
 }
@@ -305,11 +311,11 @@ function clearSelection({ updateHash = true } = {}) {
   syncChurchHighlight();
   detailEl.hidden = true;
   detailEl.replaceChildren();
-  listEl.hidden = false;
-  toolsEl.hidden = false;
-  document.title = "Loci Sacri — Relics and church history of Italy";
-  if (updateHash && location.hash) {
-    history.pushState(null, "", location.pathname + location.search);
+  showModePanels();
+  document.title = state.mode === "trip" ? "Our trip — Loci Sacri" : "Loci Sacri — Relics and church history of Italy";
+  const wanted = state.mode === "trip" ? "#trip" : "";
+  if (updateHash && location.hash !== wanted) {
+    history.pushState(null, "", location.pathname + location.search + wanted);
   }
   if (window.matchMedia("(max-width: 860px)").matches) {
     setMobileView("places");
@@ -659,7 +665,7 @@ async function renderChurch(church) {
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
-  back.textContent = "All places";
+  back.textContent = state.mode === "trip" ? "Back to the trip" : "All places";
   back.addEventListener("click", () => clearSelection());
 
   const title = document.createElement("h2");
@@ -692,6 +698,7 @@ async function renderChurch(church) {
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
+  tripEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${church.name} — Loci Sacri`;
 
@@ -745,6 +752,290 @@ async function openChurchById(qid) {
   const church = churchData.get(qid) || (await churchById(qid));
   if (church) openChurch(church, { fly: true });
 }
+
+/* ---------- Our trip: main stops, driving legs, and places along the way ---------- */
+
+const ROUTE_CORRIDOR_KM = 20;
+
+function kmBetween(a, b) {
+  const rad = (x) => (x * Math.PI) / 180;
+  const dLat = rad(b[0] - a[0]);
+  const dLng = rad(b[1] - a[1]);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+
+// Distance from a point to a path (km), and how far along the path the closest point is (km).
+function nearPath(point, path) {
+  const kx = 111.32 * Math.cos((point[0] * Math.PI) / 180);
+  const ky = 110.57;
+  let best = Infinity;
+  let along = 0;
+  let run = 0;
+  for (let i = 0; i < path.length - 1; i++) {
+    const a = path[i];
+    const b = path[i + 1];
+    const ax = (a[1] - point[1]) * kx;
+    const ay = (a[0] - point[0]) * ky;
+    const dx = (b[1] - a[1]) * kx;
+    const dy = (b[0] - a[0]) * ky;
+    const len2 = dx * dx + dy * dy || 1e-9;
+    const t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2));
+    const d = Math.hypot(ax + t * dx, ay + t * dy);
+    const seg = kmBetween(a, b);
+    if (d < best) {
+      best = d;
+      along = run + t * seg;
+    }
+    run += seg;
+  }
+  return { off: best, along };
+}
+
+const tripPlan = (() => {
+  const cityOf = new Map();
+  const cityPlaces = trip.stops.map(() => []);
+  for (const place of places) {
+    trip.stops.forEach((stop, i) => {
+      if (cityOf.has(place.id)) return;
+      if (kmBetween([stop.lat, stop.lng], [place.lat, place.lng]) <= stop.radius) {
+        cityOf.set(place.id, i);
+        cityPlaces[i].push(place);
+      }
+    });
+  }
+  const legPlaces = trip.legs.map(() => []);
+  for (const place of places) {
+    if (cityOf.has(place.id)) continue;
+    let bestLeg = -1;
+    let best = null;
+    trip.legs.forEach((leg, i) => {
+      const hit = nearPath([place.lat, place.lng], leg.path);
+      if (hit.off <= ROUTE_CORRIDOR_KM && (!best || hit.off < best.off)) {
+        best = hit;
+        bestLeg = i;
+      }
+    });
+    if (bestLeg >= 0) legPlaces[bestLeg].push({ place, off: best.off, along: best.along });
+  }
+  legPlaces.forEach((list) => list.sort((a, b) => a.along - b.along));
+  const ids = new Set([...cityOf.keys(), ...legPlaces.flat().map((x) => x.place.id)]);
+  return { cityPlaces, legPlaces, ids };
+})();
+
+const tripLayer = L.layerGroup();
+const legLines = trip.legs.map((leg, i) =>
+  L.polyline(leg.path, { color: "#7a1f2b", weight: 4, opacity: 0.75, lineJoin: "round", interactive: true })
+    .bindTooltip(`${leg.from} to ${leg.to}`, { sticky: true })
+    .on("click", () => focusLeg(i))
+);
+legLines.forEach((line) => tripLayer.addLayer(line));
+trip.stops.forEach((stop, i) => {
+  const marker = L.marker([stop.lat, stop.lng], {
+    icon: L.divIcon({
+      className: "trip-stop-shell",
+      html: `<span class="trip-stop">${i + 1}</span>`,
+      iconSize: [26, 26],
+      iconAnchor: [13, 13],
+    }),
+    title: stop.name,
+    zIndexOffset: 1000,
+  });
+  marker.bindTooltip(`${i + 1}. ${stop.name}`, { direction: "top", offset: [0, -12] });
+  marker.on("click", () => focusStop(i));
+  tripLayer.addLayer(marker);
+});
+
+function driveTime(minutes) {
+  const h = Math.floor(minutes / 60);
+  const m = Math.round((minutes % 60) / 5) * 5;
+  if (!h) return `${m} min`;
+  return m ? `${h} h ${m} min` : `${h} h`;
+}
+
+function tripCard(place, note) {
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "card trip-card";
+  card.dataset.id = place.id;
+  const kicker = document.createElement("span");
+  kicker.className = "kicker";
+  kicker.textContent = note ? `${place.city} · ${note}` : place.city;
+  const title = document.createElement("span");
+  title.className = "card-title";
+  title.textContent = place.name;
+  const summary = document.createElement("span");
+  summary.className = "card-summary";
+  summary.textContent = place.summary;
+  card.append(kicker, title, summary);
+  card.addEventListener("click", () => selectPlace(place.id, { fromList: true }));
+  return card;
+}
+
+function offRoadNote(off) {
+  if (off < 3) return "on the way";
+  return `${Math.round(off)} km from the road`;
+}
+
+function renderTrip() {
+  tripEl.replaceChildren();
+  const head = document.createElement("div");
+  head.className = "trip-head";
+  const h = document.createElement("h2");
+  h.textContent = trip.title;
+  const total = trip.legs.reduce((sum, leg) => sum + leg.km, 0);
+  const minutes = trip.legs.reduce((sum, leg) => sum + leg.minutes, 0);
+  const sub = document.createElement("p");
+  sub.textContent = `${trip.stops.length} stops from Rome to Lucca. About ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road.`;
+  const all = document.createElement("button");
+  all.type = "button";
+  all.className = "trip-all";
+  all.textContent = "Show the whole route";
+  all.addEventListener("click", () => focusTrip());
+  head.append(h, sub, all);
+  tripEl.append(head);
+
+  trip.stops.forEach((stop, i) => {
+    const city = document.createElement("section");
+    city.className = "trip-city";
+    const title = document.createElement("button");
+    title.type = "button";
+    title.className = "trip-city-title";
+    title.innerHTML = `<span class="trip-num">${i + 1}</span>`;
+    const name = document.createElement("span");
+    name.textContent = stop.name;
+    title.append(name);
+    title.addEventListener("click", () => focusStop(i));
+    const note = document.createElement("p");
+    note.className = "trip-note";
+    note.textContent = stop.note;
+    city.append(title, note);
+    const here = tripPlan.cityPlaces[i];
+    if (here.length) {
+      const box = document.createElement("details");
+      box.className = "trip-places";
+      const summary = document.createElement("summary");
+      summary.textContent = `${here.length} ${here.length === 1 ? "place" : "places"} in ${stop.name}`;
+      box.append(summary);
+      for (const place of here) box.append(tripCard(place));
+      city.append(box);
+    }
+    tripEl.append(city);
+
+    const leg = trip.legs[i];
+    if (!leg) return;
+    const block = document.createElement("section");
+    block.className = "trip-leg";
+    if (state.leg === i) block.classList.add("is-active");
+    const legTitle = document.createElement("button");
+    legTitle.type = "button";
+    legTitle.className = "trip-leg-title";
+    legTitle.textContent = `${leg.from} to ${leg.to}`;
+    legTitle.addEventListener("click", () => focusLeg(i));
+    const facts = document.createElement("p");
+    facts.className = "trip-leg-facts";
+    facts.textContent = `About ${leg.km} km · ${driveTime(leg.minutes)} without stops`;
+    const via = document.createElement("p");
+    via.className = "trip-note";
+    via.textContent = leg.via;
+    block.append(legTitle, facts, via);
+    const along = tripPlan.legPlaces[i];
+    if (along.length) {
+      const label = document.createElement("p");
+      label.className = "trip-along";
+      label.textContent = along.length === 1 ? "1 place along the way" : `${along.length} places along the way`;
+      block.append(label);
+      for (const { place, off } of along) block.append(tripCard(place, offRoadNote(off)));
+    } else {
+      const none = document.createElement("p");
+      none.className = "trip-note";
+      none.textContent = "No major shrines right on this road. Zoom in on the map to see every church along it.";
+      block.append(none);
+    }
+    tripEl.append(block);
+  });
+}
+
+function highlightLeg() {
+  legLines.forEach((line, i) => {
+    const on = state.leg === null || state.leg === i;
+    line.setStyle({ weight: state.leg === i ? 6 : 4, opacity: on ? 0.85 : 0.35 });
+  });
+  tripEl.querySelectorAll(".trip-leg").forEach((el, i) => el.classList.toggle("is-active", state.leg === i));
+}
+
+function showOnMapIfMobile() {
+  if (window.matchMedia("(max-width: 860px)").matches) setMobileView("map");
+}
+
+function focusTrip() {
+  state.leg = null;
+  highlightLeg();
+  showOnMapIfMobile();
+  map.invalidateSize();
+  map.fitBounds(L.featureGroup(legLines).getBounds(), { padding: [30, 30], animate: !reduceMotion() });
+}
+
+function focusLeg(i) {
+  state.leg = i;
+  highlightLeg();
+  showOnMapIfMobile();
+  map.invalidateSize();
+  map.fitBounds(legLines[i].getBounds(), { padding: [40, 40], animate: !reduceMotion() });
+}
+
+function focusStop(i) {
+  const stop = trip.stops[i];
+  showOnMapIfMobile();
+  map.invalidateSize();
+  if (reduceMotion()) map.setView([stop.lat, stop.lng], 13);
+  else map.flyTo([stop.lat, stop.lng], 13, { duration: 0.8 });
+}
+
+function showModePanels() {
+  const tripMode = state.mode === "trip";
+  listEl.hidden = tripMode;
+  toolsEl.hidden = tripMode;
+  tripEl.hidden = !tripMode;
+}
+
+function setMode(mode, { updateHash = true } = {}) {
+  if (mode === state.mode && !state.selectedId && !state.churchId) return;
+  state.mode = mode;
+  document.querySelectorAll(".modes button").forEach((button) => {
+    button.setAttribute("aria-pressed", button.dataset.mode === mode ? "true" : "false");
+  });
+  app.classList.toggle("mode-trip", mode === "trip");
+  if (mode === "trip") {
+    if (!tripEl.childElementCount) renderTrip();
+    tripLayer.addTo(map);
+  } else {
+    map.removeLayer(tripLayer);
+    state.leg = null;
+  }
+  if (state.selectedId || state.churchId) clearSelection({ updateHash });
+  else {
+    showModePanels();
+    if (updateHash) {
+      const wanted = mode === "trip" ? "#trip" : "";
+      if (location.hash !== wanted) history.pushState(null, "", location.pathname + location.search + wanted);
+    }
+    document.title = mode === "trip" ? "Our trip — Loci Sacri" : "Loci Sacri — Relics and church history of Italy";
+    renderList();
+    syncMarkers();
+  }
+  if (window.matchMedia("(max-width: 860px)").matches) setMobileView("places");
+  if (mode === "trip") {
+    highlightLeg();
+    map.fitBounds(L.featureGroup(legLines).getBounds(), { padding: [30, 30], animate: !reduceMotion() });
+  } else {
+    showItaly();
+  }
+}
+
+document.querySelectorAll(".modes button").forEach((button) => {
+  button.addEventListener("click", () => setMode(button.dataset.mode));
+});
 
 fillRegions();
 renderList();
@@ -808,8 +1099,13 @@ document.querySelectorAll(".dock button").forEach((button) => {
 
 window.addEventListener("hashchange", () => {
   const id = location.hash.replace("#", "");
+  if (id === "trip") {
+    if (state.mode !== "trip" || state.selectedId || state.churchId) setMode("trip", { updateHash: false });
+    return;
+  }
   if (!id) {
-    if (state.selectedId || state.churchId) clearSelection({ updateHash: false });
+    if (state.mode === "trip") setMode("places", { updateHash: false });
+    else if (state.selectedId || state.churchId) clearSelection({ updateHash: false });
     return;
   }
   if (byId.has(id) && id !== state.selectedId) selectPlace(id);
@@ -822,7 +1118,8 @@ document.addEventListener("keydown", (event) => {
 });
 
 const initial = location.hash.replace("#", "");
-if (byId.has(initial)) selectPlace(initial, { fly: true });
+if (initial === "trip") setMode("trip", { updateHash: false });
+else if (byId.has(initial)) selectPlace(initial, { fly: true });
 else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
 
 window.addEventListener("resize", () => map.invalidateSize());

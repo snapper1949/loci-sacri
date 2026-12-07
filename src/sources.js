@@ -6,6 +6,15 @@
  * Wikimedia Commons. Gathered 6 December 2026. Empty strings mean none was found.
  */
 export const media = {
+  // Trip stops (Dec 2026)
+  "todi-fortunato": ["Todi - S.Fortunato.jpg", "gaspa", "CC BY 2.0", "Chiesa di San Fortunato (Todi)", "San Fortunato, Todi", ""],
+  "collevalenza": ["Todi - Santuario dell'Amore Misericordioso - 2024-09-30 15-22-06 001.jpg", "Louis Gino Borsella", "CC BY-SA 4.0", "Santuario dell'Amore Misericordioso", "", "http://www.collevalenza.it/"],
+  "monte-berico": ["Veneto Vicenza2 Madonna Monte Berico tango7174.jpg", "Tango7174", "CC BY-SA 4.0", "Santuario della Madonna di Monte Berico", "Monte Berico", "http://www.monteberico.it"],
+  "bolzano-duomo": ["Duomo di bolzano, 01.JPG", "sailko", "CC BY-SA 3.0", "Duomo di Bolzano", "Bolzano Cathedral", ""],
+  "pietralba": ["Maria Weissenstein.jpg", "Rehro", "CC BY-SA 3.0", "Santuario di Pietralba", "", "http://www.pietralba.it"],
+  "madonna-corona": ["Santuario Madonna della Corona-ingresso chiesa.JPG", "Llorenzi", "CC BY-SA 3.0", "Santuario della Madonna della Corona", "Sanctuary of Our Lady of the Crown", "http://www.madonnadellacorona.it/"],
+  "fidenza-duomo": ["Duomo (Fidenza) - facciata 1 2022-07-18.jpg", "Parma1983", "CC BY-SA 4.0", "Duomo di Fidenza", "Fidenza Cathedral", ""],
+  "sarzana-duomo": ["Concathédrale Santa Maria Assunta - Sarzana (IT42) - 2022-08-28 - 6.jpg", "Chabe01", "CC BY-SA 4.0", "Concattedrale di Santa Maria Assunta (Sarzana)", "Sarzana Cathedral", "http://www.cattedraledisarzana.it"],
   "st-peter": ["Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg", "Alvesgaspar", "CC BY-SA 4.0", "Basilica di San Pietro in Vaticano", "St. Peter's Basilica", "https://www.basilicasanpietro.va/"],
   "st-paul": ["StPaul.jpg", "", "CC BY 4.0", "Basilica di San Paolo fuori le mura", "Basilica of Saint Paul Outside the Walls", "http://www.vatican.va/various/basiliche/san_paolo/index_en.html"],
   "lateran": ["San_Giovanni_in_Laterano_2021.jpg", "NikonZ7II", "CC BY-SA 4.0", "Basilica di San Giovanni in Laterano", "Archbasilica of Saint John Lateran", "https://www.basilicasangiovanni.va/"],
@@ -233,6 +242,24 @@ export const media = {
 
 /** Further sources checked for specific facts, beyond the encyclopedia and the shrine's own site. */
 export const extraRefs = {
+  "todi-fortunato": [
+    ["Wikipedia (English): Jacopone da Todi", "https://en.wikipedia.org/wiki/Jacopone_da_Todi"],
+  ],
+  "collevalenza": [
+    ["Wikipedia (English): Maria Josefa Alhama y Valera", "https://en.wikipedia.org/wiki/Maria_Josefa_Alhama_y_Valera"],
+    ["Avvenire: the pools of Collevalenza", "https://www.avvenire.it/chiesa/chiesa-italiana/riaperte-le-piscine-della-piccola-lourdes-ma-perche-ci-si-immerge_74606"],
+    ["Vatican: John Paul II’s homily at Collevalenza, 22 November 1981", "https://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19811122_collevalenza.html"],
+  ],
+  "pietralba": [
+    ["South Tyrol: Pietralba Sanctuary", "https://www.sudtirol.com/en/history-monuments/churches/pietralba-sanctuary.htm"],
+    ["Vatican: John Paul II’s homily at Pietralba, 17 July 1988", "https://www.vatican.va/content/john-paul-ii/it/homilies/1988/documents/hf_jp-ii_hom_19880717_pietralba.html"],
+  ],
+  "madonna-corona": [
+    ["Garda Tourism: Sanctuary Madonna della Corona", "https://gardatourism.it/en/?p=17597"],
+  ],
+  "fidenza-duomo": [
+    ["Wikipedia (English): Domninus of Fidenza", "https://en.wikipedia.org/wiki/Domninus_of_Fidenza"],
+  ],
   "pazzi": [
     ["Toscana Oggi: Maria Maddalena de’ Pazzi", "https://www.toscanaoggi.it/Cultura-Societa/Maria-Maddalena-de-Pazzi-sofferenza-e-amore"],
   ],

@@ -1,5 +1,6 @@
 import { morePlaces } from "./more-places.js";
 import { basilicaPlaces } from "./basilicas.js";
+import { tripPlaces } from "./trip-places.js";
 
 /** Curated sacred places. Chapter I is Italy. Add a country field when the map grows. */
 
@@ -1031,4 +1032,4 @@ const corePlaces = [
   },
 ];
 
-export const places = [...corePlaces, ...morePlaces, ...basilicaPlaces];
+export const places = [...corePlaces, ...morePlaces, ...basilicaPlaces, ...tripPlaces];

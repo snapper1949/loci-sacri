@@ -3615,5 +3615,151 @@ export const sections = {
   ],
   "art": [],
   "visit": []
+ },
+ "todi-fortunato": {
+  "overview": [
+   "Todi’s great Franciscan church, at the top of the hill town. The poet Jacopone da Todi, often credited with the Stabat Mater, is buried in its crypt."
+  ],
+  "history": [
+   "A church stood here by the 12th century, with a Benedictine monastery beside it. The Franciscans took it over by 1292 and built the present church from 1295 to 1460. Only the lower part of the façade was ever faced in stone; the rest is bare brick."
+  ],
+  "relics": [
+   "Jacopone da Todi, the Franciscan friar and poet who died in 1306, lies in the crypt below the altar. His remains were found in 1433 and moved here. The crypt also holds relics of St. Fortunatus, a 6th-century bishop of Todi."
+  ],
+  "art": [
+   "The Gothic doorway (1415–1458) is richly carved with leaves, animals, and saints, flanked by statues of the Annunciation. Inside, the tall hall church has a fresco fragment of the Madonna by Masolino da Panicale, painted in 1432."
+  ],
+  "visit": [
+   "Climb the broad steps from the square, then go down to the crypt and pray the Stabat Mater at Jacopone’s tomb. The church is a short walk from Todi’s main square, Piazza del Popolo."
+  ],
+  "where": "At the top of Todi’s old town, up a broad flight of steps. The crypt is below the altar. Todi is just off the E45, about 1 hour 40 minutes from Rome.",
+  "written": true
+ },
+ "collevalenza": {
+  "overview": [
+   "A modern basilica near Todi, dedicated to God’s merciful love. It was built by Blessed Mother Speranza, who is buried here, and pilgrims bathe in the water of its spring."
+  ],
+  "history": [
+   "Maria Josefa Alhama Valera (1893–1983), a Spanish sister known as Mother Speranza, founded the Handmaids of Merciful Love in 1930 and the Sons of Merciful Love in 1951. In the 1950s she began this sanctuary. In 1960 a spring was found here, and its pools were blessed in 1979.",
+   "Pope John Paul II came on 22 November 1981, only months after he was shot, and made the church a minor basilica in 1982. Mother Speranza died in 1983 and was beatified in 2014."
+  ],
+  "relics": [
+   "Blessed Mother Speranza is buried in the basilica she built. The water of the spring is not a relic, but pilgrims bathe in it as a sign of God’s mercy, after a short liturgy of the waters."
+  ],
+  "visit": [
+   "Pray at Mother Speranza’s tomb, then visit the pools. The water is kept warm, as she wished, so that pilgrims feel embraced. Check the times for immersion with the sanctuary before you go."
+  ],
+  "where": "At Collevalenza, a few minutes south of Todi, about 2 km off the E45. The pools have their own building beside the basilica.",
+  "written": true
+ },
+ "monte-berico": {
+  "overview": [
+   "Vicenza’s hilltop shrine of Mary, built after she promised to free the city from the plague. It looks out over the city and the plain toward the Alps."
+  ],
+  "history": [
+   "By tradition, Mary appeared on this hill to a peasant woman, Vincenza Pasini, on 7 March 1426 and again on 1 August 1428, while plague ravaged the Veneto. She promised to end it if the people built a church here, and they built one in three months. The city held an inquiry in 1430, and its records are still kept in Vicenza’s library.",
+   "Servite friars have kept the shrine since 1435. The present baroque church was designed by Carlo Borella in 1688, with sculpture by Orazio Marinali."
+  ],
+  "relics": [
+   "There is no body or relic. The heart of the shrine is the statue of Our Lady of Monte Berico, spreading her mantle over the faithful."
+  ],
+  "art": [
+   "Paolo Veronese’s large Supper of St. Gregory the Great (1572) is kept at the shrine. A long covered arcade lined with chapels climbs the hill from the city."
+  ],
+  "visit": [
+   "If you have time, walk up the arcade from the city as pilgrims have for centuries. Then step out to the terrace for the view over Vicenza."
+  ],
+  "where": "On the hill just south of Vicenza’s center, about 10 minutes from the A4. Parking at the top.",
+  "written": true
+ },
+ "bolzano-duomo": {
+  "overview": [
+   "Bolzano’s Gothic cathedral, with its patterned tile roof and openwork spire. Behind the high altar stands Our Lady of the Bog, a statue of Mary from the 12th century."
+  ],
+  "history": [
+   "A parish church was consecrated here in 1180, over the remains of a 6th-century basilica. The present Gothic church was begun around 1300 and finished in 1519, when Burkhard Engelberg’s spire was completed. Since 1964 it has been co-cathedral of the diocese of Bozen-Brixen."
+  ],
+  "relics": [
+   "Legend says a carter found a statue of Mary in the marshes by the river here. Known as Our Lady of the Bog (Liebe Frau vom Moos), it dates from the 12th century and stands in the baroque Chapel of Grace behind the high altar."
+  ],
+  "art": [
+   "The late Gothic sandstone pulpit is carved with the Fathers of the Church and the four Evangelists. It was damaged by bombs in 1943 and 1944 and rebuilt in 1949."
+  ],
+  "visit": [
+   "Visit the Chapel of Grace behind the altar, then walk around the outside to see the roof."
+  ],
+  "where": "On Piazza Parrocchia, beside Piazza Walther in the center of Bolzano.",
+  "written": true
+ },
+ "pietralba": {
+  "overview": [
+   "South Tyrol’s most important shrine of Mary, high in the forest southeast of Bolzano."
+  ],
+  "history": [
+   "By tradition, in 1553 Mary appeared to a local farmer, Leonhard Weißensteiner, and cured him of a serious illness. A chapel was built at the spot. The present baroque basilica, which takes in the first chapel, was finished in 1654.",
+   "Pope John Paul II prayed here on 17 July 1988."
+  ],
+  "relics": [
+   "There is no body or relic. Pilgrims come to the image of Mary in the first chapel, now within the basilica."
+  ],
+  "visit": [
+   "It is a detour into the mountains, best on a clear day. Walkers can climb the Way of the Cross, with its fourteen stations, from Laives."
+  ],
+  "where": "At about 1,520 metres, above Nova Ponente (Deutschnofen), less than an hour’s drive from Bolzano. Roads can be snowy in winter.",
+  "written": true
+ },
+ "madonna-corona": {
+  "overview": [
+   "A church built into a sheer cliff, high above the Adige valley between Lake Garda and the A22. It shelters a stone Pietà."
+  ],
+  "history": [
+   "The sanctuary clings to a rock overhang at about 775 metres, some 42 km north of Verona. It grew from a small shrine against the cliff and was enlarged in 1625 to make room for pilgrims."
+  ],
+  "relics": [
+   "At its heart is a stone Pietà. One tradition says it was given in 1432 by a local lord. Another says it was carried here from Rhodes when the island fell to the Turks in 1522. Either way, it is the image pilgrims climb the cliff to see."
+  ],
+  "visit": [
+   "From the car park at Spiazzi, a road and path lead down to the sanctuary. Fit walkers can climb the steep pilgrim path from Brentino in the valley instead. Allow at least an hour and a half."
+  ],
+  "where": "Above the Adige valley at Spiazzi (Ferrara di Monte Baldo). Leave the A22 at Affi, about 30 minutes’ drive.",
+  "written": true
+ },
+ "fidenza-duomo": {
+  "overview": [
+   "A Romanesque cathedral on the Via Francigena, built over the tomb of the martyr St. Domninus. On its front, St. Peter points the way to Rome."
+  ],
+  "history": [
+   "Domninus was, by tradition, a chamberlain of Emperor Maximian who became a Christian, fled, and was beheaded on the Via Emilia near here in 304. The town grew around his tomb and was called Borgo San Donnino until 1927. The present cathedral was begun in the 12th century and survived the sack of the town in 1268."
+  ],
+  "relics": [
+   "His relics were brought into the cathedral in 1207 and rest in an urn in the crypt."
+  ],
+  "art": [
+   "The lower façade keeps its Romanesque sculpture, including two statues by Benedetto Antelami and reliefs of the life of Domninus by his school. The statue of St. Peter points toward Rome, a sign for pilgrims on the Via Francigena."
+  ],
+  "visit": [
+   "Look for Peter’s pointing hand before you go in, then go down to the crypt to pray at the martyr’s tomb."
+  ],
+  "where": "In the center of Fidenza, about 5 minutes off the A1 between Piacenza and Parma.",
+  "written": true
+ },
+ "sarzana-duomo": {
+  "overview": [
+   "A white marble cathedral near the Ligurian coast. It keeps a relic of the Precious Blood, a relic of St. Andrew, and one of the oldest painted crucifixes in Italy."
+  ],
+  "history": [
+   "When the bishops of ancient Luni moved inland in 1202, this became their cathedral. It was built from 1204 to 1474 in a mix of Romanesque and Gothic. The battlemented bell tower is the last piece of the older church of San Basilio."
+  ],
+  "relics": [
+   "The Chapel of the Most Precious Blood, to the right of the choir, keeps a relic venerated as the Blood of Christ and a relic of St. Andrew. The relic is held by tradition."
+  ],
+  "art": [
+   "The painted Crucifix of Maestro Guglielmo, dated 1138, is the oldest dated Tuscan crucifix and a key work of Romanesque painting."
+  ],
+  "visit": [
+   "Pray in the Chapel of the Precious Blood, then find Guglielmo’s Crucifix. Sarzana’s old center is pleasant for a walk and a meal on the way to Lucca."
+  ],
+  "where": "In the old center of Sarzana, just off the A12 near La Spezia, about an hour from Lucca.",
+  "written": true
  }
 };
