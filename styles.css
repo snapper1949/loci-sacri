@@ -180,7 +180,7 @@ button { cursor: pointer; }
   text-align: right;
 }
 
-.list, .detail {
+.list, .detail, .trip {
   min-height: 0;
   overflow: auto;
 }
