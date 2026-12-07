@@ -5,6 +5,7 @@ import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js
 import { trip } from "./trip.js";
 import { historyEras, historyEvents } from "./history.js";
 import { saints } from "./saints.js";
+import { inDepth } from "./indepth.js";
 
 const app = document.querySelector("#app");
 const listEl = document.querySelector("#list");
@@ -320,7 +321,16 @@ function renderDetail(place) {
   const photo = photoFigure(place);
   const refs = referencesSection(place);
 
-  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
+  let deepBtn = null;
+  if (inDepth[place.id]) {
+    deepBtn = document.createElement("button");
+    deepBtn.type = "button";
+    deepBtn.className = "deep-btn";
+    deepBtn.innerHTML = "<span>In depth</span><small>A full tour of every part of the site</small>";
+    deepBtn.addEventListener("click", () => openDeep(place.id));
+  }
+
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
@@ -1622,8 +1632,176 @@ document.querySelectorAll(".dock button").forEach((button) => {
   });
 });
 
+/* ---------- In depth ---------- */
+const deepEl = document.getElementById("deep");
+let deepId = null;
+
+function renderDeep(id) {
+  const page = inDepth[id];
+  const place = byId.get(id);
+  deepEl.replaceChildren();
+  const bar = document.createElement("div");
+  bar.className = "deep-bar";
+  const back = document.createElement("button");
+  back.type = "button";
+  back.className = "deep-back";
+  back.textContent = "Close in depth";
+  back.addEventListener("click", () => closeDeep());
+  const barTitle = document.createElement("span");
+  barTitle.className = "deep-bar-title";
+  barTitle.textContent = place.name;
+  bar.append(back, barTitle);
+
+  const wrap = document.createElement("div");
+  wrap.className = "deep-wrap";
+  const toc = document.createElement("nav");
+  toc.className = "deep-toc";
+  toc.setAttribute("aria-label", "Parts of this page");
+  const tocLabel = document.createElement("p");
+  tocLabel.className = "deep-toc-label";
+  tocLabel.textContent = "Contents";
+  const tocList = document.createElement("ol");
+  toc.append(tocLabel, tocList);
+
+  const body = document.createElement("div");
+  body.className = "deep-body";
+  const head = document.createElement("header");
+  head.className = "deep-head";
+  const eyebrow = document.createElement("p");
+  eyebrow.className = "eyebrow";
+  eyebrow.textContent = "In depth";
+  const h = document.createElement("h2");
+  h.textContent = place.name;
+  const it = document.createElement("p");
+  it.className = "italian";
+  it.textContent = place.italianName;
+  const intro = document.createElement("p");
+  intro.className = "deep-intro";
+  intro.textContent = page.intro;
+  head.append(eyebrow, h, it, intro);
+  body.append(head);
+
+  page.chapters.forEach((ch, i) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = `#indepth-${id}`;
+    a.textContent = ch.title;
+    a.dataset.ch = ch.id;
+    a.addEventListener("click", (event) => {
+      event.preventDefault();
+      body.querySelector(`#deep-${ch.id}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    li.append(a);
+    tocList.append(li);
+
+    const art = document.createElement("article");
+    art.className = "deep-ch";
+    art.id = `deep-${ch.id}`;
+    const k = document.createElement("p");
+    k.className = "deep-kicker";
+    k.textContent = `${String(i + 1).padStart(2, "0")} · ${ch.kicker}`;
+    const t = document.createElement("h3");
+    t.textContent = ch.title;
+    art.append(k, t);
+    if (ch.photo) {
+      const [file, by, license, caption] = ch.photo;
+      const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
+      if (fig && caption) {
+        const cap = fig.querySelector("figcaption");
+        cap.prepend(document.createTextNode(`${caption}. `));
+      }
+      if (fig) art.append(fig);
+    }
+    const text = document.createElement("div");
+    text.className = "deep-text";
+    for (const p of ch.paras) {
+      const para = document.createElement("p");
+      para.textContent = p;
+      text.append(para);
+    }
+    art.append(text);
+    if (ch.facts?.length) {
+      const dl = document.createElement("dl");
+      dl.className = "deep-facts";
+      for (const [label, value] of ch.facts) {
+        const dt = document.createElement("dt");
+        dt.textContent = label;
+        const dd = document.createElement("dd");
+        dd.dataset.label = label;
+        dd.textContent = value;
+        dl.append(dt, dd);
+      }
+      art.append(dl);
+    }
+    body.append(art);
+  });
+
+  if (page.refs?.length) {
+    const refs = document.createElement("section");
+    refs.className = "refs deep-refs";
+    const rh = document.createElement("h3");
+    rh.textContent = "Sources";
+    const ol = document.createElement("ol");
+    for (const [label, href] of page.refs) {
+      const li = document.createElement("li");
+      li.append(externalLink(label, href));
+      ol.append(li);
+    }
+    const note = document.createElement("p");
+    note.textContent = "Hours and access change, above all around papal celebrations. Check the official site before a visit.";
+    refs.append(rh, ol, note);
+    body.append(refs);
+  }
+
+  wrap.append(toc, body);
+  deepEl.append(bar, wrap);
+
+  const links = [...tocList.querySelectorAll("a")];
+  const spy = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        const cid = entry.target.id.replace("deep-", "");
+        links.forEach((a) => a.classList.toggle("is-current", a.dataset.ch === cid));
+      }
+    },
+    { root: deepEl, rootMargin: "-20% 0px -70% 0px" }
+  );
+  body.querySelectorAll(".deep-ch").forEach((el) => spy.observe(el));
+}
+
+function openDeep(id, { updateHash = true } = {}) {
+  if (!inDepth[id]) return;
+  if (state.selectedId !== id) selectPlace(id, { fly: false });
+  if (!updateHash) history.replaceState(null, "", `#indepth-${id}`);
+  deepId = id;
+  renderDeep(id);
+  deepEl.hidden = false;
+  deepEl.scrollTop = 0;
+  app.classList.add("deep-open");
+  document.title = `${byId.get(id).name} in depth — Loci Sacri`;
+  if (updateHash && location.hash !== `#indepth-${id}`) history.pushState(null, "", `#indepth-${id}`);
+}
+
+function closeDeep({ updateHash = true } = {}) {
+  if (!deepId) return;
+  const id = deepId;
+  deepId = null;
+  deepEl.hidden = true;
+  deepEl.replaceChildren();
+  app.classList.remove("deep-open");
+  if (byId.has(id)) document.title = `${byId.get(id).name} — Loci Sacri`;
+  if (updateHash) history.pushState(null, "", `#${id}`);
+  requestAnimationFrame(() => map.invalidateSize());
+}
+
 window.addEventListener("hashchange", () => {
   const id = decodeURIComponent(location.hash.replace("#", ""));
+  if (id.startsWith("indepth-") && inDepth[id.slice(8)]) {
+    if (deepId !== id.slice(8)) openDeep(id.slice(8), { updateHash: false });
+    return;
+  }
+  if (deepId) closeDeep({ updateHash: false });
   if (id === "saints") {
     if (state.mode !== "saints" || state.selectedId || state.churchId || state.saintId) setMode("saints", { updateHash: false });
     return;
@@ -1648,7 +1826,8 @@ window.addEventListener("hashchange", () => {
 
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
-  if (state.selectedId || state.churchId) clearSelection();
+  if (deepId) closeDeep();
+  else if (state.selectedId || state.churchId) clearSelection();
   else if (state.saintId) closeSaint();
 });
 
@@ -1656,6 +1835,7 @@ const initial = decodeURIComponent(location.hash.replace("#", ""));
 if (initial === "trip" || initial === "history" || initial === "saints") setMode(initial, { updateHash: false });
 else if (initial.startsWith("saint-") && saintById.has(initial.slice(6))) openSaint(initial.slice(6), { updateHash: false });
 else if (byId.has(initial)) selectPlace(initial, { fly: true });
+else if (initial.startsWith("indepth-") && inDepth[initial.slice(8)]) openDeep(initial.slice(8), { updateHash: false });
 else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
 
 window.addEventListener("resize", () => map.invalidateSize());
