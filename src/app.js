@@ -1663,6 +1663,8 @@ function renderDeep(id) {
   const tocList = document.createElement("ol");
   toc.append(tocLabel, tocList);
 
+  // No orphans: keep "St." with its name and the last two words together.
+  const noOrphan = (t) => t.replace(/\bSt\. /g, "St.\u00a0").replace(/ (\S+)$/, "\u00a0$1");
   const body = document.createElement("div");
   body.className = "deep-body";
   const head = document.createElement("header");
@@ -1671,7 +1673,7 @@ function renderDeep(id) {
   eyebrow.className = "eyebrow";
   eyebrow.textContent = "In depth";
   const h = document.createElement("h2");
-  h.textContent = place.name;
+  h.textContent = noOrphan(place.name);
   const it = document.createElement("p");
   it.className = "italian";
   it.textContent = place.italianName;
@@ -1685,7 +1687,9 @@ function renderDeep(id) {
     const li = document.createElement("li");
     const a = document.createElement("a");
     a.href = `#indepth-${id}`;
-    a.textContent = ch.title;
+    const tocText = document.createElement("span");
+    tocText.textContent = noOrphan(ch.title);
+    a.append(tocText);
     a.dataset.ch = ch.id;
     a.addEventListener("click", (event) => {
       event.preventDefault();
@@ -1701,7 +1705,7 @@ function renderDeep(id) {
     k.className = "deep-kicker";
     k.textContent = `${String(i + 1).padStart(2, "0")} · ${ch.kicker}`;
     const t = document.createElement("h3");
-    t.textContent = ch.title;
+    t.textContent = noOrphan(ch.title);
     art.append(k, t);
     if (ch.photo) {
       const [file, by, license, caption] = ch.photo;

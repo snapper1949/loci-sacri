@@ -1213,3 +1213,4 @@ button { cursor: pointer; }
 }
 :root[data-theme="dark"] .deep-btn { background: #7a1f2b; color: #f6efe2; }
 :root[data-theme="dark"] .deep-btn:hover { background: #8e2a37; }
+.deep-toc a > span, .deep-head h2, .deep-ch h3 { text-wrap: balance; }
