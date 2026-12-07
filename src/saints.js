@@ -763,5 +763,689 @@ export const saints = [
     "https://en.wikipedia.org/wiki/Sanctuary_of_Monte_Sant%27Angelo_sul_Gargano"
    ]
   ]
+ },
+ {
+  "id": "nicholas",
+  "name": "St. Nicholas",
+  "italian": "San Nicola di Bari",
+  "dates": "died c. 343",
+  "feast": "6 December",
+  "title": "Bishop of Myra, wonderworker",
+  "match": [
+   "St. Nicholas"
+  ],
+  "history": [
+   "Nicholas was bishop of Myra in Lycia, on the south coast of today’s Turkey, in the 4th century. Very little is known for certain about his life, but stories of his charity spread early: the best known tells how he secretly threw bags of gold through a poor man’s window so that his three daughters could marry, which made him the model of the secret gift-giver behind Santa Claus.",
+   "Later tradition places him at the Council of Nicaea in 325. He became one of the most loved saints of both East and West, patron of sailors, children, and many cities."
+  ],
+  "location": [
+   "In 1087 sailors from Bari took his bones from Myra, then threatened by the Seljuk Turks, and brought them home. The city built the Basilica of San Nicola to hold them, and Pope Urban II placed the relics in the crypt in 1089. The bones lie under the crypt altar, where a clear liquid, the manna of St. Nicholas, is collected each year. A chapel in the crypt is kept for Orthodox worship, and many pilgrims come from Russia and Eastern Europe.",
+   "Venetians took smaller fragments left in Myra in 1100 to San Nicolò al Lido. Noto and Sassari cathedrals are dedicated to him."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Nicholas",
+    "https://en.wikipedia.org/wiki/Saint_Nicholas"
+   ],
+   [
+    "Wikipedia (English): Translation of the relics of Saint Nicholas",
+    "https://en.wikipedia.org/wiki/Translation_of_the_relics_of_Saint_Nicholas"
+   ]
+  ]
+ },
+ {
+  "id": "lawrence",
+  "name": "St. Lawrence",
+  "italian": "San Lorenzo",
+  "dates": "died 258",
+  "feast": "10 August",
+  "title": "Deacon and martyr of Rome",
+  "match": [
+   "St. Lawrence"
+  ],
+  "history": [
+   "Lawrence was one of the seven deacons of the Church of Rome under Pope Sixtus II, in charge of its goods and of help for the poor. In August 258, during the persecution of the emperor Valerian, Sixtus was beheaded, and Lawrence was martyred a few days later, on 10 August.",
+   "The story told from the 4th century onward, by Ambrose and the poet Prudentius, says that when the prefect ordered him to hand over the Church’s treasures, he gathered the poor and the sick and presented them as the treasure of the Church. He was then roasted on a gridiron, and is said to have joked, “Turn me over, I’m done on this side.” Many historians think he was in fact beheaded, as Sixtus was. He became one of the most honoured martyrs of Rome."
+  ],
+  "location": [
+   "His tomb is under the sanctuary of San Lorenzo fuori le mura, beside the Verano cemetery, which Constantine first built over his grave. Relics of St. Stephen rest with him. San Lorenzo in Lucina keeps a relic of the gridiron.",
+   "Many Italian churches bear his name, among them the Medici basilica of San Lorenzo in Florence and the cathedrals of Perugia and Viterbo."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Lawrence",
+    "https://en.wikipedia.org/wiki/Saint_Lawrence"
+   ]
+  ]
+ },
+ {
+  "id": "stephen",
+  "name": "St. Stephen",
+  "italian": "Santo Stefano Protomartire",
+  "dates": "died c. 34",
+  "feast": "26 December",
+  "title": "Deacon, the first Christian martyr",
+  "match": [
+   "St. Stephen"
+  ],
+  "history": [
+   "Stephen was one of the seven men chosen by the apostles in Jerusalem to serve the community, a deacon, described in Acts as full of faith and the Holy Spirit. Accused before the Sanhedrin of blasphemy, he gave a long speech retelling the history of Israel, and was dragged out of the city and stoned.",
+   "Acts says he died praying for his killers, and that a young man named Saul, the future Paul, looked after the cloaks of those who stoned him. He is honoured as the protomartyr, the first to die for Christ."
+  ],
+  "location": [
+   "His body was reported found near Jerusalem in 415, and relics spread across the Christian world. In Rome, tradition says relics brought from Constantinople were laid beside St. Lawrence in San Lorenzo fuori le mura, and the round church of Santo Stefano Rotondo was built in his honour in the 5th century. In Venice, San Giorgio Maggiore has kept relics of Stephen since the 12th century."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Stephen",
+    "https://en.wikipedia.org/wiki/Saint_Stephen"
+   ]
+  ]
+ },
+ {
+  "id": "lucy",
+  "name": "St. Lucy",
+  "italian": "Santa Lucia",
+  "dates": "c. 283–304",
+  "feast": "13 December",
+  "title": "Virgin and martyr of Syracuse",
+  "match": [
+   "St. Lucy"
+  ],
+  "history": [
+   "Lucy was a young Christian of Syracuse in Sicily who died in the persecution of Diocletian, around 304. The account of her martyrdom, written later, says she gave her dowry to the poor, was denounced by the man she had been promised to, and was condemned. Guards could not move her, and she was killed with a sword.",
+   "Her name comes from the Latin word for light, and later legend says her eyes were torn out, so she is often painted holding them on a dish. She is named in the Roman Canon of the Mass, and her feast in the darkest days of December is kept with candles in Sicily and across Scandinavia."
+  ],
+  "location": [
+   "Her original tomb is in the catacombs of Syracuse, beneath the church of Santa Lucia al Sepolcro. The body was taken to Constantinople, and Venetian tradition says it came to Venice in 1204 after the Fourth Crusade. Since 1860 it has rested in the church of San Geremia, near the railway station, which bears her name too."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Lucy",
+    "https://en.wikipedia.org/wiki/Saint_Lucy"
+   ]
+  ]
+ },
+ {
+  "id": "agatha",
+  "name": "St. Agatha",
+  "italian": "Sant’Agata",
+  "dates": "c. 231–251",
+  "feast": "5 February",
+  "title": "Virgin and martyr, patron of Catania",
+  "match": [
+   "St. Agatha"
+  ],
+  "history": [
+   "Agatha was a young Christian woman of Catania in Sicily, martyred in the persecution of the emperor Decius around 251. Her story, written later, says she refused the governor Quintianus, who had her tortured, her breasts cut off, and rolled over burning coals. She died in prison.",
+   "She is named in the Roman Canon of the Mass. A year after her death, the story goes, her veil stopped a flow of lava from Etna, and Catania has called on her against the volcano ever since."
+  ],
+  "location": [
+   "Her relics are in Catania Cathedral, in a chapel of the right side: a silver bust that holds the skull, and caskets with other relics. Her feast in early February is one of the largest religious festivals in the world, with the bust and the veil carried through the city for days."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Agatha of Sicily",
+    "https://en.wikipedia.org/wiki/Agatha_of_Sicily"
+   ]
+  ]
+ },
+ {
+  "id": "agnes",
+  "name": "St. Agnes",
+  "italian": "Sant’Agnese",
+  "dates": "c. 291–304",
+  "feast": "21 January",
+  "title": "Virgin and martyr of Rome",
+  "match": [
+   "St. Agnes"
+  ],
+  "history": [
+   "Agnes was a girl of twelve or thirteen martyred in Rome, probably in the persecution of Diocletian around 304. St. Ambrose wrote about her within a century of her death, praising a child who chose to die rather than give up her faith and her consecration to Christ.",
+   "Her name sounds like the Latin word for lamb, and she is shown with one. On her feast the pope blesses two lambs whose wool is woven into the pallium, the stole worn by archbishops."
+  ],
+  "location": [
+   "She was buried in a catacomb on the Via Nomentana, and Constantina, daughter of Constantine, built a basilica there. Her body lies under the altar of Sant’Agnese fuori le mura, whose 7th-century apse mosaic shows her. A relic of her skull is kept at Sant’Agnese in Agone on Piazza Navona, the traditional place of her martyrdom."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Agnes of Rome",
+    "https://en.wikipedia.org/wiki/Agnes_of_Rome"
+   ]
+  ]
+ },
+ {
+  "id": "cecilia",
+  "name": "St. Cecilia",
+  "italian": "Santa Cecilia",
+  "dates": "3rd century",
+  "feast": "22 November",
+  "title": "Virgin and martyr, patron of music",
+  "match": [
+   "St. Cecilia"
+  ],
+  "history": [
+   "Cecilia was a Roman noblewoman martyred probably in the 3rd century. Her story, written in the 5th century, says she was married to a pagan, Valerian, but kept her vow of virginity; Valerian and his brother Tiburtius became Christians and died as martyrs. Condemned in turn, she survived an attempt to suffocate her in the steam of her bath, and lived three days after a botched beheading.",
+   "The account says that at her wedding, while the musicians played, she sang to God in her heart. From this she became the patron of music and musicians. She is named in the Roman Canon of the Mass."
+  ],
+  "location": [
+   "She was buried in the Catacombs of St. Callixtus, near the Crypt of the Popes. In 821 Pope Paschal I found her body and moved it to her church in Trastevere, Santa Cecilia, built by tradition over her house. When the tomb was opened in 1599, the sculptor Stefano Maderno carved the famous statue of her lying as she was found; it is below the high altar."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Cecilia",
+    "https://en.wikipedia.org/wiki/Saint_Cecilia"
+   ]
+  ]
+ },
+ {
+  "id": "sebastian",
+  "name": "St. Sebastian",
+  "italian": "San Sebastiano",
+  "dates": "died c. 288",
+  "feast": "20 January",
+  "title": "Martyr of Rome",
+  "match": [
+   "St. Sebastian"
+  ],
+  "history": [
+   "Sebastian was a Christian martyred in Rome under Diocletian. His legend, written in the 5th century, makes him an officer of the emperor’s guard who secretly encouraged Christians in prison. Discovered, he was tied to a post and shot with arrows, but survived; Irene, a Christian widow, nursed him, and when he confronted the emperor again he was clubbed to death.",
+   "He was called on against the plague, and Renaissance painters made the young man pierced with arrows one of the most painted saints in Italy."
+  ],
+  "location": [
+   "His tomb is in San Sebastiano fuori le mura on the Appian Way, built over the catacomb where he was buried. The Chapel of Relics shows an arrow said to have struck him and part of the column he was tied to."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Sebastian",
+    "https://en.wikipedia.org/wiki/Saint_Sebastian"
+   ]
+  ]
+ },
+ {
+  "id": "valentine",
+  "name": "St. Valentine",
+  "italian": "San Valentino",
+  "dates": "3rd century",
+  "feast": "14 February",
+  "title": "Martyr",
+  "match": [
+   "St. Valentine"
+  ],
+  "history": [
+   "Early martyr lists record a Valentine martyred in Rome and buried on the Via Flaminia on 14 February, and a Valentine, bishop of Terni, martyred and honoured on the same day. Historians still debate whether they were one man or two. Their legends say Valentine healed the sick, converted those who came to him, and was beheaded.",
+   "His link with lovers appears only in the late Middle Ages, in the poetry of Chaucer and his circle. In 1969 his feast was removed from the General Roman Calendar because so little is known of him, but he remains a saint, and Terni keeps the day with great devotion."
+  ],
+  "location": [
+   "Terni venerates his traditional tomb in the Basilica of San Valentino on the edge of the city. In Rome, a skull crowned with flowers in Santa Maria in Cosmedin is labelled as his. Other churches, among them Dublin’s Whitefriar Street, also claim relics."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint Valentine",
+    "https://en.wikipedia.org/wiki/Saint_Valentine"
+   ]
+  ]
+ },
+ {
+  "id": "januarius",
+  "name": "St. Januarius",
+  "italian": "San Gennaro",
+  "dates": "died c. 305",
+  "feast": "19 September",
+  "title": "Bishop and martyr, patron of Naples",
+  "match": [
+   "St. Januarius"
+  ],
+  "exclude": [
+   "san-gavino"
+  ],
+  "history": [
+   "Januarius was a bishop of Benevento martyred in the persecution of Diocletian. His legend says he went to visit imprisoned Christians near Pozzuoli, was arrested, thrown to wild beasts which would not touch him, and beheaded at the Solfatara, near Pozzuoli, around 305.",
+   "Naples made him its patron. Ampoules said to hold his dried blood have been kept there for centuries, and the first written record of the blood turning liquid dates from 1389. The Church has never made the liquefaction an article of faith, but the city waits for it each year and takes its failure as a bad omen."
+  ],
+  "location": [
+   "His remains lie in the crypt of Naples Cathedral, and the ampoules of blood are kept in the Royal Chapel of the Treasure of San Gennaro, which the city built after a vow during the plague of 1527. The blood is shown three times a year: on the Saturday before the first Sunday of May, on 19 September, and on 16 December. His first burial place was the Catacombs of San Gennaro, on the hill of Capodimonte."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Januarius",
+    "https://en.wikipedia.org/wiki/Januarius"
+   ]
+  ]
+ },
+ {
+  "id": "rosalia",
+  "name": "St. Rosalia",
+  "italian": "Santa Rosalia",
+  "dates": "c. 1130–1166",
+  "feast": "4 September; Festino, 15 July",
+  "title": "Hermit, patron of Palermo",
+  "match": [
+   "St. Rosalia"
+  ],
+  "history": [
+   "Rosalia was a young noblewoman of Norman Palermo, said to have been related to the court of King Roger II, who left the world to live as a hermit, first near Bivona and then in a cave on Monte Pellegrino above the city. She died there, alone, probably in the 1160s.",
+   "In 1624, while the plague was raging, remains identified as hers were found in the cave. They were carried through Palermo, the plague ended, and the city made her its patron. The Festino, her great festival, is held every July."
+  ],
+  "location": [
+   "Her relics are in a silver urn of 1631 in her chapel in Palermo Cathedral. The cave where they were found on Monte Pellegrino is now a sanctuary, reached by an old pilgrim road climbing the mountain."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Rosalia",
+    "https://en.wikipedia.org/wiki/Rosalia"
+   ]
+  ]
+ },
+ {
+  "id": "helena",
+  "name": "St. Helena",
+  "italian": "Sant’Elena Imperatrice",
+  "dates": "c. 248–c. 330",
+  "feast": "18 August",
+  "title": "Empress, mother of Constantine",
+  "match": [
+   "St. Helena"
+  ],
+  "history": [
+   "Helena was born in humble circumstances, perhaps in Bithynia in Asia Minor, and became the companion of the Roman officer Constantius Chlorus. Their son Constantine became emperor and, after 312, the first Christian emperor. He gave his mother the title of Augusta.",
+   "Late in life, around 326, she made a pilgrimage to the Holy Land and paid for churches at Bethlehem and on the Mount of Olives. Writers of the late 4th century tell that she found the True Cross in Jerusalem. She died around 330."
+  ],
+  "location": [
+   "Her porphyry sarcophagus is in the Vatican Museums, and the Church of Santa Maria in Aracoeli in Rome keeps relics venerated as hers. Santa Croce in Gerusalemme was made from a hall of her Roman palace, and holds the relics of the Passion that tradition says she brought back. Tradition also credits her with bringing the Scala Santa, the Holy Stairs, from Jerusalem."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Helena, mother of Constantine I",
+    "https://en.wikipedia.org/wiki/Helena,_mother_of_Constantine_I"
+   ],
+   [
+    "Wikipedia (English): Santa Maria in Aracoeli",
+    "https://en.wikipedia.org/wiki/Santa_Maria_in_Aracoeli"
+   ]
+  ]
+ },
+ {
+  "id": "george",
+  "name": "St. George",
+  "italian": "San Giorgio",
+  "dates": "died c. 303",
+  "feast": "23 April",
+  "title": "Martyr, soldier saint",
+  "match": [
+   "St. George"
+  ],
+  "history": [
+   "George was a soldier martyred in the persecution of Diocletian, probably at Lydda in Palestine, where his tomb was honoured from early times. Little else is known for certain about him.",
+   "The story of George slaying a dragon to free a princess became popular in the West from the 11th century, spread by the crusaders and by the Golden Legend. He became the patron of knights, of England, and of many Italian cities, among them Genoa, Ferrara, and Reggio Calabria."
+  ],
+  "location": [
+   "His tomb is honoured in Lod in Israel, the ancient Lydda. In Italy he is the patron of Ferrara, whose cathedral is dedicated to him and shows him over the main door, and of the Benedictine island church of San Giorgio Maggiore in Venice. In Rome, San Giorgio al Velabro keeps relics of the saint under its main altar, brought there by Pope Zachary in the 8th century."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Saint George",
+    "https://en.wikipedia.org/wiki/Saint_George"
+   ],
+   [
+    "Wikipedia (English): San Giorgio al Velabro",
+    "https://en.wikipedia.org/wiki/San_Giorgio_al_Velabro"
+   ]
+  ]
+ },
+ {
+  "id": "rita",
+  "name": "St. Rita of Cascia",
+  "italian": "Santa Rita da Cascia",
+  "dates": "1381–1457",
+  "feast": "22 May",
+  "title": "Augustinian nun, saint of impossible causes",
+  "match": [
+   "St. Rita of Cascia"
+  ],
+  "history": [
+   "Rita was born at Roccaporena, near Cascia in Umbria, in 1381. Her parents married her young to Paolo Mancini, a man of violent temper, and they had two sons. After many years her husband was murdered in a feud, and Rita forgave his killers and prayed that her sons would not take revenge. Both sons died soon after.",
+   "Widowed and alone, she asked to enter the Augustinian convent of St. Mary Magdalene in Cascia. Tradition says that, praying before a crucifix, she received a wound on her forehead, as from a thorn of Christ’s crown, which she bore until her death.",
+   "She died on 22 May 1457 and was canonized by Leo XIII in 1900. She is called on in desperate cases, and the rose is her emblem."
+  ],
+  "location": [
+   "Her body is venerated in a glass urn in the Basilica of St. Rita in Cascia, built in the 20th century beside the monastery where she lived. Roccaporena, her birthplace, keeps her house and the rock where she prayed."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Rita of Cascia",
+    "https://en.wikipedia.org/wiki/Rita_of_Cascia"
+   ]
+  ]
+ },
+ {
+  "id": "ignatius",
+  "name": "St. Ignatius of Loyola",
+  "italian": "Sant’Ignazio di Loyola",
+  "dates": "1491–1556",
+  "feast": "31 July",
+  "title": "Founder of the Jesuits",
+  "match": [
+   "St. Ignatius of Loyola"
+  ],
+  "history": [
+   "Íñigo López de Loyola was born in the Basque country of Spain in 1491 and became a soldier. In 1521 a cannonball shattered his leg at the siege of Pamplona. During his long recovery he read the lives of Christ and the saints, and resolved to give his life to God.",
+   "At Manresa he wrote the first notes of the Spiritual Exercises. He studied in Paris, where he gathered six companions, among them Francis Xavier, and in 1537 they came to Italy. In 1540 Pope Paul III approved their Society of Jesus, and Ignatius was elected its first Superior General.",
+   "He spent the rest of his life in Rome governing the order, which grew to more than a thousand members, with schools and missions across the world. He died in Rome on 31 July 1556 and was canonized in 1622, together with Francis Xavier, Philip Neri, and Teresa of Ávila."
+  ],
+  "location": [
+   "His body lies in a gilded bronze urn under the altar of his chapel in the left transept of the Gesù, the mother church of the Jesuits in Rome. Beside the church are the rooms where he lived and died, the Camerette, which can be visited."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Ignatius of Loyola",
+    "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+   ]
+  ]
+ },
+ {
+  "id": "francis-xavier",
+  "name": "St. Francis Xavier",
+  "italian": "San Francesco Saverio",
+  "dates": "1506–1552",
+  "feast": "3 December",
+  "title": "Jesuit missionary, patron of missions",
+  "match": [
+   "St. Francis Xavier"
+  ],
+  "history": [
+   "Francis Xavier was born at the castle of Javier in Navarre in 1506. A student in Paris, he shared lodgings with Ignatius of Loyola and became one of the first seven Jesuits.",
+   "In 1541 he sailed for Asia at the request of the King of Portugal. From Goa he worked in India, Malacca, and the Maluku Islands, and in 1549 he reached Japan, the first Christian missionary there. He baptized many thousands.",
+   "He died on 3 December 1552 on the island of Shangchuan, off the coast of China, while waiting to enter the country. He was canonized in 1622 with Ignatius."
+  ],
+  "location": [
+   "His body is in the Basilica of Bom Jesus in Old Goa, in India. His right arm, with which he baptized, was brought to Rome in 1614 and is kept in a silver reliquary in the right transept of the Gesù, facing the tomb of Ignatius."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Francis Xavier",
+    "https://en.wikipedia.org/wiki/Francis_Xavier"
+   ]
+  ]
+ },
+ {
+  "id": "philip-neri",
+  "name": "St. Philip Neri",
+  "italian": "San Filippo Neri",
+  "dates": "1515–1595",
+  "feast": "26 May",
+  "title": "Founder of the Oratory, apostle of Rome",
+  "match": [
+   "St. Philip Neri"
+  ],
+  "history": [
+   "Philip Neri was born in Florence in 1515 and came to Rome as a young man, where he lived poorly, studied, and spent nights praying in the catacombs. He began talking about God with anyone he met in the streets and shops, and organized care for pilgrims and the sick.",
+   "Ordained a priest in 1551, he gathered people for prayer, reading, and music in a room above his church, the Oratory, which gave its name to a new kind of sacred music. His companions became the Congregation of the Oratory, approved in 1575 and given the church of Santa Maria in Vallicella, the Chiesa Nuova.",
+   "Known for his humour and gentleness, he became the confessor of half of Rome. He revived the pilgrimage to the Seven Churches. He died on 26 May 1595 and was canonized in 1622."
+  ],
+  "location": [
+   "His body rests in his chapel to the left of the sanctuary of the Chiesa Nuova in Rome. The rooms where he lived, upstairs in the Oratory, are opened for visitors on certain days."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Philip Neri",
+    "https://en.wikipedia.org/wiki/Philip_Neri"
+   ]
+  ]
+ },
+ {
+  "id": "charles-borromeo",
+  "name": "St. Charles Borromeo",
+  "italian": "San Carlo Borromeo",
+  "dates": "1538–1584",
+  "feast": "4 November",
+  "title": "Archbishop of Milan, Counter-Reformation reformer",
+  "match": [
+   "St. Charles Borromeo"
+  ],
+  "history": [
+   "Charles Borromeo was born in 1538 at Arona on Lake Maggiore, into a noble family. His uncle became Pope Pius IV, who made him a cardinal at twenty-one and gave him a leading role in Rome, where he helped bring the Council of Trent to its close and prepare its catechism.",
+   "In 1565 he went to live in his diocese of Milan, then rare for a bishop. He put the Council’s reforms into practice: he founded seminaries, visited every parish, reformed the clergy and religious houses, and set up schools of Christian doctrine. During the plague of 1576 to 1577 he stayed in the city, organized care for the sick, and gave away his goods.",
+   "He died in Milan on 3 November 1584, at forty-six, and was canonized in 1610."
+  ],
+  "location": [
+   "He lies in his vestments in a crystal and silver urn in the Scurolo, an octagonal chapel beneath the sanctuary of Milan Cathedral. A colossal statue of him, the San Carlone, stands above Arona, his birthplace."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Charles Borromeo",
+    "https://en.wikipedia.org/wiki/Charles_Borromeo"
+   ]
+  ]
+ },
+ {
+  "id": "aloysius",
+  "name": "St. Aloysius Gonzaga",
+  "italian": "San Luigi Gonzaga",
+  "dates": "1568–1591",
+  "feast": "21 June",
+  "title": "Jesuit, patron of young people",
+  "match": [
+   "St. Aloysius Gonzaga"
+  ],
+  "history": [
+   "Aloysius Gonzaga was born in 1568 at the castle of Castiglione delle Stiviere, the eldest son of a marquis of the Gonzaga family, and was raised for a military and courtly career. Against his father’s will he decided to give up his inheritance, and in 1585 he renounced it in favour of his brother and entered the Jesuit novitiate in Rome.",
+   "His spiritual director was Robert Bellarmine. In 1591, when plague and famine struck Rome, he worked in the hospitals carrying and nursing the sick, caught the disease, and died on 21 June, aged twenty-three. He was canonized in 1726 and is the patron of young people and students."
+  ],
+  "location": [
+   "His body lies in an urn of lapis lazuli under the altar of the right transept of Sant’Ignazio in Rome. In Castiglione delle Stiviere, where he was born, the Basilica of San Luigi keeps a relic of the saint."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Aloysius Gonzaga",
+    "https://en.wikipedia.org/wiki/Aloysius_Gonzaga"
+   ]
+  ]
+ },
+ {
+  "id": "john-bosco",
+  "name": "St. John Bosco",
+  "italian": "San Giovanni Bosco, Don Bosco",
+  "dates": "1815–1888",
+  "feast": "31 January",
+  "title": "Founder of the Salesians",
+  "match": [
+   "St. John Bosco"
+  ],
+  "history": [
+   "John Bosco was born in 1815 in a poor farming family at Becchi, near Castelnuovo d’Asti, in Piedmont. His father died when he was two. A dream at the age of nine convinced him that he was called to win boys over by gentleness and kindness.",
+   "Ordained in 1841, he began gathering the poor boys and young workers of Turin’s outskirts into an oratory at Valdocco, with games, schooling, trades, and prayer. His method of education rested on reason, religion, and loving kindness. In 1859 he founded the Salesians, named after Francis de Sales, and with Mary Mazzarello the Salesian Sisters.",
+   "He built the Basilica of Mary Help of Christians in Turin. He died on 31 January 1888 and was canonized in 1934."
+  ],
+  "location": [
+   "His tomb is in the Basilica of Mary Help of Christians at Valdocco in Turin, beside the rooms of the first oratory. His birthplace is now Colle Don Bosco, a large shrine at Castelnuovo Don Bosco, with the farmhouse where he grew up."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): John Bosco",
+    "https://en.wikipedia.org/wiki/John_Bosco"
+   ]
+  ]
+ },
+ {
+  "id": "dominic-savio",
+  "name": "St. Dominic Savio",
+  "italian": "San Domenico Savio",
+  "dates": "1842–1857",
+  "feast": "6 May (Salesian calendar)",
+  "title": "Pupil of Don Bosco, patron of choirboys",
+  "match": [
+   "St. Dominic Savio"
+  ],
+  "history": [
+   "Dominic Savio was born in 1842 at Riva, near Chieri in Piedmont. At twelve he entered John Bosco’s oratory in Turin, where his cheerfulness and prayer stood out. On his first communion day he wrote, “Death, but not sin.”",
+   "He founded among the boys a group called the Company of the Immaculate Conception. He fell ill and died at home in Mondonio on 9 March 1857, at fourteen. Don Bosco wrote his life. Pius XII canonized him in 1954, one of the youngest non-martyrs to be declared a saint."
+  ],
+  "location": [
+   "His relics are in the Basilica of Mary Help of Christians in Turin, near the tomb of his teacher."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Dominic Savio",
+    "https://en.wikipedia.org/wiki/Dominic_Savio"
+   ]
+  ]
+ },
+ {
+  "id": "maria-goretti",
+  "name": "St. Maria Goretti",
+  "italian": "Santa Maria Goretti",
+  "dates": "1890–1902",
+  "feast": "6 July",
+  "title": "Virgin and martyr",
+  "match": [
+   "St. Maria Goretti"
+  ],
+  "history": [
+   "Maria Goretti was born in 1890 at Corinaldo in the Marche, into a poor farming family that moved to the Pontine Marshes south of Rome to work the land. Her father died of malaria, and the family shared a house at Le Ferriere with another family, the Serenellis.",
+   "On 5 July 1902 Alessandro Serenelli, aged twenty, tried to rape her. She resisted, and he stabbed her many times. She died the next day in hospital at Nettuno, after forgiving him. Alessandro, in prison, later repented, and after his release asked her mother’s forgiveness. Pius XII canonized her in 1950 before a vast crowd, with her mother present."
+  ],
+  "location": [
+   "Her body is in the Sanctuary of Our Lady of Graces and St. Maria Goretti in Nettuno, on the coast south of Rome. The farmhouse at Le Ferriere where she was attacked is kept as a place of prayer, and her birthplace in Corinaldo also has a shrine."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Maria Goretti",
+    "https://en.wikipedia.org/wiki/Maria_Goretti"
+   ]
+  ]
+ },
+ {
+  "id": "john-xxiii",
+  "name": "St. John XXIII",
+  "italian": "San Giovanni XXIII",
+  "dates": "1881–1963",
+  "feast": "11 October",
+  "title": "Pope who called the Second Vatican Council",
+  "match": [
+   "St. John XXIII"
+  ],
+  "history": [
+   "Angelo Giuseppe Roncalli was born on 25 November 1881 at Sotto il Monte, near Bergamo, the fourth of thirteen children of sharecroppers. Ordained in 1904, he served as secretary to the bishop of Bergamo and as an army chaplain in the First World War.",
+   "He spent decades as a papal diplomat in Bulgaria, Turkey and Greece, where he helped Jews escape the Nazis, and in France. In 1953 he became Patriarch of Venice, and on 28 October 1958 he was elected pope, taking the name John XXIII.",
+   "Elected at seventy-six and expected to be a caretaker, he surprised the world by announcing on 25 January 1959 an ecumenical council, the Second Vatican Council, which he opened on 11 October 1962. His encyclical Pacem in terris appeared in 1963. He died on 3 June 1963, was beatified in 2000, and was canonized with John Paul II in 2014."
+  ],
+  "location": [
+   "His body lies in St. Peter’s Basilica, under the altar of St. Jerome. In Sotto il Monte, renamed Sotto il Monte Giovanni XXIII, are the house where he was born, the church where he was baptized, and Ca’ Maitino, where he spent his summers."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pope John XXIII",
+    "https://en.wikipedia.org/wiki/Pope_John_XXIII"
+   ],
+   [
+    "Vatican: Biography of John XXIII",
+    "https://www.vatican.va/content/john-xxiii/en/biography/documents/hf_j-xxiii_bio_16071997.html"
+   ]
+  ]
+ },
+ {
+  "id": "carlo-acutis",
+  "name": "St. Carlo Acutis",
+  "italian": "San Carlo Acutis",
+  "dates": "1991–2006",
+  "feast": "12 October",
+  "title": "Teenager, “God’s influencer”",
+  "match": [
+   "St. Carlo Acutis"
+  ],
+  "history": [
+   "Carlo Acutis was born in London on 3 May 1991 to Italian parents and grew up in Milan. From childhood he went to daily Mass and called the Eucharist his “highway to heaven.”",
+   "He was gifted with computers and taught himself programming. He built websites for his parish and created an exhibition on the Eucharistic miracles of the world, which has since travelled to thousands of parishes. He helped the poor of his neighbourhood.",
+   "He died of leukaemia in Monza on 12 October 2006, at fifteen, and asked to be buried in Assisi, which he loved. He was beatified in Assisi in 2020 and canonized by Pope Leo XIV on 7 September 2025, the first saint of the millennial generation."
+  ],
+  "location": [
+   "His body lies in the Sanctuary of the Spoliation in Assisi, the church of Santa Maria Maggiore where Francis stripped off his clothes before the bishop. It was moved there in 2019. He is dressed in jeans and a sweatshirt; his face is a lifelike reconstruction."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Carlo Acutis",
+    "https://en.wikipedia.org/wiki/Carlo_Acutis"
+   ]
+  ]
+ },
+ {
+  "id": "frassati",
+  "name": "St. Pier Giorgio Frassati",
+  "italian": "San Pier Giorgio Frassati",
+  "dates": "1901–1925",
+  "feast": "4 July",
+  "title": "Young layman, mountaineer, friend of the poor",
+  "match": [
+   "St. Pier Giorgio Frassati"
+  ],
+  "history": [
+   "Pier Giorgio Frassati was born in Turin on 6 April 1901. His father, Alfredo, founded the newspaper La Stampa and became a senator and ambassador; his family was not devout. Pier Giorgio, an engineering student, went to Mass daily, joined the Society of St. Vincent de Paul, and spent his allowance on the poor of Turin, often without his family knowing.",
+   "He loved the mountains and climbing with friends, and was active in Catholic student groups and in opposing Fascism. In 1925 he caught poliomyelitis, probably from the sick he visited, and died on 4 July at twenty-four. Crowds of the poor came to his funeral, to his family’s surprise.",
+   "John Paul II beatified him in 1990. He was canonized with Carlo Acutis on 7 September 2025. His motto was “Verso l’alto,” toward the heights."
+  ],
+  "location": [
+   "He was first buried in the family tomb at Pollone, near Biella. His body was moved in 1990 to Turin Cathedral, the church of the Shroud, where it lies in a side chapel."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pier Giorgio Frassati",
+    "https://en.wikipedia.org/wiki/Pier_Giorgio_Frassati"
+   ]
+  ]
+ },
+ {
+  "id": "bernardine",
+  "name": "St. Bernardine of Siena",
+  "italian": "San Bernardino da Siena",
+  "dates": "1380–1444",
+  "feast": "20 May",
+  "title": "Franciscan preacher of the Holy Name",
+  "match": [
+   "St. Bernardine of Siena"
+  ],
+  "history": [
+   "Bernardine was born in 1380 at Massa Marittima, of a noble Sienese family, and was orphaned young. During the plague of 1400 he ran the hospital of Santa Maria della Scala in Siena. Soon after he joined the Franciscans of the Observant reform.",
+   "He became the most famous preacher of his age, walking across Italy and drawing crowds to the town squares. He spread devotion to the Holy Name of Jesus, showing a tablet with the letters IHS in a radiant sun, and preached against usury, gambling, and the feuds between factions. He refused three bishoprics.",
+   "He died at L’Aquila on 20 May 1444, on a preaching journey, and was canonized only six years later, in 1450."
+  ],
+  "location": [
+   "His body lies in a monumental tomb in the Basilica of San Bernardino in L’Aquila, built for him after his death and restored after the earthquake of 2009. In Rome, Santa Maria in Aracoeli keeps the tablet of the Holy Name he used in his preaching."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bernardino of Siena",
+    "https://en.wikipedia.org/wiki/Bernardino_of_Siena"
+   ]
+  ]
+ },
+ {
+  "id": "bonaventure",
+  "name": "St. Bonaventure",
+  "italian": "San Bonaventura da Bagnoregio",
+  "dates": "1221–1274",
+  "feast": "15 July",
+  "title": "Franciscan, Doctor of the Church, the Seraphic Doctor",
+  "match": [
+   "St. Bonaventure"
+  ],
+  "history": [
+   "Bonaventure was born Giovanni di Fidanza at Bagnoregio, near Viterbo, in 1221. Tradition says that as a sick child he was healed through the prayers of St. Francis. He joined the Franciscans and studied and taught at the university of Paris, where he was a contemporary of Thomas Aquinas.",
+   "In 1257 he was elected Minister General of the Franciscans and led the order for seventeen years, holding it together through bitter disputes about poverty. He wrote the official life of Francis and mystical works such as The Journey of the Mind into God.",
+   "Gregory X made him a cardinal and bishop of Albano. He died during the Second Council of Lyon on 15 July 1274. He was canonized in 1482 by Sixtus IV and named a Doctor of the Church by Sixtus V in 1588."
+  ],
+  "location": [
+   "He was buried in Lyon, but in 1562 Huguenot soldiers burned his body. The only surviving relic, his arm and hand, is kept in the co-cathedral of San Nicola in Bagnoregio, his birthplace."
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bonaventure",
+    "https://en.wikipedia.org/wiki/Bonaventure"
+   ],
+   [
+    "Vatican: Benedict XVI, General Audience on St. Bonaventure (3 March 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100303.html"
+   ]
+  ]
  }
 ];
