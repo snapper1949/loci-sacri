@@ -91,7 +91,7 @@ function renderList() {
     empty.className = "empty";
     empty.innerHTML = "";
     const text = document.createElement("p");
-    text.textContent = "Nothing in the guide matches that. Try a saint, a city, or clear the filters.";
+    text.textContent = "Nothing in the guide matches that. Try a saint, a city, or clear the search.";
     const clear = document.createElement("button");
     clear.type = "button";
     clear.textContent = "Clear filters";
