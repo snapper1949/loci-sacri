@@ -5,7 +5,7 @@
  * Wikidata/Wikipedia requests always go to the network (tiles fall back to the browser's own cache).
  * Bump VERSION whenever app files change.
  */
-const VERSION = "2026-12-07-4";
+const VERSION = "2026-12-07-5";
 const SHELL = `shell-${VERSION}`;
 const MEDIA = "media-v1";
 const SHELL_FILES = [
@@ -58,7 +58,7 @@ self.addEventListener("fetch", (event) => {
     // offline or when the network is slow (over 4 seconds).
     event.respondWith(
       caches.open(SHELL).then(async (cache) => {
-        const network = fetch(request).then((response) => {
+        const network = fetch(request, { cache: "no-cache" }).then((response) => {
           if (response.ok) cache.put(request, response.clone());
           return response;
         });
