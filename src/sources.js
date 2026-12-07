@@ -257,6 +257,7 @@ export const extraRefs = {
     ["Wikipedia (English): Maria Josefa Alhama y Valera", "https://en.wikipedia.org/wiki/Maria_Josefa_Alhama_y_Valera"],
     ["Avvenire: the pools of Collevalenza", "https://www.avvenire.it/chiesa/chiesa-italiana/riaperte-le-piscine-della-piccola-lourdes-ma-perche-ci-si-immerge_74606"],
     ["Vatican: John Paul II’s homily at Collevalenza, 22 November 1981", "https://www.vatican.va/content/john-paul-ii/it/homilies/1981/documents/hf_jp-ii_hom_19811122_collevalenza.html"],
+    ["Umbria Tourism: Sanctuary of Merciful and Eucharistic Love", "https://www.umbriatourism.it/en/w/the-sanctuary-of-merciful-and-eucharistic-love"],
   ],
   "pietralba": [
     ["South Tyrol: Pietralba Sanctuary", "https://www.sudtirol.com/en/history-monuments/churches/pietralba-sanctuary.htm"],

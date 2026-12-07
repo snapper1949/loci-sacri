@@ -169,7 +169,7 @@ export const basilicaPlaces = [
     where: "On Via Urbana, below street level, a few minutes from Santa Maria Maggiore.",
     account: [
       "Tradition says this was the house of the senator Pudens, whom St. Paul greets in 2 Timothy, and that St. Peter lodged here. His daughters Pudentiana and Praxedes are honoured as martyrs who buried the dead. Excavations confirm a Roman house and baths below, turned into a church in the late 4th century.",
-      "The apse mosaic, from about 390 to 417, is the oldest surviving one in a Roman church. Christ sits enthroned as teacher among the apostles, with the city of Jerusalem behind him. Two women hold crowns over Peter and Paul. In the Chapel of St. Peter is a piece of wood said to come from the altar where Peter said Mass.",
+      "The apse mosaic, from about 390 to 417, is among the oldest surviving apse mosaics in Rome. Christ sits enthroned as teacher among the apostles, with the city of Jerusalem behind him. Two women hold crowns over Peter and Paul. In the Chapel of St. Peter is a piece of wood said to come from the altar where Peter said Mass.",
       "Santa Pudenziana is the church of the Filipino community in Rome, and Sunday Masses are lively. It is quiet the rest of the week. Visit Santa Prassede, the church of her sister, two streets away.",
     ],
   },
@@ -456,7 +456,7 @@ export const basilicaPlaces = [
     summary: "The shrine of the Three Kings in Milan, where Barbarossa took the relics and Milan got some back.",
     where: "On Piazza Sant’Eustorgio, at the end of Corso di Porta Ticinese, in the Parco delle Basiliche. The Portinari Chapel is entered through the museum.",
     account: [
-      "Tradition says Bishop Eustorgius brought the relics of the Magi from Constantinople in 344 in a great stone sarcophagus, which still stands in the right transept. For centuries pilgrims to Rome and Jerusalem stopped here. In 1164 the Emperor Frederick Barbarossa sacked Milan and took the relics to Cologne, where they remain. In 1903 Cologne returned some fragments, now kept in a reliquary near the empty sarcophagus.",
+      "Tradition says Bishop Eustorgius brought the relics of the Magi from Constantinople in 344 in a great stone sarcophagus, which still stands in the right transept. For centuries pilgrims to Rome and Jerusalem stopped here. Frederick Barbarossa sacked Milan in 1162, and in 1164 the relics were taken to Cologne, where they remain. In 1903 Cologne returned some fragments, now kept in a reliquary near the empty sarcophagus.",
       "Behind the apse is the Portinari Chapel, a Renaissance gem with frescoes by Vincenzo Foppa. In its centre stands the marble Ark of St. Peter of Verona, carved by Giovanni di Balduccio in 1339. Peter was a Dominican preacher murdered on the road in 1252 and canonized within a year. A star, not a cross, crowns the bell tower in honour of the Magi.",
       "Every 6 January Milan holds a costumed procession of the Magi from the Duomo to Sant’Eustorgio. It is a lovely day to visit with children.",
     ],
@@ -1224,7 +1224,7 @@ export const basilicaPlaces = [
     summary: "The cathedral of Catalan-speaking Alghero, Gothic in its apse and bell tower, neoclassical in front.",
     where: "In the old walled town of Alghero, near the sea walls. The bell tower can be climbed.",
     account: [
-      "Alghero was settled by Catalans in the 14th century, and Catalan is still spoken there. The town became a diocese in 1503. Building began in 1567, the church opened in 1593, and it was consecrated in 1730. The neoclassical front came in the 19th century.",
+      "Alghero was settled by Catalans in the 14th century, and Catalan is still spoken there. The town became a diocese in 1503. Building went on through the 16th century; the church was in use by 1593 and was consecrated again in 1730. The neoclassical front came in the 19th century.",
       "The apse with its ring of chapels and the octagonal bell tower keep the Catalan Gothic style of the original building. The main altar of 1727, by Giuseppe Massetti, shows the Immaculate Virgin among angels.",
       "Holy Week in Alghero keeps Catalan-Spanish traditions, with processions and the rite of the Desclavament, the taking down of Christ from the cross. It is one of the most moving Holy Weeks in Italy.",
     ],

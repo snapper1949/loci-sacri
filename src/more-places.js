@@ -63,7 +63,7 @@ export const morePlaces = [
     summary: "Padua’s other great shrine: Luke the Evangelist, across the square from St. Anthony.",
     where: "On the Prato della Valle side of Padua. Luke’s sarcophagus is in the left transept. His skull is not here. It is in St. Vitus Cathedral, Prague.",
     account: [
-      "The Benedictine basilica keeps a lead coffin and a fourteenth-century marble sarcophagus venerated as the body of Luke, author of the third Gospel and of Acts. The abbey’s account brings the relics from Thebes to Constantinople and then to Padua. In 1354 the emperor Charles IV took the skull to Prague. A rib was later sent back to Thebes.",
+      "The Benedictine basilica keeps a lead coffin and a fourteenth-century marble sarcophagus venerated as the body of Luke, author of the third Gospel and of Acts. The abbey’s account brings the relics from Thebes to Constantinople and then to Padua. In the 14th century the emperor Charles IV had part of the skull taken to Prague. A rib was later sent back to Thebes.",
       "The coffin was opened in 1998. The skeleton was of an elderly man, without a skull, and tests did not contradict a Syrian origin or an ancient date. They also could not prove the name Luke. Justina, the martyr for whom the church is named, is venerated here as well. Anthony’s basilica is a short walk north.",
     ],
   },
@@ -85,7 +85,7 @@ export const morePlaces = [
     summary: "An evangelist’s shrine under a Norman cathedral, sealed in the presence of Robert Guiscard.",
     where: "In the historic center of Salerno. An opening in the crypt altar looks onto the tomb. An arm relic is kept in the treasury.",
     account: [
-      "In March 1081 Archbishop Alfano I laid relics identified as Matthew the Apostle and Evangelist in the new crypt, with Robert Guiscard and a Byzantine emperor’s name on the marble certificate that still closes the grave. The inscription is the cathedral’s own authentication of the deposit.",
+      "In 1081, while the new cathedral was rising under Robert Guiscard and Archbishop Alfano I, relics identified as Matthew the Apostle and Evangelist were laid in its crypt. The inscription is the cathedral’s own authentication of the deposit.",
       "What the urns hold is a partial skeleton. The diocese’s relic office has published which bones are in Salerno and which are kept elsewhere. The crypt, rebuilt in the seventeenth century around a two-faced statue of the evangelist, is the sacred center of the church. The body is not claimed to be complete. The shrine is one of the apostolic tombs of southern Italy.",
     ],
   },
@@ -108,7 +108,7 @@ export const morePlaces = [
     where: "In the cathedral of Ortona, above the sea. The bones are in a seventeenth-century casket in the crypt chapel.",
     account: [
       "On 6 September 1258 a sailor of Ortona, Leone, and his companions brought bones and a tomb slab from Chios, identifying them as Thomas the Apostle, whose older shrine had been in Edessa and then in the Greek world. The cathedral has kept them since.",
-      "A medical examination in 1984 described a man of middle or later age with a blade wound under the right cheekbone. Later comparison argued that the Ortona bones fit relics in Maastricht and Bari that also claim an Edessan origin. That is supporting evidence for one tradition, not a proof of the name. The Adriatic town has ordered its feast around the claim for seven centuries.",
+      "A scientific examination of the bones between 1983 and 1986 described a man of middle or later age with a blade wound under the right cheekbone. That is supporting evidence for one tradition, not a proof of the name. The Adriatic town has ordered its feast around the claim for seven centuries.",
     ],
   },
   {
@@ -173,8 +173,8 @@ export const morePlaces = [
     summary: "Mantua’s Sacred Vessels, and the tradition that Longinus buried them here.",
     where: "On Piazza Mantegna. The relic is kept in the crypt and carried on Good Friday. Portions are also in the cathedral and in Santa Barbara in the ducal palace.",
     account: [
-      "Mantua venerates earth from Calvary that tradition says was soaked in the blood of Christ and buried here by Longinus, the soldier of the lance. A finding is recorded in 804, in the time of Leo III and Charlemagne, and a second finding in 1048 under the house of Canossa. The historical trail of the containers is firm from the eleventh century. The story of Longinus himself is the tradition.",
-      "Alberti’s basilica rose in the fifteenth century over the older shrine. The relics sit in two gold vessels, the Sacri Vasi, remade after Austrian soldiers scattered the previous ones in 1848. The replacements were paid for by Franz Joseph and arrived in 1879. Mantegna is buried in a chapel off the same church.",
+      "Mantua venerates earth from Calvary that tradition says was soaked in the blood of Christ and buried here by Longinus, the soldier of the lance. A finding is recorded in 804, in the time of Leo III and Charlemagne, and a second finding around 1049, in the presence of Matilda of Canossa. The historical trail of the containers is firm from the eleventh century. The story of Longinus himself is the tradition.",
+      "Alberti’s basilica rose in the fifteenth century over the older shrine. The relics sit in two gold vessels, the Sacri Vasi, kept in the crypt. Mantegna is buried in a chapel off the same church.",
     ],
   },
   {
@@ -372,7 +372,7 @@ export const morePlaces = [
     where: "In the Monti district, near Via Cavour. He is buried in a chapel of the north aisle.",
     account: [
       "Benedict Joseph Labre left France and spent years walking between the shrines of Europe, sleeping rough and praying in Rome’s churches. He collapsed on the street nearby and died in 1783. Children of the neighborhood are said to have called out that the saint was dead before anyone had thought to call him one.",
-      "He was buried in Santa Maria ai Monti, his usual church. The body is still there. It is a different kind of Roman tomb from Peter’s: a poor man of the Enlightenment decades, canonized in 1883, with no basilica built for him. The parish church was enough.",
+      "He was buried in Santa Maria ai Monti, his usual church. The body is still there. It is a different kind of Roman tomb from Peter’s: a poor man of the Enlightenment decades, canonized in 1881, with no basilica built for him. The parish church was enough.",
     ],
   },
   {
@@ -812,7 +812,7 @@ export const morePlaces = [
     where: "At the top of Assisi, on Piazza San Rufino. The font is in a side room. The Roman cistern under the piazza is part of the same complex.",
     account: [
       "Rufinus is the martyr-bishop Assisi has claimed since late antiquity, and the cathedral is his church, older in dignity than the basilica of Francis down the hill. His body is venerated in the crypt. The facade, with its carved beasts and signs of the zodiac, is the great Romanesque front of the town.",
-      "The baptismal font is the other reason to come. Francis was baptized here in 1181 or 1182, and Clare after him, and later Frederick II, who was born nearby at Jesi while his mother was traveling. The saint of Assisi began in the old cathedral, not in the basilica built for his grave.",
+      "The baptismal font is the other reason to come. Francis was baptized here in 1181 or 1182, and Clare after him; tradition adds that the future emperor Frederick II, born at Jesi while his mother was traveling, may have been baptized at the same font in 1197. The saint of Assisi began in the old cathedral, not in the basilica built for his grave.",
     ],
   },
   {
@@ -1074,7 +1074,7 @@ export const morePlaces = [
     summary: "Gemma Galgani, just outside Lucca’s walls, under the altar of the Passionist shrine.",
     where: "Outside the eastern walls of Lucca, at the monastery of the Passionist sisters. The heart relic venerated in Madrid is not here.",
     account: [
-      "Gemma Galgani died of tuberculosis in Lucca on 11 April 1903, at twenty-five, after years of illness and of experiences the Church later judged inside a canonization, not as a spectacle. Her remains were moved in 1923 from the civic cemetery to the Passionist convent she had wanted to enter and could not, for her health. The sanctuary was built around that transfer.",
+      "Gemma Galgani died of tuberculosis in Lucca on 11 April 1903, at twenty-five, after years of illness and of experiences the Church later judged inside a canonization, not as a spectacle. Her remains were moved from the cemetery in 1923 and, after her beatification in 1933, laid to rest with the Passionist nuns, the order she had wanted to enter and could not, for her health. Their sanctuary was built around her tomb.",
       "The body rests under the high altar in a bronze urn. Her heart was separated and is kept at the sanctuary of Santa Gema in Madrid. Lucca has the tomb. The Volto Santo and Zita are inside the walls. Gemma is the modern saint just outside them.",
     ],
   },

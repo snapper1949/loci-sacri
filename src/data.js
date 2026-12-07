@@ -81,7 +81,7 @@ const corePlaces = [
     where: "Piazza di San Giovanni in Laterano, on the Caelian side of Rome. The Scala Santa stands across the square.",
     account: [
       "This, not St. Peter’s, is the cathedral of the bishop of Rome. An inscription on the facade still calls it the mother and head of all the churches in the city and the world. Constantine gave the land. The medieval palace beside it was the pope’s residence before Avignon.",
-      "Above the papal altar, inside a Gothic ciborium of the 1360s, two silver busts hold relics venerated as the heads of Peter and Paul. The busts visitors see were made in the early nineteenth century, after French troops confiscated the medieval reliquaries and melted them. The basilica also keeps, by tradition, a wooden altar of Peter and a panel said to be part of the table of the Last Supper.",
+      "Above the papal altar, inside a Gothic ciborium of the 1360s, two silver busts hold relics venerated as the heads of Peter and Paul. The busts visitors see were made in 1804; the medieval reliquaries were carried off in 1799, during the French occupation of Rome. The basilica also keeps, by tradition, a wooden altar of Peter and a panel said to be part of the table of the Last Supper.",
     ],
   },
   {
@@ -301,7 +301,7 @@ const corePlaces = [
     where: "Piazza del Gesù, near the Largo di Torre Argentina. Ignatius is in the left transept. Xavier’s arm is in the opposite transept.",
     account: [
       "Ignatius of Loyola died in Rome in 1556. His body lies under the altar of the great chapel in the left transept, beneath the silver statue and Andrea Pozzo’s glory of the name of Jesus. The Gesù itself, begun in 1568, set the pattern for Jesuit churches across the Catholic world.",
-      "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa, where he died in 1552 on the doorstep of China. The arm was brought to Rome in 1614.",
+      "In the right transept a reliquary holds the right arm of Francis Xavier. The rest of his body is in the Basilica of Bom Jesus in Old Goa. He died in 1552 on Shangchuan, an island off the coast of China, on the doorstep of the country he hoped to reach. The arm was brought to Rome in 1614.",
     ],
   },
   {

@@ -56,7 +56,7 @@ export const sections = {
    "For about a thousand years the popes lived in the palace beside it, until they moved to Avignon in 1309. Five ecumenical councils met here between 1123 and 1517, among them the Fourth Lateran Council of 1215. Fires and earthquakes damaged the church many times. Borromini remodelled the nave for the Jubilee of 1650, and Alessandro Galilei added the present façade in 1735. The Lateran Treaty between the Holy See and Italy was signed in the palace next door in 1929."
   ],
   "relics": [
-   "Above the papal altar, inside a Gothic ciborium of 1367, two silver busts hold relics venerated as the heads of St. Peter and St. Paul. The medieval busts were melted down by French troops in 1799, and the ones you see were made afterward. The papal altar encloses a wooden table that tradition says Peter and the early popes used for Mass. In the Chapel of the Blessed Sacrament, behind a bronze relief of the Last Supper, is a wooden panel kept by tradition as part of the table of the Last Supper.",
+   "Above the papal altar, inside a Gothic ciborium of about 1370, two silver busts hold relics venerated as the heads of St. Peter and St. Paul. The medieval busts were carried off in 1799, during the French occupation of Rome, and the ones you see were made in 1804. The papal altar encloses a wooden table that tradition says Peter and the early popes used for Mass. In the Chapel of the Blessed Sacrament, behind a bronze relief of the Last Supper, is a wooden panel kept by tradition as part of the table of the Last Supper.",
    "Popes are buried here too. Martin V, the pope who ended the Great Schism, lies in the confession before the altar, and Leo XIII and Innocent III have monuments in the transepts."
   ],
   "art": [
@@ -133,7 +133,7 @@ export const sections = {
   ],
   "history": [
    "The tradition holds that St. Helena brought the stairs to Rome around 326. For centuries they belonged to the papal palace at the Lateran. When Sixtus V tore down most of the old palace, he had Domenico Fontana build the present sanctuary in 1589 and move the stairs there, in front of the popes’ chapel. Martin Luther climbed them on his visit to Rome in 1510, and later told of his doubts on the way up.",
-   "The Passionists, the order founded by St. Paul of the Cross, have kept the sanctuary since 1853. During a restoration in 2019, the wooden covers were taken off for a few weeks and pilgrims climbed the bare marble for the first time in about three hundred years."
+   "The Passionists, the order founded by St. Paul of the Cross, have kept the sanctuary since Pius IX entrusted it to them in the 1850s (sources give 1853 or 1854). During a restoration in 2019, the wooden covers were taken off for a few weeks and pilgrims climbed the bare marble for the first time in about three hundred years."
   ],
   "relics": [
    "The stairs are the relic. Small crosses under glass mark spots where tradition says drops of Christ’s blood fell. The Sancta Sanctorum keeps the Acheiropoieta, an image of Christ called not made by human hands. It was painted around the 6th century and covered in silver by Innocent III. In the Middle Ages it was carried through Rome in procession. The chapel once held a famous treasure of reliquaries, now in the Vatican Museums."
@@ -276,7 +276,7 @@ export const sections = {
    "Catherine of Siena died in Rome on 29 April 1380, worn out by her work for the Church. For years she had urged the pope to return from Avignon and to reform the clergy. She was buried here. She was made a patron of Italy in 1939, a Doctor of the Church in 1970, and a patron of Europe in 1999."
   ],
   "relics": [
-   "Her body lies in a sarcophagus beneath the high altar, with a carved figure of the saint. Her head was taken to Siena in 1384 and is in the church of San Domenico there.",
+   "Her body lies in a sarcophagus beneath the high altar, with a carved figure of the saint. Her head was carried to Siena in the mid-1380s (a procession brought it to San Domenico on 5 May 1385) and is in the church of San Domenico there.",
    "The walls of the room where she died were moved here in 1637 and set up behind the sacristy. Fra Angelico, the painter-friar and Blessed, is buried in the church, and so are the Medici popes Leo X and Clement VII, in the choir."
   ],
   "art": [
@@ -368,7 +368,7 @@ export const sections = {
    "In 1263, when the body was moved, St. Bonaventure found the tongue incorrupt. It is kept, with his jaw and vocal cords, in reliquaries in the Chapel of the Relics, the Treasury Chapel, behind the high altar."
   ],
   "art": [
-   "Donatello made the bronzes of the high altar between 1443 and 1450, with Mary, saints, and four miracles of Anthony. Outside on the square stands his bronze horseman Gattamelata, the first great equestrian statue since ancient Rome.",
+   "Donatello made the bronzes of the high altar between about 1443 and 1453, with Mary, saints, and four miracles of Anthony. Outside on the square stands his bronze horseman Gattamelata, the first great equestrian statue since ancient Rome.",
    "In the Chapel of the Ark, nine large marble reliefs of the 16th century, by Tullio Lombardo, Jacopo Sansovino, and others, tell Anthony’s miracles. Altichiero’s frescoes fill the Chapel of St. James. Next door, the Scuola del Santo has early frescoes by Titian of the saint’s miracles."
   ],
   "visit": [
@@ -513,7 +513,7 @@ export const sections = {
   ],
   "art": [
    "The Chapel of the Treasure is a baroque jewel box. Domenichino painted its frescoes and Giovanni Lanfranco its dome, and Jusepe de Ribera painted the saint coming unharmed from the furnace. Silver busts of the city’s many patron saints stand around the walls.",
-   "The Treasure Museum next door holds a mitre of 1713 set with more than 3,600 jewels, gifts of kings and of ordinary Neapolitans. The Succorpo, with its fine Renaissance carving, shows the cardinal kneeling in prayer."
+   "The Treasure Museum next door holds a jewelled 18th-century mitre and other treasures given by kings and by ordinary Neapolitans. The Succorpo, with its fine Renaissance carving, shows the cardinal kneeling in prayer."
   ],
   "visit": [
    "Come on 19 September if you can, and arrive early. The archbishop holds up the ampoules, and when the blood flows a white handkerchief is waved and the crowd cheers. On other days pray in the Chapel of the Treasure and go down to the Succorpo.",
@@ -783,13 +783,13 @@ export const sections = {
   ],
   "art": [
    "The mosaics cover more than 6,000 square meters. The nave tells Genesis, the aisles the miracles of Christ, and the transepts the lives of Peter and Paul. In the apse a vast Christ Pantocrator blesses the church. Above the two thrones, William II is shown crowned by Christ, and offering his church to Mary.",
-   "Bonanno Pisano cast the bronze main door in 1186, with Bible scenes. The north door is by Barisanus of Trani. The cloister next door has 228 paired columns, many inlaid with mosaic, with carved capitals telling Bible stories."
+   "Bonanno Pisano cast the bronze main door in 1186, with Bible scenes. The north door is by Barisanus of Trani. The cloister next door has more than two hundred paired columns, many inlaid with mosaic, with carved capitals telling Bible stories."
   ],
   "visit": [
    "Give yourself time. Sit in the nave and read the walls like a book, starting with Creation at the top right. Then walk the cloister, and climb to the roof terraces for the view over Palermo and the Conca d’Oro valley.",
    "Combine it with Cefalù and the Palatine Chapel to see all three of the great Norman mosaic churches."
   ],
-  "where": "In Monreale, on the hill above Palermo. Bus 389 runs from Piazza Indipendenza in Palermo. The cloister has its own entrance on the square.",
+  "where": "In Monreale, on the hill above Palermo. AMAT city bus 389 has linked Piazza Indipendenza in Palermo with Monreale, though the service has been interrupted at times, so check before you go. The cloister has its own entrance on the square.",
   "written": true
  },
  "rosalia": {
@@ -880,7 +880,7 @@ export const sections = {
   ],
   "history": [],
   "relics": [
-   "The Benedictine basilica keeps a lead coffin and a fourteenth-century marble sarcophagus venerated as the body of Luke, author of the third Gospel and of Acts. The abbey’s account brings the relics from Thebes to Constantinople and then to Padua. In 1354 the emperor Charles IV took the skull to Prague. A rib was later sent back to Thebes.",
+   "The Benedictine basilica keeps a lead coffin and a fourteenth-century marble sarcophagus venerated as the body of Luke, author of the third Gospel and of Acts. The abbey’s account brings the relics from Thebes to Constantinople and then to Padua. In the 14th century the emperor Charles IV had part of the skull taken to Prague. A rib was later sent back to Thebes.",
    "The coffin was opened in 1998. The skeleton was of an elderly man, without a skull, and tests did not contradict a Syrian origin or an ancient date. They also could not prove the name Luke. Justina, the martyr for whom the church is named, is venerated here as well. Anthony’s basilica is a short walk north."
   ],
   "art": [],
@@ -892,7 +892,7 @@ export const sections = {
   ],
   "history": [],
   "relics": [
-   "In March 1081 Archbishop Alfano I laid relics identified as Matthew the Apostle and Evangelist in the new crypt, with Robert Guiscard and a Byzantine emperor’s name on the marble certificate that still closes the grave. The inscription is the cathedral’s own authentication of the deposit.",
+   "In 1081, while the new cathedral was rising under Robert Guiscard and Archbishop Alfano I, relics identified as Matthew the Apostle and Evangelist were laid in its crypt. The inscription is the cathedral’s own authentication of the deposit.",
    "What the urns hold is a partial skeleton. The diocese’s relic office has published which bones are in Salerno and which are kept elsewhere. The body is not claimed to be complete. The shrine is one of the apostolic tombs of southern Italy."
   ],
   "art": [
@@ -905,7 +905,7 @@ export const sections = {
    "Thomas’s shrine on the Adriatic, carried here from the Greek island of Chios."
   ],
   "history": [
-   "A medical examination in 1984 described a man of middle or later age with a blade wound under the right cheekbone. Later comparison argued that the Ortona bones fit relics in Maastricht and Bari that also claim an Edessan origin. That is supporting evidence for one tradition, not a proof of the name. The Adriatic town has ordered its feast around the claim for seven centuries."
+   "A scientific examination of the bones between 1983 and 1986 described a man of middle or later age with a blade wound under the right cheekbone. That is supporting evidence for one tradition, not a proof of the name. The Adriatic town has ordered its feast around the claim for seven centuries."
   ],
   "relics": [
    "On 6 September 1258 a sailor of Ortona, Leone, and his companions brought bones and a tomb slab from Chios, identifying them as Thomas the Apostle, whose older shrine had been in Edessa and then in the Greek world. The cathedral has kept them since."
@@ -948,12 +948,12 @@ export const sections = {
    "Mantua’s Sacred Vessels, and the tradition that Longinus buried them here."
   ],
   "history": [
-   "A finding is recorded in 804, in the time of Leo III and Charlemagne, and a second finding in 1048 under the house of Canossa. The historical trail of the containers is firm from the eleventh century. The story of Longinus himself is the tradition.",
-   "Alberti’s basilica rose in the fifteenth century over the older shrine. The replacements were paid for by Franz Joseph and arrived in 1879."
+   "A finding is recorded in 804, in the time of Leo III and Charlemagne, and a second finding around 1049, in the presence of Matilda of Canossa. The historical trail of the containers is firm from the eleventh century. The story of Longinus himself is the tradition.",
+   "Alberti’s basilica rose in the fifteenth century over the older shrine."
   ],
   "relics": [
    "Mantua venerates earth from Calvary that tradition says was soaked in the blood of Christ and buried here by Longinus, the soldier of the lance.",
-   "The relics sit in two gold vessels, the Sacri Vasi, remade after Austrian soldiers scattered the previous ones in 1848. Mantegna is buried in a chapel off the same church."
+   "The relics sit in two gold vessels, the Sacri Vasi, kept in the crypt. Mantegna is buried in a chapel off the same church."
   ],
   "art": [],
   "visit": []
@@ -1091,7 +1091,7 @@ export const sections = {
    "Benedict Joseph Labre left France and spent years walking between the shrines of Europe, sleeping rough and praying in Rome’s churches. He collapsed on the street nearby and died in 1783. Children of the neighborhood are said to have called out that the saint was dead before anyone had thought to call him one."
   ],
   "relics": [
-   "He was buried in Santa Maria ai Monti, his usual church. The body is still there. It is a different kind of Roman tomb from Peter’s: a poor man of the Enlightenment decades, canonized in 1883, with no basilica built for him. The parish church was enough."
+   "He was buried in Santa Maria ai Monti, his usual church. The body is still there. It is a different kind of Roman tomb from Peter’s: a poor man of the Enlightenment decades, canonized in 1881, with no basilica built for him. The parish church was enough."
   ],
   "art": [],
   "visit": []
@@ -1385,7 +1385,7 @@ export const sections = {
   ],
   "history": [
    "Rufinus is the martyr-bishop Assisi has claimed since late antiquity, and the cathedral is his church, older in dignity than the basilica of Francis down the hill. His body is venerated in the crypt.",
-   "The baptismal font is the other reason to come. Francis was baptized here in 1181 or 1182, and Clare after him, and later Frederick II, who was born nearby at Jesi while his mother was traveling. The saint of Assisi began in the old cathedral, not in the basilica built for his grave."
+   "The baptismal font is the other reason to come. Francis was baptized here in 1181 or 1182, and Clare after him; tradition adds that the future emperor Frederick II, born at Jesi while his mother was traveling, may have been baptized at the same font in 1197. The saint of Assisi began in the old cathedral, not in the basilica built for his grave."
   ],
   "relics": [],
   "art": [
@@ -1556,7 +1556,7 @@ export const sections = {
    "Gemma Galgani, just outside Lucca’s walls, under the altar of the Passionist shrine."
   ],
   "history": [
-   "Gemma Galgani died of tuberculosis in Lucca on 11 April 1903, at twenty-five, after years of illness and of experiences the Church later judged inside a canonization, not as a spectacle. Her remains were moved in 1923 from the civic cemetery to the Passionist convent she had wanted to enter and could not, for her health. The sanctuary was built around that transfer.",
+   "Gemma Galgani died of tuberculosis in Lucca on 11 April 1903, at twenty-five, after years of illness and of experiences the Church later judged inside a canonization, not as a spectacle. Her remains were moved from the cemetery in 1923 and, after her beatification in 1933, laid to rest with the Passionist nuns, the order she had wanted to enter and could not, for her health. Their sanctuary was built around her tomb.",
    "The Volto Santo and Zita are inside the walls. Gemma is the modern saint just outside them."
   ],
   "relics": [
@@ -2635,7 +2635,7 @@ export const sections = {
    "The church beside Rome’s northern gate, for centuries the first church pilgrims saw in the city. It holds an ancient icon of Mary, two paintings by Caravaggio, and a chapel designed by Raphael."
   ],
   "history": [
-   "Pope Paschal II built a chapel here in 1099, paid for by the people of Rome, so the name may mean “of the people.” The legend says he cut down a walnut tree haunted by demons, which grew over the tomb of Nero. Pope Gregory IX moved the icon of Mary here in 1235.",
+   "Pope Paschal II built a chapel here in 1099, paid for by the people of Rome, so the name may mean “of the people.” The legend says he cut down a walnut tree haunted by demons, which grew over the tomb of Nero. Tradition says Pope Gregory IX brought the icon of Mary here from the Lateran in the 1230s.",
    "Pope Sixtus IV rebuilt the church from 1472 to 1477. Bramante later extended the choir. The Augustinian friars have served it for centuries, and Martin Luther stayed in their convent on his visit to Rome in 1510 and 1511. Bernini remodelled the façade and interior for Pope Alexander VII in the 1650s."
   ],
   "relics": [
@@ -2648,7 +2648,7 @@ export const sections = {
   ],
   "visit": [
    "Go slowly and bring a coin for the light boxes in the side chapels. It is a working parish church, so keep to the sides during Mass.",
-   "Pilgrims walking the Via Francigena enter Rome along the old Via Flaminia, and this church is a fitting first stop. From here the Via del Corso runs straight toward the heart of the city."
+   "For centuries travellers from the north came down the old Via Flaminia and entered Rome through the Porta del Popolo beside this church, so it was often their first stop. From here the Via del Corso runs straight toward the heart of the city."
   ],
   "where": "On the north side of Piazza del Popolo, just inside the Porta del Popolo. Metro A, Flaminio.",
   "written": true
@@ -2670,7 +2670,7 @@ export const sections = {
   "visit": [
    "On Ash Wednesday the Pope walks in procession from nearby Sant’Anselmo to Santa Sabina, receives ashes, and celebrates Mass. On other days it is one of the quietest places to pray in Rome. Through a hole in the portico wall you can see an orange tree said to descend from one Dominic planted. Afterward, step into the Giardino degli Aranci, the Orange Garden, for a view across Rome to St. Peter’s dome."
   ],
-  "where": "On the Aventine Hill, beside the Giardino degli Aranci. Enter through the side portico on Piazza Pietro d’Illiria. Bus 81 or 160, or a short walk up from the Circus Maximus.",
+  "where": "On the Aventine Hill, beside the Giardino degli Aranci. Enter through the side portico on Piazza Pietro d’Illiria. A short walk up the Aventine from the Circus Maximus (Metro B, Circo Massimo).",
   "written": true
  },
  "angeli-martiri": {
@@ -2757,7 +2757,7 @@ export const sections = {
   ],
   "history": [
    "Tradition says this was the house of the senator Pudens, whom St. Paul greets in 2 Timothy, and that St. Peter lodged here. His daughters Pudentiana and Praxedes are honoured as martyrs who buried the dead. Excavations confirm a Roman house and baths below, turned into a church in the late 4th century.",
-   "The apse mosaic, from about 390 to 417, is the oldest surviving one in a Roman church. Christ sits enthroned as teacher among the apostles, with the city of Jerusalem behind him. Two women hold crowns over Peter and Paul."
+   "The apse mosaic, from about 390 to 417, is among the oldest surviving apse mosaics in Rome. Christ sits enthroned as teacher among the apostles, with the city of Jerusalem behind him. Two women hold crowns over Peter and Paul."
   ],
   "relics": [],
   "art": [],
@@ -3004,7 +3004,7 @@ export const sections = {
    "Peter was a Dominican preacher murdered on the road in 1252 and canonized within a year. A star, not a cross, crowns the bell tower in honour of the Magi."
   ],
   "relics": [
-   "Tradition says Bishop Eustorgius brought the relics of the Magi from Constantinople in 344 in a great stone sarcophagus, which still stands in the right transept. For centuries pilgrims to Rome and Jerusalem stopped here. In 1164 the Emperor Frederick Barbarossa sacked Milan and took the relics to Cologne, where they remain. In 1903 Cologne returned some fragments, now kept in a reliquary near the empty sarcophagus."
+   "Tradition says Bishop Eustorgius brought the relics of the Magi from Constantinople in 344 in a great stone sarcophagus, which still stands in the right transept. For centuries pilgrims to Rome and Jerusalem stopped here. Frederick Barbarossa sacked Milan in 1162, and in 1164 the relics were taken to Cologne, where they remain. In 1903 Cologne returned some fragments, now kept in a reliquary near the empty sarcophagus."
   ],
   "art": [
    "Behind the apse is the Portinari Chapel, a Renaissance gem with frescoes by Vincenzo Foppa. In its centre stands the marble Ark of St. Peter of Verona, carved by Giovanni di Balduccio in 1339."
@@ -3526,7 +3526,7 @@ export const sections = {
    "The cathedral of Catalan-speaking Alghero, Gothic in its apse and bell tower, neoclassical in front."
   ],
   "history": [
-   "Alghero was settled by Catalans in the 14th century, and Catalan is still spoken there. The town became a diocese in 1503. Building began in 1567, the church opened in 1593, and it was consecrated in 1730. The neoclassical front came in the 19th century."
+   "Alghero was settled by Catalans in the 14th century, and Catalan is still spoken there. The town became a diocese in 1503. Building went on through the 16th century; the church was in use by 1593 and was consecrated again in 1730. The neoclassical front came in the 19th century."
   ],
   "relics": [],
   "art": [
@@ -3640,7 +3640,7 @@ export const sections = {
    "A modern basilica near Todi, dedicated to God’s merciful love. It was built by Blessed Mother Speranza, who is buried here, and pilgrims bathe in the water of its spring."
   ],
   "history": [
-   "Maria Josefa Alhama Valera (1893–1983), a Spanish sister known as Mother Speranza, founded the Handmaids of Merciful Love in 1930 and the Sons of Merciful Love in 1951. In the 1950s she began this sanctuary. In 1960 a spring was found here, and its pools were blessed in 1979.",
+   "Maria Josefa Alhama Valera (1893–1983), a Spanish sister known as Mother Speranza, founded the Handmaids of Merciful Love in 1930 and the Sons of Merciful Love in 1951. In the 1950s she began this sanctuary. In 1960 water was found deep under the hill, and the pools opened to pilgrims on 1 March 1979.",
    "Pope John Paul II came on 22 November 1981, only months after he was shot, and made the church a minor basilica in 1982. Mother Speranza died in 1983 and was beatified in 2014."
   ],
   "relics": [

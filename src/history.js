@@ -2,7 +2,7 @@
  * Major moments of Catholic history that took place in Italy. Each entry was checked against the sources in refs
  * (English Wikipedia and the others listed), December 2026. certainty: documented | tradition.
  */
-export const historyEras = [["early", "The early Church", "1st–5th centuries"], ["middle", "The Middle Ages", "6th–14th centuries"], ["renaissance", "Renaissance and reform", "15th–17th centuries"], ["modern", "The modern Church", "19th century to today"]];
+export const historyEras = [["early","The early Church","1st–5th centuries"],["middle","The Middle Ages","6th–14th centuries"],["renaissance","Renaissance and reform","15th–17th centuries"],["modern","The modern Church","19th century to today"]];
 
 export const historyEvents = [
  {
@@ -46,6 +46,10 @@ export const historyEvents = [
   "certainty": "tradition",
   "text": "Paul came to Rome as a prisoner and, by early tradition, was beheaded under Nero. His followers marked his grave on the road to Ostia, and Constantine built a basilica over it. In 2006 Vatican archaeologists confirmed a marble sarcophagus beneath the altar.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Paul's martyrdom (4 February 2009)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20090204.html"
+   ],
    [
     "Wikipedia: Paul the Apostle",
     "https://en.wikipedia.org/wiki/Paul_the_Apostle"
@@ -158,8 +162,12 @@ export const historyEvents = [
    "ambrose"
   ],
   "certainty": "documented",
-  "text": "Augustine came to Milan in 384 as the city's professor of rhetoric and was drawn to the faith partly by Bishop Ambrose's preaching. At the Easter Vigil of 387, Ambrose baptized him, together with his son Adeodatus. The remains of Milan's early baptistery can be visited beneath the cathedral.",
+  "text": "Augustine came to Milan in 384 as the city's professor of rhetoric and was drawn to the faith partly by Bishop Ambrose's preaching. At the Easter Vigil of 387, on the night of 24 to 25 April, Ambrose baptized him in Milan's cathedral, together with his son Adeodatus. The remains of Milan's early baptistery can be visited beneath the cathedral.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Augustine (9 January 2008)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080109.html"
+   ],
    [
     "Wikipedia: Augustine of Hippo",
     "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
@@ -190,6 +198,10 @@ export const historyEvents = [
   "text": "In 452, Attila's Huns invaded northern Italy. Pope Leo I went north with an embassy from the emperor and met Attila at the Mincio, near Mantua, and Attila withdrew. How much Leo's own authority played a part is debated, but the meeting made him the model of a pope defending his people.",
   "refs": [
    [
+    "Benedict XVI, General Audience on St. Leo the Great (5 March 2008)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080305.html"
+   ],
+   [
     "Wikipedia: Attila",
     "https://en.wikipedia.org/wiki/Attila"
    ],
@@ -214,6 +226,10 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "Benedict of Nursia founded twelve monasteries at Subiaco, then moved south and around 529 founded the abbey on Monte Cassino. There he wrote his Rule, the pattern for monastic life across the West. The abbey was destroyed by Allied bombing in 1944 and rebuilt.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Benedict (9 April 2008)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080409.html"
+   ],
    [
     "Wikipedia: Monte Cassino",
     "https://en.wikipedia.org/wiki/Monte_Cassino"
@@ -241,6 +257,10 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "Gregory, a Roman noble who had become a monk, was elected pope by acclamation in 590, after his predecessor died of the plague then sweeping the city. He sent missionaries to England and reformed the Church's worship and administration. He is remembered as Gregory the Great.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Gregory the Great (28 May 2008)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080528.html"
+   ],
    [
     "Wikipedia: Pope Gregory I",
     "https://en.wikipedia.org/wiki/Pope_Gregory_I"
@@ -309,6 +329,10 @@ export const historyEvents = [
   "text": "Francis of Assisi gave up his inheritance and began living in poverty with a few companions. In 1209 he wrote a simple rule for them and went to Rome, where Pope Innocent III approved the new brotherhood. The Porziuncola, a small chapel below Assisi, became its home.",
   "refs": [
    [
+    "Benedict XVI, General Audience on St. Francis (27 January 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100127.html"
+   ],
+   [
     "Wikipedia: Francis of Assisi",
     "https://en.wikipedia.org/wiki/Francis_of_Assisi"
    ],
@@ -325,7 +349,7 @@ export const historyEvents = [
  {
   "id": "clare",
   "year": 1212,
-  "label": "1212",
+  "label": "1211 or 1212",
   "era": "middle",
   "title": "Clare joins Francis",
   "where": "Assisi",
@@ -334,8 +358,12 @@ export const historyEvents = [
    "clare"
   ],
   "certainty": "documented",
-  "text": "On the evening of Palm Sunday 1212, Clare left her family's house in Assisi and went to the Porziuncola to meet Francis, who cut her hair as a sign of her new life. She soon settled at San Damiano, where she led the community that became the Poor Clares.",
+  "text": "On the evening of Palm Sunday, most likely in 1212 (Benedict XVI's catechesis on Clare gives 1211), Clare left her family's house in Assisi and went to the Porziuncola, where Francis cut her hair as a sign of her new life. She soon settled at San Damiano and led the community there, which became the Poor Clares, for more than forty years, until her death in 1253.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Clare (15 September 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100915.html"
+   ],
    [
     "Wikipedia: Clare of Assisi",
     "https://en.wikipedia.org/wiki/Clare_of_Assisi"
@@ -387,6 +415,10 @@ export const historyEvents = [
   "text": "Dominic, the Castilian priest who founded the Order of Preachers, came to Bologna in 1218 and died there on August 6, 1221. His tomb in the Basilica of San Domenico, the Arca di San Domenico, was begun by Nicola Pisano, and the young Michelangelo later carved three of its statuettes.",
   "refs": [
    [
+    "Benedict XVI, General Audience on St. Dominic (3 February 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100203.html"
+   ],
+   [
     "Wikipedia: Dominic de Guzmán",
     "https://en.wikipedia.org/wiki/Dominic_de_Guzm%C3%A1n"
    ],
@@ -411,8 +443,12 @@ export const historyEvents = [
    "greccio"
   ],
   "certainty": "documented",
-  "text": "In December 1223, at Greccio, Francis staged a living Nativity scene so that people could see the poverty of Christ's birth. It is remembered as the first living nativity, and the tradition continues there every Christmas.",
+  "text": "Francis stopped at Greccio, near Rieti, at Christmas 1223, probably on his way back from Rome, where Pope Honorius III had confirmed his Rule on 29 November. In a cave there he set up a manger with an ox and a donkey so that people could see the poverty of Christ's birth. It is remembered as the first living nativity, and the tradition continues there every Christmas.",
   "refs": [
+   [
+    "Pope Francis, Apostolic Letter Admirabile signum (2019)",
+    "https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20191201_admirabile-signum.html"
+   ],
    [
     "Wikipedia: Greccio",
     "https://en.wikipedia.org/wiki/Greccio"
@@ -436,6 +472,10 @@ export const historyEvents = [
   "certainty": "tradition",
   "text": "In 1224, while praying on the mountain of La Verna, Francis had a vision of a seraph and afterward bore wounds like those of the crucified Christ. He died two years later and is widely considered the first recorded stigmatic.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Francis (27 January 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100127.html"
+   ],
    [
     "Wikipedia: Francis of Assisi",
     "https://en.wikipedia.org/wiki/Francis_of_Assisi"
@@ -462,8 +502,12 @@ export const historyEvents = [
    "bolsena"
   ],
   "certainty": "documented",
-  "text": "In 1263, says the tradition, a priest at Bolsena who doubted the Real Presence saw the host bleed onto the corporal. The next year Pope Urban IV, then living at Orvieto, extended the feast of Corpus Christi to the whole Church with the bull Transiturus. Thomas Aquinas composed the hymn Pange Lingua for the feast, and Orvieto Cathedral was built to house the corporal.",
+  "text": "In 1263, says the tradition, a priest at Bolsena who doubted the Real Presence saw the host bleed onto the corporal. In 1264 Pope Urban IV, then living at Orvieto, extended the feast of Corpus Christi to the whole Church with the bull Transiturus de hoc mundo. He asked Thomas Aquinas, who was with him at Orvieto, to compose the texts of the feast's liturgy, among them the hymn Pange Lingua. Orvieto Cathedral was later built to house the corporal.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Juliana of Cornillon (17 November 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101117.html"
+   ],
    [
     "Wikipedia: Feast of Corpus Christi",
     "https://en.wikipedia.org/wiki/Feast_of_Corpus_Christi"
@@ -488,6 +532,10 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "Boniface VIII proclaimed the first Holy Year in 1300. Pilgrims who confessed their sins and visited the basilicas of St. Peter and St. Paul received a plenary indulgence. Jubilees have been held ever since, now every 25 years.",
   "refs": [
+   [
+    "Pope Francis, Bull Spes non confundit (2024)",
+    "https://www.vatican.va/content/francesco/en/bulls/documents/20240509_spes-non-confundit_bolla-giubileo2025.html"
+   ],
    [
     "Wikipedia: Jubilee in the Catholic Church",
     "https://en.wikipedia.org/wiki/Jubilee_in_the_Catholic_Church"
@@ -514,6 +562,10 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "For most of the 14th century the popes lived in Avignon. Catherine of Siena's influence helped persuade Gregory XI to leave, and in January 1377 he entered Rome. His death the next year was followed by the Western Schism, with rival popes until 1417.",
   "refs": [
+   [
+    "Benedict XVI, General Audience on St. Catherine of Siena (24 November 2010)",
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101124.html"
+   ],
    [
     "Wikipedia: Avignon Papacy",
     "https://en.wikipedia.org/wiki/Avignon_Papacy"
@@ -546,6 +598,10 @@ export const historyEvents = [
   "text": "The Council of Ferrara-Florence brought Latin and Greek bishops together, with the Byzantine emperor John VIII present. On July 6, 1439, the decree of union, Laetentur Caeli, was read from the pulpit of Florence Cathedral in Latin and Greek. The union did not last.",
   "refs": [
    [
+    "Eugene IV, Bull Laetentur Caeli (6 July 1439), vatican.va",
+    "https://www.vatican.va/content/eugenius-iv/it/documents/bulla-laetentur-caeli-6-iulii-1439.html"
+   ],
+   [
     "Wikipedia: Council of Florence",
     "https://en.wikipedia.org/wiki/Council_of_Florence"
    ],
@@ -556,10 +612,6 @@ export const historyEvents = [
    [
     "Wikipedia: Bull of Union with the Greeks",
     "https://en.wikipedia.org/wiki/Bull_of_Union_with_the_Greeks"
-   ],
-   [
-    "Vatican: Laetentur Caeli (1439)",
-    "https://www.vatican.va/content/eugenius-iv/en/documents/bulla-laetentur-caeli-6-iulii-1439.html"
    ]
   ]
  },
@@ -773,6 +825,10 @@ export const historyEvents = [
   "text": "The Roman Inquisition tried Galileo for teaching that the Earth moves around the Sun. On June 22, 1633, in the convent of Santa Maria sopra Minerva, he was made to abjure his views and was sentenced to imprisonment, later served as house arrest.",
   "refs": [
    [
+    "John Paul II, Address to the Pontifical Academy of Sciences on the Galileo case (31 October 1992, Italian)",
+    "https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html"
+   ],
+   [
     "Wikipedia: Galileo affair",
     "https://en.wikipedia.org/wiki/Galileo_affair"
    ],
@@ -901,6 +957,10 @@ export const historyEvents = [
   "text": "In September 1918, Pio of Pietrelcina, a Capuchin friar at San Giovanni Rotondo, began to bear the stigmata. For fifty years crowds came to his Masses and confessional. John Paul II canonized him in 2002.",
   "refs": [
    [
+    "Holy See: Biography of St. Pio of Pietrelcina (canonization, 16 June 2002)",
+    "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_padre-pio_en.html"
+   ],
+   [
     "Wikipedia: Padre Pio",
     "https://en.wikipedia.org/wiki/Padre_Pio"
    ],
@@ -923,6 +983,10 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "On February 11, 1929, the Holy See and the Kingdom of Italy signed the Lateran Pacts in the Lateran Palace. Italy recognized Vatican City as an independent state, settling the \"Roman Question\" open since 1870.",
   "refs": [
+   [
+    "Lateran Pacts, text (11 February 1929), vatican.va",
+    "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html"
+   ],
    [
     "Wikipedia: Lateran Treaty",
     "https://en.wikipedia.org/wiki/Lateran_Treaty"
@@ -985,6 +1049,10 @@ export const historyEvents = [
   "text": "Benedict XVI resigned on February 28, 2013, the first pope to give up the office since Gregory XII in 1415. On March 13 the cardinals elected Jorge Mario Bergoglio of Buenos Aires, who took the name Francis.",
   "refs": [
    [
+    "Benedict XVI, Declaratio (10 February 2013)",
+    "https://www.vatican.va/content/benedict-xvi/en/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html"
+   ],
+   [
     "Wikipedia: Resignation of Pope Benedict XVI",
     "https://en.wikipedia.org/wiki/Resignation_of_Pope_Benedict_XVI"
    ],
@@ -1007,6 +1075,14 @@ export const historyEvents = [
   "certainty": "documented",
   "text": "Pope Francis opened the Jubilee of Hope on Christmas Eve 2024 and died on Easter Monday, April 21, 2025. On May 8, 2025, the cardinals elected Robert Francis Prevost, born in Chicago, the first pope from the United States, who took the name Leo XIV.",
   "refs": [
+   [
+    "Holy See: Leo XIV",
+    "https://www.vatican.va/content/leo-xiv/en/biography.html"
+   ],
+   [
+    "Holy See: Biography of Pope Francis",
+    "https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html"
+   ],
    [
     "Wikipedia: 2025 Jubilee",
     "https://en.wikipedia.org/wiki/2025_Jubilee"
