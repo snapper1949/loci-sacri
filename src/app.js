@@ -1635,6 +1635,7 @@ document.querySelectorAll(".dock button").forEach((button) => {
 /* ---------- In depth ---------- */
 const deepEl = document.getElementById("deep");
 let deepId = null;
+let deepMap = null;
 
 function renderDeep(id) {
   const page = inDepth[id];
@@ -1683,7 +1684,71 @@ function renderDeep(id) {
   head.append(eyebrow, h, it, intro);
   body.append(head);
 
+  // Site plan: satellite map with a numbered pin for each stop on the walk.
+  if (deepMap) { deepMap.remove(); deepMap = null; }
+  const numberOf = new Map(page.chapters.map((ch, i) => [ch.id, String(i + 1).padStart(2, "0")]));
+  const pins = new Map();
+  if (page.plan && window.L) {
+    const planSec = document.createElement("section");
+    planSec.className = "deep-plan";
+    planSec.id = "deep-plan";
+    const ph = document.createElement("h3");
+    ph.textContent = "Site Plan";
+    const pnote = document.createElement("p");
+    pnote.className = "deep-plan-note";
+    pnote.textContent = `Tap a number to go to that stop. ${page.plan.note || ""}`.trim();
+    const mapDiv = document.createElement("div");
+    mapDiv.className = "deep-plan-map";
+    planSec.append(ph, pnote, mapDiv);
+    body.append(planSec);
+    deepMap = L.map(mapDiv, { scrollWheelZoom: false, zoomControl: true, attributionControl: true, zoomSnap: 0.25 })
+      .setView([41.9022, 12.454], 17);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 20, maxNativeZoom: 19,
+      attribution: "Imagery © Esri, Maxar, Earthstar Geographics",
+    }).addTo(deepMap);
+    const bounds = [];
+    for (const ch of page.chapters) {
+      if (!ch.plan) continue;
+      const n = numberOf.get(ch.id);
+      const marker = L.marker(ch.plan, {
+        icon: L.divIcon({ className: "deep-pin", html: `<span>${Number(n)}</span>`, iconSize: [22, 22], iconAnchor: [11, 11] }),
+        title: `${Number(n)}. ${ch.title}`,
+        keyboard: true,
+      }).addTo(deepMap);
+      marker.bindTooltip(`${Number(n)}. ${ch.title}`, { direction: "top", offset: [0, -12] });
+      marker.on("click", () => body.querySelector(`#deep-${ch.id}`)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+      pins.set(ch.id, marker);
+      if (!page.plan.fitExclude?.includes(ch.id)) bounds.push(ch.plan);
+    }
+    deepMap.walkBounds = bounds;
+  }
+
+  const label = (text) => {
+    const el = document.createElement("p");
+    el.className = "deep-label";
+    el.textContent = text;
+    return el;
+  };
+
   page.chapters.forEach((ch, i) => {
+    if (ch.part) {
+      const pli = document.createElement("li");
+      pli.className = "deep-toc-part";
+      pli.textContent = ch.part.title;
+      tocList.append(pli);
+      const part = document.createElement("header");
+      part.className = "deep-part";
+      const pt = document.createElement("h3");
+      pt.textContent = noOrphan(ch.part.title);
+      part.append(pt);
+      if (ch.part.intro) {
+        const pi = document.createElement("p");
+        pi.textContent = ch.part.intro;
+        part.append(pi);
+      }
+      body.append(part);
+    }
     const li = document.createElement("li");
     const a = document.createElement("a");
     a.href = `#indepth-${id}`;
@@ -1716,6 +1781,42 @@ function renderDeep(id) {
       }
       if (fig) art.append(fig);
     }
+    if (ch.where) {
+      const w = document.createElement("div");
+      w.className = "deep-where";
+      const wp = document.createElement("p");
+      wp.textContent = ch.where;
+      w.append(label("Where You Are"), wp);
+      if (pins.has(ch.id)) {
+        const show = document.createElement("button");
+        show.type = "button";
+        show.className = "deep-show-plan";
+        show.textContent = "Show on the plan";
+        show.addEventListener("click", () => {
+          body.querySelector("#deep-plan")?.scrollIntoView({ behavior: "smooth", block: "start" });
+          deepMap.setView(ch.plan, 19);
+          pins.get(ch.id).openTooltip();
+        });
+        w.append(show);
+      }
+      art.append(w);
+    }
+    if (ch.see) {
+      const sp = document.createElement("p");
+      sp.className = "deep-see";
+      sp.textContent = ch.see;
+      art.append(label("What You See"), sp);
+    }
+    if (ch.look?.length) {
+      const ul = document.createElement("ul");
+      ul.className = "deep-look";
+      for (const item of ch.look) {
+        const li2 = document.createElement("li");
+        li2.textContent = item;
+        ul.append(li2);
+      }
+      art.append(label("Look For"), ul);
+    }
     const text = document.createElement("div");
     text.className = "deep-text";
     for (const p of ch.paras) {
@@ -1723,6 +1824,7 @@ function renderDeep(id) {
       para.textContent = p;
       text.append(para);
     }
+    if (ch.where) art.append(label("The Story"));
     art.append(text);
     if (ch.facts?.length) {
       const dl = document.createElement("dl");
@@ -1736,6 +1838,39 @@ function renderDeep(id) {
         dl.append(dt, dd);
       }
       art.append(dl);
+    }
+    if (ch.pray) {
+      const box = document.createElement("aside");
+      box.className = "deep-pray";
+      box.append(label("Pray Here"));
+      if (ch.pray.note) {
+        const pn = document.createElement("p");
+        pn.className = "deep-pray-note";
+        pn.textContent = ch.pray.note;
+        box.append(pn);
+      }
+      const bq = document.createElement("blockquote");
+      for (const line of ch.pray.lines) {
+        const lp = document.createElement("p");
+        lp.textContent = line;
+        bq.append(lp);
+      }
+      box.append(bq);
+      const src = document.createElement("p");
+      src.className = "deep-pray-src";
+      src.append(document.createTextNode(ch.pray.title));
+      if (ch.pray.src) {
+        src.append(document.createTextNode(" · "));
+        src.append(externalLink(ch.pray.src[0], ch.pray.src[1]));
+      }
+      box.append(src);
+      art.append(box);
+    }
+    if (ch.tips) {
+      const tp = document.createElement("p");
+      tp.className = "deep-tips";
+      tp.textContent = ch.tips;
+      art.append(label("Practical"), tp);
     }
     body.append(art);
   });
@@ -1783,6 +1918,11 @@ function openDeep(id, { updateHash = true } = {}) {
   deepEl.hidden = false;
   deepEl.scrollTop = 0;
   app.classList.add("deep-open");
+  requestAnimationFrame(() => {
+    if (!deepMap) return;
+    deepMap.invalidateSize();
+    if (deepMap.walkBounds?.length) deepMap.fitBounds(deepMap.walkBounds, { padding: [24, 24] });
+  });
   document.title = `${byId.get(id).name} in depth — Loci Sacri`;
   if (updateHash && location.hash !== `#indepth-${id}`) history.pushState(null, "", `#indepth-${id}`);
 }
@@ -1792,6 +1932,7 @@ function closeDeep({ updateHash = true } = {}) {
   const id = deepId;
   deepId = null;
   deepEl.hidden = true;
+  if (deepMap) { deepMap.remove(); deepMap = null; }
   deepEl.replaceChildren();
   app.classList.remove("deep-open");
   if (byId.has(id)) document.title = `${byId.get(id).name} — Loci Sacri`;

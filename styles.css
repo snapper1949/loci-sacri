@@ -1090,6 +1090,18 @@ button { cursor: pointer; }
 }
 .deep-toc ol { list-style: none; margin: 0; padding: 0; counter-reset: ch; }
 .deep-toc li { counter-increment: ch; }
+.deep-toc li.deep-toc-part {
+  counter-increment: none;
+  margin: 14px 0 4px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+  break-after: avoid;
+}
+.deep-toc li.deep-toc-part:first-child { margin-top: 0; }
 .deep-toc a {
   display: block;
   padding: 5px 0 5px 10px;
@@ -1214,3 +1226,48 @@ button { cursor: pointer; }
 :root[data-theme="dark"] .deep-btn { background: #7a1f2b; color: #f6efe2; }
 :root[data-theme="dark"] .deep-btn:hover { background: #8e2a37; }
 .deep-toc a > span, .deep-head h2, .deep-ch h3 { text-wrap: balance; }
+
+/* In depth: parts, site plan and the pilgrim sections of each stop */
+.deep-part { margin: 56px 0 8px; padding: 18px 0 0; border-top: 3px double var(--line); }
+.deep-part h3 { font-family: var(--serif); font-size: 30px; margin: 0 0 6px; color: var(--burgundy); letter-spacing: 0.02em; }
+.deep-part p { margin: 0; font-family: var(--text); font-size: 18px; font-style: italic; color: var(--ink-soft); }
+.deep-plan { margin: 28px 0 8px; }
+.deep-plan h3 { font-family: var(--serif); font-size: 24px; margin: 0 0 4px; }
+.deep-plan-note { margin: 0 0 10px; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); }
+.deep-plan-map { height: 420px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.deep-pin { background: none; border: 0; }
+.deep-pin span {
+  display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
+  background: #7a1f2b; color: #fff; border: 2px solid #f3d27a;
+  font: 600 11px/1 var(--sans); box-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+.deep-label {
+  margin: 22px 0 6px; font-family: var(--sans); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
+}
+.deep-where { margin-top: 4px; }
+.deep-where p:not(.deep-label), .deep-see, .deep-tips { margin: 0; font-family: var(--text); font-size: 19px; line-height: 1.55; }
+.deep-show-plan {
+  margin-top: 8px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--burgundy); font: 13px var(--sans); cursor: pointer;
+}
+.deep-show-plan:hover { border-color: var(--burgundy); }
+.deep-look { margin: 0; padding-left: 1.2em; font-family: var(--text); font-size: 19px; line-height: 1.5; }
+.deep-look li { margin: 0 0 6px; }
+.deep-look li::marker { color: var(--gold); }
+.deep-pray {
+  margin: 26px 0 4px; padding: 4px 22px 16px; border-left: 3px solid var(--gold);
+  background: color-mix(in srgb, var(--gold) 9%, transparent); border-radius: 0 8px 8px 0;
+}
+.deep-pray .deep-label { margin-top: 14px; }
+.deep-pray-note { margin: 0 0 8px; font-family: var(--text); font-size: 17px; color: var(--ink-soft); }
+.deep-pray blockquote { margin: 0; }
+.deep-pray blockquote p { margin: 0 0 4px; font-family: var(--text); font-size: 21px; font-style: italic; line-height: 1.45; }
+.deep-pray-src { margin: 8px 0 0; font-family: var(--sans); font-size: 12px; color: var(--ink-soft); }
+@media (max-width: 860px) {
+  .deep-plan-map { height: 340px; }
+  .deep-where p:not(.deep-label), .deep-see, .deep-tips, .deep-look { font-size: 18px; }
+  .deep-pray blockquote p { font-size: 19px; }
+}
+.deep-pray-src a { color: var(--burgundy); }
+:root[data-theme="dark"] .deep-pray-src a { color: var(--gold-bright, #e9c46a); }

@@ -3,7 +3,7 @@ export const inDepth = {
  "st-peter": {
   "id": "st-peter",
   "title": "St. Peter’s Basilica in depth",
-  "intro": "A walk through the basilica in the order a pilgrim meets it: from the apostle’s grave that explains why the church stands here, across the square, through the doors, up the nave to the altar and the Chair, and down to the Roman cemetery beneath. Each part gives its history, what to look for, and what is known for certain and what rests on tradition.",
+  "intro": "A pilgrim’s walk through St. Peter’s. It begins with why the basilica stands where it does, then follows the way a visitor meets it: along the road from the Tiber, across the square, through the doors, up the church to the apostle’s grave and the Chair, and down beneath the floor. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
   "chapters": [
    {
     "id": "grave",
@@ -33,7 +33,11 @@ export const inDepth = {
       "Place of martyrdom",
       "Circus of Nero (tradition)"
      ]
-    ]
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Why the basilica stands where it does, and how it came to be."
+    }
    },
    {
     "id": "old",
@@ -103,6 +107,60 @@ export const inDepth = {
     ]
    },
    {
+    "id": "approach",
+    "kicker": "The approach",
+    "title": "Via della Conciliazione",
+    "photo": [
+     "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
+     "Jorge Franganillo",
+     "CC BY 2.0",
+     "Via della Conciliazione, looking toward St. Peter’s."
+    ],
+    "paras": [
+     "Most pilgrims arrive along Via della Conciliazione, the Road of the Conciliation, a straight street about 500 metres long that runs from Castel Sant’Angelo on the Tiber to St. Peter’s Square. It was built between 1936 and 1950 and is named for the Lateran Treaty of 1929, which settled the dispute between the Holy See and the Italian state.",
+     "For centuries the way to St. Peter’s led through the Borgo, a maze of narrow streets whose central block, the “spina” or spine, stood between the river and the square, so the square and the basilica opened up all at once. Architects and popes had argued since the Renaissance over whether to clear it. Mussolini, who had signed the treaty, revived the idea of a grand avenue, and his architects Marcello Piacentini and Attilio Spaccarelli demolished the spina to make it. The street is still criticised for what was lost."
+    ],
+    "facts": [
+     [
+      "Length",
+      "about 500 m"
+     ],
+     [
+      "Built",
+      "1936–1950"
+     ],
+     [
+      "Named for",
+      "the Lateran Treaty, 1929"
+     ]
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the road by the Tiber to the apostle’s grave, in the order you meet each place."
+    },
+    "where": "On the street that leads from the Tiber, by Castel Sant’Angelo, straight to the square.",
+    "see": "The dome grows ahead of you as you walk, framed by the buildings on either side. Churches and old palaces line the street, among them Santa Maria in Traspontina and the Palazzo Torlonia.",
+    "look": [
+     "How the view of the dome changes as you come closer: from the far end it rises over the façade; near the square the façade begins to hide it.",
+     "The palaces and churches that line the street, among them the Palazzo dei Penitenzieri and Santo Spirito in Sassia."
+    ],
+    "pray": {
+     "note": "Pilgrims have sung the psalms of ascent on the way to the house of God for three thousand years.",
+     "title": "Psalm 121:1 (Douay-Rheims)",
+     "lines": [
+      "I rejoiced at the things that were said to me: We shall go into the house of the Lord."
+     ],
+     "src": [
+      "Douay-Rheims, Psalm 121",
+      "https://ccel.org/ccel/challoner/douayrheims/Psalms/121.html"
+     ]
+    },
+    "plan": [
+     41.90213,
+     12.46
+    ]
+   },
+   {
     "id": "square",
     "kicker": "Bernini, 17th century",
     "title": "St. Peter’s Square and the Colonnade",
@@ -130,6 +188,31 @@ export const inDepth = {
       "Fountains",
       "Maderno 1613, Bernini 1675"
      ]
+    ],
+    "where": "Inside Bernini’s colonnades. The basilica is straight ahead, to the west.",
+    "see": "A vast ellipse of paving held between two curving arms of columns, with the obelisk in the middle, a fountain on each side, and saints standing along the top of the colonnades.",
+    "look": [
+     "Two round white marble plaques in the paving, between the obelisk and each fountain, marked “Centro del colonnato”. Stand on one and the four rows of columns line up behind each other so the colonnade looks one column deep.",
+     "Discs set in the paving around the obelisk in 1817: at noon the tip of the obelisk’s shadow touches them as the sun enters each sign of the zodiac, turning the obelisk into the pointer of a huge sundial.",
+     "The window of the Apostolic Palace, high on the right, from which the Pope leads the Angelus."
+    ],
+    "pray": {
+     "note": "On Sundays the Pope leads the Angelus with the crowd in the square.",
+     "title": "The Angelus",
+     "lines": [
+      "V. The Angel of the Lord declared unto Mary,",
+      "R. And she conceived of the Holy Spirit.",
+      "Hail Mary…"
+     ],
+     "src": [
+      "Vatican News: The Angelus",
+      "https://vaticannews.va/en/prayers/the-angelus.html"
+     ]
+    },
+    "tips": "Security checks for the basilica are in the right-hand colonnade as you face the church. The square itself is open and free.",
+    "plan": [
+     41.90262,
+     12.45742
     ]
    },
    {
@@ -159,6 +242,28 @@ export const inDepth = {
       "Moved",
       "September 1586, by Domenico Fontana"
      ]
+    ],
+    "where": "At the centre of the square.",
+    "see": "A plain shaft of red granite with no hieroglyphs, standing on four bronze lions and topped by a bronze cross.",
+    "look": [
+     "The inscriptions on the base: two ancient ones on the shaft from its first dedication in Rome, and four on the pedestal from its rededication in 1586.",
+     "The cross at the top. Sixtus V turned a pagan monument into a pedestal for the Cross."
+    ],
+    "pray": {
+     "note": "Sixtus V granted an indulgence to those who honoured the cross on top of the obelisk with an Our Father and a Hail Mary.",
+     "title": "Before the cross",
+     "lines": [
+      "Our Father, who art in heaven…",
+      "Hail Mary, full of grace…"
+     ],
+     "src": [
+      "Wikipedia (English): Vatican obelisk",
+      "https://en.wikipedia.org/wiki/Vatican_obelisk"
+     ]
+    },
+    "plan": [
+     41.9022,
+     12.45724
     ]
    },
    {
@@ -189,6 +294,25 @@ export const inDepth = {
       "Bells",
       "6, the largest about 9 tonnes"
      ]
+    ],
+    "where": "At the foot of the steps, looking up at the front of the basilica.",
+    "see": "A wall of travertine about 115 metres wide, with giant columns, the central Loggia of Blessings, and thirteen statues along the top.",
+    "look": [
+     "The statues of St. Peter, with his keys, and St. Paul, with his sword, each 5.55 metres tall, at either side of the steps.",
+     "The Loggia of Blessings above the central door, the central balcony from which the Pope gives the Urbi et Orbi blessing.",
+     "The two clocks at the ends, standing where bell towers were meant to rise."
+    ],
+    "pray": {
+     "note": "The two apostles of Rome guard the steps together.",
+     "title": "An invocation",
+     "lines": [
+      "Saints Peter and Paul, pray for us."
+     ],
+     "src": null
+    },
+    "plan": [
+     41.90219,
+     12.4554
     ]
    },
    {
@@ -219,36 +343,29 @@ export const inDepth = {
       "Last closed",
       "6 January 2026, Pope Leo XIV"
      ]
-    ]
-   },
-   {
-    "id": "nave",
-    "kicker": "Maderno, 1607–1615",
-    "title": "The Nave and the Bronze St. Peter",
-    "photo": [
-     "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-     "Antoine Taveneaux",
-     "CC BY-SA 3.0",
-     "The bronze St. Peter, one foot worn by pilgrims"
     ],
-    "paras": [
-     "Michelangelo’s plan was a Greek cross. In the Counter-Reformation many felt that a Latin cross was more truly Christian, and there was also unease about leaving the holy ground of the old basilica unbuilt. So in 1607 Paul V had Maderno add three bays of nave. Seven hundred labourers worked on it, and it was ready by Palm Sunday 1615. Maderno set the axis slightly askew on purpose, so that the façade would line up with the obelisk outside.",
-     "The scale is hard to grasp. The cherubs holding the holy water basins at the first piers look child-sized until you stand beside them: each is over two metres tall. Markers in the floor of the nave show the lengths of other great churches of the world for comparison. Medallions on the pilasters show the first 56 popes, and niches hold 39 statues of founders of religious orders.",
-     "Against one of the dome piers, at the end of the nave, sits a bronze statue of St. Peter enthroned. It is attributed to Arnolfo di Cambio in the late thirteenth century, though some scholars date it to the fifth. One of its feet has been worn smooth by centuries of pilgrims touching and kissing it. On the feast of Sts. Peter and Paul, 29 June, the statue is dressed in papal vestments."
+    "where": "In the portico, the long entrance hall behind the façade.",
+    "see": "A gilded vault overhead, an emperor on horseback at each end, and five great doors into the church. The Holy Door, at the right end, is walled up until the next jubilee.",
+    "look": [
+     "The Navicella mosaic, over the central entrance on the inside of the portico, facing the doors.",
+     "Filarete’s bronze central door, made for the old basilica.",
+     "The plaques above the Holy Door recording its recent openings."
     ],
-    "facts": [
-     [
-      "Nave begun",
-      "7 May 1607"
+    "pray": {
+     "note": "When the Pope opened the Holy Door, the rite used the words of the psalm.",
+     "title": "Psalm 117:19–20 (Douay-Rheims)",
+     "lines": [
+      "Open ye to me the gates of justice: I will go in to them, and give praise to the Lord.",
+      "This is the gate of the Lord, the just shall enter into it."
      ],
-     [
-      "Ready",
-      "Palm Sunday 1615"
-     ],
-     [
-      "Holy-water cherubs",
-      "over 2 m tall"
+     "src": [
+      "Douay-Rheims, Psalm 117",
+      "https://ccel.org/ccel/challoner/douayrheims/Psalms/117.html"
      ]
+    },
+    "plan": [
+     41.90219,
+     12.45495
     ]
    },
    {
@@ -279,6 +396,30 @@ export const inDepth = {
       "Signed",
       "on Mary’s sash, his only signed work"
      ]
+    ],
+    "where": "Just inside, in the first chapel on the right.",
+    "see": "Michelangelo’s white marble Mother holding her dead Son, behind protective glass.",
+    "look": [
+     "Michelangelo’s signature on the sash across Mary’s breast.",
+     "How young Mary’s face is.",
+     "How small the wounds of the nails are on Christ’s hands and feet."
+    ],
+    "pray": {
+     "note": "The medieval hymn of the Sorrowful Mother.",
+     "title": "Stabat Mater (tr. Edward Caswall)",
+     "lines": [
+      "At the Cross her station keeping,",
+      "stood the mournful Mother weeping,",
+      "close to Jesus to the last."
+     ],
+     "src": [
+      "Hymnary.org: At the Cross her station keeping",
+      "https://www.hymnary.org/text/at_the_cross_her_station_keeping_stood"
+     ]
+    },
+    "plan": [
+     41.90246,
+     12.45465
     ]
    },
    {
@@ -308,6 +449,82 @@ export const inDepth = {
       "Adoration",
       "Mon–Sat, after the 8:30 Mass"
      ]
+    ],
+    "where": "Further along the right-hand aisle: first the Chapel of St. Sebastian, then the Chapel of the Blessed Sacrament.",
+    "see": "St. John Paul II’s tomb beneath the altar of St. Sebastian, and beyond it a chapel set apart for prayer, with Bernini’s golden tabernacle.",
+    "look": [
+     "The monuments of Queen Christina of Sweden and Countess Matilda of Canossa on the piers of this aisle.",
+     "Pietro da Cortona’s painting of the Holy Trinity behind the tabernacle, the one large altarpiece here that is still a painting."
+    ],
+    "pray": {
+     "note": "At the tomb of St. John Paul II, his words from the Mass that began his pontificate, and in the chapel, a hymn of adoration.",
+     "title": "St. John Paul II, 22 October 1978",
+     "lines": [
+      "“Do not be afraid. Open wide the doors for Christ.”",
+      "O Sacrament most holy, O Sacrament divine, all praise and all thanksgiving be every moment thine."
+     ],
+     "src": [
+      "Homily of John Paul II, 22 October 1978",
+      "https://vatican.va/content/john-paul-ii/en/homilies/1978/documents/hf_jp-ii_hom_19781022_inizio-pontificato.html"
+     ]
+    },
+    "tips": "The Blessed Sacrament Chapel is for prayer only. Adoration runs Monday to Saturday from the end of the 8:30 a.m. Mass until benediction.",
+    "plan": [
+     41.9025,
+     12.454
+    ]
+   },
+   {
+    "id": "nave",
+    "kicker": "Maderno, 1607–1615",
+    "title": "The Nave and the Bronze St. Peter",
+    "photo": [
+     "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
+     "Antoine Taveneaux",
+     "CC BY-SA 3.0",
+     "The bronze St. Peter, one foot worn by pilgrims"
+    ],
+    "paras": [
+     "Michelangelo’s plan was a Greek cross. In the Counter-Reformation many felt that a Latin cross was more truly Christian, and there was also unease about leaving the holy ground of the old basilica unbuilt. So in 1607 Paul V had Maderno add three bays of nave. Seven hundred labourers worked on it, and it was ready by Palm Sunday 1615. Maderno set the axis slightly askew on purpose, so that the façade would line up with the obelisk outside.",
+     "The scale is hard to grasp. The cherubs holding the holy water basins at the first piers look child-sized until you stand beside them: each is over two metres tall. Markers in the floor of the nave show the lengths of other great churches of the world for comparison. Medallions on the pilasters show the first 56 popes, and niches hold 39 statues of founders of religious orders.",
+     "Against one of the dome piers, at the end of the nave, sits a bronze statue of St. Peter enthroned. It is attributed to Arnolfo di Cambio in the late thirteenth century, though some scholars date it to the fifth. One of its feet has been worn smooth by centuries of pilgrims touching and kissing it. On the feast of Sts. Peter and Paul, 29 June, the statue is dressed in papal vestments."
+    ],
+    "facts": [
+     [
+      "Nave begun",
+      "7 May 1607"
+     ],
+     [
+      "Ready",
+      "Palm Sunday 1615"
+     ],
+     [
+      "Holy-water cherubs",
+      "over 2 m tall"
+     ]
+    ],
+    "where": "In the main aisle of the church, walking toward the altar. The bronze St. Peter is at the far end, against the north-east pier of the dome, on your right.",
+    "see": "A nave so large that its scale is hard to grasp, because everything in it is built to the same giant size.",
+    "look": [
+     "The holy-water cherubs at the first piers, each over two metres tall.",
+     "The markers in the floor giving the lengths of other great churches.",
+     "A large disc of red porphyry in the floor near the entrance; tradition says Charlemagne was crowned on it in 800.",
+     "The bronze St. Peter’s foot, worn smooth by pilgrims’ hands and lips."
+    ],
+    "pray": {
+     "note": "At the bronze statue many pilgrims touch or kiss the foot. Peter’s own answer to the risen Christ is a fitting prayer.",
+     "title": "John 21:17 (Douay-Rheims)",
+     "lines": [
+      "Lord, thou knowest all things: thou knowest that I love thee."
+     ],
+     "src": [
+      "Douay-Rheims, John 21",
+      "https://ccel.org/ccel/challoner/douayrheims/John/21.html"
+     ]
+    },
+    "plan": [
+     41.90216,
+     12.4544
     ]
    },
    {
@@ -343,6 +560,28 @@ export const inDepth = {
       "Visit",
       "lift or stairs, then inner and outer rings"
      ]
+    ],
+    "where": "At the crossing, under the dome.",
+    "see": "Light pouring in from the drum, mosaics rising to the lantern, and the words of Christ to Peter running around the base in letters 1.4 metres high.",
+    "look": [
+     "The inscription around the base of the dome.",
+     "The dedication of Sixtus V beneath the lantern."
+    ],
+    "pray": {
+     "note": "The words written around the dome.",
+     "title": "Matthew 16:18 (Douay-Rheims)",
+     "lines": [
+      "And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it."
+     ],
+     "src": [
+      "Douay-Rheims, Matthew 16",
+      "https://ccel.org/ccel/challoner/douayrheims/Matthew/16.html"
+     ]
+    },
+    "tips": "The climb to the dome is booked through the basilica’s official site, by lift or by stairs. The way down brings you back into the basilica.",
+    "plan": [
+     41.90231,
+     12.45339
     ]
    },
    {
@@ -372,6 +611,24 @@ export const inDepth = {
       "St. Andrew’s head",
       "returned to Patras, 1964"
      ]
+    ],
+    "where": "Around the crossing, at the four great piers that carry the dome.",
+    "see": "Four colossal saints in niches, each with the relic linked to them, and above them balconies framed by twisted columns from the old basilica.",
+    "look": [
+     "St. Longinus with his spear, Bernini’s own statue.",
+     "The ancient spiral columns in the balconies above the statues."
+    ],
+    "pray": {
+     "note": "Before St. Helena and the relics of the Passion.",
+     "title": "A traditional prayer",
+     "lines": [
+      "We adore thee, O Christ, and we bless thee, because by thy holy cross thou hast redeemed the world."
+     ],
+     "src": null
+    },
+    "plan": [
+     41.90193,
+     12.45358
     ]
    },
    {
@@ -406,6 +663,29 @@ export const inDepth = {
       "Restored",
       "2024"
      ]
+    ],
+    "where": "At the heart of the church, over the papal altar.",
+    "see": "A bronze canopy about 29 metres high on four twisting columns, framing the altar where the Pope celebrates.",
+    "look": [
+     "The bees of the Barberini family climbing the columns and hanging from the canopy.",
+     "The sun on the underside of the canopy.",
+     "The view through it to the Chair of St. Peter at the far end of the apse."
+    ],
+    "pray": {
+     "note": "Over the Pope’s altar, the Church’s traditional prayer for the successor of Peter.",
+     "title": "Prayer for the Pope",
+     "lines": [
+      "V. Let us pray for Leo XIV, our Pope.",
+      "R. May the Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies."
+     ],
+     "src": [
+      "Vatican News: Prayer for the Pope",
+      "https://vaticannews.va/content/vaticannews/en/prayers/prayer-for-the-pope.html"
+     ]
+    },
+    "plan": [
+     41.90212,
+     12.45339
     ]
    },
    {
@@ -425,6 +705,28 @@ export const inDepth = {
       "Niche of the Pallia",
       "directly over the tomb"
      ]
+    ],
+    "where": "In front of the papal altar, at the top of the curving stairs that lead down toward the apostle’s grave.",
+    "see": "A sunken horseshoe of marble lit by bronze lamps, with the Niche of the Pallia directly over the tomb.",
+    "look": [
+     "The 95 bronze lamps around the balustrade.",
+     "The bronze urn of the pallia in the niche at the back."
+    ],
+    "pray": {
+     "note": "The Confession is named for Peter’s confession of faith. Many pilgrims make their own profession of faith here, at the grave of the apostle, by praying the Creed.",
+     "title": "Matthew 16:16 (Douay-Rheims)",
+     "lines": [
+      "Thou art Christ, the Son of the living God.",
+      "I believe in God, the Father almighty…"
+     ],
+     "src": [
+      "Douay-Rheims, Matthew 16",
+      "https://ccel.org/ccel/challoner/douayrheims/Matthew/16.html"
+     ]
+    },
+    "plan": [
+     41.90212,
+     12.45363
     ]
    },
    {
@@ -455,6 +757,26 @@ export const inDepth = {
       "Feast",
       "22 February"
      ]
+    ],
+    "where": "At the far end of the apse, beyond the baldachin.",
+    "see": "A bronze throne lifted by four Doctors of the Church, and above it a golden glory of rays and clouds around a window of the Holy Spirit.",
+    "look": [
+     "The dove in the alabaster window.",
+     "The relief of Christ telling Peter to feed his sheep, on the back of the throne.",
+     "Which Doctors wear mitres (the Latin, Ambrose and Augustine) and which are bare-headed (the Greek, Athanasius and John Chrysostom)."
+    ],
+    "pray": {
+     "note": "Beneath the dove of the Holy Spirit.",
+     "title": "A traditional prayer",
+     "lines": [
+      "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love."
+     ],
+     "src": null
+    },
+    "tips": "Most daily Masses are celebrated at the Altar of the Chair.",
+    "plan": [
+     41.90214,
+     12.45268
     ]
    },
    {
@@ -485,6 +807,24 @@ export const inDepth = {
       "Royal Stuarts",
       "Canova, 1819"
      ]
+    ],
+    "where": "Walking back toward the entrance along the left aisle, past the monuments of popes and royalty.",
+    "see": "Bernini’s tomb of Alexander VII toward the end of the aisle, and, at the first pier of the aisle near the entrance, Canova’s monument to the Royal Stuarts.",
+    "look": [
+     "The skeleton under the red marble shroud on the tomb of Alexander VII, holding up an hourglass.",
+     "The two weeping angels on the Stuart monument."
+    ],
+    "pray": {
+     "note": "For all the dead who rest here.",
+     "title": "Eternal rest",
+     "lines": [
+      "Eternal rest grant unto them, O Lord, and let perpetual light shine upon them."
+     ],
+     "src": null
+    },
+    "plan": [
+     41.9018,
+     12.45318
     ]
    },
    {
@@ -503,6 +843,23 @@ export const inDepth = {
       "Designer",
       "Carlo Fontana"
      ]
+    ],
+    "where": "In the first chapel on the left as you face the altar, just before the way out.",
+    "see": "A font carved from the porphyry lid of an emperor’s sarcophagus, crowned with a gilt-bronze Lamb of God.",
+    "look": [
+     "The deep purple of the porphyry, the stone of emperors."
+    ],
+    "pray": {
+     "note": "As you leave, touch the holy water and remember your own baptism.",
+     "title": "The sign of the cross",
+     "lines": [
+      "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+     ],
+     "src": null
+    },
+    "plan": [
+     41.90186,
+     12.45465
     ]
    },
    {
@@ -532,6 +889,25 @@ export const inDepth = {
       "Most recent burial",
       "Benedict XVI, 5 January 2023"
      ]
+    ],
+    "where": "One level down, beneath the floor of the basilica.",
+    "see": "Low vaulted passages of chapels and tombs, close to the level of Constantine’s church.",
+    "look": [
+     "The chapels around Peter’s tomb given by different nations.",
+     "The tombs of recent popes, among them Benedict XVI."
+    ],
+    "pray": {
+     "note": "Among the national chapels, pray for the Church in your own country.",
+     "title": "For the Church",
+     "lines": [
+      "Saint Peter, pray for the Church."
+     ],
+     "src": null
+    },
+    "tips": "Check the official site for whether the Grottoes are open that day.",
+    "plan": [
+     41.90203,
+     12.45405
     ]
    },
    {
@@ -567,6 +943,29 @@ export const inDepth = {
       "Relics announced",
       "26 June 1968, Paul VI"
      ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "By booking only."
+    },
+    "where": "Far below the basilica, five to twelve metres down, under the high altar. Tours start from the Excavations Office on the south side of the basilica.",
+    "see": "A buried Roman street of family tombs, and at its end the place of the apostle’s grave.",
+    "look": [
+     "The Tomb of the Julii and its mosaics.",
+     "The red wall and the graffiti wall beside the monument over the grave."
+    ],
+    "pray": {
+     "note": "The visit ends close to the grave of the apostle, a good moment to pray for the Church he was given to lead.",
+     "title": "The Lord’s Prayer",
+     "lines": [
+      "Our Father, who art in heaven…"
+     ],
+     "src": null
+    },
+    "tips": "Visits are only by guided tour, booked in advance through the basilica’s official site.",
+    "plan": [
+     41.90168,
+     12.45401
     ]
    },
    {
@@ -591,7 +990,11 @@ export const inDepth = {
       "Entry",
       "no reservation needed; dome, tours and necropolis by booking"
      ]
-    ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
    }
   ],
   "refs": [
@@ -682,7 +1085,57 @@ export const inDepth = {
    [
     "Wikipedia (English): Monument to the Royal Stuarts",
     "https://en.wikipedia.org/wiki/Monument_to_the_Royal_Stuarts"
+   ],
+   [
+    "Vatican: Centre of the colonnade",
+    "https://www.vatican.va/content/vatican/en/ra/piastrelle-centro-del-colonnato.html"
+   ],
+   [
+    "Wikipedia (English): Via della Conciliazione",
+    "https://en.wikipedia.org/wiki/Via_della_Conciliazione"
+   ],
+   [
+    "Prime Matters: The porphyry disk in St. Peter’s Basilica",
+    "https://primematters.com/foundations/enrichment/porphyry-st-peters-basilica"
+   ],
+   [
+    "Vatican: Angelus of Pope Leo XIV, St Peter’s Square, 11 October 2026",
+    "https://www.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261011-angelus.html"
+   ],
+   [
+    "Vatican News: The Angelus",
+    "https://vaticannews.va/en/prayers/the-angelus.html"
+   ],
+   [
+    "Vatican News: Prayer for the Pope",
+    "https://vaticannews.va/content/vaticannews/en/prayers/prayer-for-the-pope.html"
+   ],
+   [
+    "Homily of John Paul II at the beginning of his pontificate, 22 October 1978",
+    "https://vatican.va/content/john-paul-ii/en/homilies/1978/documents/hf_jp-ii_hom_19781022_inizio-pontificato.html"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), CCEL",
+    "https://ccel.org/ccel/challoner/douayrheims/"
+   ],
+   [
+    "Hymnary.org: At the Cross her station keeping (Caswall)",
+    "https://www.hymnary.org/text/at_the_cross_her_station_keeping_stood"
+   ],
+   [
+    "OpenStreetMap contributors (site plan positions)",
+    "https://www.openstreetmap.org/"
+   ],
+   [
+    "Esri World Imagery (site plan)",
+    "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
    ]
-  ]
+  ],
+  "plan": {
+   "note": "Positions are approximate. Stop 4 is further east, along Via della Conciliazione.",
+   "fitExclude": [
+    "approach"
+   ]
+  }
  }
 };
