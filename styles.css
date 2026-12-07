@@ -952,3 +952,25 @@ button { cursor: pointer; }
 :root[data-theme="dark"] .hist-pin { color: var(--ink); border-color: var(--gold-bright); }
 :root[data-theme="dark"] .leaflet-tile-pane { filter: sepia(0.18) saturate(0.7) brightness(1.05); }
 .trip:focus, .list:focus, .detail:focus { outline: none; }
+
+/* Saints */
+.saint-search {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.saint-search:focus-visible { outline: 2px solid var(--burgundy); outline-offset: 1px; }
+.saint-list { margin-top: 6px; }
+.saint-card[hidden] { display: none; }
+.saint-none { margin: 14px 12px; font-family: var(--text); font-size: 17px; color: var(--ink-soft); }
+.saint-links { margin: 12px 0 0; font-family: var(--sans); font-size: 14px; color: var(--ink-soft); }
+.saint-links a { color: var(--burgundy); }
+.saint-places { margin-top: 14px; }
+.saint-places .card { width: 100%; margin: 0; padding-left: 4px; padding-right: 4px; }
+.view-detail .saints { display: none; }

@@ -4,6 +4,7 @@ import { sections as placeSections } from "./sections.js";
 import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
 import { trip } from "./trip.js";
 import { historyEras, historyEvents } from "./history.js";
+import { saints } from "./saints.js";
 
 const app = document.querySelector("#app");
 const listEl = document.querySelector("#list");
@@ -17,6 +18,7 @@ const keyBody = document.querySelector("#key-body");
 const resetBtn = document.querySelector("#reset-view");
 const tripEl = document.querySelector("#trip");
 const histEl = document.querySelector("#history");
+const saintsEl = document.querySelector("#saints");
 
 const state = {
   query: "",
@@ -25,6 +27,7 @@ const state = {
   selectedId: null,
   mode: "places",
   leg: null,
+  saintId: null,
 };
 
 const byId = new Map(places.map((place) => [place.id, place]));
@@ -59,6 +62,7 @@ function filtered() {
     .filter(({ place, text }) => {
       if (state.mode === "trip" && !tripPlan.ids.has(place.id)) return false;
       if (state.mode === "history" && !historyIds.has(place.id)) return false;
+      if (state.mode === "saints" && !saintScope().has(place.id)) return false;
       if (state.kind !== "all" && !place.kinds.includes(state.kind)) return false;
       if (state.region !== "all" && place.region !== state.region) return false;
       if (query && !text.includes(query)) return false;
@@ -294,22 +298,44 @@ function renderDetail(place) {
     pageSection("where", "Finding it", [sec.where || place.where]),
   ].filter(Boolean);
   blocks.at(-1).classList.add("where");
+  let saintRow = null;
+  const linkedSaints = saintsForPlace(place);
+  if (linkedSaints.length) {
+    const row = (saintRow = document.createElement("p"));
+    row.className = "saint-links";
+    row.append(linkedSaints.length === 1 ? "Saint’s page: " : "Saints’ pages: ");
+    linkedSaints.forEach((saint, i) => {
+      const a = document.createElement("a");
+      a.href = `#saint-${saint.id}`;
+      a.textContent = saint.name;
+      if (i) row.append(i === linkedSaints.length - 1 ? " and " : ", ");
+      row.append(a);
+    });
+  }
   const toggle = sectionToggle(blocks);
 
   const photo = photoFigure(place);
   const refs = referencesSection(place);
 
-  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, toggle, ...blocks, ...(refs ? [refs] : []));
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
   tripEl.hidden = true;
   histEl.hidden = true;
+  saintsEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${place.name} — Loci Sacri`;
 }
 
 function clearSelection({ updateHash = true } = {}) {
+  if (state.mode === "saints" && state.saintId && (state.selectedId || state.churchId)) {
+    state.selectedId = null;
+    state.churchId = null;
+    syncChurchHighlight();
+    openSaint(state.saintId, { updateHash });
+    return;
+  }
   state.selectedId = null;
   state.churchId = null;
   syncChurchHighlight();
@@ -1097,18 +1123,21 @@ function focusStop(i) {
 
 
 /* History: major moments of Catholic history in Italy */
-const MODE_HASH = { places: "", trip: "#trip", history: "#history" };
+const MODE_HASH = { places: "", trip: "#trip", history: "#history", saints: "#saints" };
 function modeHash(mode) {
+  if (mode === "saints" && state.saintId) return `#saint-${state.saintId}`;
   return MODE_HASH[mode] ?? "";
 }
 function modeTitle() {
   if (state.mode === "trip") return "Our trip — Loci Sacri";
   if (state.mode === "history") return "History — Loci Sacri";
+  if (state.mode === "saints") return "Saints — Loci Sacri";
   return "Loci Sacri — Relics and church history of Italy";
 }
 function backLabel() {
   if (state.mode === "trip") return "Back to the trip";
   if (state.mode === "history") return "Back to history";
+  if (state.mode === "saints") return state.saintId ? `Back to ${saintById.get(state.saintId).name}` : "Back to saints";
   return "All places";
 }
 
@@ -1257,22 +1286,216 @@ function openEvent(id, { fly = true } = {}) {
   box.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
 }
 
+/* ---------- Saints ---------- */
+
+const saintById = new Map(saints.map((saint) => [saint.id, saint]));
+const saintPlaceIds = new Map(
+  saints.map((saint) => [
+    saint.id,
+    places
+      .filter((place) => (place.saints || []).some((name) => saint.match.includes(name)))
+      .filter((place) => !(saint.exclude || []).includes(place.id))
+      .map((place) => place.id),
+  ]),
+);
+const allSaintPlaces = new Set([...saintPlaceIds.values()].flat());
+
+function saintScope() {
+  return state.saintId ? new Set(saintPlaceIds.get(state.saintId)) : allSaintPlaces;
+}
+
+function saintsForPlace(place) {
+  return saints.filter((saint) => saintPlaceIds.get(saint.id).includes(place.id));
+}
+
+function sortName(saint) {
+  return fold(saint.name.replace(/^(St\.|Sts\.|The|Blessed)\s+/, ""));
+}
+
+function renderSaints() {
+  saintsEl.replaceChildren();
+  const head = document.createElement("div");
+  head.className = "trip-head";
+  const h = document.createElement("h2");
+  h.textContent = "Saints";
+  const sub = document.createElement("p");
+  sub.textContent = `${saints.length} saints whose tombs, relics, or shrines are in this guide. Each page tells the saint’s story and where to find them in Italy.`;
+  const search = document.createElement("input");
+  search.type = "search";
+  search.className = "saint-search";
+  search.placeholder = "Search a saint";
+  search.setAttribute("aria-label", "Search saints");
+  head.append(h, sub, search);
+  const list = document.createElement("div");
+  list.className = "saint-list";
+  list.setAttribute("role", "list");
+  const cards = [...saints]
+    .sort((a, b) => (b.id === "mary") - (a.id === "mary") || sortName(a).localeCompare(sortName(b)))
+    .map((saint) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "card saint-card";
+      card.setAttribute("role", "listitem");
+      const kicker = document.createElement("span");
+      kicker.className = "kicker";
+      kicker.textContent = [saint.dates, saint.feast && `Feast ${saint.feast}`].filter(Boolean).join(" · ");
+      const title = document.createElement("span");
+      title.className = "card-title";
+      title.textContent = saint.name;
+      const summary = document.createElement("span");
+      summary.className = "card-summary";
+      summary.textContent = saint.title;
+      card.append(kicker, title, summary);
+      card.addEventListener("click", () => openSaint(saint.id, { fromList: true }));
+      card.dataset.text = fold([saint.name, saint.italian, saint.title, ...saint.match].join(" "));
+      return card;
+    });
+  list.append(...cards);
+  const none = document.createElement("p");
+  none.className = "saint-none";
+  none.textContent = "No saint matches that name.";
+  none.hidden = true;
+  search.addEventListener("input", () => {
+    const q = fold(search.value.trim());
+    let shown = 0;
+    for (const card of cards) {
+      const hit = !q || card.dataset.text.includes(q);
+      card.hidden = !hit;
+      if (hit) shown++;
+    }
+    none.hidden = shown > 0;
+  });
+  saintsEl.append(head, list, none);
+}
+
+function renderSaintPost(saint) {
+  detailEl.replaceChildren();
+  const back = document.createElement("button");
+  back.type = "button";
+  back.className = "back";
+  back.textContent = "All saints";
+  back.addEventListener("click", closeSaint);
+
+  const title = document.createElement("h2");
+  title.textContent = saint.name;
+  const italian = document.createElement("p");
+  italian.className = "italian";
+  italian.textContent = saint.italian || "";
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  for (const bit of [saint.dates, saint.feast && `Feast day ${saint.feast}`, saint.title]) {
+    if (!bit) continue;
+    const span = document.createElement("span");
+    span.textContent = bit;
+    meta.append(span);
+  }
+
+  const linked = saintPlaceIds.get(saint.id).map((id) => byId.get(id));
+  const cards = document.createElement("div");
+  cards.className = "saint-places";
+  if (linked.length) {
+    const label = document.createElement("p");
+    label.className = "trip-along";
+    label.textContent = linked.length === 1 ? "In this guide" : `In this guide · ${linked.length} places`;
+    cards.append(label);
+    for (const place of linked) cards.append(tripCard(place));
+  }
+
+  const blocks = [
+    pageSection("history", "History", saint.history, null, true),
+    pageSection("location", "Location", saint.location, null, true),
+  ].filter(Boolean);
+  blocks.at(-1).append(cards);
+  const toggle = sectionToggle(blocks);
+
+  const nodes = [back, title];
+  if (saint.italian) nodes.push(italian);
+  nodes.push(meta, toggle, ...blocks);
+  if (saint.refs?.length) {
+    const section = document.createElement("section");
+    section.className = "refs";
+    const heading = document.createElement("h3");
+    heading.textContent = "References";
+    const list = document.createElement("ol");
+    for (const [label, href] of saint.refs) {
+      const item = document.createElement("li");
+      item.append(externalLink(label, href));
+      list.append(item);
+    }
+    section.append(heading, list);
+    nodes.push(section);
+  }
+  detailEl.append(...nodes);
+  detailEl.hidden = false;
+  listEl.hidden = true;
+  toolsEl.hidden = true;
+  tripEl.hidden = true;
+  histEl.hidden = true;
+  saintsEl.hidden = true;
+  detailEl.scrollTop = 0;
+  document.title = `${saint.name} — Loci Sacri`;
+}
+
+function frameSaint(saint) {
+  const pts = saintPlaceIds.get(saint.id).map((id) => byId.get(id)).map((p) => [p.lat, p.lng]);
+  if (!pts.length || map.getSize().x < 40) return;
+  if (pts.length === 1) {
+    if (reduceMotion()) map.setView(pts[0], 13);
+    else map.flyTo(pts[0], 13, { duration: 0.8 });
+  } else {
+    map.fitBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 13, animate: !reduceMotion() });
+  }
+}
+
+function openSaint(id, { updateHash = true, fromList = false } = {}) {
+  const saint = saintById.get(id);
+  if (!saint) return;
+  if (state.mode !== "saints") setMode("saints", { updateHash: false });
+  state.saintId = id;
+  state.selectedId = null;
+  state.churchId = null;
+  renderSaintPost(saint);
+  const wanted = `#saint-${id}`;
+  if (updateHash && location.hash !== wanted) history.pushState(null, "", location.pathname + location.search + wanted);
+  syncMarkers();
+  frameSaint(saint);
+  if (window.matchMedia("(max-width: 860px)").matches) setMobileView("detail");
+  else if (fromList) detailEl.querySelector(".back")?.focus();
+}
+
+function closeSaint() {
+  state.saintId = null;
+  clearSelection();
+  frameResults();
+}
+
 function showModePanels() {
   const placesMode = state.mode === "places";
   listEl.hidden = !placesMode;
   toolsEl.hidden = !placesMode;
   tripEl.hidden = state.mode !== "trip";
   histEl.hidden = state.mode !== "history";
+  saintsEl.hidden = state.mode !== "saints";
 }
 
 function setMode(mode, { updateHash = true } = {}) {
-  if (mode === state.mode && !state.selectedId && !state.churchId) return;
+  if (mode === state.mode && !state.selectedId && !state.churchId && !state.saintId) return;
+  if (state.saintId) {
+    state.saintId = null;
+    if (!state.selectedId && !state.churchId) {
+      detailEl.hidden = true;
+      detailEl.replaceChildren();
+    }
+  }
   state.mode = mode;
   document.querySelectorAll(".modes button").forEach((button) => {
     button.setAttribute("aria-pressed", button.dataset.mode === mode ? "true" : "false");
   });
   app.classList.toggle("mode-trip", mode === "trip");
   app.classList.toggle("mode-history", mode === "history");
+  app.classList.toggle("mode-saints", mode === "saints");
+  if (mode === "saints" && !saintsEl.childElementCount) renderSaints();
   if (mode === "trip") {
     if (!tripEl.childElementCount) renderTrip();
     tripLayer.addTo(map);
@@ -1303,6 +1526,8 @@ function setMode(mode, { updateHash = true } = {}) {
     map.fitBounds(L.featureGroup(legLines).getBounds(), { padding: [30, 30], animate: !reduceMotion() });
   } else if (mode === "history") {
     map.fitBounds(L.latLngBounds(historyEvents.map(eventPoint)), { padding: [40, 40], animate: !reduceMotion() });
+  } else if (mode === "saints") {
+    frameResults();
   } else {
     showItaly();
   }
@@ -1373,7 +1598,15 @@ document.querySelectorAll(".dock button").forEach((button) => {
 });
 
 window.addEventListener("hashchange", () => {
-  const id = location.hash.replace("#", "");
+  const id = decodeURIComponent(location.hash.replace("#", ""));
+  if (id === "saints") {
+    if (state.mode !== "saints" || state.selectedId || state.churchId || state.saintId) setMode("saints", { updateHash: false });
+    return;
+  }
+  if (id.startsWith("saint-") && saintById.has(id.slice(6))) {
+    if (id.slice(6) !== state.saintId || state.selectedId) openSaint(id.slice(6), { updateHash: false });
+    return;
+  }
   if (id === "trip" || id === "history") {
     if (state.mode !== id || state.selectedId || state.churchId) setMode(id, { updateHash: false });
     return;
@@ -1389,11 +1622,14 @@ window.addEventListener("hashchange", () => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && (state.selectedId || state.churchId)) clearSelection();
+  if (event.key !== "Escape") return;
+  if (state.selectedId || state.churchId) clearSelection();
+  else if (state.saintId) closeSaint();
 });
 
-const initial = location.hash.replace("#", "");
-if (initial === "trip" || initial === "history") setMode(initial, { updateHash: false });
+const initial = decodeURIComponent(location.hash.replace("#", ""));
+if (initial === "trip" || initial === "history" || initial === "saints") setMode(initial, { updateHash: false });
+else if (initial.startsWith("saint-") && saintById.has(initial.slice(6))) openSaint(initial.slice(6), { updateHash: false });
 else if (byId.has(initial)) selectPlace(initial, { fly: true });
 else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
 
