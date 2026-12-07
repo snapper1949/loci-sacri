@@ -1,9 +1,9 @@
 :root {
   color-scheme: dark;
-  --paper: #0f2c5b;
-  --paper-deep: #0a2248;
+  --paper: #1c1917;
+  --paper-deep: #141211;
   --ink: #f4efe6;
-  --ink-soft: #bcc6d6;
+  --ink-soft: #c9c2b8;
   --line: rgba(244, 239, 230, 0.16);
   --link: #e9cd7a;
   --primary: #0f2c5b;
@@ -11,7 +11,7 @@
   --accent: #d4af37;
   --accent-ink: #d4af37;
   --moss: #2f4a40;
-  --white: #163a70;
+  --white: #292524;
   --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
   --serif: "Cinzel", "Trajan Pro", "Iowan Old Style", Palatino, serif;
   --text: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
@@ -112,7 +112,7 @@ button { cursor: pointer; }
   outline: none;
 }
 
-.search input::placeholder { color: #8d9bb3; }
+.search input::placeholder { color: #8f877d; }
 
 .search input:focus { border-bottom-color: var(--accent); }
 
@@ -508,7 +508,7 @@ button { cursor: pointer; }
 }
 
 .leaflet-control-attribution {
-  background: rgba(10, 34, 72, 0.85) !important;
+  background: rgba(20, 18, 17, 0.85) !important;
   font-size: 11px !important;
   color: var(--ink-soft) !important;
 }
@@ -573,7 +573,7 @@ button { cursor: pointer; }
 .badge.church { background: var(--moss); color: #fff; }
 
 .church-hint {
-  background: rgba(15, 44, 91, 0.94);
+  background: rgba(28, 25, 23, 0.94);
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 6px 12px;
