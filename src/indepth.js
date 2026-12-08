@@ -894,6 +894,165 @@ export const inDepth = {
    ]
   ]
  },
+ "ambrose": {
+  "id": "ambrose",
+  "title": "The Basilica of St. Ambrose",
+  "intro": "A pilgrim’s walk through the church St. Ambrose built for the martyrs, where he lies today between Sts. Gervasius and Protasius.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Ambrose’s Basilica of the Martyrs",
+    "paras": [
+     "St. Ambrose built this church in 379–386, in an area where many martyrs of the Roman persecutions had been buried; its first name was the Basilica Martyrum. Ambrose stood firmly for the Nicene faith against the Arians, and he built churches around the city as signs of it. This one was later named for him.",
+     "The church took its present Romanesque form in the twelfth century. A monastery was founded here in 789, and for centuries monks and canons shared the basilica; the two bell towers recall the division. The Monks’ Tower is of the ninth century; the taller left tower dates from 1144, its top two storeys added in 1889."
+    ],
+    "facts": [
+     [
+      "Built",
+      "379–386, by St. Ambrose"
+     ],
+     [
+      "Present church",
+      "12th century"
+     ]
+    ],
+    "photo": [
+     "Atrium of the Basilica of Sant'Ambrogio.jpg",
+     "Óðinn",
+     "CC BY-SA 2.5 ca",
+     "The atrium and façade of Sant’Ambrogio"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church St. Ambrose built over the graves of martyrs, and where he himself lies."
+    }
+   },
+   {
+    "id": "atrium",
+    "kicker": "Façade",
+    "title": "The Atrium and Façade",
+    "paras": [
+     "The church is entered through a portico. The façade has two tiers of loggias, and from the upper loggia the bishops blessed the people. The capitals are carved with animals, human heads, angels and fantastic plants; under the porch is the fifteenth-century tomb of Pietro Candido Decembrio."
+    ],
+    "where": "In the atrium in front of the church.",
+    "see": "An arcaded courtyard leading to the façade.",
+    "look": [
+     "The carved capitals.",
+     "The loggia where the bishops blessed the city."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the atrium and nave to the golden altar, the crypt and the chapel of San Vittore."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Interior",
+    "title": "The Ambo and the Golden Altar",
+    "paras": [
+     "In the nave stands the twelfth-century Romanesque pulpit, built over a ninth-century one and resting on a fourth-century Roman sarcophagus traditionally called the Sarcophagus of Stilicho. At the end of the nave, under the dome, is the high altar made in 824–859 by Volvinius, with a golden front set with precious stones on both sides. Over it rises a ciborium on four red porphyry columns, with reliefs of Christ with Sts. Peter and Paul, and of St. Ambrose with Sts. Gervasius and Protasius. The apse mosaic of the early thirteenth century shows Christ with Gervasius and Protasius and scenes from the life of Ambrose; it was heavily restored after damage in the Second World War."
+    ],
+    "facts": [
+     [
+      "Golden altar",
+      "824–859, Volvinius"
+     ],
+     [
+      "Apse mosaic",
+      "Early 13th century"
+     ]
+    ],
+    "photo": [
+     "Altare d'oro. Vuolvinio. 850.jpg",
+     "FilWriter",
+     "CC BY-SA 3.0",
+     "The golden altar of Volvinius"
+    ],
+    "where": "In the nave and presbytery.",
+    "see": "A Romanesque nave with a carved pulpit and a golden altar under a canopy.",
+    "look": [
+     "The sarcophagus under the pulpit.",
+     "The golden altar.",
+     "The apse mosaic."
+    ]
+   },
+   {
+    "id": "crypt",
+    "kicker": "Crypt",
+    "title": "The Tomb of St. Ambrose",
+    "paras": [
+     "The crypt under the high altar was built in the ninth century for three saints: Ambrose and the martyrs Gervasius and Protasius. Bishop Angilbert laid them together in a single porphyry sarcophagus. Later restorations moved the three bodies into a silver urn beneath the ciborium."
+    ],
+    "facts": [
+     [
+      "Saints",
+      "Ambrose, Gervasius, Protasius"
+     ]
+    ],
+    "where": "Down the steps under the high altar.",
+    "see": "The three saints in a silver urn.",
+    "pray": {
+     "note": "At the tomb of St. Ambrose.",
+     "title": "Ephesians 4:5 (Douay-Rheims)",
+     "lines": [
+      "One Lord, one faith, one baptism."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Ephesians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ephesians"
+     ]
+    }
+   },
+   {
+    "id": "vittore",
+    "kicker": "Chapel",
+    "title": "San Vittore in Ciel d’Oro",
+    "paras": [
+     "The chapel of San Vittore “in the golden sky” was a free-standing chapel, perhaps of the fourth century and older than the basilica, built by Bishop Maternus for the relics of St. Victor. Ambrose is said to have buried his brother, St. Satyrus, here. Its fifth-century mosaics include one of the earliest portraits of St. Ambrose, and its gilded dome shows the patron saint at the centre."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "5th century"
+     ]
+    ],
+    "photo": [
+     "San Vittore in Ciel d'oro. Ambrosius Mediolanensis.jpg",
+     "Unknown author",
+     "Public domain",
+     "The fifth-century mosaic portrait of St. Ambrose"
+    ],
+    "where": "Inside the basilica.",
+    "see": "A small chapel with a golden mosaic dome.",
+    "look": [
+     "The mosaic portrait of St. Ambrose."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is in the centre of Milan. Beside it stands a marble column with two holes that tradition says the devil made with his horns when he failed to tempt Ambrose. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of Sant'Ambrogio",
+    "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Ambrogio"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "andrea-fratte": {
   "id": "andrea-fratte",
   "title": "Sant’Andrea delle Fratte",
@@ -1058,6 +1217,139 @@ export const inDepth = {
    [
     "Wikipedia (Italian): Basilica di Sant’Andrea delle Fratte",
     "https://it.wikipedia.org/wiki/Basilica_di_Sant%27Andrea_delle_Fratte"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "angela-merici": {
+  "id": "angela-merici",
+  "title": "Sant’Angela Merici, Brescia",
+  "intro": "A pilgrim’s visit to the martyrs’ church of Brescia where St. Angela Merici, founder of the Ursulines, is buried.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Angela Merici",
+    "paras": [
+     "Angela Merici was born in 1474 on a farm near Desenzano on Lake Garda. Orphaned at ten, she grew up with an uncle in Salò and joined the Third Order of St. Francis. She felt called to found an association of virgins devoted to teaching young girls the faith, and was invited to Brescia. On 25 November 1535, in a small house near the church of Sant’Afra, she and twelve young women founded the Company of St. Ursula. They wore no habit and took no formal vows, living in their own homes. Angela died in Brescia on 27 January 1540.",
+     "She was buried, as she wished, in Sant’Afra, near the martyrs of Brescia at whose tombs she had often prayed. She was beatified in 1768 and canonised on 24 May 1807 by Pope Pius VII."
+    ],
+    "facts": [
+     [
+      "Born",
+      "1474, near Desenzano"
+     ],
+     [
+      "Company of St. Ursula",
+      "25 November 1535"
+     ],
+     [
+      "Died",
+      "27 January 1540"
+     ],
+     [
+      "Canonised",
+      "24 May 1807"
+     ]
+    ],
+    "photo": [
+     "Chiesa di Sant'Angela Merici da via Moretto Brescia.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "The church of Sant’Angela Merici"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The founder of the Ursulines and the martyrs’ church where she chose to lie."
+    }
+   },
+   {
+    "id": "martyrs",
+    "kicker": "History",
+    "title": "The Martyrs’ Cemetery",
+    "paras": [
+     "The church stands on the ancient cemetery of San Latino, outside the walls of Roman Brescia, venerated for centuries as the burial place of many Christian martyrs; it was later known as San Faustino ad Sanguinem and then Sant’Afra. In the sixteenth century a second church was built over the first, so that it is still a church on two levels.",
+     "On 2 March 1945 Allied bombing almost completely destroyed the church; the parish priest and many people died. It was rebuilt “as it was and where it was”, reopened on 10 April 1954, and consecrated on 27 January 1956 with a new dedication to St. Angela Merici. The paintings had been taken to safety and survived."
+    ],
+    "facts": [
+     [
+      "Destroyed",
+      "2 March 1945"
+     ],
+     [
+      "Consecrated",
+      "27 January 1956"
+     ]
+    ],
+    "where": "Inside the church.",
+    "see": "Early Christian sarcophagi and the Well of the Martyrs.",
+    "look": [
+     "The Well of the Martyrs, at the heart of the church."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the church of the martyrs to the body of St. Angela."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Interior",
+    "title": "St. Angela and the Paintings",
+    "paras": [
+     "The body of St. Angela Merici is kept here, making the church a goal of pilgrimage for Ursulines from all over the world. Its saved paintings make a gallery of sixteenth- and seventeenth-century art: the high altarpiece is Tintoretto’s Transfiguration, with the Baptism of St. Afra by Francesco Bassano and the Martyrs of Brescia by Palma the Younger."
+    ],
+    "facts": [
+     [
+      "High altar",
+      "Tintoretto, Transfiguration"
+     ]
+    ],
+    "where": "Inside the church.",
+    "see": "A reconstructed church hung with old masters.",
+    "look": [
+     "The body of St. Angela.",
+     "Tintoretto’s Transfiguration."
+    ],
+    "pray": {
+     "note": "At the body of St. Angela.",
+     "title": "Matthew 18:14 (Douay-Rheims)",
+     "lines": [
+      "Even so it is not the will of your Father, who is in heaven, that one of these little ones should perish."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on Via Francesco Crispi in central Brescia. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Angela Merici",
+    "https://en.wikipedia.org/wiki/Angela_Merici"
+   ],
+   [
+    "Wikipedia (English): Sant'Angela Merici, Brescia",
+    "https://en.wikipedia.org/wiki/Sant%27Angela_Merici,_Brescia"
+   ],
+   [
+    "Wikipedia (Italiano): Chiesa di Sant'Angela Merici (Brescia)",
+    "https://it.wikipedia.org/wiki/Chiesa_di_Sant%27Angela_Merici_(Brescia)"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -1530,6 +1822,129 @@ export const inDepth = {
    ]
   ]
  },
+ "bakhita": {
+  "id": "bakhita",
+  "title": "Shrine of St. Josephine Bakhita",
+  "intro": "A pilgrim’s visit to the convent church in Schio where St. Josephine Bakhita lived for most of her religious life and is buried.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "From Slavery to Sanctity",
+    "paras": [
+     "Josephine Bakhita was born around 1869 in the village of Olgossa in Darfur, in today’s Sudan. In 1877, aged about seven or eight, she was seized by slave traders, forced to walk some 960 km to El Obeid, and sold again and again. In 1883 she was bought in Khartoum by the Italian vice-consul Callisto Legnani, and later came to Italy with the Michieli family, as nanny to their daughter, at Zianigo near Mirano in the Veneto. While attending the catechumenate in Venice she refused to leave, and on 29 November 1889 an Italian court ruled that she had never legally been a slave. She chose to stay with the Canossian sisters. She was baptised on 9 January 1890 with the name Josephine Margaret Fortunata, and took her vows as a Canossian on 8 December 1896.",
+     "In 1902 she was sent to the Canossian convent at Schio, where she spent the rest of her life, apart from 1935–1939. She died there on 8 February 1947. She was beatified on 17 May 1992 and canonised on 1 October 2000, the first Black woman saint of modern times."
+    ],
+    "facts": [
+     [
+      "Born",
+      "About 1869, Darfur"
+     ],
+     [
+      "Baptised",
+      "9 January 1890"
+     ],
+     [
+      "Died",
+      "8 February 1947, Schio"
+     ],
+     [
+      "Canonised",
+      "1 October 2000"
+     ],
+     [
+      "Feast",
+      "8 February"
+     ]
+    ],
+    "photo": [
+     "Photograph of Saint Josephine Bakhita (c. 1910).jpg",
+     "Unknown photographer",
+     "CC0",
+     "St. Josephine Bakhita in the Canossian habit, about 1910"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The life of the Sudanese slave who became a Canossian sister in a Veneto mill town."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Shrine",
+    "title": "The Church of the Holy Family",
+    "paras": [
+     "The church of the Holy Family, also called the church of the Canossians or the shrine of St. Bakhita, is where she lived and served and where her remains have rested since 1969. Designed by Bartolomeo Folladore, it was begun in 1850 and opened in October 1901; its façade was never finished. Inspired by the Pantheon in Rome at a third of its size, it is a round church 14.5 metres across under a copper dome, with side altars of Our Lady of Sorrows and St. Magdalen of Canossa. Its decoration was renewed for her beatification."
+    ],
+    "facts": [
+     [
+      "Opened",
+      "October 1901"
+     ],
+     [
+      "Diameter",
+      "14.5 m"
+     ],
+     [
+      "Her remains",
+      "Here since 1969"
+     ]
+    ],
+    "photo": [
+     "Chiesa della Sacra Famiglia 2.jpg",
+     "Belllissimo",
+     "CC BY-SA 4.0",
+     "The church of the Holy Family, Schio"
+    ],
+    "where": "In the church of the Holy Family, Via Fusinato.",
+    "see": "A small round domed church beside the convent.",
+    "look": [
+     "The tomb of St. Bakhita.",
+     "The altar of St. Magdalen of Canossa."
+    ],
+    "pray": {
+     "note": "At the tomb of St. Bakhita.",
+     "title": "Galatians 5:1 (Douay-Rheims)",
+     "lines": [
+      "Stand fast, and be not held again under the yoke of bondage."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "A visit to her tomb in the convent church."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Schio is a town in the province of Vicenza. The church is in Via Fusinato, beside the Canossian convent. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Josephine Bakhita",
+    "https://en.wikipedia.org/wiki/Josephine_Bakhita"
+   ],
+   [
+    "Wikipedia (Italiano): Chiesa della Sacra Famiglia (Schio)",
+    "https://it.wikipedia.org/wiki/Chiesa_della_Sacra_Famiglia_(Schio)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "bartolomeo": {
   "id": "bartolomeo",
   "title": "San Bartolomeo all’Isola",
@@ -1676,6 +2091,136 @@ export const inDepth = {
    [
     "Wikipedia (Italiano): Basilica di San Bartolomeo all'Isola",
     "https://it.wikipedia.org/wiki/Basilica_di_San_Bartolomeo_all%27Isola"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "bergamo-duomo": {
+  "id": "bergamo-duomo",
+  "title": "Bergamo Cathedral",
+  "intro": "A pilgrim’s visit to the cathedral of St. Alexander in Bergamo, with the relics of the city’s early saints.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Two Cathedrals Become One",
+    "paras": [
+     "Bergamo Cathedral is dedicated to St. Alexander, patron of the city, and is the seat of the Bishop of Bergamo. From at least the ninth century Bergamo had two cathedrals: St. Alexander’s, on the site believed to be that of his martyrdom, and St. Vincent’s, on the site of the present church. Bishop Giovanni Barozzi had St. Vincent’s rebuilt in the mid-fifteenth century, to plans that Filarete claimed as his.",
+     "In 1561 the Venetians demolished St. Alexander’s for military reasons. On 18 August 1697 Bishop St. Gregorio Barbarigo obtained from Pope Innocent XI the bull Exponi nobis, which created a single chapter and a single cathedral and changed its dedication from St. Vincent to St. Alexander. The church was refurbished to designs by Carlo Fontana in 1689, and its Neoclassical front was finished in 1889."
+    ],
+    "facts": [
+     [
+      "Dedication",
+      "St. Alexander of Bergamo"
+     ],
+     [
+      "Single cathedral",
+      "1697"
+     ],
+     [
+      "Façade",
+      "1889"
+     ]
+    ],
+    "photo": [
+     "Bergamo facciata della Cattedrale.jpg",
+     "Unknown author",
+     "Public domain",
+     "The façade of Bergamo Cathedral (woodcut)"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "How Bergamo’s two ancient cathedrals became one."
+    }
+   },
+   {
+    "id": "interior",
+    "kicker": "Interior",
+    "title": "Altarpieces and the Saints of Bergamo",
+    "paras": [
+     "The cathedral has a Latin cross plan with a single nave. In the first chapel on the right is Andrea Previtali’s St. Benedict and Saints (1524), and in the first on the left Giovan Battista Moroni’s Madonna and Child with Saints (1576). In the apse is Giovanni Battista Tiepolo’s Martyrdom of St. John of Bergamo (1731–1743); the high altar was designed by Filippo Juvarra.",
+     "Relics of Bergamo’s early saints and bishops, among them Narnus, Viator and John, are kept in wooden urns in a two-doored reliquary shown in the chapel dedicated to Pope St. John XXIII, Bergamo’s most famous son. St. Gianna Beretta Molla was confirmed in this cathedral in 1930."
+    ],
+    "facts": [
+     [
+      "Tiepolo",
+      "1731–1743"
+     ],
+     [
+      "Moroni",
+      "1576"
+     ]
+    ],
+    "where": "Along the nave and in the apse.",
+    "see": "A single wide nave with chapels on each side.",
+    "look": [
+     "Tiepolo’s Martyrdom of St. John of Bergamo.",
+     "The chapel of St. John XXIII and its relics."
+    ],
+    "pray": {
+     "note": "With the saints of Bergamo.",
+     "title": "Acts 4:32 (Douay-Rheims)",
+     "lines": [
+      "And the multitude of believers had but one heart and one soul: neither did any one say that aught of the things which he possessed, was his own; but all things were common unto them."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the cathedral, then to the baptistery outside."
+    }
+   },
+   {
+    "id": "baptistery",
+    "kicker": "Baptistery",
+    "title": "The Baptistery of Giovanni da Campione",
+    "paras": [
+     "Nearby stands the octagonal baptistery made in 1340 by Giovanni da Campione for the Basilica of Santa Maria Maggiore. It was taken down in 1650, rebuilt in the canons’ courtyard in 1856, and moved to its present site in 1889. Inside are reliefs of the life of Christ, a statue of St. John the Baptist and the font of 1340; on top stand eight fourteenth-century statues of the Virtues."
+    ],
+    "facts": [
+     [
+      "Made",
+      "1340"
+     ],
+     [
+      "Present site",
+      "1889"
+     ]
+    ],
+    "where": "Beside the cathedral.",
+    "see": "A small eight-sided marble baptistery ringed with statues."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in Bergamo, near the baptistery made for Santa Maria Maggiore. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Bergamo Cathedral",
+    "https://en.wikipedia.org/wiki/Bergamo_Cathedral"
+   ],
+   [
+    "Wikipedia (Italiano): Duomo di Bergamo",
+    "https://it.wikipedia.org/wiki/Duomo_di_Bergamo"
+   ],
+   [
+    "Wikipedia (English): Gianna Beretta Molla",
+    "https://en.wikipedia.org/wiki/Gianna_Beretta_Molla"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -2841,6 +3386,250 @@ export const inDepth = {
    ]
   ]
  },
+ "caravaggio-shrine": {
+  "id": "caravaggio-shrine",
+  "title": "The Sanctuary of Caravaggio",
+  "intro": "A pilgrim’s guide to Santa Maria del Fonte, the great Lombard shrine of the apparition of 1432 and its holy spring.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Our Lady of the Spring",
+    "paras": [
+     "According to Catholic tradition, Our Lady appeared here on 26 May 1432 to a young peasant woman, Giannetta de’ Vacchi, in the field of Mezzolengo, and as a sign made a spring of water rise from the ground. That same year the vicar of the Bishop of Cremona laid the first stone of a chapel, with a small hospital beside it for the many sick pilgrims.",
+     "The present great church, strongly desired by St. Charles Borromeo, was begun in 1575 to designs by Pellegrino Tibaldi (Pellegrini), and work went on into the early eighteenth century. Pope Pius X made it a minor basilica in April 1906, and Pope John Paul II stayed here in 1992."
+    ],
+    "facts": [
+     [
+      "Apparition",
+      "26 May 1432"
+     ],
+     [
+      "Church begun",
+      "1575, Pellegrino Tibaldi"
+     ],
+     [
+      "Minor basilica",
+      "1906"
+     ]
+    ],
+    "photo": [
+     "Caravaggio Santuario.jpg",
+     "Artemisi",
+     "CC BY-SA 3.0",
+     "The Sanctuary of Santa Maria del Fonte"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The apparition to Giannetta and the spring that still flows."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Sanctuary",
+    "title": "The Church and the High Altar",
+    "paras": [
+     "The church stands in the middle of a great square framed by porticoes of 200 arches running almost 800 metres. It is 93 metres long, and 64 metres high to the top of the dome. Over the Sacred Grotto, under the central dome, rises the high altar, designed by Filippo Juvarra after Michelangelo’s studies for the Confession altar of St. Peter’s and built in 1735–1750: a round marble structure of columns and statues carrying a throne crowned by angels with a crown of stars."
+    ],
+    "facts": [
+     [
+      "Size",
+      "93 × 33 m, 64 m to the dome"
+     ],
+     [
+      "High altar",
+      "1735–1750, after Juvarra"
+     ]
+    ],
+    "where": "Inside the sanctuary.",
+    "see": "A huge single-nave church with a round marble altar under the dome.",
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the church to the Sacred Grotto, then down to the Holy Spring."
+    }
+   },
+   {
+    "id": "grotto",
+    "kicker": "Grotto",
+    "title": "The Sacred Grotto and the Holy Spring",
+    "paras": [
+     "Beneath the high altar is the Sacred Grotto, with Leopoldo Moroder’s wooden group of the Apparition, unveiled in 1932 for the fifth centenary; Cardinal Schuster crowned the statue. Below it is the underground Holy Spring, reached from outside the church, which tradition holds to be the exact place of the first apparition. A corridor of about thirty metres, lined with mosaics in the 1950s, crosses under the church; its first niches hold a marble Madonna with a Gothic inscription from the time of the apparition, and a guillotine and a broken chain recalling miracles attributed to Our Lady of the Spring.",
+     "The water runs under the church to a pool behind it where the sick may bathe, and to a fountain where pilgrims can draw it."
+    ],
+    "facts": [
+     [
+      "Apparition group",
+      "Leopoldo Moroder, 1932"
+     ]
+    ],
+    "photo": [
+     "Caravaggio Santuario Sacro Speco.jpg",
+     "Artemisi",
+     "Public domain",
+     "The Sacred Grotto under the high altar"
+    ],
+    "where": "Under the high altar, and below it the Holy Spring.",
+    "see": "Carved figures of Our Lady appearing to Giannetta.",
+    "look": [
+     "The Gothic inscription under the marble Madonna.",
+     "The broken chain."
+    ],
+    "pray": {
+     "note": "At the Holy Spring.",
+     "title": "John 4:14 (Douay-Rheims)",
+     "lines": [
+      "But the water that I will give him, shall become in him a fountain of water, springing up into life everlasting."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The sanctuary lies outside the town of Caravaggio, linked to it by a triple tree-lined avenue about 2 km long. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Santuario di Santa Maria del Fonte presso Caravaggio",
+    "https://it.wikipedia.org/wiki/Santuario_di_Santa_Maria_del_Fonte_presso_Caravaggio"
+   ],
+   [
+    "Santuario di Caravaggio (official site)",
+    "http://www.santuariodicaravaggio.it"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "castiglione": {
+  "id": "castiglione",
+  "title": "The Basilica of St. Aloysius",
+  "intro": "A pilgrim’s visit to Castiglione delle Stiviere, birthplace of St. Aloysius Gonzaga, where his skull is kept in the basilica his brother built.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Town of St. Aloysius",
+    "paras": [
+     "Aloysius Gonzaga was born on 9 March 1568, the eldest of eight children, at his family’s castle in Castiglione delle Stiviere, between Brescia and Mantua, in a branch of the great House of Gonzaga. He gave up his inheritance to join the Society of Jesus, and while still a student at the Roman College he died on 21 June 1591 from caring for the victims of an epidemic. He was beatified in 1605 and canonised in 1726. He is buried in Rome, in the church of Sant’Ignazio.",
+     "In 1608 his brother, Prince Francesco Gonzaga, began a church here designed by the Jesuit Luca Bienni, together with a Jesuit college beside it. First dedicated to the Holy Name of Jesus, it was later dedicated to St. Aloysius when his skull was brought from Rome as a relic."
+    ],
+    "facts": [
+     [
+      "Born",
+      "9 March 1568, Castiglione"
+     ],
+     [
+      "Died",
+      "21 June 1591, Rome"
+     ],
+     [
+      "Church begun",
+      "1608"
+     ]
+    ],
+    "photo": [
+     "Castiglione delle Stiviere, basilica di San Luigi Gonzaga 02.jpg",
+     "Syrio",
+     "CC BY-SA 4.0",
+     "The Basilica of St. Aloysius"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Gonzaga town where the patron saint of youth was born."
+    }
+   },
+   {
+    "id": "basilica",
+    "kicker": "Basilica",
+    "title": "The Skull of St. Aloysius",
+    "paras": [
+     "The skull of St. Aloysius is kept in a silver reliquary in the basilica. The nave is painted with monochrome scenes of his life, and the church has a canvas of Our Lady of Sorrows by Guercino. The presbytery and dome were restored in 1761."
+    ],
+    "facts": [
+     [
+      "Relic",
+      "His skull, in a silver reliquary"
+     ],
+     [
+      "Painting",
+      "Our Lady of Sorrows, Guercino"
+     ]
+    ],
+    "photo": [
+     "Castiglione delle Stiviere, basilica di San Luigi Gonzaga 05.jpg",
+     "Syrio",
+     "CC BY-SA 4.0",
+     "Inside the basilica"
+    ],
+    "where": "Inside the basilica.",
+    "see": "A nave painted with the life of the saint.",
+    "look": [
+     "The reliquary of St. Aloysius.",
+     "The scenes of his life along the nave.",
+     "Guercino’s Our Lady of Sorrows."
+    ],
+    "pray": {
+     "note": "At the relic of St. Aloysius.",
+     "title": "Matthew 5:8 (Douay-Rheims)",
+     "lines": [
+      "Blessed are the clean of heart: for they shall see God."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the basilica his brother built."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza San Luigi in Castiglione delle Stiviere. The town is also remembered as a cradle of the Red Cross: here, after the Battle of Solferino in 1859, Henry Dunant saw local women caring for the wounded. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Aloysius Gonzaga",
+    "https://en.wikipedia.org/wiki/Aloysius_Gonzaga"
+   ],
+   [
+    "Turismo Mantova: St Aloysius Gonzaga Basilica",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/84"
+   ],
+   [
+    "Wikipedia (Italiano): Castiglione delle Stiviere",
+    "https://it.wikipedia.org/wiki/Castiglione_delle_Stiviere"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "catherine-rome": {
   "id": "catherine-rome",
   "title": "Santa Maria sopra Minerva",
@@ -3478,6 +4267,123 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "certosa-pavia": {
+  "id": "certosa-pavia",
+  "title": "The Certosa di Pavia",
+  "intro": "A pilgrim’s visit to the great charterhouse built by the dukes of Milan, with their tombs and the cloister of the monks’ cells.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "A Duke’s Charterhouse",
+    "paras": [
+     "The Certosa di Pavia, 8 km north of Pavia, is a charterhouse, a monastery of the Carthusian order founded by St. Bruno. Gian Galeazzo Visconti, first Duke of Milan, laid its foundation stone on 27 August 1396, as a relief on the façade records, and meant its church as the mausoleum of the Visconti. It was built over a century, from 1396 to 1495; the church was consecrated on 3 May 1497. It is one of the largest monasteries in Italy.",
+     "The Carthusians were known for plain buildings, but the Certosa is famous for its rich Gothic and Renaissance architecture and art. Emperor Joseph II expelled the Carthusians in 1782; Cistercians followed in 1784 and Carmelites in 1789."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "27 August 1396"
+     ],
+     [
+      "Church consecrated",
+      "3 May 1497"
+     ],
+     [
+      "Order",
+      "Carthusians (founded by St. Bruno)"
+     ]
+    ],
+    "photo": [
+     "Certosa di Pavia - Facade Closeup.JPG",
+     "Andou",
+     "CC BY-SA 3.0",
+     "Detail of the façade of the Certosa"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Visconti mausoleum built for the Carthusian monks."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Church",
+    "title": "The Church and the Ducal Tombs",
+    "paras": [
+     "In the right transept is the tomb of Gian Galeazzo Visconti, begun in 1494–1497 by Giovanni Cristoforo Romano and Benedetto Briosco and finished only in 1562. In the left transept is the tomb of Ludovico Sforza and his wife Beatrice d’Este, brought here in 1564 from Santa Maria delle Grazie in Milan. A fresco by Ambrogio Bergognone in the right transept apse (1492–1495) shows Gian Galeazzo offering the model of the Certosa to the Virgin. In the second chapel on the left is the altarpiece commissioned from Perugino by Ludovico Sforza in 1496."
+    ],
+    "facts": [
+     [
+      "Gian Galeazzo’s tomb",
+      "1494–1562"
+     ],
+     [
+      "Perugino altarpiece",
+      "1496"
+     ]
+    ],
+    "where": "In the church.",
+    "see": "A long Gothic church rich with marble, frescoes and altarpieces.",
+    "look": [
+     "The tomb of Gian Galeazzo Visconti.",
+     "Bergognone’s fresco of the duke offering the Certosa to Our Lady."
+    ],
+    "pray": {
+     "note": "In the Carthusians’ church.",
+     "title": "Luke 1:38 (Douay-Rheims)",
+     "lines": [
+      "And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the church, then into the great cloister of the monks’ cells."
+    }
+   },
+   {
+    "id": "cloister",
+    "kicker": "Cloister",
+    "title": "The Great Cloister",
+    "paras": [
+     "The Great Cloister measures about 125 by 100 metres. Around its garden open the monks’ cells, and its arcades are decorated in terracotta with roundels of saints, prophets and angels."
+    ],
+    "facts": [
+     [
+      "Great Cloister",
+      "About 125 × 100 m"
+     ]
+    ],
+    "where": "Beyond the church.",
+    "see": "A huge cloister lined with the doors of the monks’ cells."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Certosa is in the village of Certosa di Pavia, between Milan and Pavia. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Certosa di Pavia",
+    "https://en.wikipedia.org/wiki/Certosa_di_Pavia"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -4953,6 +5859,123 @@ export const inDepth = {
    ]
   ]
  },
+ "eustorgio": {
+  "id": "eustorgio",
+  "title": "The Basilica of Sant’Eustorgio",
+  "intro": "A pilgrim’s visit to Milan’s church of the Magi and the tomb of St. Peter Martyr.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Church of the Magi",
+    "paras": [
+     "Sant’Eustorgio was for centuries an important stop for pilgrims on the way to Rome or the Holy Land, because it was said to hold the tomb of the Three Magi. Probably founded in the fourth century, it takes its name from Eustorgius I, bishop of Milan, to whom tradition attributes bringing the supposed relics of the Magi from Constantinople in 344.",
+     "When Frederick Barbarossa sacked Milan in the twelfth century, the relics were taken and later carried to Cologne. Only in 1903–1904 were fragments of bones and garments sent back; they are now in the altar of the Three Kings, beside the empty sarcophagus. In their memory the bell tower is crowned by a star instead of a cross. From the thirteenth century the church was the Dominicans’ main house in Milan."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "Probably 4th century"
+     ],
+     [
+      "Relics returned",
+      "1903–1904"
+     ]
+    ],
+    "photo": [
+     "DSC02607 - Milano - Sant'Eustorgio - La facciata, di scorcio - Foto di Giovanni Dall'Orto - 15-jan-2007.jpg",
+     "Giovanni Dall’Orto",
+     "Attribution",
+     "Sant’Eustorgio"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The pilgrims’ church of the Magi and the Dominicans’ house in Milan."
+    }
+   },
+   {
+    "id": "magi",
+    "kicker": "Transept",
+    "title": "The Sarcophagus of the Magi",
+    "paras": [
+     "In the right transept is the great early Christian sarcophagus of the Magi, now empty, with a marble polyptych of the early fifteenth century beside it; the returned relics are kept in the nearby altar of the Three Kings. Along the right side of the nave are chapels built from the fourteenth century by the leading families of the city, with frescoes of the school of Giotto and tombs of the Visconti."
+    ],
+    "where": "In the right transept.",
+    "see": "The early Christian sarcophagus of the Magi.",
+    "look": [
+     "The empty sarcophagus of the Magi.",
+     "The star on the bell tower outside."
+    ],
+    "pray": {
+     "note": "With the Magi.",
+     "title": "Matthew 2:11 (Douay-Rheims)",
+     "lines": [
+      "And entering into the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts; gold, frankincense, and myrrh."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the tomb of the Magi, then behind the apse to the Portinari Chapel."
+    }
+   },
+   {
+    "id": "portinari",
+    "kicker": "Chapel",
+    "title": "The Portinari Chapel and St. Peter Martyr",
+    "paras": [
+     "Behind the apse is the Portinari Chapel (1462–1468), one of the most celebrated works of the Renaissance in Lombardy, with frescoes by Vincenzo Foppa. It holds the marble Ark, or tomb, of St. Peter of Verona, the Dominican martyr, carved by Giovanni di Balduccio, a fourteenth-century pupil of Giovanni Pisano."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "1462–1468"
+     ],
+     [
+      "Ark",
+      "Giovanni di Balduccio"
+     ]
+    ],
+    "photo": [
+     "Giovanni di balduccio e aiuti, arca di san pietro martire, 1336-39, 01.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The Ark of St. Peter Martyr"
+    ],
+    "where": "Behind the apse.",
+    "see": "A Renaissance chapel with a carved marble tomb.",
+    "look": [
+     "The Ark of St. Peter Martyr.",
+     "Foppa’s frescoes."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Sant’Eustorgio stands in the Basilicas Park in Milan. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sant'Eustorgio",
+    "https://en.wikipedia.org/wiki/Sant%27Eustorgio"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "frances-rome": {
   "id": "frances-rome",
   "title": "Santa Francesca Romana",
@@ -5889,6 +6912,220 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "gianna-molla": {
+  "id": "gianna-molla",
+  "title": "The Tomb of St. Gianna Beretta Molla",
+  "intro": "A pilgrim’s visit to the village grave of St. Gianna Beretta Molla, the paediatrician who gave her life for her unborn child.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "A Doctor and a Mother",
+    "paras": [
+     "Gianna Beretta was born in Magenta on 4 October 1922, the tenth of thirteen children of parents who belonged to the Third Order of St. Francis. She grew up in Bergamo and Genoa, was active in Catholic Action, and helped the St. Vincent de Paul Society serve the poor. She qualified in medicine at Pavia in 1949, and in 1950 opened a practice in Mesero, near her home town, later specialising in paediatrics. She had hoped to join her brother, a missionary priest in Brazil, but her health did not allow it.",
+     "In 1955 she married the engineer Pietro Molla in the Basilica of San Martino in Magenta, and they had four children. In 1961, early in her fourth pregnancy, she developed a fibroma of the uterus. Of the three options the doctors offered, she chose to have only the fibroma removed, to keep her child alive, saying that the child’s life mattered more than her own. Her daughter Gianna Emanuela was born on Holy Saturday, 21 April 1962; Gianna died a week later, on 28 April, at 39."
+    ],
+    "facts": [
+     [
+      "Born",
+      "4 October 1922, Magenta"
+     ],
+     [
+      "Died",
+      "28 April 1962"
+     ],
+     [
+      "Beatified",
+      "1994"
+     ],
+     [
+      "Canonised",
+      "2004"
+     ]
+    ],
+    "photo": [
+     "GiannaBerettaMolla.jpg",
+     "Unknown author",
+     "Public domain",
+     "St. Gianna Beretta Molla with her son Pierluigi"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The life of a doctor, wife and mother who gave her life for her child."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Grave",
+    "title": "The Molla Family Chapel",
+    "paras": [
+     "St. Gianna rests in the Molla family chapel in the cemetery of Mesero, the village where she practised as a doctor. Her tomb is still a place of pilgrimage. She was beatified in 1994 and canonised by Pope John Paul II in 2004 in St. Peter’s Square, and a diocesan Shrine of the Family has been dedicated to her."
+    ],
+    "where": "In the cemetery of Mesero.",
+    "see": "A family chapel in a village cemetery.",
+    "pray": {
+     "note": "At the grave of St. Gianna.",
+     "title": "John 15:13 (Douay-Rheims)",
+     "lines": [
+      "Greater love than this no man hath, that a man lay down his life for his friends."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "A quiet visit to the family grave."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Mesero is a village west of Milan. Check the cemetery’s opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gianna Beretta Molla",
+    "https://en.wikipedia.org/wiki/Gianna_Beretta_Molla"
+   ],
+   [
+    "Wikipedia (Italiano): Gianna Beretta Molla",
+    "https://it.wikipedia.org/wiki/Gianna_Beretta_Molla"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "grazie-milan": {
+  "id": "grazie-milan",
+  "title": "Santa Maria delle Grazie",
+  "intro": "A pilgrim’s visit to the Dominican church of Our Lady of Graces in Milan and Leonardo’s Last Supper in its refectory.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Dominicans of Our Lady of Graces",
+    "paras": [
+     "Santa Maria delle Grazie is a church and Dominican convent, a UNESCO World Heritage Site. Duke Francesco I Sforza had it built on the site of an earlier chapel of Our Lady of Graces. Guiniforte Solari designed the convent and the Gothic nave, finished by 1469. Duke Ludovico Sforza chose the church as the Sforza burial place and rebuilt the cloister and the apse, completed after 1490; his wife Beatrice was buried here in 1497.",
+     "The apse has been attributed to Donato Bramante, whose name is inscribed on a piece of marble delivered in 1494, though some doubt he worked on the church at all, and some documents name Giovanni Antonio Amadeo."
+    ],
+    "facts": [
+     [
+      "Nave",
+      "Finished by 1469"
+     ],
+     [
+      "Apse",
+      "After 1490, attributed to Bramante"
+     ],
+     [
+      "UNESCO",
+      "World Heritage Site"
+     ]
+    ],
+    "photo": [
+     "Santa Maria delle Grazie, Milano.jpg",
+     "Julian.Schindler",
+     "CC0",
+     "The apse of Santa Maria delle Grazie"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Dominican church and the refectory where Leonardo painted the Last Supper."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Interior",
+    "title": "The Church",
+    "paras": [
+     "In the Chapel of the Holy Crown, on the right of the nave, are Gaudenzio Ferrari’s frescoes of the Passion; Titian’s altarpiece of Christ crowned with thorns, placed here in 1543, was taken by French troops in 1797 and is now in the Louvre. The Old Sacristy, by Bramante, is now a Dominican cultural centre."
+    ],
+    "where": "In the church.",
+    "see": "A Gothic nave leading to the Renaissance tribune.",
+    "look": [
+     "Gaudenzio Ferrari’s Passion frescoes in the Chapel of the Holy Crown."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the church, then into the refectory and the Last Supper."
+    }
+   },
+   {
+    "id": "supper",
+    "kicker": "Refectory",
+    "title": "Leonardo’s Last Supper",
+    "paras": [
+     "In the refectory of the convent is Leonardo da Vinci’s mural of the Last Supper. On the night of 15 August 1943 Allied bombs hit the church and convent and destroyed much of the refectory, but the wall with the Last Supper, protected with sandbags, survived. A long restoration from 1978 to 1999 removed centuries of earlier retouching and protected the painting from dust, fumes and damp."
+    ],
+    "facts": [
+     [
+      "Bombing",
+      "15 August 1943"
+     ],
+     [
+      "Restoration",
+      "1978–1999"
+     ]
+    ],
+    "photo": [
+     "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+     "Leonardo da Vinci",
+     "Public domain",
+     "The Last Supper"
+    ],
+    "where": "In the refectory of the convent.",
+    "see": "Leonardo’s Last Supper on the end wall of the refectory.",
+    "look": [
+     "The wall that survived the bombing of 1943."
+    ],
+    "pray": {
+     "note": "Before the Last Supper.",
+     "title": "1 Corinthians 11:24 (Douay-Rheims)",
+     "lines": [
+      "And giving thanks, broke, and said: Take ye, and eat: this is my body, which shall be delivered for you: this do for the commemoration of me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 1 Corinthians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/1_Corinthians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is in central Milan. Check booking and opening hours for the Last Supper before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria delle Grazie, Milan",
+    "https://en.wikipedia.org/wiki/Santa_Maria_delle_Grazie,_Milan"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -9240,6 +10477,250 @@ export const inDepth = {
    ]
   ]
  },
+ "mantua-blood": {
+  "id": "mantua-blood",
+  "title": "The Basilica of Sant’Andrea",
+  "intro": "A pilgrim’s visit to Alberti’s basilica in Mantua, built to receive pilgrims to the relic of the Most Precious Blood.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "A Church for the Holy Blood",
+    "paras": [
+     "The Basilica of Sant’Andrea was commissioned by Ludovico III Gonzaga and begun in 1472 to designs by Leon Battista Alberti, on the site of a Benedictine monastery whose bell tower of 1414 still stands. It was built to receive the pilgrims who came to venerate the relic of the Most Precious Blood of Christ, and it took 328 years to finish. It is one of the great works of fifteenth-century Renaissance architecture in northern Italy.",
+     "Tradition says the blood was brought to Mantua by the centurion Longinus, who gathered the earth soaked with it at the foot of the Cross. In 804 Charlemagne obtained from Pope Leo III approval of the relic for veneration. It was found again around 1049, in the presence of Matilda of Canossa, and Pope Leo IX recognised it in 1053."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1472, Leon Battista Alberti"
+     ],
+     [
+      "Relic approved",
+      "804, Pope Leo III"
+     ],
+     [
+      "Recognised",
+      "1053, Pope Leo IX"
+     ]
+    ],
+    "photo": [
+     "Mantova-basilica di sant'andrea-facciata.jpg",
+     "Davide Papalini",
+     "CC BY-SA 3.0",
+     "Alberti’s façade of Sant’Andrea"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Alberti’s great church built around the relic of Christ’s blood."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Interior",
+    "title": "Alberti’s Nave",
+    "paras": [
+     "The façade follows the scheme of the Roman Arch of Trajan at Ancona, and the nave repeats the triumphal arch inside. The nave is roofed with a great barrel vault, one of the first on such a scale since antiquity; its coffers are painted. Instead of aisles, chapels open off the nave. The transepts were added in 1597, and the great dome (1732–1782) was designed by Filippo Juvarra."
+    ],
+    "facts": [
+     [
+      "Dome",
+      "1732–1782, Filippo Juvarra"
+     ]
+    ],
+    "photo": [
+     "Sant'Andrea, interno cupola (Mantova).JPG",
+     "Allie_Caulfield",
+     "CC BY 2.0",
+     "Inside Sant’Andrea, looking into the dome"
+    ],
+    "where": "In the nave.",
+    "see": "A vast single nave under a painted barrel vault.",
+    "part": {
+     "title": "The Walk",
+     "intro": "Down the nave to the place of the Holy Blood under the dome, and to Mantegna’s chapel."
+    }
+   },
+   {
+    "id": "blood",
+    "kicker": "Relic",
+    "title": "The Sacred Vessels",
+    "paras": [
+     "The relic is kept in the crypt, in the Sacred Vessels. On the feast of the Ascension the vial is raised from the crypt through an opening in the floor directly under the dome; the English account also says it is shown to the faithful and carried through the city on Good Friday. Portions of the relic went to other churches, among them the Lateran in Rome."
+    ],
+    "where": "Under the dome, above the crypt.",
+    "see": "An opening in the floor beneath the dome, over the crypt of the relic.",
+    "pray": {
+     "note": "Before the Precious Blood.",
+     "title": "John 19:34 (Douay-Rheims)",
+     "lines": [
+      "But one of the soldiers with a spear opened his side, and immediately there came out blood and water."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "mantegna",
+    "kicker": "Chapel",
+    "title": "Mantegna’s Funeral Chapel",
+    "paras": [
+     "One of the chapels holds the tomb of the painter Andrea Mantegna, with a bronze portrait of him by Gianmarco Cavalli and his own Holy Family. Other chapels have frescoes of the school of Giulio Romano and Correggio."
+    ],
+    "where": "In one of the side chapels.",
+    "see": "A small chapel with the painter’s bronze portrait."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica rises over Piazza Mantegna in central Mantua. Check opening hours and the dates of the Holy Blood celebrations before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of Sant'Andrea, Mantua",
+    "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Andrea,_Mantua"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "mantua-duomo": {
+  "id": "mantua-duomo",
+  "title": "Mantua Cathedral",
+  "intro": "A pilgrim’s visit to the cathedral of St. Peter in Mantua and the tomb of the city’s patron, St. Anselm of Lucca.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Peter’s Cathedral",
+    "paras": [
+     "Mantua Cathedral is dedicated to St. Peter and is the seat of the Bishop of Mantua. An early Christian church probably stood here; its successor burned in 894 and was rebuilt, and Bishop Manfredo began a Romanesque church in 1132, of which the bell tower survives. From 1395 the Venetian brothers Jacobello and Pierpaolo dalle Masegne gave it a Gothic front for Francesco I Gonzaga; of their work only the right flank remains.",
+     "After a fire in 1545, Cardinal Ercole Gonzaga had Giulio Romano remodel the interior on the model of the early Christian St. Peter’s in Rome. The present marble façade was built in 1756–1761, so that the cathedral now shows three styles: a late Baroque front, a Gothic flank and a Romanesque tower."
+    ],
+    "facts": [
+     [
+      "Dedication",
+      "St. Peter"
+     ],
+     [
+      "Interior",
+      "Giulio Romano, after 1545"
+     ],
+     [
+      "Façade",
+      "1756–1761"
+     ]
+    ],
+    "photo": [
+     "Duomo di Mantova.JPG",
+     "Zuffe",
+     "CC BY-SA 3.0",
+     "The façade of Mantua Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Mantua’s cathedral and the tomb of its patron saint."
+    }
+   },
+   {
+    "id": "anselm",
+    "kicker": "Tomb",
+    "title": "St. Anselm of Lucca",
+    "paras": [
+     "St. Anselm of Lucca, born in Mantua and bishop of Lucca, died in Mantua on 18 March 1086 and is the city’s patron. He had asked to be buried at the abbey of Polirone, but at his funeral, attended by Matilda of Canossa, it was decided that a bishop belonged in the cathedral, and he was laid under its high altar. According to the Italian account, when his body was exhumed centuries later it was found intact, and each year on the anniversary of his death the altar’s outer cover is removed so that the faithful can see him.",
+     "His statue stands with St. Peter, St. Paul and St. Celestine on the façade, beside St. Aloysius Gonzaga, St. Speciosa, St. John Bono and Blessed Osanna Andreasi."
+    ],
+    "facts": [
+     [
+      "Died",
+      "18 March 1086"
+     ],
+     [
+      "Patron",
+      "Of Mantua"
+     ]
+    ],
+    "where": "Under the high altar.",
+    "see": "The high altar of polychrome marble under a carved crucifix.",
+    "pray": {
+     "note": "At the tomb of St. Anselm.",
+     "title": "Matthew 11:28 (Douay-Rheims)",
+     "lines": [
+      "Come to me, all you that labour, and are burdened, and I will refresh you."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through Giulio Romano’s five-aisled church to the tomb of St. Anselm."
+    }
+   },
+   {
+    "id": "interior",
+    "kicker": "Interior",
+    "title": "Giulio Romano’s Interior",
+    "paras": [
+     "Inside, four rows of fluted Corinthian columns divide the church into five aisles under coffered ceilings and barrel vaults. The left transept ends in the chapel of the Blessed Sacrament, linked to the cult of the relic of the Blood of Christ. In the left aisle are altars of St. Agatha, St. Speciosa, St. Lucy and St. Pius X, bishop of Mantua from 1884 to 1893. The fifteenth-century sacristy vault has medallions of the school of Mantegna."
+    ],
+    "photo": [
+     "Duomo (Mantua) - Dome.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The dome of Mantua Cathedral"
+    ],
+    "where": "In the nave and aisles.",
+    "see": "Rows of columns dividing five aisles.",
+    "look": [
+     "The altar of St. Pius X, once bishop here."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in the centre of Mantua. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Mantua Cathedral",
+    "https://en.wikipedia.org/wiki/Mantua_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Anselm of Lucca",
+    "https://en.wikipedia.org/wiki/Anselm_of_Lucca"
+   ],
+   [
+    "Wikipedia (Italiano): Anselmo da Baggio (santo)",
+    "https://it.wikipedia.org/wiki/Anselmo_da_Baggio_(santo)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "mark": {
   "id": "mark",
   "title": "St. Mark’s Basilica",
@@ -9586,6 +11067,152 @@ export const inDepth = {
    ]
   ]
  },
+ "milan": {
+  "id": "milan",
+  "title": "Milan Cathedral",
+  "intro": "A pilgrim’s walk through Milan’s Duomo, from its Roman and early Christian roots to the tomb of St. Charles Borromeo and the Holy Nail.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Six Centuries of Building",
+    "paras": [
+     "Milan Cathedral is dedicated to the Nativity of Mary (Santa Maria Nascente) and is the seat of the Archbishop of Milan. It stands on what was the most central site of Roman Mediolanum, the public basilica facing the forum. The first cathedral, the “new basilica” of St. Thecla, was finished by 355, and the octagonal early Christian baptistery of 335 can still be visited beneath the cathedral.",
+     "Archbishop Antonio da Saluzzo began the present cathedral in 1386, with the support of his cousin Gian Galeazzo Visconti, who gave the works exclusive use of the marble of the Candoglia quarry. Building took nearly six centuries: Napoleon ordered the façade finished in 1805, and the last portal was inaugurated on 6 January 1965. It is the largest church in Italy outside the Vatican."
+    ],
+    "facts": [
+     [
+      "Dedication",
+      "Nativity of Mary"
+     ],
+     [
+      "Begun",
+      "1386"
+     ],
+     [
+      "Last portal",
+      "6 January 1965"
+     ]
+    ],
+    "photo": [
+     "Milan Cathedral, Façade, 2025.jpg",
+     "Julian Lupyan",
+     "CC0",
+     "The façade of Milan Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The great marble cathedral of St. Ambrose’s city, and the saint who reshaped it."
+    }
+   },
+   {
+    "id": "borromeo",
+    "kicker": "History",
+    "title": "St. Charles Borromeo’s Cathedral",
+    "paras": [
+     "When St. Charles Borromeo became archbishop he removed the lay monuments, including the tombs of the Visconti and Sforza rulers. In 1571 he appointed Pellegrino Pellegrini chief engineer; the presbytery was rebuilt in 1575–1585, and new altars and the baptistery were added. In 1577 Borromeo consecrated the whole building as a new church. His relics rest in the crypt."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "1577, by St. Charles Borromeo"
+     ]
+    ],
+    "where": "In the crypt.",
+    "see": "A small chapel where the body of St. Charles lies.",
+    "pray": {
+     "note": "At the tomb of St. Charles.",
+     "title": "Ephesians 4:5 (Douay-Rheims)",
+     "lines": [
+      "One Lord, one faith, one baptism."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Ephesians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ephesians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Down the nave to the presbytery, the crypt of St. Charles and the Holy Nail."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Interior",
+    "title": "The Nave and Its Treasures",
+    "paras": [
+     "The interior holds many monuments. Left of the altar is the cathedral’s most famous statue, St. Bartholomew Flayed (1562) by Marco d’Agrate, carrying his own skin over his shoulders like a stole. In the transepts is the Trivulzio Candelabrum, its base attributed to Nicholas of Verdun. In the right transept is Leone Leoni’s monument to Gian Giacomo Medici. In November and December, around the feast of St. Charles, the large canvases called the Quadroni are hung along the nave."
+    ],
+    "facts": [
+     [
+      "St. Bartholomew",
+      "Marco d’Agrate, 1562"
+     ]
+    ],
+    "photo": [
+     "Duomo di milano, San Bartolomeo Scorticato (1562), opera di Marco d'Agrate.JPG",
+     "Sailko",
+     "CC BY-SA 3.0",
+     "St. Bartholomew Flayed by Marco d’Agrate"
+    ],
+    "where": "Along the nave and in the transepts.",
+    "see": "A forest of tall piers and great stained-glass windows.",
+    "look": [
+     "St. Bartholomew Flayed.",
+     "The Trivulzio Candelabrum."
+    ]
+   },
+   {
+    "id": "nail",
+    "kicker": "Relic",
+    "title": "The Holy Nail",
+    "paras": [
+     "A small red light in the vault above the apse marks where one of the nails said to come from the Crucifixion of Christ is kept. Each year it is brought down and shown to the faithful in a celebration called the Rite of the Nivola."
+    ],
+    "where": "Look up into the vault above the apse.",
+    "see": "A small red light high above the altar.",
+    "pray": {
+     "note": "Looking up to the Holy Nail.",
+     "title": "Galatians 6:14 (Douay-Rheims)",
+     "lines": [
+      "But God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral stands in Piazza del Duomo in the centre of Milan. The early Christian baptistery under the cathedral can also be visited. Check opening hours and entry rules before you go."
+    ],
+    "photo": [
+     "Milano - Duomo di Milano interno - Veduta prospettica della Navata Centrale verso il Presbiterio.jpg",
+     "Angels1964",
+     "CC BY-SA 4.0",
+     "The nave looking towards the presbytery"
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Milan Cathedral",
+    "https://en.wikipedia.org/wiki/Milan_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "monica": {
   "id": "monica",
   "title": "Sant’Agostino",
@@ -9850,6 +11477,274 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "monte-berico": {
+  "id": "monte-berico",
+  "title": "The Basilica of Monte Berico",
+  "intro": "A pilgrim’s visit to the hilltop shrine above Vicenza, built after Our Lady promised an end to the plague.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Our Lady and the Plague",
+    "paras": [
+     "According to tradition, recorded in several documents, the Virgin appeared twice on this hill to a peasant woman, Vincenza Pasini: on 7 March 1426 and on 1 August 1428. The Veneto had suffered from plague for years, and Mary promised to free the people of Vicenza from it if they built a church on the hilltop. They did, and the church was built in three months. The city held an inquiry into the two events in November 1430, and its records are still kept in the Biblioteca Civica Bertoliana.",
+     "On 31 May 1435 the city gave the church and convent to the Servants of Mary, the Servites. Around 1578–1579 Andrea Palladio added a square extension to the Gothic church for the crowds of pilgrims. After the plague of 1630 the city and the Servites decided to enlarge the shrine, and the present church by Carlo Borella was built between 1688 and 1703."
+    ],
+    "facts": [
+     [
+      "Apparitions",
+      "7 March 1426, 1 August 1428"
+     ],
+     [
+      "Servites",
+      "Since 1435"
+     ],
+     [
+      "Present church",
+      "1688–1703, Carlo Borella"
+     ]
+    ],
+    "photo": [
+     "Basilica di Monte Berico, Vicenza 8.jpg",
+     "Karmakolle",
+     "CC BY-SA 4.0",
+     "The Basilica of Monte Berico"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The hilltop shrine Vicenza built to keep Mary’s promise."
+    }
+   },
+   {
+    "id": "statue",
+    "kicker": "Basilica",
+    "title": "Our Lady of Mercy",
+    "paras": [
+     "Behind the high altar is the fifteenth-century statue of the Madonna by Nicolò da Venezia, carved in the soft stone of the Berici hills, painted and adorned with a crown and jewels. It shows Our Lady of Mercy sheltering those who pray under her mantle. The basilica also keeps Bartolomeo Montagna’s Pietà of the early sixteenth century."
+    ],
+    "facts": [
+     [
+      "Statue",
+      "Nicolò da Venezia, 15th century"
+     ]
+    ],
+    "where": "Behind the high altar.",
+    "see": "A crowned stone Madonna spreading her mantle over the faithful.",
+    "look": [
+     "The people sheltering under Mary’s mantle.",
+     "Montagna’s Pietà."
+    ],
+    "pray": {
+     "note": "Before Our Lady of Monte Berico.",
+     "title": "John 19:27 (Douay-Rheims)",
+     "lines": [
+      "After that, he saith to the disciple: Behold thy mother. And from that hour, the disciple took her to his own."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the miraculous statue, the old refectory and the view over the city."
+    }
+   },
+   {
+    "id": "supper",
+    "kicker": "Refectory",
+    "title": "Veronese’s Supper of St. Gregory",
+    "paras": [
+     "Off the cloister is the friars’ old refectory, which keeps Paolo Veronese’s Supper of St. Gregory the Great (1572), set in a grand classical loggia that recalls the buildings of Palladio."
+    ],
+    "facts": [
+     [
+      "Painting",
+      "Paolo Veronese, 1572"
+     ]
+    ],
+    "photo": [
+     "Supper of Saint Gregorius by Paolo Veronese.jpg",
+     "Karmakolle",
+     "CC BY-SA 4.0",
+     "Veronese’s Supper of St. Gregory"
+    ],
+    "where": "In the old refectory, reached from the cloister.",
+    "see": "A huge banquet scene under classical arches."
+   },
+   {
+    "id": "view",
+    "kicker": "Outside",
+    "title": "Piazzale della Vittoria",
+    "paras": [
+     "In front of the basilica’s north front is the Piazzale della Vittoria, dedicated on 23 September 1924, a great balcony over Vicenza with markers pointing to the cities and peaks in view, including Monte Grappa and the foothills of the Alps."
+    ],
+    "where": "In front of the basilica.",
+    "see": "A wide terrace overlooking the city."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica stands on the hill of Monte Berico above Vicenza. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Monte Berico",
+    "https://en.wikipedia.org/wiki/Monte_Berico"
+   ],
+   [
+    "Wikipedia (Italiano): Santuario della Madonna di Monte Berico",
+    "https://it.wikipedia.org/wiki/Santuario_della_Madonna_di_Monte_Berico"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "monza": {
+  "id": "monza",
+  "title": "The Duomo of Monza",
+  "intro": "A pilgrim’s visit to Queen Theodelinda’s church of St. John the Baptist and the Iron Crown of Lombardy.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Theodelinda’s Church of St. John",
+    "paras": [
+     "The Duomo of Monza, dedicated to St. John the Baptist, is not a cathedral, since Monza has always belonged to the Diocese of Milan; it is led by an archpriest. It is believed to have been founded at the end of the sixth century by Theodelinda, Lombard queen of Italy, as a royal chapel, and was essentially complete by 603, when the heir to the throne, Adaloald, was baptised here. Legend says she had vowed to build a church to St. John, and that a dove by the Lambro river told her “Modo” (“now”), and she answered “Etiam” (“yes”).",
+     "In 595 she built a chapel on a Greek cross plan; only its walls survive. She was buried here. A new church rose in the thirteenth century and was rebuilt from 1300; the white and green marble west front, designed by Matteo da Campione, was begun in the late fourteenth century."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "Late 6th century, Queen Theodelinda"
+     ],
+     [
+      "Dedication",
+      "St. John the Baptist"
+     ]
+    ],
+    "photo": [
+     "Monza facciata del Duomo di San Giovanni.jpg",
+     "Giuseppe Barberis",
+     "Public domain",
+     "The façade of the Duomo of Monza (woodcut)"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Lombard queen’s church and the Iron Crown it guards."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "The West Front",
+    "paras": [
+     "Over the doorway is the Baptism of Jesus, and above it Theodelinda offers the Iron Crown to St. John the Baptist, with her kneeling husband Agilulf and their children Adaloald and Gundeberga. The porch has a thirteenth-century lunette with sixteenth-century busts of Theodelinda and Agilulf, and a fifteenth-century statue of St. John above it."
+    ],
+    "where": "In front of the church.",
+    "see": "A white and green marble front with a large rose window.",
+    "look": [
+     "Theodelinda offering the crown to St. John."
+    ],
+    "pray": {
+     "note": "With St. John the Baptist.",
+     "title": "John 1:29 (Douay-Rheims)",
+     "lines": [
+      "The next day, John saw Jesus coming to him, and he saith: Behold the Lamb of God, behold him who taketh away the sin of the world."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the façade into the queen’s chapel and the treasury of the Iron Crown."
+    }
+   },
+   {
+    "id": "chapel",
+    "kicker": "Chapel",
+    "title": "The Chapel of Theodelinda",
+    "paras": [
+     "The chapel’s fifteenth-century frescoes by the Zavattari workshop tell the queen’s story: the dove, the marriage proposal, her first husband Authari and his death in battle, and her marriage to Agilulf, all in the rich dress of the Visconti age."
+    ],
+    "photo": [
+     "Fratelli zavattari, banchetto di nozze, cappella di teodolinda, duomo di monza, 1444.jpg",
+     "Zavattari workshop",
+     "Public domain",
+     "The wedding banquet, from the Zavattari frescoes"
+    ],
+    "where": "Inside the church.",
+    "see": "A chapel whose walls are covered with courtly scenes.",
+    "look": [
+     "The dove that told Theodelinda where to build."
+    ]
+   },
+   {
+    "id": "crown",
+    "kicker": "Treasury",
+    "title": "The Iron Crown",
+    "paras": [
+     "The Iron Crown is a jewelled votive crown of the Middle Ages: a circlet of six gold segments set with 22 gems, around a narrow inner band that tradition held to be beaten from a nail of the True Cross. Tradition says St. Helena had it made for her son Constantine, and that Pope Gregory the Great gave it to Theodelinda. In the later Middle Ages it was used to crown some Holy Roman Emperors as kings of Italy.",
+     "The treasury in the Serpero Museum keeps gifts of Theodelinda herself, including small sixth-century flasks from the Holy Land with some of the earliest images of the Crucifixion and Nativity."
+    ],
+    "facts": [
+     [
+      "Crown",
+      "Gold, 22 gems, inner band said to be from a nail of the Cross"
+     ]
+    ],
+    "photo": [
+     "Corona ferrea, Monza, Tesoro del Duomo.jpg",
+     "FilWriter",
+     "CC BY-SA 3.0",
+     "The Iron Crown"
+    ],
+    "where": "In the Serpero Museum, entered from the right transept.",
+    "see": "A small treasury of early medieval gold and ivory.",
+    "look": [
+     "The sixth-century pilgrim flasks from the Holy Land."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Duomo is in the centre of Monza. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Monza Cathedral",
+    "https://en.wikipedia.org/wiki/Monza_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Iron Crown of Lombardy",
+    "https://en.wikipedia.org/wiki/Iron_Crown_of_Lombardy"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -14050,6 +15945,121 @@ export const inDepth = {
    ]
   ]
  },
+ "santa-giulia": {
+  "id": "santa-giulia",
+  "title": "San Salvatore–Santa Giulia",
+  "intro": "A pilgrim’s visit to the Lombard royal convent of Brescia, where the relics of St. Julia were laid in 763.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "A Lombard Royal Convent",
+    "paras": [
+     "The monastery of San Salvatore, later Santa Giulia, was founded in 753 by Desiderius, the future king of the Lombards, and his wife Ansa as a convent of nuns; their daughter Anselperga was the first abbess. The basilica of San Salvatore was consecrated in 763 by Pope Paul I himself. Its crypt received the relics of St. Julia, brought from the island of Gorgona, and of Sts. Sophia, Pistis, Elpis and Agape and Sts. Hippolytus and Pimenius from Rome. Queen Ansa was buried in the basilica.",
+     "After the fall of the Lombard kingdom in 774 the Carolingians confirmed its privileges. The convent was rebuilt in Romanesque style in the twelfth century, and largely took its present form in the late fifteenth; the church of Santa Giulia was finished in 1599. Suppressed in 1798, it later became a museum, and since 2011 it has been part of the UNESCO World Heritage site “Longobards in Italy: Places of Power”."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "753"
+     ],
+     [
+      "San Salvatore consecrated",
+      "763, by Pope Paul I"
+     ],
+     [
+      "UNESCO",
+      "2011"
+     ]
+    ],
+    "photo": [
+     "Santa Maria in Solario Brescia.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "The oratory of Santa Maria in Solario"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A royal convent of the Lombard kings, now the city museum of Brescia."
+    }
+   },
+   {
+    "id": "salvatore",
+    "kicker": "Basilica",
+    "title": "San Salvatore",
+    "paras": [
+     "The basilica of San Salvatore, from around the ninth century, has a nave and two aisles and stands over an earlier church, itself built over a Roman building. Inside are Carolingian-era frescoes and frescoes by Paolo da Cailina the Younger; the bell tower has frescoes by Romanino."
+    ],
+    "photo": [
+     "San salvatore (brescia) interno1.JPG",
+     "RobyBS89",
+     "CC BY-SA 3.0",
+     "Inside San Salvatore"
+    ],
+    "where": "Inside the museum complex.",
+    "see": "An early medieval basilica with fragments of fresco.",
+    "look": [
+     "The Carolingian frescoes.",
+     "The crypt, which received St. Julia’s relics."
+    ],
+    "pray": {
+     "note": "Where the nuns of Santa Giulia prayed.",
+     "title": "Matthew 5:8 (Douay-Rheims)",
+     "lines": [
+      "Blessed are the clean of heart: for they shall see God."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the old basilica, the oratory and the nuns’ choir."
+    }
+   },
+   {
+    "id": "solario",
+    "kicker": "Oratory",
+    "title": "Santa Maria in Solario",
+    "paras": [
+     "The twelfth-century oratory of Santa Maria in Solario is square, with an eight-sided lantern and a small arched loggia. The central pillar of its lower floor stands on a Roman altar to the Sun; the upper floor is painted with scenes from the life of Jesus. The museum also keeps the fourth-century ivory Brescia Casket and a processional cross said to have belonged to Desiderius."
+    ],
+    "where": "In the museum complex.",
+    "see": "A small square chapel crowned with a lantern.",
+    "look": [
+     "The Roman altar under the central pillar.",
+     "The Brescia Casket."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The complex is the Museum of Santa Giulia in Brescia, Check opening hours and tickets before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Salvatore, Brescia",
+    "https://en.wikipedia.org/wiki/San_Salvatore,_Brescia"
+   ],
+   [
+    "Wikipedia (Italiano): Monastero di Santa Giulia",
+    "https://it.wikipedia.org/wiki/Monastero_di_Santa_Giulia"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "santa-sabina": {
   "id": "santa-sabina",
   "title": "Santa Sabina",
@@ -14955,6 +16965,136 @@ export const inDepth = {
    [
     "Wikipedia (English): Catacombs of San Sebastiano",
     "https://en.wikipedia.org/wiki/Catacombs_of_San_Sebastiano"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "sotto-il-monte": {
+  "id": "sotto-il-monte",
+  "title": "Birthplace of St. John XXIII",
+  "intro": "A pilgrim’s walk through Sotto il Monte, the farming village where Pope St. John XXIII was born, baptised and spent his holidays.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Village of Pope John",
+    "paras": [
+     "Angelo Giuseppe Roncalli was born in Sotto il Monte, in the contrada of Brusicco, on 25 November 1881, one of thirteen children of a family of sharecroppers. He was ordained a priest in Rome on 10 August 1904, served as a papal diplomat in Bulgaria, Greece, Turkey and France, and on 28 October 1958 was elected pope as John XXIII. He called the Second Vatican Council, which opened on 11 October 1962, now his feast day, and died on 3 June 1963.",
+     "After his death the village took the official name Sotto il Monte Giovanni XXIII. Pope John Paul II, who beatified him in 2000, came to the village and his birthplace on 26 April 1981. Pope Francis declared him a saint in 2013."
+    ],
+    "facts": [
+     [
+      "Born",
+      "25 November 1881"
+     ],
+     [
+      "Elected pope",
+      "28 October 1958"
+     ],
+     [
+      "Died",
+      "3 June 1963"
+     ],
+     [
+      "Feast",
+      "11 October"
+     ]
+    ],
+    "photo": [
+     "Sotto il Monte panorama.jpg",
+     "Luigi Chiesa",
+     "CC BY 3.0",
+     "Sotto il Monte below Monte Canto"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The farming village where St. John XXIII was born and baptised."
+    }
+   },
+   {
+    "id": "house",
+    "kicker": "Birthplace",
+    "title": "The Birth House",
+    "paras": [
+     "The house where Roncalli was born, at 10.15 on Friday 25 November 1881, keeps the character of a Lombard farmhouse of the late nineteenth century, around a courtyard once shared by thirty members of the Roncalli family. Now kept by the PIME missionary fathers as a museum, it has a three-arched porch and a wooden stair up to the plain rooms; upstairs is the room where he was born, with his parents’ bed and a picture of the Virgin. He lived at the Cascina Palazzo until he was twelve, and then at the Cascina Colombera."
+    ],
+    "facts": [
+     [
+      "Cared for by",
+      "PIME missionary fathers"
+     ]
+    ],
+    "photo": [
+     "\"Pacem in Terris\", opera di Francesco D'Alconzo, esposta nell'atrio della casa natale del papa San Giovanni XXIII.jpg",
+     "Francesco D’Alconzo",
+     "CC BY-SA 4.0",
+     "A work shown in the entrance of the birth house"
+    ],
+    "where": "At the birth house in the village.",
+    "see": "A simple farmhouse around a courtyard.",
+    "look": [
+     "The room where he was born."
+    ],
+    "pray": {
+     "note": "In the house where he was born.",
+     "title": "Mark 10:14 (Douay-Rheims)",
+     "lines": [
+      "Whom when Jesus saw, he was much displeased, and saith to them: Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Mark",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Mark"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the birth house to the church of his baptism and the house where he spent his holidays."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Church",
+    "title": "Santa Maria, Where He Was Baptised",
+    "paras": [
+     "The fifteenth-century church of Santa Maria is where the young Angelo Roncalli was baptised and, years later, celebrated his first Mass; it keeps fine paintings and frescoes. The Chapel of Mary Queen of Peace, consecrated in 1976, has an altar from the old St. Peter’s Basilica in Rome."
+    ],
+    "where": "In the village.",
+    "see": "A small old parish church."
+   },
+   {
+    "id": "maitino",
+    "kicker": "House",
+    "title": "Ca’ Maitino",
+    "paras": [
+     "Ca’ Maitino, a fifteenth-century house once of the Roncalli family, later owned by the Scotti, is where Mgr. Roncalli rented rooms for his holidays from 1925. After his election the Scotti gave him the rooms, and it is now a museum dedicated to the pope."
+    ],
+    "where": "In the village.",
+    "see": "A villa with rooms kept as they were."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Sotto il Monte Giovanni XXIII is a village in the province of Bergamo. Check opening hours of the birth house and Ca’ Maitino before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Sotto il Monte Giovanni XXIII",
+    "https://it.wikipedia.org/wiki/Sotto_il_Monte_Giovanni_XXIII"
+   ],
+   [
+    "Wikipedia (English): Pope John XXIII",
+    "https://en.wikipedia.org/wiki/Pope_John_XXIII"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
