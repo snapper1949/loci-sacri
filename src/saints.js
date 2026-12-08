@@ -33,6 +33,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Santa Maria Maggiore",
+    "https://www.basilicasantamariamaggiore.va/it.html"
+   ],
+   [
+    "Official site: Basilica of the Holy House",
+    "https://www.santuarioloreto.va/"
+   ],
+   [
+    "Vatican News: saints of 1 January",
+    "https://www.vaticannews.va/en/saints/01/01.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Mary, Blessed Virgin, The",
+    "https://www.newadvent.org/cathen/15464b.htm"
+   ],
+   [
     "Wikipedia (English): Mary, mother of Jesus",
     "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus"
    ],
@@ -71,6 +87,22 @@ export const saints = [
    "Farther out are La Verna, the mountain of the stigmata; Greccio, the place of the first crib; and Poggio Bustone in the Rieti valley. A letter in his own hand to Brother Leo is kept in Spoleto Cathedral."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Francis",
+    "http://www.sanfrancescoassisi.org"
+   ],
+   [
+    "Official site: Sanctuary of La Verna",
+    "http://www.santuariolaverna.org"
+   ],
+   [
+    "Vatican News: saints of 4 October",
+    "https://www.vaticannews.va/en/saints/10/04.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Francis of Assisi, Saint",
+    "https://www.newadvent.org/cathen/06221a.htm"
+   ],
    [
     "Wikipedia (English): Francis of Assisi",
     "https://en.wikipedia.org/wiki/Francis_of_Assisi"
@@ -111,6 +143,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: St. Peter’s Basilica",
+    "https://www.basilicasanpietro.va/"
+   ],
+   [
+    "Official site: Archbasilica of St. John Lateran",
+    "https://www.basilicasangiovanni.va/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Peter, Saint",
+    "https://www.newadvent.org/cathen/11744a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Peter",
     "https://en.wikipedia.org/wiki/Saint_Peter"
    ],
@@ -150,6 +194,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: St. Paul Outside the Walls",
+    "http://www.vatican.va/various/basiliche/san_paolo/index_en.html"
+   ],
+   [
+    "Official site: Abbey of Tre Fontane",
+    "http://www.abbaziatrefontane.it"
+   ],
+   [
+    "Vatican News: saints of 29 June",
+    "https://www.vaticannews.va/en/saints/06/29.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Paul, Saint",
+    "https://www.newadvent.org/cathen/11567b.htm"
+   ],
+   [
     "Wikipedia (English): Paul the Apostle",
     "https://en.wikipedia.org/wiki/Paul_the_Apostle"
    ],
@@ -176,7 +236,7 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Clare was born in Assisi in 1194 into the noble Offreduccio family. Moved by the preaching of Francis, she left home on the night after Palm Sunday, in 1211 or 1212, and at the Porziuncola Francis cut her hair and gave her a rough habit.",
+   "Clare was born in Assisi in 1194 into the noble Offreduccio family (the Catholic Encyclopedia names her father Favorino Scifi). Moved by the preaching of Francis, she left home on the night after Palm Sunday, in 1211 or 1212, and at the Porziuncola Francis cut her hair and gave her a rough habit.",
    "She settled at San Damiano, the church Francis had rebuilt, and other women joined her, among them her sister Agnes and later her mother. They became the Order of Poor Ladies, the Poor Clares. Clare led the community at San Damiano for more than forty years, defending its right to live in complete poverty.",
    "She died on 11 August 1253, two days after Pope Innocent IV approved her own Rule. She was canonized in 1255."
   ],
@@ -185,6 +245,18 @@ export const saints = [
    "San Damiano, below the town, keeps the choir, the dormitory, and the place where she died. She was baptized at the same font in San Rufino as Francis."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Clare",
+    "http://www.assisisantachiara.it"
+   ],
+   [
+    "Vatican News: saints of 11 August",
+    "https://www.vaticannews.va/en/saints/08/11.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Clare of Assisi, Saint",
+    "https://www.newadvent.org/cathen/04004a.htm"
+   ],
    [
     "Wikipedia (English): Clare of Assisi",
     "https://en.wikipedia.org/wiki/Clare_of_Assisi"
@@ -219,6 +291,18 @@ export const saints = [
    "His tomb is in the Basilica of St. Anthony in Padua, which the Paduans call simply il Santo. Pilgrims walk behind the altar of the Chapel of the Ark and touch the tomb. His tongue and jaw are kept in the Chapel of the Relics behind the high altar."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Anthony",
+    "http://www.basilicadelsanto.org/ita/home.asp"
+   ],
+   [
+    "Vatican News: saints of 13 June",
+    "https://www.vaticannews.va/en/saints/06/13.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Anthony of Padua, Saint",
+    "https://www.newadvent.org/cathen/01556a.htm"
+   ],
    [
     "Wikipedia (English): Anthony of Padua",
     "https://en.wikipedia.org/wiki/Anthony_of_Padua"
@@ -255,6 +339,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Pio",
+    "http://www.conventosantuariopadrepio.it/"
+   ],
+   [
+    "Official site: Pietrelcina",
+    "http://www.pietrelcina.com"
+   ],
+   [
+    "Vatican: John Paul II, homily for the canonization of St. Pio of Pietrelcina (16 June 2002)",
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html"
+   ],
+   [
+    "Vatican News: saints of 23 September",
+    "https://www.vaticannews.va/en/saints/09/23.html"
+   ],
+   [
     "Wikipedia (English): Padre Pio",
     "https://en.wikipedia.org/wiki/Padre_Pio"
    ],
@@ -290,6 +390,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Santa Maria sopra Minerva",
+    "https://www.santamariasopraminerva.it"
+   ],
+   [
+    "Official site: Basilica of San Domenico",
+    "http://www.basilicacateriniana.com/"
+   ],
+   [
+    "Vatican News: saints of 29 April",
+    "https://www.vaticannews.va/en/saints/04/29.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Catherine of Siena, Saint",
+    "https://www.newadvent.org/cathen/03447a.htm"
+   ],
+   [
     "Wikipedia (English): Catherine of Siena",
     "https://en.wikipedia.org/wiki/Catherine_of_Siena"
    ],
@@ -303,7 +419,7 @@ export const saints = [
   "id": "benedict",
   "name": "St. Benedict",
   "italian": "San Benedetto da Norcia",
-  "dates": "c. 480–547",
+  "dates": "c. 480–547 (or 543)",
   "feast": "11 July",
   "title": "Father of Western monasticism, patron of Europe",
   "match": [
@@ -317,13 +433,29 @@ export const saints = [
   "history": [
    "Benedict was born at Nursia, today’s Norcia in Umbria, around 480. Almost all we know of him comes from the second book of the Dialogues of Pope Gregory the Great. Sent to study in Rome, he left the city to live as a hermit in a cave at Subiaco.",
    "Disciples gathered, and he founded twelve small monasteries in the valley. Around 529 he moved south to Monte Cassino, where he built the abbey and wrote his Rule, a short guide to community life under the motto of prayer and work. The Rule became the pattern for monasteries across the West.",
-   "He died at Monte Cassino around 547. In 1964 Paul VI named him a patron saint of Europe."
+   "He died at Monte Cassino around 547; the Catholic Encyclopedia gives 543. In 1964 Paul VI named him a patron saint of Europe."
   ],
   "location": [
    "Monte Cassino venerates his tomb, with his sister Scholastica’s, under the high altar of the abbey, rebuilt after its destruction in 1944. The French abbey of Fleury, at Saint-Benoît-sur-Loire, has claimed since the 7th century that the bodies were carried there, and both shrines keep their tradition.",
    "The Sacro Speco at Subiaco is built into his cave, and the basilica at Norcia stands over the remains identified as his family home."
   ],
   "refs": [
+   [
+    "Official site: Sacro Speco",
+    "http://monasterosanbenedettosubiaco.it/"
+   ],
+   [
+    "Official site: Abbey of Monte Cassino",
+    "https://abbaziamontecassino.it/"
+   ],
+   [
+    "Vatican News: saints of 11 July",
+    "https://www.vaticannews.va/en/saints/07/11.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Benedict of Nursia, Saint",
+    "https://www.newadvent.org/cathen/02467b.htm"
+   ],
    [
     "Wikipedia (English): Benedict of Nursia",
     "https://en.wikipedia.org/wiki/Benedict_of_Nursia"
@@ -359,6 +491,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 10 February",
+    "https://www.vaticannews.va/en/saints/02/10.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Benedict of Nursia, Saint",
+    "https://www.newadvent.org/cathen/02467b.htm"
+   ],
+   [
     "Wikipedia (English): Scholastica",
     "https://en.wikipedia.org/wiki/Scholastica"
    ]
@@ -390,6 +530,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of St. Dominic",
+    "https://sandomenicobologna.it"
+   ],
+   [
+    "Vatican News: saints of 8 August",
+    "https://www.vaticannews.va/en/saints/08/08.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Dominic, Saint",
+    "https://www.newadvent.org/cathen/05106a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Dominic",
     "https://en.wikipedia.org/wiki/Saint_Dominic"
    ],
@@ -403,7 +555,7 @@ export const saints = [
   "id": "thomas-aquinas",
   "name": "St. Thomas Aquinas",
   "italian": "San Tommaso d’Aquino",
-  "dates": "c. 1225–1274",
+  "dates": "1225/1227–1274",
   "feast": "28 January",
   "title": "Dominican theologian, Doctor of the Church",
   "match": [
@@ -415,7 +567,7 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Thomas was born around 1225 at Roccasecca, the castle of the counts of Aquino, between Rome and Naples. His family sent him as a boy to Monte Cassino, but at the university of Naples he joined the Dominicans. His family held him captive for about a year to stop him, and in the end let him go.",
+   "Thomas was born in 1225 or 1227 at Roccasecca, the castle of the counts of Aquino, between Rome and Naples. His family sent him as a boy to Monte Cassino, but at the university of Naples he joined the Dominicans. His family held him captive for about a year to stop him, and in the end let him go.",
    "He studied under Albert the Great and taught in Paris, at Orvieto and Rome in the service of the popes, and in Naples. His Summa Theologiae and Summa contra Gentiles joined faith and reason in one system. At Urban IV’s request he wrote the texts for the new feast of Corpus Christi.",
    "Travelling to the Second Council of Lyon, he fell ill and died at the Cistercian abbey of Fossanova on 7 March 1274. He was canonized in 1323 and named a Doctor of the Church in 1567."
   ],
@@ -423,6 +575,18 @@ export const saints = [
    "His body is not in Italy. In 1369 it was given to the Dominicans of Toulouse, where it lies in the church of the Jacobins. Fossanova keeps the room where he died. In San Domenico Maggiore in Naples is the crucifix said to have spoken to him."
   ],
   "refs": [
+   [
+    "Official site: Fossanova Abbey",
+    "http://www.abbaziadifossanova.it"
+   ],
+   [
+    "Vatican News: saints of 28 January",
+    "https://www.vaticannews.va/en/saints/01/28.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Thomas Aquinas, Saint",
+    "https://www.newadvent.org/cathen/14663b.htm"
+   ],
    [
     "Wikipedia (English): Thomas Aquinas",
     "https://en.wikipedia.org/wiki/Thomas_Aquinas"
@@ -458,6 +622,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: San Pietro in Ciel d’Oro",
+    "https://www.basilicasanpietroincieldoro.com"
+   ],
+   [
+    "Vatican News: saints of 28 August",
+    "https://www.vaticannews.va/en/saints/08/28.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Augustine of Hippo, Saint",
+    "https://www.newadvent.org/cathen/02084a.htm"
+   ],
+   [
     "Wikipedia (English): Augustine of Hippo",
     "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
    ],
@@ -471,7 +647,7 @@ export const saints = [
   "id": "monica",
   "name": "St. Monica",
   "italian": "Santa Monica",
-  "dates": "c. 332–387",
+  "dates": "c. 332/333–387",
   "feast": "27 August",
   "title": "Mother of St. Augustine",
   "match": [
@@ -491,6 +667,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sant’Agostino",
+    "https://www.agostiniani.it/comunita-agostiniane-provincia/basilica-s-agostino-roma/"
+   ],
+   [
+    "Vatican News: saints of 27 August",
+    "https://www.vaticannews.va/en/saints/08/27.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Monica, Saint",
+    "https://www.newadvent.org/cathen/10482a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Monica",
     "https://en.wikipedia.org/wiki/Saint_Monica"
    ],
@@ -504,7 +692,7 @@ export const saints = [
   "id": "ambrose",
   "name": "St. Ambrose",
   "italian": "Sant’Ambrogio",
-  "dates": "c. 339–397",
+  "dates": "c. 339/340–397",
   "feast": "7 December",
   "title": "Bishop of Milan, Doctor of the Church",
   "match": [
@@ -524,6 +712,18 @@ export const saints = [
    "He is buried in the Basilica of Sant’Ambrogio in Milan, which he built. His body lies in the crypt beneath the altar between the martyrs Gervasius and Protasius, whose bodies he found and placed there in 386."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Ambrose",
+    "http://www.basilicasantambrogio.it/"
+   ],
+   [
+    "Vatican News: saints of 7 December",
+    "https://www.vaticannews.va/en/saints/12/07.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Ambrose, Saint",
+    "https://www.newadvent.org/cathen/01383c.htm"
+   ],
    [
     "Wikipedia (English): Ambrose",
     "https://en.wikipedia.org/wiki/Ambrose"
@@ -559,6 +759,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: St. Mark’s Basilica",
+    "http://www.basilicasanmarco.it/"
+   ],
+   [
+    "Vatican News: saints of 25 April",
+    "https://www.vaticannews.va/en/saints/04/25.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Mark, Saint",
+    "https://www.newadvent.org/cathen/09672c.htm"
+   ],
+   [
     "Wikipedia (English): Mark the Evangelist",
     "https://en.wikipedia.org/wiki/Mark_the_Evangelist"
    ]
@@ -587,6 +799,18 @@ export const saints = [
    "The Basilica of Santa Giustina in Padua keeps a body venerated as his, brought by tradition from Thebes by way of Constantinople. When the coffin was opened in 1998, scientists found the skeleton of an elderly man without a skull; part of the skull is in Prague. Their tests did not contradict a Syrian origin or an ancient date, but they could not prove the name."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Justina",
+    "https://www.abbaziasantagiustina.org"
+   ],
+   [
+    "Vatican News: saints of 18 October",
+    "https://www.vaticannews.va/en/saints/10/18.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Luke, Gospel of Saint",
+    "https://www.newadvent.org/cathen/09420a.htm"
+   ],
    [
     "Wikipedia (English): Luke the Evangelist",
     "https://en.wikipedia.org/wiki/Luke_the_Evangelist"
@@ -621,6 +845,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Salerno Cathedral",
+    "http://www.cattedraledisalerno.it/"
+   ],
+   [
+    "Vatican News: saints of 21 September",
+    "https://www.vaticannews.va/en/saints/09/21.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Matthew, Saint",
+    "https://www.newadvent.org/cathen/10056b.htm"
+   ],
+   [
     "Wikipedia (English): Matthew the Apostle",
     "https://en.wikipedia.org/wiki/Matthew_the_Apostle"
    ]
@@ -649,6 +885,14 @@ export const saints = [
    "His body was taken to Constantinople in the 4th century. In 1208, after the Fourth Crusade, Cardinal Pietro Capuano brought it to his home town of Amalfi, where it lies in the crypt of the cathedral. Paul VI returned the relic of his head, long kept in St. Peter’s, to Patras in 1964."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 30 November",
+    "https://www.vaticannews.va/en/saints/11/30.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Andrew, Saint (Apostle and Martyr)",
+    "https://www.newadvent.org/cathen/01471a.htm"
+   ],
    [
     "Wikipedia (English): Andrew the Apostle",
     "https://en.wikipedia.org/wiki/Andrew_the_Apostle"
@@ -679,6 +923,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of St. Thomas",
+    "http://www.tommasoapostolo.it"
+   ],
+   [
+    "Vatican News: saints of 3 July",
+    "https://www.vaticannews.va/en/saints/07/03.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Thomas the Apostle, Saint",
+    "https://www.newadvent.org/cathen/14658b.htm"
+   ],
+   [
     "Wikipedia (English): Thomas the Apostle",
     "https://en.wikipedia.org/wiki/Thomas_the_Apostle"
    ]
@@ -707,6 +963,18 @@ export const saints = [
    "Tradition says his body came by sea to the island of Lipari, and from there was taken to Benevento in 838, where the Basilica of San Bartolomeo still keeps relics. In 983 the emperor Otto II gave a portion to Rome, and it is kept under the high altar of San Bartolomeo all’Isola, the church on the Tiber Island."
   ],
   "refs": [
+   [
+    "Official site: San Bartolomeo all’Isola",
+    "http://www.sanbartolomeo.org/"
+   ],
+   [
+    "Vatican News: saints of 24 August",
+    "https://www.vaticannews.va/en/saints/08/24.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bartholomew, Saint",
+    "https://www.newadvent.org/cathen/02313c.htm"
+   ],
    [
     "Wikipedia (English): Bartholomew the Apostle",
     "https://en.wikipedia.org/wiki/Bartholomew_the_Apostle"
@@ -737,6 +1005,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of the Holy Apostles",
+    "https://santiapostoli.it"
+   ],
+   [
+    "Vatican News: saints of 3 May",
+    "https://www.vaticannews.va/en/saints/05/03.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Philip the Apostle, Saint",
+    "https://www.newadvent.org/cathen/11799a.htm"
+   ],
+   [
     "Wikipedia (English): Philip the Apostle",
     "https://en.wikipedia.org/wiki/Philip_the_Apostle"
    ]
@@ -765,6 +1045,14 @@ export const saints = [
    "Relics venerated as his rest with those of Philip in the crypt of the Basilica of the Holy Apostles in Rome, where they were found again under the high altar in 1873."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 3 May",
+    "https://www.vaticannews.va/en/saints/05/03.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): James the Less, Saint",
+    "https://www.newadvent.org/cathen/08280a.htm"
+   ],
    [
     "Wikipedia (English): James, son of Alphaeus",
     "https://en.wikipedia.org/wiki/James,_son_of_Alphaeus"
@@ -799,6 +1087,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 25 July",
+    "https://www.vaticannews.va/en/saints/07/25.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): James the Greater, Saint",
+    "https://www.newadvent.org/cathen/08279b.htm"
+   ],
+   [
     "Wikipedia (English): James the Great",
     "https://en.wikipedia.org/wiki/James_the_Great"
    ]
@@ -828,6 +1124,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 24 June",
+    "https://www.vaticannews.va/en/saints/06/24.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): John the Baptist, Saint",
+    "https://www.newadvent.org/cathen/08486b.htm"
+   ],
+   [
     "Wikipedia (English): John the Baptist",
     "https://en.wikipedia.org/wiki/John_the_Baptist"
    ]
@@ -856,6 +1160,14 @@ export const saints = [
    "There is no tomb of Joseph. Perugia Cathedral keeps the Holy Ring, venerated as the wedding ring of Mary and Joseph; it was taken from Chiusi in 1473 and is shown to the faithful a few times a year."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 19 March",
+    "https://www.vaticannews.va/en/saints/03/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Joseph, Saint",
+    "https://www.newadvent.org/cathen/08504a.htm"
+   ],
    [
     "Wikipedia (English): Saint Joseph",
     "https://en.wikipedia.org/wiki/Saint_Joseph"
@@ -890,6 +1202,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Michael",
+    "http://www.santuariosanmichele.it/"
+   ],
+   [
+    "Official site: Sacra di San Michele",
+    "https://www.sacradisanmichele.com"
+   ],
+   [
+    "Vatican News: saints of 29 September",
+    "https://www.vaticannews.va/en/saints/09/29.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Michael the Archangel, Saint",
+    "https://www.newadvent.org/cathen/10275b.htm"
+   ],
+   [
     "Wikipedia (English): Michael (archangel)",
     "https://en.wikipedia.org/wiki/Michael_(archangel)"
    ],
@@ -903,7 +1231,7 @@ export const saints = [
   "id": "nicholas",
   "name": "St. Nicholas",
   "italian": "San Nicola di Bari",
-  "dates": "died c. 343",
+  "dates": "died 6 December, c. 343 (345 or 352 in the Catholic Encyclopedia)",
   "feast": "6 December",
   "title": "Bishop of Myra, wonderworker",
   "match": [
@@ -923,6 +1251,18 @@ export const saints = [
    "Venetians took smaller fragments left in Myra in 1100 to San Nicolò al Lido. Noto and Sassari cathedrals are dedicated to him."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Nicholas",
+    "http://www.basilicasannicola.it/"
+   ],
+   [
+    "Vatican News: saints of 6 December",
+    "https://www.vaticannews.va/en/saints/12/06.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Nicholas of Myra, Saint",
+    "https://www.newadvent.org/cathen/11063b.htm"
+   ],
    [
     "Wikipedia (English): Saint Nicholas",
     "https://en.wikipedia.org/wiki/Saint_Nicholas"
@@ -958,6 +1298,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: San Lorenzo fuori le mura",
+    "https://www.basilicasanlorenzofuorilemura.it/"
+   ],
+   [
+    "Official site: San Lorenzo in Lucina",
+    "http://www.sanlorenzoinlucina.it/"
+   ],
+   [
+    "Vatican News: saints of 10 August",
+    "https://www.vaticannews.va/en/saints/08/10.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Lawrence, Saint",
+    "https://www.newadvent.org/cathen/09090a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Lawrence",
     "https://en.wikipedia.org/wiki/Saint_Lawrence"
    ]
@@ -986,6 +1342,10 @@ export const saints = [
    "His body was reported found near Jerusalem in 415, and relics spread across the Christian world. In Rome, tradition says relics brought from Constantinople were laid beside St. Lawrence in San Lorenzo fuori le mura, and the round church of Santo Stefano Rotondo was built in his honour in the 5th century. In Venice, San Giorgio Maggiore has kept relics of Stephen since the 12th century."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 26 December",
+    "https://www.vaticannews.va/en/saints/12/26.html"
+   ],
    [
     "Wikipedia (English): Saint Stephen",
     "https://en.wikipedia.org/wiki/Saint_Stephen"
@@ -1016,6 +1376,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Lucy",
+    "https://www.santuariodilucia.it/"
+   ],
+   [
+    "Official site: Santa Lucia al Sepolcro",
+    "http://www.basilicasantalucia.com/"
+   ],
+   [
+    "Vatican News: saints of 13 December",
+    "https://www.vaticannews.va/en/saints/12/13.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Lucy, Saint",
+    "https://www.newadvent.org/cathen/09414a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Lucy",
     "https://en.wikipedia.org/wiki/Saint_Lucy"
    ]
@@ -1044,6 +1420,18 @@ export const saints = [
    "Her relics are in Catania Cathedral, in a chapel of the right side: a silver bust that holds the skull, and caskets with other relics. Her feast in early February is one of the largest religious festivals in the world, with the bust and the veil carried through the city for days."
   ],
   "refs": [
+   [
+    "Official site: Catania Cathedral",
+    "http://www.cattedralecatania.it/"
+   ],
+   [
+    "Vatican News: saints of 5 February",
+    "https://www.vaticannews.va/en/saints/02/05.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Agatha, Saint",
+    "https://www.newadvent.org/cathen/01203c.htm"
+   ],
    [
     "Wikipedia (English): Agatha of Sicily",
     "https://en.wikipedia.org/wiki/Agatha_of_Sicily"
@@ -1074,6 +1462,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sant’Agnese fuori le mura",
+    "http://www.santagnese.org/onoriana.htm"
+   ],
+   [
+    "Vatican News: saints of 21 January",
+    "https://www.vaticannews.va/en/saints/01/21.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Agnes of Rome, Saint and Martyr",
+    "https://www.newadvent.org/cathen/01214a.htm"
+   ],
+   [
     "Wikipedia (English): Agnes of Rome",
     "https://en.wikipedia.org/wiki/Agnes_of_Rome"
    ]
@@ -1102,6 +1502,18 @@ export const saints = [
    "She was buried in the Catacombs of St. Callixtus, near the Crypt of the Popes. In 821 Pope Paschal I found her body and moved it to her church in Trastevere, Santa Cecilia, built by tradition over her house. When the tomb was opened in 1599, the sculptor Stefano Maderno carved the famous statue of her lying as she was found; it is below the high altar."
   ],
   "refs": [
+   [
+    "Official site: Santa Cecilia in Trastevere",
+    "http://www.vicariatusurbis.org/?page_id=188&ID=860"
+   ],
+   [
+    "Vatican News: saints of 22 November",
+    "https://www.vaticannews.va/en/saints/11/22.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Cecilia, Saint",
+    "https://www.newadvent.org/cathen/03471b.htm"
+   ],
    [
     "Wikipedia (English): Saint Cecilia",
     "https://en.wikipedia.org/wiki/Saint_Cecilia"
@@ -1132,6 +1544,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: San Sebastiano fuori le mura",
+    "http://www.sansebastianofuorilemura.org/"
+   ],
+   [
+    "Vatican News: saints of 20 January",
+    "https://www.vaticannews.va/en/saints/01/20.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Sebastian, Saint",
+    "https://www.newadvent.org/cathen/13668a.htm"
+   ],
+   [
     "Wikipedia (English): Saint Sebastian",
     "https://en.wikipedia.org/wiki/Saint_Sebastian"
    ]
@@ -1160,6 +1584,22 @@ export const saints = [
    "Terni venerates his traditional tomb in the Basilica of San Valentino on the edge of the city. In Rome, a skull crowned with flowers in Santa Maria in Cosmedin is labelled as his. Other churches, among them Dublin’s Whitefriar Street, also claim relics."
   ],
   "refs": [
+   [
+    "Official site: Santa Maria in Cosmedin",
+    "http://www.vicariatusurbis.org/?page_id=188&ID=889"
+   ],
+   [
+    "Official site: Basilica of St. Valentine",
+    "http://www.sanvalentinoternibasilica.it"
+   ],
+   [
+    "Vatican News: saints of 14 February",
+    "https://www.vaticannews.va/en/saints/02/14.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Valentine, Saint",
+    "https://www.newadvent.org/cathen/15254a.htm"
+   ],
    [
     "Wikipedia (English): Saint Valentine",
     "https://en.wikipedia.org/wiki/Saint_Valentine"
@@ -1193,6 +1633,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Naples Cathedral",
+    "http://www.duomodinapoli.it/"
+   ],
+   [
+    "Official site: Catacombs of San Gennaro",
+    "https://www.catacombedinapoli.it/it"
+   ],
+   [
+    "Vatican News: saints of 19 September",
+    "https://www.vaticannews.va/en/saints/09/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Januarius, Saint",
+    "https://www.newadvent.org/cathen/08295a.htm"
+   ],
+   [
     "Wikipedia (English): Januarius",
     "https://en.wikipedia.org/wiki/Januarius"
    ]
@@ -1222,6 +1678,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Palermo Cathedral",
+    "http://www.cattedrale.palermo.it/"
+   ],
+   [
+    "Official site: Sanctuary of St. Rosalia",
+    "https://santuariosantarosalia.it/"
+   ],
+   [
+    "Vatican News: saints of 4 September",
+    "https://www.vaticannews.va/en/saints/09/04.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Rosalia, Saint",
+    "https://www.newadvent.org/cathen/13184a.htm"
+   ],
+   [
     "Wikipedia (English): Rosalia",
     "https://en.wikipedia.org/wiki/Rosalia"
    ]
@@ -1231,7 +1703,7 @@ export const saints = [
   "id": "helena",
   "name": "St. Helena",
   "italian": "Sant’Elena Imperatrice",
-  "dates": "c. 248–c. 330",
+  "dates": "c. 248 (or mid-3rd century)–c. 330",
   "feast": "18 August",
   "title": "Empress, mother of Constantine",
   "match": [
@@ -1250,6 +1722,22 @@ export const saints = [
    "Her porphyry sarcophagus is in the Vatican Museums, and the Church of Santa Maria in Aracoeli in Rome keeps relics venerated as hers. Santa Croce in Gerusalemme was made from a hall of her Roman palace, and holds the relics of the Passion that tradition says she brought back. Tradition also credits her with bringing the Scala Santa, the Holy Stairs, from Jerusalem."
   ],
   "refs": [
+   [
+    "Official site: Santa Croce in Gerusalemme",
+    "http://www.santacroceroma.it/"
+   ],
+   [
+    "Official site: Scala Santa",
+    "http://www.scala-santa.com/"
+   ],
+   [
+    "Vatican News: saints of 18 August",
+    "https://www.vaticannews.va/en/saints/08/18.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Helena, Saint",
+    "https://www.newadvent.org/cathen/07202b.htm"
+   ],
    [
     "Wikipedia (English): Helena, mother of Constantine I",
     "https://en.wikipedia.org/wiki/Helena,_mother_of_Constantine_I"
@@ -1284,6 +1772,22 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of San Giorgio Maggiore",
+    "https://www.abbaziasangiorgio.it"
+   ],
+   [
+    "Official site: Ferrara Cathedral",
+    "https://cattedralediferrara.it/"
+   ],
+   [
+    "Vatican News: saints of 23 April",
+    "https://www.vaticannews.va/en/saints/04/23.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): George, Saint",
+    "https://www.newadvent.org/cathen/06453a.htm"
+   ],
+   [
     "Wikipedia (English): Saint George",
     "https://en.wikipedia.org/wiki/Saint_George"
    ],
@@ -1297,7 +1801,7 @@ export const saints = [
   "id": "rita",
   "name": "St. Rita of Cascia",
   "italian": "Santa Rita da Cascia",
-  "dates": "1381–1457",
+  "dates": "1381–1457 (or 1386–1456)",
   "feast": "22 May",
   "title": "Augustinian nun, saint of impossible causes",
   "match": [
@@ -1309,14 +1813,26 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Rita was born at Roccaporena, near Cascia in Umbria, in 1381. Her parents married her young to Paolo Mancini, a man of violent temper, and they had two sons. After many years her husband was murdered in a feud, and Rita forgave his killers and prayed that her sons would not take revenge. Both sons died soon after.",
+   "Rita was born at Roccaporena, near Cascia in Umbria, in 1381 (the Catholic Encyclopedia gives 1386). Her parents married her young to Paolo Mancini, a man of violent temper, and they had two sons. After many years her husband was murdered in a feud, and Rita forgave his killers and prayed that her sons would not take revenge. Both sons died soon after.",
    "Widowed and alone, she asked to enter the Augustinian convent of St. Mary Magdalene in Cascia. Tradition says that, praying before a crucifix, she received a wound on her forehead, as from a thorn of Christ’s crown, which she bore until her death.",
-   "She died on 22 May 1457 and was canonized by Leo XIII in 1900. She is called on in desperate cases, and the rose is her emblem."
+   "She died on 22 May 1457 (the Catholic Encyclopedia gives 1456) and was canonized by Leo XIII on 24 May 1900. She is called on in desperate cases, and the rose is her emblem."
   ],
   "location": [
    "Her body is venerated in a glass urn in the Basilica of St. Rita in Cascia, built in the 20th century beside the monastery where she lived. Roccaporena, her birthplace, keeps her house and the rock where she prayed."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Rita",
+    "http://www.santaritadacascia.org"
+   ],
+   [
+    "Vatican News: saints of 22 May",
+    "https://www.vaticannews.va/en/saints/05/22.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Rita of Cascia, Saint",
+    "https://www.newadvent.org/cathen/13064a.htm"
+   ],
    [
     "Wikipedia (English): Rita of Cascia",
     "https://en.wikipedia.org/wiki/Rita_of_Cascia"
@@ -1348,6 +1864,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Church of the Gesù",
+    "http://www.chiesadelgesu.org/"
+   ],
+   [
+    "Vatican News: saints of 31 July",
+    "https://www.vaticannews.va/en/saints/07/31.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Ignatius Loyola, Saint",
+    "https://www.newadvent.org/cathen/07639c.htm"
+   ],
+   [
     "Wikipedia (English): Ignatius of Loyola",
     "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
    ]
@@ -1378,6 +1906,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 3 December",
+    "https://www.vaticannews.va/en/saints/12/03.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Francis Xavier, Saint",
+    "https://www.newadvent.org/cathen/06233b.htm"
+   ],
+   [
     "Wikipedia (English): Francis Xavier",
     "https://en.wikipedia.org/wiki/Francis_Xavier"
    ]
@@ -1399,14 +1935,26 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Philip Neri was born in Florence in 1515 and came to Rome as a young man, where he lived poorly, studied, and spent nights praying in the catacombs. He began talking about God with anyone he met in the streets and shops, and organized care for pilgrims and the sick.",
+   "Philip Neri was born in Florence on 22 July 1515 and came to Rome as a young man, where he lived poorly, studied, and spent nights praying in the catacombs. He began talking about God with anyone he met in the streets and shops, and organized care for pilgrims and the sick.",
    "Ordained a priest in 1551, he gathered people for prayer, reading, and music in a room above his church, the Oratory, which gave its name to a new kind of sacred music. His companions became the Congregation of the Oratory, approved in 1575 and given the church of Santa Maria in Vallicella, the Chiesa Nuova.",
-   "Known for his humour and gentleness, he became the confessor of half of Rome. He revived the pilgrimage to the Seven Churches. He died on 26 May 1595 and was canonized in 1622."
+   "Known for his humour and gentleness, he became the confessor of half of Rome. He revived the pilgrimage to the Seven Churches. He died in the night of 25 to 26 May 1595 (the Catholic Encyclopedia dates it 27 May) and was canonized in 1622."
   ],
   "location": [
    "His body rests in his chapel to the left of the sanctuary of the Chiesa Nuova in Rome. The rooms where he lived, upstairs in the Oratory, are opened for visitors on certain days."
   ],
   "refs": [
+   [
+    "Official site: Chiesa Nuova",
+    "http://www.vallicella.org/"
+   ],
+   [
+    "Vatican News: saints of 26 May",
+    "https://www.vaticannews.va/en/saints/05/26.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Philip Romolo Neri, Saint",
+    "https://www.newadvent.org/cathen/12018b.htm"
+   ],
    [
     "Wikipedia (English): Philip Neri",
     "https://en.wikipedia.org/wiki/Philip_Neri"
@@ -1438,6 +1986,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Milan Cathedral",
+    "https://www.duomomilano.it/it/"
+   ],
+   [
+    "Vatican News: saints of 4 November",
+    "https://www.vaticannews.va/en/saints/11/04.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Charles Borromeo, Saint",
+    "https://www.newadvent.org/cathen/03619a.htm"
+   ],
+   [
     "Wikipedia (English): Charles Borromeo",
     "https://en.wikipedia.org/wiki/Charles_Borromeo"
    ]
@@ -1466,6 +2026,18 @@ export const saints = [
    "His body lies in an urn of lapis lazuli under the altar of the right transept of Sant’Ignazio in Rome. In Castiglione delle Stiviere, where he was born, the Basilica of San Luigi keeps a relic of the saint."
   ],
   "refs": [
+   [
+    "Official site: Sant’Ignazio",
+    "http://santignazio.gesuiti.it/"
+   ],
+   [
+    "Vatican News: saints of 21 June",
+    "https://www.vaticannews.va/en/saints/06/21.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Aloysius Gonzaga, Saint",
+    "https://www.newadvent.org/cathen/01331c.htm"
+   ],
    [
     "Wikipedia (English): Aloysius Gonzaga",
     "https://en.wikipedia.org/wiki/Aloysius_Gonzaga"
@@ -1497,6 +2069,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Mary Help of Christians",
+    "https://basilicamariaausiliatrice.it/home-3/?lang=en"
+   ],
+   [
+    "Vatican News: saints of 31 January",
+    "https://www.vaticannews.va/en/saints/01/31.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): John Bosco, Saint",
+    "https://www.newadvent.org/cathen/02689d.htm"
+   ],
+   [
     "Wikipedia (English): John Bosco",
     "https://en.wikipedia.org/wiki/John_Bosco"
    ]
@@ -1525,6 +2109,10 @@ export const saints = [
    "His relics are in the Basilica of Mary Help of Christians in Turin, near the tomb of his teacher."
   ],
   "refs": [
+   [
+    "Official site: Mary Help of Christians",
+    "https://basilicamariaausiliatrice.it/home-3/?lang=en"
+   ],
    [
     "Wikipedia (English): Dominic Savio",
     "https://en.wikipedia.org/wiki/Dominic_Savio"
@@ -1555,6 +2143,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Maria Goretti",
+    "http://www.santuarionettuno.it/"
+   ],
+   [
+    "Vatican: Pius XII, homily for the canonization of Maria Goretti (24 June 1950, Latin)",
+    "https://www.vatican.va/content/pius-xii/la/homilies/documents/hf_p-xii_hom_19500624_maria-goretti.html"
+   ],
+   [
+    "Vatican News: saints of 6 July",
+    "https://www.vaticannews.va/en/saints/07/06.html"
+   ],
+   [
     "Wikipedia (English): Maria Goretti",
     "https://en.wikipedia.org/wiki/Maria_Goretti"
    ]
@@ -1584,6 +2184,18 @@ export const saints = [
    "His body lies in St. Peter’s Basilica, under the altar of St. Jerome. In Sotto il Monte, renamed Sotto il Monte Giovanni XXIII, are the house where he was born, the church where he was baptized, and Ca’ Maitino, where he spent his summers."
   ],
   "refs": [
+   [
+    "Official site: Birthplace of St. John XXIII",
+    "https://www.comune.sottoilmontegiovannixxiii.bg.it/"
+   ],
+   [
+    "Vatican: Francis, homily for the canonization of John XXIII and John Paul II (27 April 2014)",
+    "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140427_omelia-canonizzazioni.html"
+   ],
+   [
+    "Vatican News: saints of 11 October",
+    "https://www.vaticannews.va/en/saints/10/11.html"
+   ],
    [
     "Wikipedia (English): Pope John XXIII",
     "https://en.wikipedia.org/wiki/Pope_John_XXIII"
@@ -1619,6 +2231,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of the Spoliation",
+    "http://www.assisisantuariospogliazione.com/"
+   ],
+   [
+    "Vatican: Leo XIV, homily for the canonization of Pier Giorgio Frassati and Carlo Acutis (7 September 2025)",
+    "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20250907-omelia-frassati-acutis.html"
+   ],
+   [
     "Wikipedia (English): Carlo Acutis",
     "https://en.wikipedia.org/wiki/Carlo_Acutis"
    ]
@@ -1648,6 +2268,18 @@ export const saints = [
    "He was first buried in the family tomb at Pollone, near Biella. His body was moved in 1990 to Turin Cathedral, the church of the Shroud, where it lies in a side chapel."
   ],
   "refs": [
+   [
+    "Vatican: Leo XIV, homily for the canonization of Pier Giorgio Frassati and Carlo Acutis (7 September 2025)",
+    "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20250907-omelia-frassati-acutis.html"
+   ],
+   [
+    "Vatican: John Paul II, homily for the beatification of Pier Giorgio Frassati (20 May 1990, Italian)",
+    "https://www.vatican.va/content/john-paul-ii/it/homilies/1990/documents/hf_jp-ii_hom_19900520_beatificaz-frassati.html"
+   ],
+   [
+    "Vatican News: saints of 4 July",
+    "https://www.vaticannews.va/en/saints/07/04.html"
+   ],
    [
     "Wikipedia (English): Pier Giorgio Frassati",
     "https://en.wikipedia.org/wiki/Pier_Giorgio_Frassati"
@@ -1679,6 +2311,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of St. Bernardine",
+    "http://www.basilicasanbernardino.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bernardine of Siena, Saint",
+    "https://www.newadvent.org/cathen/02505b.htm"
+   ],
+   [
     "Wikipedia (English): Bernardino of Siena",
     "https://en.wikipedia.org/wiki/Bernardino_of_Siena"
    ]
@@ -1708,6 +2348,14 @@ export const saints = [
    "He was buried in Lyon, but in 1562 Huguenot soldiers burned his body. The only surviving relic, his arm and hand, is kept in the co-cathedral of San Nicola in Bagnoregio, his birthplace."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 15 July",
+    "https://www.vaticannews.va/en/saints/07/15.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bonaventure, Saint",
+    "https://www.newadvent.org/cathen/02648c.htm"
+   ],
    [
     "Wikipedia (English): Bonaventure",
     "https://en.wikipedia.org/wiki/Bonaventure"
@@ -1743,6 +2391,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Francis of Paola",
+    "http://www.santuariopaola.it/nuovo/"
+   ],
+   [
+    "Vatican News: saints of 2 April",
+    "https://www.vaticannews.va/en/saints/04/02.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Francis of Paula, Saint",
+    "https://www.newadvent.org/cathen/06231a.htm"
+   ],
+   [
     "Wikipedia (English): Francis of Paola",
     "https://en.wikipedia.org/wiki/Francis_of_Paola"
    ]
@@ -1752,7 +2412,7 @@ export const saints = [
   "id": "bridget",
   "name": "St. Bridget of Sweden",
   "italian": "Santa Brigida di Svezia",
-  "dates": "c. 1304–1373",
+  "dates": "c. 1303–1373",
   "feast": "23 July",
   "title": "Mystic, founder of the Bridgettines, patron of Europe",
   "match": [
@@ -1764,7 +2424,7 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Bridget was born around 1304 into a noble Swedish family and married at thirteen to Ulf Gudmarsson, with whom she had eight children, among them St. Catherine of Sweden. She served for a time at the royal court.",
+   "Bridget was born around 1303 into a noble Swedish family and married at thirteen to Ulf Gudmarsson, with whom she had eight children, among them St. Catherine of Sweden. She served for a time at the royal court.",
    "After her husband died, she devoted herself to prayer and recorded the revelations she said she received from Christ. She founded a new religious order, the Order of the Most Holy Saviour, the Bridgettines, with its mother house at Vadstena.",
    "In the Holy Year of 1350 she came to Rome as a pilgrim and stayed for the rest of her life, urging the popes to return from Avignon and serving the poor and pilgrims. She died in Rome on 23 July 1373, after a pilgrimage to the Holy Land, and was canonized in 1391. John Paul II named her a patron of Europe in 1999."
   ],
@@ -1772,6 +2432,18 @@ export const saints = [
    "Her body was taken back to Sweden and rests at Vadstena. In Rome, the Casa di Santa Brigida on Piazza Farnese keeps the rooms where she lived and died, cared for by Bridgettine sisters."
   ],
   "refs": [
+   [
+    "Official site: Casa di Santa Brigida",
+    "http://www.brigidine.org"
+   ],
+   [
+    "Vatican News: saints of 23 July",
+    "https://www.vaticannews.va/en/saints/07/23.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bridget of Sweden, Saint",
+    "https://www.newadvent.org/cathen/02782a.htm"
+   ],
    [
     "Wikipedia (English): Bridget of Sweden",
     "https://en.wikipedia.org/wiki/Bridget_of_Sweden"
@@ -1807,6 +2479,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Santa Francesca Romana",
+    "http://www.sfromana.it/"
+   ],
+   [
+    "Vatican News: saints of 9 March",
+    "https://www.vaticannews.va/en/saints/03/09.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Frances of Rome, Saint",
+    "https://www.newadvent.org/cathen/06205c.htm"
+   ],
+   [
     "Wikipedia (English): Frances of Rome",
     "https://en.wikipedia.org/wiki/Frances_of_Rome"
    ]
@@ -1837,6 +2521,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican: John Paul II, homily for the canonization of Maximilian Maria Kolbe (10 October 1982, Italian)",
+    "https://www.vatican.va/content/john-paul-ii/it/homilies/1982/documents/hf_jp-ii_hom_19821010_canonizzazione-kolbe.html"
+   ],
+   [
+    "Vatican News: saints of 14 August",
+    "https://www.vaticannews.va/en/saints/08/14.html"
+   ],
+   [
     "Wikipedia (English): Maximilian Kolbe",
     "https://en.wikipedia.org/wiki/Maximilian_Kolbe"
    ]
@@ -1866,6 +2558,14 @@ export const saints = [
    "Her body is in the church of the Canossian convent in Schio, where she lived for more than forty years."
   ],
   "refs": [
+   [
+    "Vatican: John Paul II, homily for the canonization of Josephine Bakhita and others (1 October 2000)",
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20001001_canonization.html"
+   ],
+   [
+    "Vatican News: saints of 8 February",
+    "https://www.vaticannews.va/en/saints/02/08.html"
+   ],
    [
     "Wikipedia (English): Josephine Bakhita",
     "https://en.wikipedia.org/wiki/Josephine_Bakhita"
@@ -1901,6 +2601,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican: John Paul II, homily for the canonization of Gianna Beretta Molla and five others (16 May 2004)",
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2004/documents/hf_jp-ii_hom_20040516_canonizations.html"
+   ],
+   [
     "Wikipedia (English): Gianna Beretta Molla",
     "https://en.wikipedia.org/wiki/Gianna_Beretta_Molla"
    ]
@@ -1931,6 +2635,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 1 August",
+    "https://www.vaticannews.va/en/saints/08/01.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Alphonsus Liguori, Saint",
+    "https://www.newadvent.org/cathen/01334a.htm"
+   ],
+   [
     "Wikipedia (English): Alphonsus Liguori",
     "https://en.wikipedia.org/wiki/Alphonsus_Liguori"
    ]
@@ -1960,6 +2672,10 @@ export const saints = [
    "Her body rests in a bronze urn under the high altar of the Sanctuary of St. Gemma in Lucca, in the Passionist monastery. Her heart is kept in Madrid."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 11 April",
+    "https://www.vaticannews.va/en/saints/04/11.html"
+   ],
    [
     "Wikipedia (English): Gemma Galgani",
     "https://en.wikipedia.org/wiki/Gemma_Galgani"
@@ -1992,6 +2708,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Santa Maria di Collemaggio",
+    "http://www.santamariadicollemaggio.it/"
+   ],
+   [
+    "Vatican News: saints of 19 May",
+    "https://www.vaticannews.va/en/saints/05/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Celestine V, Pope Saint",
+    "https://www.newadvent.org/cathen/03479b.htm"
+   ],
+   [
     "Wikipedia (English): Pope Celestine V",
     "https://en.wikipedia.org/wiki/Pope_Celestine_V"
    ]
@@ -2022,6 +2750,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 30 April",
+    "https://www.vaticannews.va/en/saints/04/30.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Pius V, Pope Saint",
+    "https://www.newadvent.org/cathen/12130a.htm"
+   ],
+   [
     "Wikipedia (English): Pope Pius V",
     "https://en.wikipedia.org/wiki/Pope_Pius_V"
    ]
@@ -2051,6 +2787,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of San Clemente",
+    "http://www.basilicasanclemente.com/"
+   ],
+   [
+    "Vatican News: saints of 23 November",
+    "https://www.vaticannews.va/en/saints/11/23.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Clement I, Pope Saint",
+    "https://www.newadvent.org/cathen/04012c.htm"
+   ],
+   [
     "Wikipedia (English): Pope Clement I",
     "https://en.wikipedia.org/wiki/Pope_Clement_I"
    ]
@@ -2060,7 +2808,7 @@ export const saints = [
   "id": "cyril",
   "name": "St. Cyril",
   "italian": "San Cirillo",
-  "dates": "826/827–869",
+  "dates": "827–869",
   "feast": "14 February",
   "title": "Apostle of the Slavs, patron of Europe",
   "match": [
@@ -2080,6 +2828,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 14 February",
+    "https://www.vaticannews.va/en/saints/02/14.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Cyril and Methodius, Saints",
+    "https://www.newadvent.org/cathen/04592a.htm"
+   ],
+   [
     "Wikipedia (English): Saints Cyril and Methodius",
     "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius"
    ],
@@ -2093,7 +2849,7 @@ export const saints = [
   "id": "callixtus",
   "name": "St. Callixtus I",
   "italian": "San Callisto I",
-  "dates": "died c. 222",
+  "dates": "died c. 222/223",
   "feast": "14 October",
   "title": "Pope and martyr",
   "match": [
@@ -2107,12 +2863,20 @@ export const saints = [
   ],
   "history": [
    "Callixtus was a slave in his youth, and his early life was troubled: according to his rival Hippolytus, he lost money entrusted to him and was sentenced to the mines of Sardinia. Freed, he became a deacon under Pope Zephyrinus, who put him in charge of the Christian cemetery on the Appian Way that now bears his name.",
-   "He was elected pope around 217. Hippolytus attacked him for being too lenient in receiving sinners back into the Church, but Callixtus held to mercy. He died around 222, probably killed in a riot in Trastevere, and is honoured as a martyr."
+   "He was elected pope around 217. Hippolytus attacked him for being too lenient in receiving sinners back into the Church, but Callixtus held to mercy. He died around 222 (the Catholic Encyclopedia gives about 223), probably killed in a riot in Trastevere, and is honoured as a martyr."
   ],
   "location": [
    "The Catacombs of St. Callixtus on the Appian Way, with the Crypt of the Popes, were the cemetery he organized. He himself was buried elsewhere, on the Via Aurelia, and his relics now lie under the high altar of Santa Maria in Trastevere."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 14 October",
+    "https://www.vaticannews.va/en/saints/10/14.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Callistus I, Pope",
+    "https://www.newadvent.org/cathen/03183d.htm"
+   ],
    [
     "Wikipedia (English): Pope Callixtus I",
     "https://en.wikipedia.org/wiki/Pope_Callixtus_I"
@@ -2144,6 +2908,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: La Maddalena",
+    "https://www.camilliani.org/chiesa-di-santa-maria-maddalena-cenni-storici/"
+   ],
+   [
+    "Vatican News: saints of 14 July",
+    "https://www.vaticannews.va/en/saints/07/14.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Camillus de Lellis, Saint",
+    "https://www.newadvent.org/cathen/03217b.htm"
+   ],
+   [
     "Wikipedia (English): Camillus de Lellis",
     "https://en.wikipedia.org/wiki/Camillus_de_Lellis"
    ]
@@ -2153,7 +2929,7 @@ export const saints = [
   "id": "joseph-calasanz",
   "name": "St. Joseph Calasanz",
   "italian": "San Giuseppe Calasanzio",
-  "dates": "1557–1648",
+  "dates": "1556/1557–1648",
   "feast": "25 August",
   "title": "Founder of the Piarists and of free schools",
   "match": [
@@ -2165,7 +2941,7 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Joseph Calasanz was born in Aragon, in Spain, in 1557 and ordained a priest in 1583. He came to Rome in 1592, and was struck by the poor children of Trastevere growing up without any schooling.",
+   "Joseph Calasanz was born in Aragon, in Spain, in 1557 (the Catholic Encyclopedia gives 11 September 1556) and ordained a priest in 1583. He came to Rome in 1592, and was struck by the poor children of Trastevere growing up without any schooling.",
    "In 1597 he opened what is often called the first free public school in Europe, in rooms by the church of Santa Dorotea. The work grew into the Order of the Poor Clerics Regular of the Mother of God of the Pious Schools, the Piarists, devoted to teaching. Galileo was among his friends, and he sent teachers to study with him.",
    "In old age he was betrayed by members of his own order, and in 1646 the Piarists were reduced almost to nothing. He died in Rome on 25 August 1648, at ninety, and the order was later restored. He was canonized in 1767, and Pius XII named him patron of Christian schools."
   ],
@@ -2173,6 +2949,18 @@ export const saints = [
    "His body is venerated under the altar of San Pantaleo in Rome, near Piazza Navona, the Piarist church beside the house where he lived and died."
   ],
   "refs": [
+   [
+    "Official site: San Pantaleo",
+    "https://www.turismoroma.it/it/luoghi/chiesa-di-san-pantaleo"
+   ],
+   [
+    "Vatican News: saints of 25 August",
+    "https://www.vaticannews.va/en/saints/08/25.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Joseph Calasanctius, Saint",
+    "https://www.newadvent.org/cathen/08518d.htm"
+   ],
    [
     "Wikipedia (English): Joseph Calasanz",
     "https://en.wikipedia.org/wiki/Joseph_Calasanz"
@@ -2184,7 +2972,7 @@ export const saints = [
   "name": "St. Paul of the Cross",
   "italian": "San Paolo della Croce",
   "dates": "1694–1775",
-  "feast": "19 October",
+  "feast": "19 October (28 April in the calendar before 1969)",
   "title": "Founder of the Passionists",
   "match": [
    "St. Paul of the Cross"
@@ -2203,6 +2991,18 @@ export const saints = [
    "His body lies in a chapel of the Basilica of Saints John and Paul on the Caelian Hill in Rome, the Passionists’ mother house, built over the Roman house venerated as that of the martyrs John and Paul."
   ],
   "refs": [
+   [
+    "Official site: Santi Giovanni e Paolo",
+    "https://www.basilicassgiovanniepaolo.it/"
+   ],
+   [
+    "Vatican News: saints of 19 October",
+    "https://www.vaticannews.va/en/saints/10/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Paul of the Cross, Saint",
+    "https://www.newadvent.org/cathen/11590a.htm"
+   ],
    [
     "Wikipedia (English): Paul of the Cross",
     "https://en.wikipedia.org/wiki/Paul_of_the_Cross"
@@ -2234,6 +3034,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 16 April",
+    "https://www.vaticannews.va/en/saints/04/16.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Benedict Joseph Labre, Saint",
+    "https://www.newadvent.org/cathen/02442a.htm"
+   ],
+   [
     "Wikipedia (English): Benedict Joseph Labre",
     "https://en.wikipedia.org/wiki/Benedict_Joseph_Labre"
    ]
@@ -2262,6 +3070,14 @@ export const saints = [
    "His body rests in Sant’Ignazio in Rome, the church of the Roman College, in the same transept as his fellow Jesuit student Aloysius Gonzaga."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 13 August",
+    "https://www.vaticannews.va/en/saints/08/13.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): John Berchmans, Saint",
+    "https://www.newadvent.org/cathen/08450a.htm"
+   ],
    [
     "Wikipedia (English): John Berchmans",
     "https://en.wikipedia.org/wiki/John_Berchmans"
@@ -2293,6 +3109,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Leopold Mandić",
+    "http://www.leopoldomandic.it/"
+   ],
+   [
+    "Vatican: John Paul II, homily for the canonization of Leopold Mandić (16 October 1983, Italian)",
+    "https://www.vatican.va/content/john-paul-ii/it/homilies/1983/documents/hf_jp-ii_hom_19831016_leopoldo-da-castelnovo.html"
+   ],
+   [
     "Wikipedia (English): Leopold Mandić",
     "https://en.wikipedia.org/wiki/Leopold_Mandi%C4%87"
    ]
@@ -2303,7 +3127,7 @@ export const saints = [
   "name": "St. Giuseppe Moscati",
   "italian": "San Giuseppe Moscati",
   "dates": "1880–1927",
-  "feast": "16 November",
+  "feast": "16 November (12 April in the Roman Martyrology)",
   "title": "Physician and scientist of Naples",
   "match": [
    "St. Giuseppe Moscati"
@@ -2322,6 +3146,14 @@ export const saints = [
    "His body is in a chapel of the church of the Gesù Nuovo in Naples. Next to it are rooms with his consulting room furniture and the votive offerings of the many who pray for healing."
   ],
   "refs": [
+   [
+    "Vatican: John Paul II, homily for the canonization of Giuseppe Moscati (25 October 1987, Italian)",
+    "https://www.vatican.va/content/john-paul-ii/it/homilies/1987/documents/hf_jp-ii_hom_19871025_canonizzaz-moscati.html"
+   ],
+   [
+    "Vatican News: saints of 12 April",
+    "https://www.vaticannews.va/en/saints/04/12.html"
+   ],
    [
     "Wikipedia (English): Giuseppe Moscati",
     "https://en.wikipedia.org/wiki/Giuseppe_Moscati"
@@ -2353,6 +3185,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of Materdomini",
+    "http://www.sangerardo.eu"
+   ],
+   [
+    "Vatican News: saints of 16 October",
+    "https://www.vaticannews.va/en/saints/10/16.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Gerard Majella, Saint",
+    "https://www.newadvent.org/cathen/06467c.htm"
+   ],
+   [
     "Wikipedia (English): Gerard Majella",
     "https://en.wikipedia.org/wiki/Gerard_Majella"
    ]
@@ -2382,6 +3226,10 @@ export const saints = [
    "His tomb is in the Shrine of the Virgin of the Rosary of Pompeii, the basilica he built, beside the painting he brought there."
   ],
   "refs": [
+   [
+    "Vatican: Leo XIV, homily for the canonization of Bartolo Longo and six others (19 October 2025)",
+    "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20251019-canonizzazioni.html"
+   ],
    [
     "Wikipedia (English): Bartolo Longo",
     "https://en.wikipedia.org/wiki/Bartolo_Longo"
@@ -2413,6 +3261,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of St. Gabriel",
+    "http://www.sangabriele.org/"
+   ],
+   [
+    "Vatican News: saints of 27 February",
+    "https://www.vaticannews.va/en/saints/02/27.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Gabriel Possenti, Blessed",
+    "https://www.newadvent.org/cathen/06330c.htm"
+   ],
+   [
     "Wikipedia (English): Gabriel of Our Lady of Sorrows",
     "https://en.wikipedia.org/wiki/Gabriel_of_Our_Lady_of_Sorrows"
    ]
@@ -2422,7 +3282,7 @@ export const saints = [
   "id": "nicholas-tolentino",
   "name": "St. Nicholas of Tolentino",
   "italian": "San Nicola da Tolentino",
-  "dates": "c. 1245–1305",
+  "dates": "c. 1245–1305 (or 1246–1306)",
   "feast": "10 September",
   "title": "Augustinian friar, patron of souls in Purgatory",
   "match": [
@@ -2436,12 +3296,24 @@ export const saints = [
   "history": [
    "Nicholas was born around 1245 at Sant’Angelo in Pontano, in the Marche. Tradition says his parents had prayed for a child at the shrine of St. Nicholas in Bari. He joined the Augustinian friars as a boy.",
    "He spent the last thirty years of his life at Tolentino, preaching, hearing confessions, and visiting the sick and poor. He prayed especially for the dead, and became the patron of the souls in Purgatory. The blessed bread of St. Nicholas, given to the sick, comes from a story that Mary told him to eat bread dipped in water when he was ill.",
-   "He died on 10 September 1305 and was canonized in 1446, the first Augustinian to be declared a saint."
+   "He died on 10 September 1305 (the Catholic Encyclopedia gives 1306) and was canonized in 1446, the first Augustinian to be declared a saint."
   ],
   "location": [
    "His body lies in the Basilica of St. Nicholas in Tolentino, whose Cappellone is covered with 14th-century frescoes of his life. The shrine also keeps relics of his arms."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Nicholas of Tolentino",
+    "http://www.sannicoladatolentino.it/"
+   ],
+   [
+    "Vatican News: saints of 10 September",
+    "https://www.vaticannews.va/en/saints/09/10.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Nicholas of Tolentino, Saint",
+    "https://www.newadvent.org/cathen/11065a.htm"
+   ],
    [
     "Wikipedia (English): Nicholas of Tolentino",
     "https://en.wikipedia.org/wiki/Nicholas_of_Tolentino"
@@ -2473,6 +3345,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of St. Margaret",
+    "https://santamargheritadacortona.com"
+   ],
+   [
+    "Vatican News: saints of 22 February",
+    "https://www.vaticannews.va/en/saints/02/22.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Margaret of Cortona, Saint",
+    "https://www.newadvent.org/cathen/09653b.htm"
+   ],
+   [
     "Wikipedia (English): Margaret of Cortona",
     "https://en.wikipedia.org/wiki/Margaret_of_Cortona"
    ]
@@ -2502,6 +3386,14 @@ export const saints = [
    "Her body lies in the church of San Francesco in Foligno."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 4 January",
+    "https://www.vaticannews.va/en/saints/01/04.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Angela of Foligno, Blessed",
+    "https://www.newadvent.org/cathen/01482a.htm"
+   ],
    [
     "Wikipedia (English): Angela of Foligno",
     "https://en.wikipedia.org/wiki/Angela_of_Foligno"
@@ -2537,6 +3429,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 17 August",
+    "https://www.vaticannews.va/en/saints/08/17.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Clare of Montefalco, Saint",
+    "https://www.newadvent.org/cathen/04006a.htm"
+   ],
+   [
     "Wikipedia (English): Clare of Montefalco",
     "https://en.wikipedia.org/wiki/Clare_of_Montefalco"
    ]
@@ -2567,6 +3467,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 9 July",
+    "https://www.vaticannews.va/en/saints/07/09.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Veronica Giuliani, Saint",
+    "https://www.newadvent.org/cathen/15363a.htm"
+   ],
+   [
     "Wikipedia (English): Veronica Giuliani",
     "https://en.wikipedia.org/wiki/Veronica_Giuliani"
    ]
@@ -2576,8 +3484,8 @@ export const saints = [
   "id": "rose-viterbo",
   "name": "St. Rose of Viterbo",
   "italian": "Santa Rosa da Viterbo",
-  "dates": "c. 1233–1251",
-  "feast": "4 September",
+  "dates": "c. 1233/1235–1251/1252",
+  "feast": "4 September (6 March in the Roman Martyrology)",
   "title": "Franciscan tertiary, patron of Viterbo",
   "match": [
    "St. Rose of Viterbo"
@@ -2589,12 +3497,20 @@ export const saints = [
   ],
   "history": [
    "Rose was born in Viterbo around 1233 into a poor family. After a serious illness as a child she joined the Franciscan Third Order and began preaching in the streets, calling the people to penance and loyalty to the pope at a time when Viterbo was held by the emperor Frederick II.",
-   "She and her family were exiled from the city. She foretold the emperor’s death, which came in December 1250, and returned to Viterbo. She asked to enter a Poor Clare convent there but was refused because she had no dowry. She died young, around 1251, and was canonized in 1457."
+   "She and her family were exiled from the city. She foretold the emperor’s death, which came in December 1250, and returned to Viterbo. She asked to enter a Poor Clare convent there but was refused because she had no dowry. She died young on 6 March, around 1251 (the Catholic Encyclopedia gives 1252). Her cause was opened by Innocent IV and taken up definitively in 1457."
   ],
   "location": [
    "Her body is in the Shrine of St. Rose in Viterbo. Every 3 September the porters of Viterbo carry the Macchina di Santa Rosa, a lighted tower some thirty metres high, through the dark streets of the city to her church."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 6 March",
+    "https://www.vaticannews.va/en/saints/03/06.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Rose of Viterbo, Saint",
+    "https://www.newadvent.org/cathen/13193a.htm"
+   ],
    [
     "Wikipedia (English): Rose of Viterbo",
     "https://en.wikipedia.org/wiki/Rose_of_Viterbo"
@@ -2625,6 +3541,14 @@ export const saints = [
    "Her body is in the church of the Santissima Annunziata di Portoria in Genoa, the church that served the old hospital where she worked."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 15 September",
+    "https://www.vaticannews.va/en/saints/09/15.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Catherine of Genoa, Saint",
+    "https://www.newadvent.org/cathen/03446b.htm"
+   ],
    [
     "Wikipedia (English): Catherine of Genoa",
     "https://en.wikipedia.org/wiki/Catherine_of_Genoa"
@@ -2660,6 +3584,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Corpus Domini",
+    "http://www.santuariocorpusdomini.it"
+   ],
+   [
+    "Vatican News: saints of 9 March",
+    "https://www.vaticannews.va/en/saints/03/09.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Catherine of Bologna, Saint",
+    "https://www.newadvent.org/cathen/03446a.htm"
+   ],
+   [
     "Wikipedia (English): Catherine of Bologna",
     "https://en.wikipedia.org/wiki/Catherine_of_Bologna"
    ],
@@ -2694,6 +3630,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 2 February",
+    "https://www.vaticannews.va/en/saints/02/02.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Catherine de' Ricci, Saint",
+    "https://www.newadvent.org/cathen/03444a.htm"
+   ],
+   [
     "Wikipedia (English): Catherine de’ Ricci",
     "https://en.wikipedia.org/wiki/Catherine_de%27_Ricci"
    ]
@@ -2724,6 +3668,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 25 May",
+    "https://www.vaticannews.va/en/saints/05/25.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Mary Magdalen de' Pazzi, Saint",
+    "https://www.newadvent.org/cathen/09762a.htm"
+   ],
+   [
     "Wikipedia (English): Mary Magdalene de’ Pazzi",
     "https://en.wikipedia.org/wiki/Mary_Magdalene_de%27_Pazzi"
    ]
@@ -2752,6 +3704,14 @@ export const saints = [
    "Her body lies in the church of Sant’Agnese in Montepulciano. Catherine of Siena, who admired her, visited her tomb, and both Sienese and Montepulciano tradition say she took a relic of the foot."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 20 April",
+    "https://www.vaticannews.va/en/saints/04/20.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Agnes of Montepulciano, Saint",
+    "https://www.newadvent.org/cathen/01213c.htm"
+   ],
    [
     "Wikipedia (English): Agnes of Montepulciano",
     "https://en.wikipedia.org/wiki/Agnes_of_Montepulciano"
@@ -2783,6 +3743,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Antoninus, Saint",
+    "https://www.newadvent.org/cathen/01585b.htm"
+   ],
+   [
     "Wikipedia (English): Antoninus of Florence",
     "https://en.wikipedia.org/wiki/Antoninus_of_Florence"
    ]
@@ -2792,7 +3756,7 @@ export const saints = [
   "id": "zita",
   "name": "St. Zita",
   "italian": "Santa Zita",
-  "dates": "c. 1212–1272",
+  "dates": "c. 1212–1272 (or 1271)",
   "feast": "27 April",
   "title": "Domestic servant, patron of Lucca and of servants",
   "match": [
@@ -2805,12 +3769,24 @@ export const saints = [
   ],
   "history": [
    "Zita was born at Monte Sagrati, near Lucca, around 1212 into a poor family. At twelve she went to work as a servant in the house of the Fatinelli, wealthy weavers of Lucca, and stayed with them for the rest of her life.",
-   "She worked hard, prayed, and gave food to the poor, at first mistrusted by the other servants and by her employers, and in the end trusted with the running of the house. A well-known story says that when her master caught her carrying bread out to the poor, the bread in her apron had turned into flowers. She died on 27 April 1272 and was canonized in 1696."
+   "She worked hard, prayed, and gave food to the poor, at first mistrusted by the other servants and by her employers, and in the end trusted with the running of the house. A well-known story says that when her master caught her carrying bread out to the poor, the bread in her apron had turned into flowers. She died on 27 April 1272 (the Catholic Encyclopedia gives 1271) and was canonized in 1696."
   ],
   "location": [
    "Her body, which the shrine presents as incorrupt, lies in a glass case in the Basilica of San Frediano in Lucca. On her feast the people of Lucca bring flowers to the church."
   ],
   "refs": [
+   [
+    "Official site: San Frediano",
+    "https://www.sanfredianolucca.com/"
+   ],
+   [
+    "Vatican News: saints of 27 April",
+    "https://www.vaticannews.va/en/saints/04/27.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Zita, Saint",
+    "https://www.newadvent.org/cathen/15762a.htm"
+   ],
    [
     "Wikipedia (English): Zita",
     "https://en.wikipedia.org/wiki/Zita"
@@ -2841,6 +3817,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Siena",
+    "https://www.newadvent.org/cathen/13779a.htm"
+   ],
+   [
     "Wikipedia (English): Galgano Guidotti",
     "https://en.wikipedia.org/wiki/Galgano_Guidotti"
    ]
@@ -2870,6 +3850,10 @@ export const saints = [
    "Her body is in the church of Sant’Angela Merici in Brescia, the former church of Sant’Afra, where she was buried. Her birthplace, Desenzano, keeps the house where she was born."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Angela Merici, Saint",
+    "https://www.newadvent.org/cathen/01481a.htm"
+   ],
    [
     "Wikipedia (English): Angela Merici",
     "https://en.wikipedia.org/wiki/Angela_Merici"
@@ -2931,6 +3915,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sanctuary of the Consolata",
+    "http://www.laconsolata.org/"
+   ],
+   [
+    "Vatican News: saints of 23 June",
+    "https://www.vaticannews.va/en/saints/06/23.html"
+   ],
+   [
     "Wikipedia (English): Joseph Cafasso",
     "https://en.wikipedia.org/wiki/Joseph_Cafasso"
    ],
@@ -2964,6 +3956,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Cremona Cathedral",
+    "http://www.cattedraledicremona.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Cremona",
+    "https://www.newadvent.org/cathen/04483a.htm"
+   ],
+   [
     "Wikipedia (English): Homobonus",
     "https://en.wikipedia.org/wiki/Homobonus"
    ]
@@ -2992,6 +3992,18 @@ export const saints = [
    "Venice obtained his body from Voghera in 1485, and it rests in the church of San Rocco, beside the Scuola Grande di San Rocco, whose halls Tintoretto covered with paintings."
   ],
   "refs": [
+   [
+    "Official site: San Rocco",
+    "http://www.scuolagrandesanrocco.it/it/edifici/chiesa/edificio-e-storia/cenno-storico.html"
+   ],
+   [
+    "Vatican News: saints of 16 August",
+    "https://www.vaticannews.va/en/saints/08/16.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Roch, Saint",
+    "https://www.newadvent.org/cathen/13100c.htm"
+   ],
    [
     "Wikipedia (English): Saint Roch",
     "https://en.wikipedia.org/wiki/Saint_Roch"
@@ -3023,6 +4035,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Abbey of Passignano",
+    "https://www.badiapassignano.com/"
+   ],
+   [
+    "Official site: Abbey of Vallombrosa",
+    "http://www.vallombrosa.it/"
+   ],
+   [
+    "Vatican News: saints of 12 July",
+    "https://www.vaticannews.va/en/saints/07/12.html"
+   ],
+   [
     "Wikipedia (English): John Gualbert",
     "https://en.wikipedia.org/wiki/John_Gualbert"
    ]
@@ -3032,7 +4056,7 @@ export const saints = [
   "id": "ubald",
   "name": "St. Ubald of Gubbio",
   "italian": "Sant’Ubaldo",
-  "dates": "c. 1084–1160",
+  "dates": "c. 1084–1160 (or 1168)",
   "feast": "16 May",
   "title": "Bishop and patron of Gubbio",
   "match": [
@@ -3045,12 +4069,24 @@ export const saints = [
   ],
   "history": [
    "Ubald Baldassini was born in Gubbio, in Umbria, around 1084, into a noble family. Orphaned young, he was raised by his uncle, the bishop, became a canon of the cathedral, and was ordained around 1114. He reformed the life of the cathedral clergy.",
-   "Around 1129 the people of Gubbio obtained him as their bishop. He was known for his gentleness and patience, and for his courage: tradition says that in 1155 he went out to meet Frederick Barbarossa and persuaded him to spare Gubbio. He died in 1160, after two years of painful illness, and was canonized in 1192."
+   "Around 1129 the people of Gubbio obtained him as their bishop. He was known for his gentleness and patience, and for his courage: tradition says that in 1155 he went out to meet Frederick Barbarossa and persuaded him to spare Gubbio. He died in 1160 (the Catholic Encyclopedia gives Whitsuntide 1168), after two years of painful illness, and was canonized in 1192."
   ],
   "location": [
    "His body is in the Basilica of Sant’Ubaldo on Monte Ingino above Gubbio. Every 15 May, the eve of his feast, the city holds the Corsa dei Ceri, a race in which teams carry three huge wooden pillars topped with statues of saints up the mountain to his basilica."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Ubald",
+    "http://www.basilicasantubaldo.net/"
+   ],
+   [
+    "Vatican News: saints of 16 May",
+    "https://www.vaticannews.va/en/saints/05/16.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Ubaldus, Saint",
+    "https://www.newadvent.org/cathen/15114b.htm"
+   ],
    [
     "Wikipedia (English): Ubald",
     "https://en.wikipedia.org/wiki/Ubald"
@@ -3081,6 +4117,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Abbey of Grottaferrata",
+    "https://www.abbaziasannilo.org"
+   ],
+   [
+    "Vatican News: saints of 26 September",
+    "https://www.vaticannews.va/en/saints/09/26.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Nilus the Younger",
+    "https://www.newadvent.org/cathen/11080a.htm"
+   ],
+   [
     "Wikipedia (English): Nilus the Younger",
     "https://en.wikipedia.org/wiki/Nilus_the_Younger"
    ]
@@ -3109,6 +4157,18 @@ export const saints = [
    "He died in Calabria on 6 October 1101. The Charterhouse of Serra San Bruno, near the place of his death, keeps relics of the saint, and Carthusian monks still live there in silence. A museum lets visitors see how they live."
   ],
   "refs": [
+   [
+    "Official site: Charterhouse of Serra San Bruno",
+    "http://www.certosini.info/"
+   ],
+   [
+    "Vatican News: saints of 6 October",
+    "https://www.vaticannews.va/en/saints/10/06.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bruno, Saint",
+    "https://www.newadvent.org/cathen/03014b.htm"
+   ],
    [
     "Wikipedia (English): Bruno of Cologne",
     "https://en.wikipedia.org/wiki/Bruno_of_Cologne"
@@ -3139,6 +4199,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 25 June",
+    "https://www.vaticannews.va/en/saints/06/25.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): William of Vercelli",
+    "https://www.newadvent.org/cathen/15639b.htm"
+   ],
+   [
     "Wikipedia (English): William of Montevergine",
     "https://en.wikipedia.org/wiki/William_of_Montevergine"
    ]
@@ -3168,6 +4236,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Otranto",
+    "https://www.newadvent.org/cathen/11351c.htm"
+   ],
+   [
     "Wikipedia (English): Martyrs of Otranto",
     "https://en.wikipedia.org/wiki/Martyrs_of_Otranto"
    ]
@@ -3178,7 +4250,7 @@ export const saints = [
   "name": "St. Andrew Corsini",
   "italian": "Sant’Andrea Corsini",
   "dates": "1302–1373/74",
-  "feast": "4 February",
+  "feast": "4 February (Vatican News lists him on 9 January)",
   "title": "Carmelite friar, bishop of Fiesole",
   "match": [
    "St. Andrew Corsini"
@@ -3190,12 +4262,20 @@ export const saints = [
   ],
   "history": [
    "Andrew Corsini was born in Florence on 30 November 1302 into the noble Corsini family. He lived a wild youth until a rebuke from his mother sent him to the church of the Carmine, where he resolved to join the Carmelite friars.",
-   "He studied in Paris and served his order in Florence. In 1349 he was made bishop of Fiesole, against his wishes, and lived in poverty, caring for the poor and making peace between quarrelling families and cities. He died on 6 January 1373 or 1374, and was canonized by Urban VIII in 1629."
+   "He studied in Paris and served his order in Florence. In 1349 he was made bishop of Fiesole, against his wishes, and lived in poverty, caring for the poor and making peace between quarrelling families and cities. He died on 6 January 1373 or 1374 (the Catholic Encyclopedia gives 1373), and was canonized by Urban VIII in 1629."
   ],
   "location": [
    "His body lies in the Corsini Chapel of the Basilica of Santa Maria del Carmine in Florence, the church where he was converted, in the opposite transept from the Brancacci Chapel."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 9 January",
+    "https://www.vaticannews.va/en/saints/01/09.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Andrew Corsini, Saint",
+    "https://www.newadvent.org/cathen/01472d.htm"
+   ],
    [
     "Wikipedia (English): Andrew Corsini",
     "https://en.wikipedia.org/wiki/Andrew_Corsini"
@@ -3206,7 +4286,7 @@ export const saints = [
   "id": "peter-verona",
   "name": "St. Peter of Verona",
   "italian": "San Pietro da Verona, San Pietro Martire",
-  "dates": "1205–1252",
+  "dates": "1205/1206–1252",
   "feast": "6 April (29 April in older calendars)",
   "title": "Dominican preacher and martyr",
   "match": [
@@ -3218,13 +4298,21 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Peter was born in Verona in 1205 into a family that may have sympathized with the Cathar heresy. As a student in Bologna he met St. Dominic and joined the Dominicans. He became a celebrated preacher across northern Italy and was appointed inquisitor in Lombardy.",
+   "Peter was born in Verona in 1205 or 1206 into a family that may have sympathized with the Cathar heresy. As a student in Bologna he met St. Dominic and joined the Dominicans. He became a celebrated preacher across northern Italy and was appointed inquisitor in Lombardy.",
    "On 6 April 1252, on the road from Como to Milan, he was attacked by an assassin hired by heretics and struck on the head with a billhook; tradition says he wrote the first words of the Creed in his own blood as he died. He was canonized eleven months later, in 1253, the fastest canonization in history."
   ],
   "location": [
    "His body lies in the marble Arca of St. Peter Martyr, carved by Giovanni di Balduccio, in the Portinari Chapel of Sant’Eustorgio in Milan, the Dominican church that also keeps the empty tomb of the Magi."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 6 April",
+    "https://www.vaticannews.va/en/saints/04/06.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Peter of Verona, Saint",
+    "https://www.newadvent.org/cathen/11773d.htm"
+   ],
    [
     "Wikipedia (English): Peter of Verona",
     "https://en.wikipedia.org/wiki/Peter_of_Verona"
@@ -3256,6 +4344,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 18 June",
+    "https://www.vaticannews.va/en/saints/06/18.html"
+   ],
+   [
     "Wikipedia (English): Gregorio Barbarigo",
     "https://en.wikipedia.org/wiki/Gregorio_Barbarigo"
    ]
@@ -3284,6 +4376,10 @@ export const saints = [
    "He is buried in Mantua Cathedral and is the city’s patron saint."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Anselm of Lucca (the Younger), Saint",
+    "https://www.newadvent.org/cathen/01550d.htm"
+   ],
    [
     "Wikipedia (English): Anselm of Lucca",
     "https://en.wikipedia.org/wiki/Anselm_of_Lucca"
@@ -3314,6 +4410,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Trani Cathedral",
+    "http://www.cattedraletrani.it/IT/"
+   ],
+   [
     "Wikipedia (English): Nicholas the Pilgrim",
     "https://en.wikipedia.org/wiki/Nicholas_the_Pilgrim"
    ]
@@ -3342,6 +4442,14 @@ export const saints = [
    "When his tomb was opened during the rebuilding of Taranto Cathedral, a small gold cross was found with the body. His relics are in the richly decorated Cappellone di San Cataldo in Taranto Cathedral."
   ],
   "refs": [
+   [
+    "Official site: Taranto Cathedral",
+    "http://www.cattedraletaranto.com/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Taranto",
+    "https://www.newadvent.org/cathen/14450d.htm"
+   ],
    [
     "Wikipedia (English): Cataldus",
     "https://en.wikipedia.org/wiki/Cataldus"
@@ -3372,6 +4480,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 19 February",
+    "https://www.vaticannews.va/en/saints/02/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Conrad of Piacenza, Saint",
+    "https://www.newadvent.org/cathen/04260b.htm"
+   ],
+   [
     "Wikipedia (English): Conrad of Piacenza",
     "https://en.wikipedia.org/wiki/Conrad_of_Piacenza"
    ]
@@ -3401,6 +4517,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 16 August",
+    "https://www.vaticannews.va/en/saints/08/16.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Stephen, Saint (King of Hungary)",
+    "https://www.newadvent.org/cathen/14287a.htm"
+   ],
+   [
     "Wikipedia (English): Stephen I of Hungary",
     "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary"
    ],
@@ -3414,7 +4538,7 @@ export const saints = [
   "id": "zeno",
   "name": "St. Zeno of Verona",
   "italian": "San Zeno",
-  "dates": "c. 300 – 371 or 380",
+  "dates": "4th century; bishop c. 362–371/380",
   "feast": "12 April (21 May in Verona)",
   "title": "Bishop of Verona",
   "match": [
@@ -3434,6 +4558,18 @@ export const saints = [
    "His body lies in the crypt of the Basilica of San Zeno in Verona, one of the great Romanesque churches of northern Italy, with twelfth-century bronze doors and a tall porch. The cathedral of Pistoia is also dedicated to him."
   ],
   "refs": [
+   [
+    "Official site: Basilica of St. Zeno",
+    "https://www.chieseverona.it/en/our-churches/the-basilica-of-san-zeno"
+   ],
+   [
+    "Vatican News: saints of 12 April",
+    "https://www.vaticannews.va/en/saints/04/12.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Zeno, Saint",
+    "https://www.newadvent.org/cathen/15754d.htm"
+   ],
    [
     "Wikipedia (English): Zeno of Verona",
     "https://en.wikipedia.org/wiki/Zeno_of_Verona"
@@ -3464,6 +4600,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Sant’Apollinare in Classe",
+    "http://www.polomusealeemiliaromagna.beniculturali.it/musei/sant-apollinare-in-classe"
+   ],
+   [
+    "Vatican News: saints of 20 July",
+    "https://www.vaticannews.va/en/saints/07/20.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Apollinaris",
+    "https://www.newadvent.org/cathen/01616a.htm"
+   ],
+   [
     "Wikipedia (English): Apollinaris of Ravenna",
     "https://en.wikipedia.org/wiki/Apollinaris_of_Ravenna"
    ]
@@ -3492,6 +4640,14 @@ export const saints = [
    "In Bologna the church of Santi Vitale e Agricola, within the Santo Stefano complex, keeps their memory and their traditional tombs. The great church of San Vitale in Ravenna bears the name of a martyr Vitalis venerated there, whom a separate legend makes the father of Gervasius and Protasius; it is best known for its sixth-century mosaics."
   ],
   "refs": [
+   [
+    "Official site: San Vitale",
+    "https://www.ravennamosaici.it/basilica-di-san-vitale/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Vitalis and Agricola, Saints",
+    "https://www.newadvent.org/cathen/15486b.htm"
+   ],
    [
     "Wikipedia (English): Saints Vitalis and Agricola",
     "https://en.wikipedia.org/wiki/Saints_Vitalis_and_Agricola"
@@ -3526,6 +4682,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Vitalis and Agricola, Saints",
+    "https://www.newadvent.org/cathen/15486b.htm"
+   ],
+   [
     "Wikipedia (English): Saints Vitalis and Agricola",
     "https://en.wikipedia.org/wiki/Saints_Vitalis_and_Agricola"
    ],
@@ -3539,7 +4699,7 @@ export const saints = [
   "id": "zenobius",
   "name": "St. Zenobius",
   "italian": "San Zanobi",
-  "dates": "337 – 417",
+  "dates": "c. 337 – 417 (or 424)",
   "feast": "25 May",
   "title": "First bishop of Florence",
   "match": [
@@ -3551,13 +4711,21 @@ export const saints = [
    "CC BY 3.0"
   ],
   "history": [
-   "Zenobius is honoured as the first bishop of Florence. Born to a noble Florentine family, he became known to St. Ambrose as a preacher, in the later fourth century. Legends of his miracles, especially the raising of dead children, made him one of the city’s best-loved patrons.",
+   "Zenobius is honoured as the first great bishop of Florence; the Catholic Encyclopedia says he succeeded an earlier bishop there. Born to a noble Florentine family, he became known to St. Ambrose as a preacher, in the later fourth century. He died on 25 May, probably in 417 (his biographer Antonius gives 424). Legends of his miracles, especially the raising of dead children, made him one of the city’s best-loved patrons.",
    "He was first buried in the basilica of San Lorenzo. In the ninth century Bishop Andrea moved his body to the cathedral of Santa Reparata, on whose site the present cathedral was built. Tradition says that as the bier passed the Baptistery it touched a dead elm, which burst into leaf in the middle of winter; a column near the Baptistery recalls it."
   ],
   "location": [
    "His relics are in Florence Cathedral, in the central chapel at the far end, inside a bronze shrine by Lorenzo Ghiberti made around 1440, with panels of his miracles."
   ],
   "refs": [
+   [
+    "Official site: Florence Cathedral",
+    "https://www.duomofirenze.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Zenobius, Saint",
+    "https://www.newadvent.org/cathen/15755a.htm"
+   ],
    [
     "Wikipedia (English): Zenobius of Florence",
     "https://en.wikipedia.org/wiki/Zenobius_of_Florence"
@@ -3588,6 +4756,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of San Petronio",
+    "http://www.basilicadisanpetronio.org"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Petronius, Saint",
+    "https://www.newadvent.org/cathen/11782a.htm"
+   ],
+   [
     "Wikipedia (English): Petronius of Bologna",
     "https://en.wikipedia.org/wiki/Petronius_of_Bologna"
    ]
@@ -3617,6 +4793,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Modena Cathedral",
+    "http://www.duomodimodena.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Modena",
+    "https://www.newadvent.org/cathen/10413a.htm"
+   ],
+   [
     "Wikipedia (English): Geminianus",
     "https://en.wikipedia.org/wiki/Geminianus"
    ]
@@ -3644,6 +4828,14 @@ export const saints = [
    "The Romanesque basilica of Sant’Abbondio, outside the old walls of Como, was consecrated by Pope Urban II in 1095. His relics are kept beneath its main altar."
   ],
   "refs": [
+   [
+    "Official site: Basilica of Sant’Abbondio",
+    "http://www.santabbondio.eu"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Abundius",
+    "https://www.newadvent.org/cathen/01075b.htm"
+   ],
    [
     "Wikipedia (English): Abundius",
     "https://en.wikipedia.org/wiki/Abundius"
@@ -3678,6 +4870,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Milan",
+    "https://www.newadvent.org/cathen/10298a.htm"
+   ],
+   [
     "Wikipedia (English): Eustorgius I",
     "https://en.wikipedia.org/wiki/Eustorgius_I"
    ]
@@ -3707,6 +4903,14 @@ export const saints = [
    "Their bodies rest in the Basilica of Sant’Ambrogio in Milan, in the crypt beneath the altar, beside the body of St. Ambrose himself."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 19 June",
+    "https://www.vaticannews.va/en/saints/06/19.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Gervasius and Protasius, Saints",
+    "https://www.newadvent.org/cathen/06537a.htm"
+   ],
    [
     "Wikipedia (English): Gervasius and Protasius",
     "https://en.wikipedia.org/wiki/Gervasius_and_Protasius"
@@ -3738,6 +4942,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of Saints John and Paul",
+    "https://santigiovanniepaolo.it/"
+   ],
+   [
+    "Vatican News: saints of 26 June",
+    "https://www.vaticannews.va/en/saints/06/26.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): John and Paul, Saints",
+    "https://www.newadvent.org/cathen/08443a.htm"
+   ],
+   [
     "Wikipedia (English): John and Paul",
     "https://en.wikipedia.org/wiki/John_and_Paul"
    ]
@@ -3768,6 +4984,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Catacombs of Domitilla",
+    "http://www.domitilla.info/idx.htm?var1=docs/fr01.htm"
+   ],
+   [
+    "Vatican News: saints of 12 May",
+    "https://www.vaticannews.va/en/saints/05/12.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Nereus and Achilleus, Domitilla and Pancratius, Saints",
+    "https://www.newadvent.org/cathen/10751a.htm"
+   ],
+   [
     "Wikipedia (English): Nereus and Achilleus",
     "https://en.wikipedia.org/wiki/Nereus_and_Achilleus"
    ]
@@ -3796,6 +5024,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Vatican News: saints of 9 June",
+    "https://www.vaticannews.va/en/saints/06/09.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Primus and Felician, Saints",
+    "https://www.newadvent.org/cathen/12427a.htm"
+   ],
+   [
     "Wikipedia (English): Primus and Felician",
     "https://en.wikipedia.org/wiki/Primus_and_Felician"
    ],
@@ -3809,7 +5045,7 @@ export const saints = [
   "id": "hermagoras",
   "name": "Sts. Hermagoras and Fortunatus",
   "italian": "Santi Ermagora e Fortunato",
-  "dates": "died c. 305",
+  "dates": "died c. 70 by tradition; probably c. 300",
   "feast": "12 July",
   "title": "First bishop of Aquileia and his deacon",
   "match": [
@@ -3823,13 +5059,21 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Hermagoras is held to be the first bishop of Aquileia. Tradition says St. Mark chose him to lead the young Christian community there and St. Peter consecrated him, and that he and his deacon Fortunatus were beheaded. Historians think he was probably a bishop or lector of the later third or early fourth century, and that the apostolic origin was added later.",
+   "Hermagoras is held to be the first bishop of Aquileia. Tradition says St. Mark chose him to lead the young Christian community there and St. Peter consecrated him, and that he and his deacon Fortunatus were beheaded, around the year 70 according to the tradition reported by the Catholic Encyclopedia. Historians think he was probably a bishop or lector of the later third or early fourth century, and that the apostolic origin was added later.",
    "Their feast, 12 July, is recorded in the Roman Martyrology and in the Church of Aquileia. They are venerated across Friuli, Slovenia and Carinthia, where Hermagoras is known as Mohor."
   ],
   "location": [
    "The Basilica of Aquileia, whose fourth-century mosaic floor is still walked on, has twelfth-century frescoes in its crypt, one of which shows Hermagoras with St. Peter. The basilica of Sant’Eufemia in Grado, the rival patriarchate, also claimed their relics. Udine Cathedral, seat of the archdiocese that succeeded Aquileia, keeps them as patrons."
   ],
   "refs": [
+   [
+    "Official site: Basilica of Aquileia",
+    "https://www.basilicadiaquileia.it/it/basilica"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Aquileia",
+    "https://www.newadvent.org/cathen/01661c.htm"
+   ],
    [
     "Wikipedia (English): Hermagoras of Aquileia",
     "https://en.wikipedia.org/wiki/Hermagoras_of_Aquileia"
@@ -3860,6 +5104,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of St. Justina",
+    "https://www.abbaziasantagiustina.org"
+   ],
+   [
+    "Official site: Piacenza Cathedral",
+    "https://cattedralepiacenza.it/"
+   ],
+   [
     "Wikipedia (English): Justina of Padua",
     "https://en.wikipedia.org/wiki/Justina_of_Padua"
    ]
@@ -3889,6 +5141,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Santa Prassede",
+    "https://santaprassede.wordpress.com/"
+   ],
+   [
+    "Vatican News: saints of 21 July",
+    "https://www.vaticannews.va/en/saints/07/21.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Praxedes and Pudentiana",
+    "https://www.newadvent.org/cathen/12344b.htm"
+   ],
+   [
     "Wikipedia (English): Praxedes",
     "https://en.wikipedia.org/wiki/Praxedes"
    ]
@@ -3917,6 +5181,14 @@ export const saints = [
    "The Basilica of Santa Pudenziana on Via Urbana in Rome stands on the site that tradition identifies as the house of Pudens, where St. Peter is said to have stayed. Its apse mosaic, from around the end of the fourth century, is among the oldest Christian mosaics in Rome."
   ],
   "refs": [
+   [
+    "Official site: Basilica of Santa Pudenziana",
+    "http://www.stpudenziana.org/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Praxedes and Pudentiana",
+    "https://www.newadvent.org/cathen/12344b.htm"
+   ],
    [
     "Wikipedia (English): Pudentiana",
     "https://en.wikipedia.org/wiki/Pudentiana"
@@ -3951,6 +5223,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of Santa Pudenziana",
+    "http://www.stpudenziana.org/"
+   ],
+   [
     "Wikipedia (English): Saint Pudens",
     "https://en.wikipedia.org/wiki/Saint_Pudens"
    ]
@@ -3978,6 +5254,18 @@ export const saints = [
    "In 430 her relics were moved to the Aventine Hill, to the new basilica of Santa Sabina on the site of her house. The church, with its cypress-wood doors carved around 430, was given to St. Dominic in the thirteenth century and is still the Dominicans’ mother house. Her relics lie beneath the altar."
   ],
   "refs": [
+   [
+    "Official site: Basilica of Santa Sabina",
+    "https://basilicasantasabina.it/"
+   ],
+   [
+    "Vatican News: saints of 29 August",
+    "https://www.vaticannews.va/en/saints/08/29.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Sabina, Saint",
+    "https://www.newadvent.org/cathen/13290a.htm"
+   ],
    [
     "Wikipedia (English): Sabina (saint)",
     "https://en.wikipedia.org/wiki/Sabina_(saint)"
@@ -4011,6 +5299,18 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: San Salvatore–Santa Giulia",
+    "http://www.bresciamusei.com/"
+   ],
+   [
+    "Vatican News: saints of 22 May",
+    "https://www.vaticannews.va/en/saints/05/22.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Corsica",
+    "https://www.newadvent.org/cathen/04396b.htm"
+   ],
+   [
     "Wikipedia (English): Julia of Corsica",
     "https://en.wikipedia.org/wiki/Julia_of_Corsica"
    ],
@@ -4043,6 +5343,14 @@ export const saints = [
    "The Basilica of Santa Cristina in Bolsena, on the lake of the same name, is built over her catacomb and tomb. It is also the church of the Miracle of Bolsena of 1263, when the Host bled during the Mass of a doubting priest; the altar of the miracle is there, and the corporal is in Orvieto Cathedral. Toffia, Palermo and Venice also claim relics of her."
   ],
   "refs": [
+   [
+    "Official site: Santa Cristina, Bolsena",
+    "http://www.basilicasantacristina.it"
+   ],
+   [
+    "Vatican News: saints of 24 July",
+    "https://www.vaticannews.va/en/saints/07/24.html"
+   ],
    [
     "Wikipedia (English): Christina of Bolsena",
     "https://en.wikipedia.org/wiki/Christina_of_Bolsena"
@@ -4102,6 +5410,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Mantua",
+    "https://www.newadvent.org/cathen/09611b.htm"
+   ],
+   [
     "Wikipedia (English): Longinus",
     "https://en.wikipedia.org/wiki/Longinus"
    ]
@@ -4131,6 +5443,14 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Anagni Cathedral",
+    "http://www.cattedraledianagni.it"
+   ],
+   [
+    "Vatican News: saints of 19 August",
+    "https://www.vaticannews.va/en/saints/08/19.html"
+   ],
+   [
     "Wikipedia (English): Magnus of Anagni",
     "https://en.wikipedia.org/wiki/Magnus_of_Anagni"
    ]
@@ -4141,7 +5461,7 @@ export const saints = [
   "name": "St. Rufinus of Assisi",
   "italian": "San Rufino",
   "dates": "legendary early bishop",
-  "feast": "",
+  "feast": "11 August in Assisi (30 July in the 1913 Roman Martyrology)",
   "title": "First bishop and patron of Assisi",
   "match": [
    "St. Rufinus"
@@ -4159,6 +5479,14 @@ export const saints = [
    "His remains lie in a Roman sarcophagus under the main altar of the Cathedral of San Rufino in Assisi, the third church built over them. The cathedral also keeps the font where St. Francis and St. Clare were baptized."
   ],
   "refs": [
+   [
+    "Official site: Cathedral of San Rufino",
+    "http://www.diocesiassisi.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Rufinus, Saint",
+    "https://www.newadvent.org/cathen/13221b.htm"
+   ],
    [
     "Wikipedia (English): Rufinus of Assisi",
     "https://en.wikipedia.org/wiki/Rufinus_of_Assisi"
@@ -4188,6 +5516,14 @@ export const saints = [
    "He was buried in the church he had built in Trent for the martyrs of Anaunia, which became Trento Cathedral, the Cattedrale di San Vigilio. The remains of the early Christian basilica can be seen beneath the floor. Santa Maria Maggiore, where the Council of Trent met, is close by."
   ],
   "refs": [
+   [
+    "Official site: Santa Maria Maggiore, Trent",
+    "https://www.comune.trento.it/Aree-tematiche/Turismo/Visitare/Chiese/Basilica-di-Santa-Maria-Maggiore"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Vigilius, Saint",
+    "https://www.newadvent.org/cathen/15426c.htm"
+   ],
    [
     "Wikipedia (English): Vigilius of Trent",
     "https://en.wikipedia.org/wiki/Vigilius_of_Trent"
@@ -4222,6 +5558,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Aosta",
+    "https://www.newadvent.org/cathen/01591c.htm"
+   ],
+   [
     "Wikipedia (English): Ursus of Aosta",
     "https://en.wikipedia.org/wiki/Ursus_of_Aosta"
    ]
@@ -4250,6 +5590,10 @@ export const saints = [
    "His relics were moved from the church of San Lorenzo to the Collegiate of Sant’Orso in Aosta, where some still lie in a gold and silver reliquary. He is the patron of Aosta, whose cathedral keeps a rich treasury."
   ],
   "refs": [
+   [
+    "Official site: Aosta Cathedral",
+    "http://www.cattedraleaosta.it"
+   ],
    [
     "Wikipedia (English): Gratus of Aosta",
     "https://en.wikipedia.org/wiki/Gratus_of_Aosta"
@@ -4308,6 +5652,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Church of Sant’Efisio",
+    "http://www.arcisantefisio.it/cagliari.html"
+   ],
+   [
     "Wikipedia (English): Ephysius",
     "https://en.wikipedia.org/wiki/Ephysius"
    ]
@@ -4337,6 +5685,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Sassari",
+    "https://www.newadvent.org/cathen/13485a.htm"
+   ],
+   [
     "Wikipedia (English): Gavinus",
     "https://en.wikipedia.org/wiki/Gavinus"
    ]
@@ -4347,7 +5699,7 @@ export const saints = [
   "name": "St. Antiochus of Sulcis",
   "italian": "Sant’Antioco",
   "dates": "died c. 127 (tradition)",
-  "feast": "",
+  "feast": "13 December",
   "title": "Martyr of Sulcis",
   "match": [
    "St. Antiochus"
@@ -4375,7 +5727,7 @@ export const saints = [
   "name": "St. Minias",
   "italian": "San Miniato",
   "dates": "died 250",
-  "feast": "",
+  "feast": "25 October",
   "title": "First martyr of Florence",
   "match": [
    "St. Minias"
@@ -4393,6 +5745,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Basilica of San Miniato al Monte",
+    "http://www.sanminiatoalmonte.it/"
+   ],
+   [
     "Wikipedia (English): Minias of Florence",
     "https://en.wikipedia.org/wiki/Minias_of_Florence"
    ]
@@ -4403,7 +5759,7 @@ export const saints = [
   "name": "St. Heliodorus of Altino",
   "italian": "Sant’Eliodoro",
   "dates": "died c. 410",
-  "feast": "",
+  "feast": "3 July",
   "title": "First bishop of Altino",
   "match": [
    "St. Heliodorus"
@@ -4432,7 +5788,7 @@ export const saints = [
   "name": "St. Bernard of Parma",
   "italian": "San Bernardo degli Uberti",
   "dates": "c. 1060 – 1133",
-  "feast": "",
+  "feast": "4 December",
   "title": "Abbot, cardinal and bishop of Parma",
   "match": [
    "St. Bernard of Parma"
@@ -4450,6 +5806,10 @@ export const saints = [
    "He was buried in Parma Cathedral, and his tomb is in the crypt."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Parma",
+    "https://www.newadvent.org/cathen/11505a.htm"
+   ],
    [
     "Wikipedia (English): Bernardo degli Uberti",
     "https://en.wikipedia.org/wiki/Bernardo_degli_Uberti"
@@ -4479,6 +5839,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Padua",
+    "https://www.newadvent.org/cathen/11385b.htm"
+   ],
+   [
     "Wikipedia (English): Daniel of Padua",
     "https://en.wikipedia.org/wiki/Daniel_of_Padua"
    ],
@@ -4493,7 +5857,7 @@ export const saints = [
   "name": "St. Alexander of Bergamo",
   "italian": "Sant’Alessandro",
   "dates": "died c. 303",
-  "feast": "",
+  "feast": "26 August",
   "title": "Martyr, patron of Bergamo",
   "match": [
    "St. Alexander of Bergamo"
@@ -4504,12 +5868,24 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Alexander is the patron saint of Bergamo. He may have been a Roman soldier or a resident of Bergamo who was tortured and killed for refusing to give up his faith; the details are uncertain. Later stories make him a centurion and standard-bearer of the Theban Legion who survived its decimation at Agaunum and was put to death at Bergamo about 303."
+   "Alexander is the patron saint of Bergamo. He may have been a Roman soldier or a resident of Bergamo who was tortured and killed for refusing to give up his faith; the details are uncertain. Later stories make him a centurion and standard-bearer of the Theban Legion who survived its decimation at Agaunum and was put to death at Bergamo about 303 (the Catholic Encyclopedia suggests 287)."
   ],
   "location": [
    "Bergamo Cathedral, in the upper town, is dedicated to him. There was also a basilica of Sant’Alessandro on the site believed to be his place of martyrdom, until the Venetians demolished it in 1561 for military reasons."
   ],
   "refs": [
+   [
+    "Official site: Bergamo Cathedral",
+    "http://cattedraledibergamo.it/"
+   ],
+   [
+    "Vatican News: saints of 26 August",
+    "https://www.vaticannews.va/en/saints/08/26.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Bergamo",
+    "https://www.newadvent.org/cathen/02489c.htm"
+   ],
    [
     "Wikipedia (English): Alexander of Bergamo",
     "https://en.wikipedia.org/wiki/Alexander_of_Bergamo"
@@ -4544,6 +5920,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Official site: Cathedral of San Giusto",
+    "http://www.sangiustomartire.it"
+   ],
+   [
     "Wikipedia (English): Justus of Trieste",
     "https://en.wikipedia.org/wiki/Justus_of_Trieste"
    ]
@@ -4571,6 +5951,10 @@ export const saints = [
    "The cave, called Sveta jama, the Holy Cave, is near the village of Socerb (San Servolo), just across the border in Slovenia, and can be visited at set hours. In the Cathedral of San Giusto in Trieste, the right apse shows Christ Pantocrator flanked by Justus and Servulus."
   ],
   "refs": [
+   [
+    "Official site: Cathedral of San Giusto",
+    "http://www.sangiustomartire.it"
+   ],
    [
     "Wikipedia (Italian): Grotta di San Servolo",
     "https://it.wikipedia.org/wiki/Grotta_di_San_Servolo"
@@ -4609,6 +5993,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Pisa",
+    "https://www.newadvent.org/cathen/12110a.htm"
+   ],
+   [
     "Wikipedia (English): Rainerius",
     "https://en.wikipedia.org/wiki/Rainerius"
    ]
@@ -4636,6 +6024,10 @@ export const saints = [
    "Perugia Cathedral was dedicated from the start to San Lorenzo and Sant’Ercolano. The present building was begun in 1345 and completed in 1490."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Perugia",
+    "https://www.newadvent.org/cathen/11736a.htm"
+   ],
    [
     "Wikipedia (English): Herculanus of Perugia",
     "https://en.wikipedia.org/wiki/Herculanus_of_Perugia"
@@ -4668,6 +6060,14 @@ export const saints = [
    "The first cathedral of Arezzo stood on the Pionta hill over his burial place. The present Arezzo Cathedral is still dedicated to him and to St. Peter, and its high altar is the great fourteenth-century carved Arca di San Donato, though his relics were later moved away. Some were taken to Santa Maria e San Donato on Murano in 1125."
   ],
   "refs": [
+   [
+    "Vatican News: saints of 7 August",
+    "https://www.vaticannews.va/en/saints/08/07.html"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Arezzo",
+    "https://www.newadvent.org/cathen/01702b.htm"
+   ],
    [
     "Wikipedia (English): Donatus of Arezzo",
     "https://en.wikipedia.org/wiki/Donatus_of_Arezzo"
@@ -4730,6 +6130,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Columba of Sens, Saint",
+    "https://www.newadvent.org/cathen/04135b.htm"
+   ],
+   [
     "Wikipedia (English): Columba of Sens",
     "https://en.wikipedia.org/wiki/Columba_of_Sens"
    ],
@@ -4744,7 +6148,7 @@ export const saints = [
   "name": "St. Sigismund",
   "italian": "San Sigismondo",
   "dates": "died 524",
-  "feast": "",
+  "feast": "1 May",
   "title": "King of the Burgundians, martyr",
   "match": [
    "St. Sigismund"
@@ -4806,7 +6210,7 @@ export const saints = [
   "name": "St. Leucius of Brindisi",
   "italian": "San Leucio",
   "dates": "died c. 180 (tradition)",
-  "feast": "",
+  "feast": "11 January",
   "title": "First bishop of Brindisi",
   "match": [
    "St. Leucius"
@@ -4823,6 +6227,10 @@ export const saints = [
    "His relics were kept for a time in a chapel below Trani Cathedral, the underground church of San Leucio, which survives with its faded frescoes beneath the Romanesque cathedral of St. Nicholas the Pilgrim. Brindisi later recovered part of them, and its cathedral keeps an altar in his honour. The sources disagree on the dates of the transfers."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Brindisi",
+    "https://www.newadvent.org/cathen/02787e.htm"
+   ],
    [
     "Wikipedia (English): Leucius of Brindisi",
     "https://en.wikipedia.org/wiki/Leucius_of_Brindisi"
@@ -4857,6 +6265,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Lecce",
+    "https://www.newadvent.org/cathen/09107d.htm"
+   ],
+   [
     "Wikipedia (English): Orontius of Lecce",
     "https://en.wikipedia.org/wiki/Orontius_of_Lecce"
    ]
@@ -4884,6 +6296,10 @@ export const saints = [
    "His relics are in a silver urn in Agrigento Cathedral, which has been dedicated to him since its rebuilding by Bishop Bertaldo di Labro in 1305."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Girgenti",
+    "https://www.newadvent.org/cathen/06570d.htm"
+   ],
    [
     "Wikipedia (English): Gerland of Agrigento",
     "https://en.wikipedia.org/wiki/Gerland_of_Agrigento"
@@ -4913,6 +6329,10 @@ export const saints = [
   ],
   "refs": [
    [
+    "Catholic Encyclopedia (1913): Marsico Nuovo and Potenza",
+    "https://www.newadvent.org/cathen/09719a.htm"
+   ],
+   [
     "Wikipedia (English): Gerard of Potenza",
     "https://en.wikipedia.org/wiki/Gerard_of_Potenza"
    ]
@@ -4934,12 +6354,20 @@ export const saints = [
    "Public domain"
   ],
   "history": [
-   "Pamphilus was born in Abruzzo around the middle of the seventh century, the son of a pagan father who disowned him when he became a Christian. He was elected bishop of Sulmona and Corfinio in 682 and worked to bring the Lombards to the faith. Accused of Arianism by his clergy, he was cleared by Pope Sergius I, who gave him alms for the poor of his diocese. He died at Corfinio around 700."
+   "Pamphilus was born in Abruzzo around the middle of the seventh century, the son of a pagan father who disowned him when he became a Christian. He was elected bishop of Sulmona and Corfinio in 682 and worked to bring the Lombards to the faith. Accused of Arianism by his clergy, he was cleared by Pope Sergius I, who gave him alms for the poor of his diocese. He died at Corfinio around 700 (the Catholic Encyclopedia says about 706)."
   ],
   "location": [
    "His remains are in Sulmona Cathedral, which is dedicated to him, in the Romanesque crypt with its medieval bishop’s chair."
   ],
   "refs": [
+   [
+    "Official site: Sulmona Cathedral",
+    "https://cattedraledisanpanfilo.it/"
+   ],
+   [
+    "Catholic Encyclopedia (1913): Valva and Sulmona, Dioceses of",
+    "https://www.newadvent.org/cathen/15264c.htm"
+   ],
    [
     "Wikipedia (English): Pamphilus of Sulmona",
     "https://en.wikipedia.org/wiki/Pamphilus_of_Sulmona"
@@ -4951,7 +6379,7 @@ export const saints = [
   "name": "St. Fortunatus of Todi",
   "italian": "San Fortunato",
   "dates": "died 537",
-  "feast": "",
+  "feast": "14 October",
   "title": "Bishop and patron of Todi",
   "match": [
    "St. Fortunatus of Todi"
@@ -4968,6 +6396,10 @@ export const saints = [
    "The Franciscan church of San Fortunato in Todi is dedicated to him and holds his relics in the crypt, together with the tomb of the poet Jacopone da Todi."
   ],
   "refs": [
+   [
+    "Catholic Encyclopedia (1913): Todi",
+    "https://www.newadvent.org/cathen/14754a.htm"
+   ],
    [
     "Wikipedia (English): Fortunatus of Todi",
     "https://en.wikipedia.org/wiki/Fortunatus_of_Todi"

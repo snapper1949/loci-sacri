@@ -6,6 +6,7 @@ import { trip } from "./trip.js";
 import { historyEras, historyEvents } from "./history.js";
 import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
+import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
 const listEl = document.querySelector("#list");
@@ -201,6 +202,27 @@ function figureFor(photo, alt, extraClass = "", label = "Photo") {
   return figure;
 }
 
+/** A references list with Catholic sources first, under two small headings. */
+function refLists(refs) {
+  const sorted = catholicFirst(refs);
+  const groups = [["Catholic sources", sorted.filter((r) => catholicRank(r) < 3)], ["Other sources", sorted.filter((r) => catholicRank(r) === 3)]];
+  const nodes = [];
+  for (const [name, list] of groups) {
+    if (!list.length) continue;
+    const h = document.createElement("h4");
+    h.className = "refs-group";
+    h.textContent = name;
+    const ol = document.createElement("ol");
+    for (const [label, href] of list) {
+      const li = document.createElement("li");
+      li.append(externalLink(label, href));
+      ol.append(li);
+    }
+    nodes.push(h, ol);
+  }
+  return nodes;
+}
+
 function referencesSection(place) {
   const refs = referencesFor(place.id);
   if (!refs.length) return null;
@@ -208,15 +230,9 @@ function referencesSection(place) {
   section.className = "refs";
   const heading = document.createElement("h3");
   heading.textContent = "References";
-  const list = document.createElement("ol");
-  for (const [label, href] of refs) {
-    const item = document.createElement("li");
-    item.append(externalLink(label, href));
-    list.append(item);
-  }
   const note = document.createElement("p");
   note.textContent = "Check the shrine’s own site before a visit. Hours and access change.";
-  section.append(heading, list, note);
+  section.append(heading, ...refLists(refs), note);
   return section;
 }
 
@@ -1245,11 +1261,12 @@ function historyCard(event) {
     body.append(label);
     for (const place of linked) body.append(tripCard(place));
   }
-  if (event.refs?.length) {
+  const eventRefs = catholicFirst([...(event.refs || []), ...(historyCatholicRefs[event.id] || [])]);
+  if (eventRefs.length) {
     const refs = document.createElement("p");
     refs.className = "hist-refs";
     refs.append("Sources: ");
-    event.refs.forEach(([name, url], i) => {
+    eventRefs.forEach(([name, url], i) => {
       const a = document.createElement("a");
       a.href = url;
       a.target = "_blank";
@@ -1258,7 +1275,7 @@ function historyCard(event) {
       if (i) refs.append(" · ");
       refs.append(a);
     });
-    if (event.refs.some(([name]) => name.startsWith("Wikipedia"))) refs.append(" (Wikipedia)");
+    if (eventRefs.some(([name]) => name.startsWith("Wikipedia"))) refs.append(" (Wikipedia)");
     body.append(refs);
   }
   box.append(body);
@@ -1452,13 +1469,7 @@ function renderSaintPost(saint) {
     section.className = "refs";
     const heading = document.createElement("h3");
     heading.textContent = "References";
-    const list = document.createElement("ol");
-    for (const [label, href] of saint.refs) {
-      const item = document.createElement("li");
-      item.append(externalLink(label, href));
-      list.append(item);
-    }
-    section.append(heading, list);
+    section.append(heading, ...refLists(saint.refs));
     nodes.push(section);
   }
   detailEl.append(...nodes);
@@ -1880,15 +1891,9 @@ function renderDeep(id) {
     refs.className = "refs deep-refs";
     const rh = document.createElement("h3");
     rh.textContent = "Sources";
-    const ol = document.createElement("ol");
-    for (const [label, href] of page.refs) {
-      const li = document.createElement("li");
-      li.append(externalLink(label, href));
-      ol.append(li);
-    }
     const note = document.createElement("p");
     note.textContent = "Hours and access change, above all around papal celebrations. Check the official site before a visit.";
-    refs.append(rh, ol, note);
+    refs.append(rh, ...refLists([...page.refs, ...(placeCatholicRefs[page.id] || [])]), note);
     body.append(refs);
   }
 

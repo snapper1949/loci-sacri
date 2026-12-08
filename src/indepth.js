@@ -357,7 +357,7 @@ export const inDepth = {
     "kicker": "Why here",
     "title": "Agnes of Montepulciano",
     "paras": [
-     "Agnes (28 January 1268 to 20 April 1317) was born into the Segni family at Gracciano near Montepulciano and entered a community of nuns at nine. She was prioress at Proceno at twenty and in 1306 was called back to lead the community at Montepulciano, which she brought into the Dominican Order. She was known for prayer, visions and making peace between the city’s families. Her body was found incorrupt when moved to the monastery church. Catherine of Siena made a pilgrimage here and called her “our mother, the glorious Agnes”. Benedict XIII canonised her in 1726.",
+     "Agnes (28 January 1268 to 20 April 1317) was born into the Segni family at Gracciano near Montepulciano and entered a community of nuns at nine. She was prioress at Proceno at twenty and in 1306 was called back to lead the community at Montepulciano (the Catholic Encyclopedia dates her foundation there to 1298), which she brought into the Dominican Order. She was known for prayer, visions and making peace between the city’s families. Her body was found incorrupt when moved to the monastery church. Catherine of Siena made a pilgrimage here and called her “our mother, the glorious Agnes”. Benedict XIII canonised her in 1726.",
      "The church was begun in 1306 at Agnes’s wish, outside the walls near the Porta al Prato, and first dedicated to Santa Maria Novella. The Dominican friars enlarged it after 1439, and it was rebuilt to Gregorio Monterchi’s design and reconsecrated in 1700."
     ],
     "facts": [
@@ -2019,7 +2019,7 @@ export const inDepth = {
     "kicker": "Why here",
     "title": "The Medici, the Dominicans and Antoninus",
     "paras": [
-     "San Marco stands where a Vallombrosan monastery stood in the 13th century, later held by Sylvestrine monks. In 1437 Cosimo de’ Medici brought in Dominicans from Fiesole and commissioned Michelozzo to rebuild the convent, and the church was dedicated on the night of Epiphany 1443 in the presence of Pope Eugene IV. Fra Angelico painted the friars’ cells, and Girolamo Savonarola later lived here as prior.",
+     "San Marco stands where a Vallombrosan monastery stood in the 13th century, later held by Sylvestrine monks. In 1437 Cosimo de’ Medici brought in Dominicans from Fiesole and commissioned Michelozzo to rebuild the convent, and the church was dedicated on the night of Epiphany 1443 in the presence of Pope Eugene IV (the Catholic Encyclopedia gives 1441). Fra Angelico painted the friars’ cells, and Girolamo Savonarola later lived here as prior.",
      "Antoninus (Antonio Pierozzi, 1 March 1389 to 2 May 1459) helped found the priory as vicar of his Dominican congregation. He became Archbishop of Florence in 1446, lived by the Dominican rule, and visited every parish on foot. Pope Pius II conducted his funeral, and Pope Adrian VI canonised him on 31 May 1523."
     ],
     "facts": [
@@ -2371,13 +2371,13 @@ export const inDepth = {
     "kicker": "Why here",
     "title": "An Emperor’s Church on the Tiber Island",
     "paras": [
-     "San Bartolomeo stands on the Tiber Island, on the site of the Roman temple of Aesculapius, the god of healing; the island’s long link with care for the sick goes back to it. Emperor Otto III built the church in 998 and dedicated it to his friend St. Adalbert of Prague; when relics of the apostle Bartholomew arrived, the dedication changed.",
+     "San Bartolomeo stands on the Tiber Island, on the site of the Roman temple of Aesculapius, the god of healing; the island’s long link with care for the sick goes back to it. Emperor Otto III built the church around 998 (the Catholic Encyclopedia gives 1001) and dedicated it to his friend St. Adalbert of Prague; when relics of the apostle Bartholomew arrived, the dedication changed.",
      "How the relics came is told differently. The English account says that Otto II gave part of them to Rome in 983, sent from Benevento, which had received them from Lipari in 838. The Italian account says they had reached Benevento from Armenia in 809 and that Otto took them after besieging the city, and notes that scholars are divided over which relics actually came to Rome and whether Otto II or Otto III obtained them. The church was renovated in 1113 and 1180, damaged by a flood in 1557, and given its Baroque façade in 1624 to designs by Orazio Torriani."
     ],
     "facts": [
      [
       "Founded",
-      "998, by Otto III"
+      "998 or 1001, by Otto III"
      ],
      [
       "Façade",
@@ -4940,13 +4940,13 @@ export const inDepth = {
     "kicker": "822–1830",
     "title": "Paschal I, the Tomb of 1599, and the Nuns",
     "paras": [
-     "In 822 Pope Paschal I, who, the story goes, saw Cecilia in a dream revealing her grave, rebuilt the church as a basilica and brought her body here from the Catacombs of St. Callixtus. Paschal II added the bell tower, still slightly leaning, and the portico in the twelfth century. Late in the thirteenth century Pietro Cavallini painted the Last Judgement and Arnolfo di Cambio built the altar canopy.",
+     "In 821 or 822 Pope Paschal I, who, the story goes, saw Cecilia in a dream revealing her grave, rebuilt the church as a basilica and brought her body here from the Catacombs of St. Callixtus. Paschal II added the bell tower, still slightly leaning, and the portico in the twelfth century. Late in the thirteenth century Pietro Cavallini painted the Last Judgement and Arnolfo di Cambio built the altar canopy.",
      "In 1599, during works by Cardinal Paolo Emilio Sfondrati, her marble tomb was opened, and in a cypress coffin her body was found, witnesses reported, almost whole, dressed in white, with the wounds on her neck. Pope Clement VIII came to see. Since 1527 Benedictine nuns have lived beside the church and cared for it. Its look today comes from the eighteenth century, when Cardinal Francesco Acquaviva had Ferdinando Fuga build the gateway and courtyard; in 1830 the columns were enclosed in brick piers."
     ],
     "facts": [
      [
       "Rebuilt",
-      "822, Paschal I"
+      "821/822, Paschal I"
      ],
      [
       "Tomb opened",
@@ -13145,13 +13145,13 @@ export const inDepth = {
     "kicker": "Why here",
     "title": "The Mother Who Prayed",
     "paras": [
-     "St. Monica (c. 332–387) was born in North Africa, probably at Thagaste, and married the pagan Patricius. Her son Augustine drifted from the faith and became a Manichaean; she wept and prayed for him for years, and a bishop consoled her: “the child of those tears shall never perish.” She followed him to Rome and then to Milan, where through St. Ambrose he was converted and baptized. Augustine wrote of her in his Confessions.",
+     "St. Monica (c. 332/333–387) was born in North Africa, probably at Thagaste, and married the pagan Patricius. Her son Augustine drifted from the faith and became a Manichaean; she wept and prayed for him for years, and a bishop consoled her: “the child of those tears shall never perish.” She followed him to Rome and then to Milan, where through St. Ambrose he was converted and baptized. Augustine wrote of her in his Confessions.",
      "On their way home to Africa, Monica died at Ostia in 387 and was buried there. On 11 April 1424 her body was brought from Santa Aurea at Ostia to this church of the Augustinian friars, dedicated to her son."
     ],
     "facts": [
      [
       "Monica",
-      "c. 332–387"
+      "c. 332/333–387"
      ],
      [
       "Brought here",
@@ -20038,7 +20038,7 @@ export const inDepth = {
     "title": "Sixtus V and the Passionists",
     "paras": [
      "The stairs once led to a corridor of the old Lateran Palace of the popes. When Pope Sixtus V demolished the ruined palace, he had Domenico Fontana build a new home for the stairs in 1589, in front of the Sancta Sanctorum. The steps were laid starting from the top, so that no workman’s foot would touch them, only the knees of those who prayed.",
-     "In 1724 the marble, worn hollow by pilgrims, was covered with walnut boards; sources differ on whether the order came from Innocent XIII or Benedict XIII. After a restoration the bare marble was uncovered from April to July 2019, and pilgrims climbed it for the first time in almost three hundred years. Since 1854, by the will of Pius IX, the Passionist Fathers have kept the sanctuary, to keep alive the memory of the Lord’s Passion."
+     "In 1724 the marble, worn hollow by pilgrims, was covered with walnut boards; sources differ on whether the order came from Innocent XIII or Benedict XIII. After a restoration the bare marble was uncovered from April to July 2019, and pilgrims climbed it for the first time in almost three hundred years. Since 1853 or 1854 (sources differ), by the will of Pius IX, the Passionist Fathers have kept the sanctuary, to keep alive the memory of the Lord’s Passion."
     ],
     "facts": [
      [
@@ -20051,7 +20051,7 @@ export const inDepth = {
      ],
      [
       "Custodians",
-      "Passionists, since 1854"
+      "Passionists, since 1853/1854"
      ]
     ]
    },
@@ -25135,7 +25135,7 @@ export const inDepth = {
     "title": "An Irish Bishop and a Lucchese Servant",
     "paras": [
      "The Basilica of San Frediano stands on the site of a church of St. Vincent built in the 6th century by Fridianus, an Irish bishop of Lucca, who was buried there. The church passed to the Augustinian canons, whose order was recognised by Pope Paschal II in 1104, and the present Romanesque building dates from 1112 to 1147.",
-     "Zita (c. 1212 to 27 April 1272) went into service with the Fatinelli family of Lucca at the age of twelve and stayed with them for the rest of her life. She is the patron saint of maids and domestic servants. Her body was exhumed in 1580 and found incorrupt, and she was canonised in 1696."
+     "Zita (c. 1212 to 27 April 1272; the Catholic Encyclopedia gives 1271) went into service with the Fatinelli family of Lucca at the age of twelve and stayed with them for the rest of her life. She is the patron saint of maids and domestic servants. Her body was exhumed in 1580 and found incorrupt, and she was canonised in 1696."
     ],
     "facts": [
      [
@@ -25144,7 +25144,7 @@ export const inDepth = {
      ],
      [
       "St. Zita",
-      "c. 1212 – 27 April 1272"
+      "c. 1212 – 27 April 1272 (or 1271)"
      ],
      [
       "Canonised",

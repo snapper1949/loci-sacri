@@ -591,7 +591,7 @@ export const morePlaces = [
     summary: "The Byzantine monastery at the gates of Rome, and the tomb of Nilus.",
     where: "In Grottaferrata, in the Castelli Romani. The liturgy is Byzantine, in union with Rome. The museum holds Greek manuscripts.",
     account: [
-      "Nilus of Rossano, a Greek monk from Calabria, died here in 1004 as the abbey was being founded. It has remained an Italo-Greek monastery, celebrating the Byzantine rite in communion with the pope, which makes it a rare living piece of the Greek Christian south inside Lazio.",
+      "Nilus of Rossano, a Greek monk from Calabria, died in 1004 as the abbey was being founded (the Catholic Encyclopedia gives 26 December 1005). It has remained an Italo-Greek monastery, celebrating the Byzantine rite in communion with the pope, which makes it a rare living piece of the Greek Christian south inside Lazio.",
       "Nilus is buried in the abbey. The fortress walls around the monastery are later, from the days when an abbey this close to Rome needed them. The visit is tomb, rite, and library at once.",
     ],
   },
@@ -1052,7 +1052,7 @@ export const morePlaces = [
     summary: "Zita, the servant-saint, in a glass tomb near Lucca’s golden mosaic.",
     where: "In the north of Lucca’s old center. The body is in a side chapel. The facade mosaic of the Ascension is the landmark.",
     account: [
-      "Zita spent her life as a household servant in Lucca and died in 1272. The city kept her body, which the shrine presents as incorrupt, and she became the patron of servants and of Lucca’s domestic memory. She lies in San Frediano, the basilica with the great mosaic on the front.",
+      "Zita spent her life as a household servant in Lucca and died in 1272 (the Catholic Encyclopedia gives 1271). The city kept her body, which the shrine presents as incorrupt, and she became the patron of servants and of Lucca’s domestic memory. She lies in San Frediano, the basilica with the great mosaic on the front.",
       "Lucca’s other sacred celebrity is the Volto Santo, in the cathedral. Zita is the citizen. The two shrines are a short walk apart, and they are not the same kind of devotion: a miraculous image on one side of town, a servant’s body on the other.",
     ],
   },

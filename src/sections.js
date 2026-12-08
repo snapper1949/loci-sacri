@@ -469,7 +469,7 @@ export const sections = {
    "The golden basilica of St. Mark the Evangelist, built to hold his body, stolen from Alexandria in 828. For a thousand years it was the chapel of the Doge and the soul of the Venetian Republic. Since 1807 it has been the cathedral of Venice."
   ],
   "history": [
-   "In 828 two Venetian merchants took a body they identified as Mark’s from his tomb in Alexandria and brought it home. The city’s story says they hid it under pork so Muslim customs officers would not look. A first church was finished in 832, rebuilt after a fire in 976, and the present church was consecrated in 1094. Venetian legend says that during the works the body was lost and then revealed again, on 25 June 1094, when a pillar opened.",
+   "In 828 (829 in the Catholic Encyclopedia) two Venetian merchants took a body they identified as Mark’s from his tomb in Alexandria and brought it home. The city’s story says they hid it under pork so Muslim customs officers would not look. A first church was finished in 832, rebuilt after a fire in 976, and the present church was consecrated in 1094. Venetian legend says that during the works the body was lost and then revealed again, on 25 June 1094, when a pillar opened.",
    "The church was the Doge’s chapel, where Venice’s state ceremonies took place, while the bishop’s cathedral was San Pietro di Castello. When Napoleon ended the Republic, the patriarch’s seat was moved here in 1807."
   ],
   "relics": [
@@ -550,8 +550,8 @@ export const sections = {
    "Turin Cathedral, where the Shroud of Turin is kept: a linen sheet bearing the faint image of a crucified man. It is shown only on rare occasions."
   ],
   "history": [
-   "The cathedral, dedicated to St. John the Baptist, was built from 1491 to 1498 and is the only Renaissance church in Turin. The Shroud first appears in records at Lirey, in France, in the 1350s. The House of Savoy acquired it in 1453 and kept it at Chambéry, where a fire in 1532 scorched it. Poor Clare nuns sewed patches over the holes.",
-   "In 1578 Duke Emmanuel Philibert brought it to Turin, partly to spare St. Charles Borromeo a long walk over the Alps to venerate it. Guarino Guarini built the domed chapel to house it from 1668. In 1983 the last king of Italy, Umberto II, left the Shroud to the pope, and the archbishop of Turin is its custodian."
+   "The cathedral, dedicated to St. John the Baptist, was built from 1491 to 1498 (1492 to 1498 in the Catholic Encyclopedia) and is the only Renaissance church in Turin. The Shroud first appears in records at Lirey, in France, in the 1350s. The House of Savoy acquired it in 1453 and kept it at Chambéry, where a fire in 1532 scorched it. Poor Clare nuns sewed patches over the holes.",
+   "In 1578 Duke Emmanuel Philibert brought it to Turin, partly to spare St. Charles Borromeo a long walk over the Alps to venerate it. Guarino Guarini built the domed chapel to house it from 1668; the Catholic Encyclopedia dates its completion to 1694. In 1983 the last king of Italy, Umberto II, left the Shroud to the pope, and the archbishop of Turin is its custodian."
   ],
   "relics": [
    "The Shroud lies flat in a sealed, climate-controlled case in a chapel on the left side of the nave, under the royal gallery. Visitors see the case, not the cloth, except during public expositions.",
@@ -774,7 +774,7 @@ export const sections = {
    "The great Norman cathedral on the hill above Palermo. Its walls are covered in gold mosaic, telling the whole Bible, from Creation to the Apostles."
   ],
   "history": [
-   "King William II founded the cathedral and a Benedictine abbey here in 1174. It was a royal church and a political statement, rising above the city of the archbishop of Palermo. In 1183 the pope made Monreale an archdiocese.",
+   "King William II founded the cathedral and a Benedictine abbey here; the foundation is usually dated 1174, while the Catholic Encyclopedia gives 1167. It was a royal church and a political statement, rising above the city of the archbishop of Palermo. In 1183 the pope made Monreale an archdiocese.",
    "The building and its mosaics were finished in barely fifteen years, so the whole interior speaks with one voice. In 2015 it was listed with the other Arab-Norman monuments of Palermo as a UNESCO World Heritage Site."
   ],
   "relics": [
@@ -1242,7 +1242,7 @@ export const sections = {
    "The Byzantine monastery at the gates of Rome, and the tomb of Nilus."
   ],
   "history": [
-   "Nilus of Rossano, a Greek monk from Calabria, died here in 1004 as the abbey was being founded. It has remained an Italo-Greek monastery, celebrating the Byzantine rite in communion with the pope, which makes it a rare living piece of the Greek Christian south inside Lazio.",
+   "Nilus of Rossano, a Greek monk from Calabria, died in 1004 as the abbey was being founded (the Catholic Encyclopedia gives 26 December 1005). It has remained an Italo-Greek monastery, celebrating the Byzantine rite in communion with the pope, which makes it a rare living piece of the Greek Christian south inside Lazio.",
    "The fortress walls around the monastery are later, from the days when an abbey this close to Rome needed them."
   ],
   "relics": [
@@ -1544,7 +1544,7 @@ export const sections = {
    "Lucca’s other sacred celebrity is the Volto Santo, in the cathedral. Zita is the citizen."
   ],
   "relics": [
-   "Zita spent her life as a household servant in Lucca and died in 1272. The city kept her body, which the shrine presents as incorrupt, and she became the patron of servants and of Lucca’s domestic memory. She lies in San Frediano, the basilica with the great mosaic on the front."
+   "Zita spent her life as a household servant in Lucca and died in 1272 (the Catholic Encyclopedia gives 1271). The city kept her body, which the shrine presents as incorrupt, and she became the patron of servants and of Lucca’s domestic memory. She lies in San Frediano, the basilica with the great mosaic on the front."
   ],
   "art": [],
   "visit": [

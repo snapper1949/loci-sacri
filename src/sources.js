@@ -1,3 +1,4 @@
+import { placeCatholicRefs, catholicFirst } from "./catholic-refs.js";
 /**
  * Photo and reference data for each place, keyed by place id.
  *
@@ -551,12 +552,13 @@ export function commonsPhoto(m, width = 960) {
 export function referencesFor(id) {
   const m = media[id];
   const refs = [];
+  const site = m?.[5];
   if (m) {
-    const [, , , itTitle, enTitle, site] = m;
+    const [, , , itTitle, enTitle] = m;
     if (site) refs.push(["Official website", site]);
     if (enTitle) refs.push([`Wikipedia (English): ${enTitle}`, wiki("en", enTitle)]);
     if (itTitle) refs.push([`Wikipedia (Italian): ${itTitle}`, wiki("it", itTitle)]);
   }
   for (const ref of extraRefs[id] || []) refs.push(ref);
-  return refs;
+  return catholicFirst([...(site ? [refs.shift()] : []), ...(placeCatholicRefs[id] || []), ...refs]);
 }

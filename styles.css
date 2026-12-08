@@ -436,6 +436,18 @@ button { cursor: pointer; }
   padding-left: 20px;
 }
 
+.refs .refs-group {
+  margin: 10px 0 2px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.refs h3 + .refs-group {
+  margin-top: 4px;
+}
+
 .refs li {
   margin: 4px 0;
   overflow-wrap: anywhere;
