@@ -1921,7 +1921,7 @@ function openDeep(id, { updateHash = true } = {}) {
   requestAnimationFrame(() => {
     if (!deepMap) return;
     deepMap.invalidateSize();
-    if (deepMap.walkBounds?.length) deepMap.fitBounds(deepMap.walkBounds, { padding: [24, 24] });
+    if (deepMap.walkBounds?.length) deepMap.fitBounds(deepMap.walkBounds, { padding: [48, 48], maxZoom: 19 });
   });
   document.title = `${byId.get(id).name} in depth — Loci Sacri`;
   if (updateHash && location.hash !== `#indepth-${id}`) history.pushState(null, "", `#indepth-${id}`);
