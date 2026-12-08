@@ -3630,6 +3630,103 @@ export const inDepth = {
    ]
   ]
  },
+ "catherine-bologna": {
+  "id": "catherine-bologna",
+  "title": "Corpus Domini, Bologna",
+  "intro": "A pilgrim’s visit to the Poor Clare church in Bologna where St. Catherine of Bologna sits incorrupt in her chapel.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Catherine of Bologna",
+    "paras": [
+     "Caterina de’ Vigri was born on 8 September 1413. She lived most of her life, from 1431 to 1456, in the Poor Clare convent of Corpus Domini at Ferrara, where she was mistress of novices; she reported visions of Christ, Our Lady and the saints, and wrote, taught and painted. Her best-known work is the Seven Spiritual Weapons Necessary for Spiritual Warfare.",
+     "In 1455 the Franciscans and the rulers of Bologna asked her to become abbess of a new convent of Corpus Domini in Bologna. She left Ferrara in July 1456 with twelve sisters and was abbess there until her death on 9 March 1463. She is the patron saint of artists and was canonised in 1712 by Pope Clement XI."
+    ],
+    "facts": [
+     [
+      "Born",
+      "8 September 1413"
+     ],
+     [
+      "Died",
+      "9 March 1463"
+     ],
+     [
+      "Canonised",
+      "1712"
+     ],
+     [
+      "Feast",
+      "9 March"
+     ]
+    ],
+    "photo": [
+     "Santuario del Corpus Domini detto della Santa.jpg",
+     "Una tantum",
+     "CC BY-SA 3.0",
+     "The Sanctuary of Corpus Domini"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Poor Clare artist and mystic who founded this convent."
+    }
+   },
+   {
+    "id": "body",
+    "kicker": "Chapel",
+    "title": "The Saint Seated in Her Chapel",
+    "paras": [
+     "Catherine was buried in the convent graveyard, but after eighteen days a sweet smell came from the grave and her body was found incorrupt. It was later moved to a chapel, where it is still shown, dressed in her habit and seated upright behind glass."
+    ],
+    "photo": [
+     "Altare Maggiore e Presbiterio, Santuario del Corpus Domini (Bologna).jpg",
+     "Nicola Quirico",
+     "CC BY-SA 4.0",
+     "The high altar of Corpus Domini"
+    ],
+    "where": "In the chapel of the Saint.",
+    "see": "St. Catherine seated upright in her habit behind glass.",
+    "pray": {
+     "note": "Before St. Catherine.",
+     "title": "Ephesians 6:11 (Douay-Rheims)",
+     "lines": [
+      "Put you on the armour of God, that you may be able to stand against the deceits of the devil."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Ephesians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ephesians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the church of Corpus Domini and the chapel of the Saint."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Sanctuary of Corpus Domini is in central Bologna. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catherine of Bologna",
+    "https://en.wikipedia.org/wiki/Catherine_of_Bologna"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "catherine-rome": {
   "id": "catherine-rome",
   "title": "Santa Maria sopra Minerva",
@@ -5466,6 +5563,119 @@ export const inDepth = {
    ]
   ]
  },
+ "dominic": {
+  "id": "dominic",
+  "title": "The Basilica of St. Dominic",
+  "intro": "A pilgrim’s visit to the church in Bologna where St. Dominic died and lies in the Arca carved by Nicola Pisano and the young Michelangelo.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Where St. Dominic Died",
+    "paras": [
+     "St. Dominic arrived in Bologna in January 1218 and saw the importance of the university city for his preaching mission. In 1219 the friars moved to the small church of San Nicolò of the Vineyards on the edge of the city. Dominic settled there, held the first two General Chapters of the Order of Preachers there in 1220 and 1221, and died there on 6 August 1221. He was buried behind the altar.",
+     "After his death the church was enlarged into the Basilica of San Domenico, which became the model for Dominican churches around the world; Pope Innocent IV consecrated it on 17 October 1251. It was remodelled in Baroque style in 1728–1732 by Carlo Francesco Dotti."
+    ],
+    "facts": [
+     [
+      "Dominic died",
+      "6 August 1221"
+     ],
+     [
+      "Consecrated",
+      "17 October 1251"
+     ]
+    ],
+    "photo": [
+     "Bologna Basilica patriarcale di San Domenico Esterno Facciata 1.jpg",
+     "Zairon",
+     "CC BY-SA 4.0",
+     "The Basilica of San Domenico"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church where the founder of the Dominicans died and is buried."
+    }
+   },
+   {
+    "id": "arca",
+    "kicker": "Shrine",
+    "title": "The Arca of St. Dominic",
+    "paras": [
+     "In 1233 the saint’s remains were moved to a simple marble sarcophagus in the aisle, but the crowds of pilgrims hid it from view, and a new shrine was designed by Nicola Pisano in 1264. In 1267 the body was laid in it, carved with the main scenes of his life. Work on the Arca went on for almost five centuries: Arnolfo di Cambio worked on it, Niccolò dell’Arca added the canopy in the fifteenth century, and the young Michelangelo carved figures for it."
+    ],
+    "facts": [
+     [
+      "Designed",
+      "1264, Nicola Pisano"
+     ],
+     [
+      "Body placed",
+      "1267"
+     ]
+    ],
+    "photo": [
+     "Shrine of Saint Dominic,.JPG",
+     "James Steakley",
+     "CC BY-SA 3.0",
+     "The Arca of St. Dominic"
+    ],
+    "where": "In the church.",
+    "see": "A white marble tomb carved with the life of the saint, under a sculpted canopy.",
+    "look": [
+     "Nicola Pisano’s scenes of Dominic’s life.",
+     "The figures by the young Michelangelo."
+    ],
+    "pray": {
+     "note": "At the tomb of St. Dominic.",
+     "title": "Romans 10:15 (Douay-Rheims)",
+     "lines": [
+      "And how shall they preach unless they be sent, as it is written: How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things!"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Romans",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Romans"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Across the piazza and in to the Arca of St. Dominic."
+    }
+   },
+   {
+    "id": "treasures",
+    "kicker": "Interior",
+    "title": "Other Treasures",
+    "paras": [
+     "The church holds works by Guido Reni, Guercino and Filippino Lippi, and the crucifix by Giunta Pisano first shown to the faithful at the consecration of 1251. A Gothic reliquary of St. Louis IX of France, by an unknown French goldsmith of the late thirteenth century, is kept here. The young Mozart played the organ in one chapel in 1769, while studying with Padre Giovanni Battista Martini."
+    ],
+    "where": "In the church.",
+    "see": "A Baroque nave with chapels full of paintings."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The square in front of the church is still paved with pebbles as in the Middle Ages; the faithful once gathered there to hear sermons, and it was also the original cemetery. On its column stands a bronze statue of St. Dominic of 1627. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Domenico, Bologna",
+    "https://en.wikipedia.org/wiki/San_Domenico,_Bologna"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "domitilla": {
   "id": "domitilla",
   "title": "Catacombs of Domitilla",
@@ -5969,6 +6179,109 @@ export const inDepth = {
    [
     "Wikipedia (English): Sant'Eustorgio",
     "https://en.wikipedia.org/wiki/Sant%27Eustorgio"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "fidenza-duomo": {
+  "id": "fidenza-duomo",
+  "title": "Fidenza Cathedral",
+  "intro": "A pilgrim’s visit to the Via Francigena cathedral of St. Domninus, with Antelami’s sculptures and St. Peter pointing to Rome.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Domninus on the Via Francigena",
+    "paras": [
+     "Fidenza Cathedral is dedicated to St. Domninus (San Donnino), martyred by order of the Emperor Maximian in 304; until 1927 the town itself was called Borgo San Donnino. The cathedral was begun in the twelfth century, the saint’s relics were brought here in 1207, and the church survived the sack of the town in 1268. Fidenza was a stage on the Via Francigena, the pilgrims’ road to Rome."
+    ],
+    "facts": [
+     [
+      "Martyr",
+      "St. Domninus, 304"
+     ],
+     [
+      "Relics brought",
+      "1207"
+     ]
+    ],
+    "photo": [
+     "Facciata Duomo Fidenza.jpg",
+     "Maxperot",
+     "CC BY-SA 3.0",
+     "The façade of Fidenza Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A pilgrim-road cathedral built for the relics of a Roman martyr."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "A Stone Book for Pilgrims",
+    "paras": [
+     "The upper façade is unfinished, but the lower part, with three doors between two towers, is a fine work of Romanesque sculpture. At the central door Benedetto Antelami carved the prophets David and Ezekiel, and reliefs tell the life and miracles of St. Domninus, once chamberlain to Maximian. A statue of St. Peter famously points the way towards Rome. The carvings, from the glory of Christ to legends and fantastic beasts, were made as a book of the faith for pilgrims of every language, including those who could not read."
+    ],
+    "facts": [
+     [
+      "Sculptor",
+      "Benedetto Antelami"
+     ]
+    ],
+    "where": "In front of the cathedral.",
+    "see": "A brick front with sculpted doors between two towers.",
+    "look": [
+     "St. Peter pointing towards Rome.",
+     "Antelami’s David and Ezekiel.",
+     "The story of St. Domninus."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Along the façade, then down to the crypt of St. Domninus."
+    }
+   },
+   {
+    "id": "crypt",
+    "kicker": "Crypt",
+    "title": "The Relics of St. Domninus",
+    "paras": [
+     "Two stairs at the ends of the raised altar lead down to the crypt, where the relics of the saint are shown in an urn. The plain, well-proportioned interior has an altarpiece of the Purification of Mary by Andrea Mainardi, painted around 1600."
+    ],
+    "where": "In the crypt under the altar.",
+    "see": "The urn of the saint in the crypt.",
+    "pray": {
+     "note": "At the relics of St. Domninus.",
+     "title": "Apocalypse 2:10, part (Douay-Rheims)",
+     "lines": [
+      "Be thou faithful until death: and I will give thee the crown of life."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in the centre of Fidenza. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Fidenza Cathedral",
+    "https://en.wikipedia.org/wiki/Fidenza_Cathedral"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -9712,6 +10025,113 @@ export const inDepth = {
    ]
   ]
  },
+ "madonna-san-luca": {
+  "id": "madonna-san-luca",
+  "title": "The Madonna of San Luca",
+  "intro": "A pilgrim’s guide to Bologna’s hilltop shrine of Our Lady and the 666-arch portico that climbs to it.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Icon on the Hill",
+    "paras": [
+     "The Sanctuary of the Madonna of San Luca stands on the wooded Colle della Guardia, about 300 metres above the city. Tradition says that in the twelfth century a pilgrim from the Byzantine Empire brought to Bologna an icon of the Virgin from the church of Holy Wisdom in Constantinople. In 1160 Bishop Gerardo Grassi entrusted it to a small hermitage on the hill kept by two holy women, Azzolina and Beatrice Guezi. A church was begun in 1193, and Dominicans served the shrine from 1294 until the Napoleonic suppression of 1799.",
+     "The present centrally planned church was built from 1723 to designs by Carlo Francesco Dotti. Each year the icon is carried in procession between the sanctuary and the cathedral in the city."
+    ],
+    "facts": [
+     [
+      "Icon given to the hill",
+      "1160"
+     ],
+     [
+      "Present church",
+      "From 1723, Carlo Francesco Dotti"
+     ]
+    ],
+    "photo": [
+     "Bologna - Santuario della Madonna di San Luca - Portico di San Luca - 2026-09-15 19-03-01 001.jpg",
+     "Terragio67",
+     "CC BY-SA 4.0",
+     "The sanctuary and its portico"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The icon of Our Lady and the endless portico built for her procession."
+    }
+   },
+   {
+    "id": "portico",
+    "kicker": "Portico",
+    "title": "The Portico of San Luca",
+    "paras": [
+     "The traditional way up is the monumental portico: 3.8 km and 666 arches, built between 1674 and 1793 from the Porta Saragozza to shelter the yearly procession of the icon. Many arches were paid for by leading families, and some had icons or small chapels. It is part of the UNESCO World Heritage site of the Porticoes of Bologna, inscribed in 2021."
+    ],
+    "facts": [
+     [
+      "Length",
+      "3.8 km, 666 arches"
+     ],
+     [
+      "Built",
+      "1674–1793"
+     ]
+    ],
+    "where": "From Porta Saragozza up the hill.",
+    "see": "A covered arcade climbing the hillside.",
+    "pray": {
+     "note": "Climbing to Our Lady.",
+     "title": "Luke 1:48 (Douay-Rheims)",
+     "lines": [
+      "Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the portico on foot, then into the sanctuary."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Sanctuary",
+    "title": "The Sanctuary",
+    "paras": [
+     "Inside the church are works by Donato Creti, Guido Reni (an Assumption at the third altar on the right), Giuseppe Maria Mazza and Guercino (in the sacristy), with statues by Angelo Piò. The icon of the Madonna is venerated here."
+    ],
+    "where": "At the top of the hill.",
+    "see": "A centrally planned Baroque church.",
+    "look": [
+     "The icon of the Madonna of San Luca.",
+     "Guido Reni’s Assumption."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The portico starts at Porta Saragozza, on the edge of the old city; a road also leads to the top. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sanctuary of the Madonna di San Luca",
+    "https://en.wikipedia.org/wiki/Sanctuary_of_the_Madonna_di_San_Luca"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "maggiore": {
   "id": "maggiore",
   "title": "Santa Maria Maggiore",
@@ -11213,6 +11633,134 @@ export const inDepth = {
    ]
   ]
  },
+ "modena": {
+  "id": "modena",
+  "title": "Modena Cathedral",
+  "intro": "A pilgrim’s visit to Lanfranco and Wiligelmus’s Romanesque cathedral and the tomb of St. Geminianus.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Tomb of St. Geminianus",
+    "paras": [
+     "Modena Cathedral is dedicated to the Assumption of the Virgin and to St. Geminianus, patron of Modena. Two churches had stood here since the fifth century; the finding of the saint’s burial place led to their replacement by this cathedral, begun by 1099 by an architect called Lanfranco. Pope Lucius III consecrated it on 12 July 1184. With its bell tower, the Ghirlandina, it is a UNESCO World Heritage Site and one of the most important Romanesque buildings in Europe."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "By 1099, Lanfranco"
+     ],
+     [
+      "Consecrated",
+      "12 July 1184, Pope Lucius III"
+     ],
+     [
+      "UNESCO",
+      "World Heritage Site"
+     ]
+    ],
+    "photo": [
+     "Modena Cathedral in 2018.01.jpg",
+     "CAPTAIN RAJU",
+     "CC BY-SA 4.0",
+     "Modena Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Romanesque cathedral built over the grave of Modena’s patron."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "Wiligelmus’s Stories of Genesis",
+    "paras": [
+     "The façade carries the reliefs of Wiligelmus, a contemporary of Lanfranco: prophets and patriarchs and, above all, the Stories of Genesis, a masterpiece of Romanesque sculpture, with the creation of Adam and Eve, the first sin and the story of Noah. The rose window was added by Anselmo da Campione in the thirteenth century; the lions under the main door’s columns are Roman. On the north side, the Fish Market Door has the months on its doorposts and one of the earliest carvings of the legend of King Arthur on its arch; the Princes’ Door on the Piazza Grande side shows the life of St. Geminianus."
+    ],
+    "facts": [
+     [
+      "Sculptor",
+      "Wiligelmus"
+     ],
+     [
+      "Rose window",
+      "Anselmo da Campione, 13th century"
+     ]
+    ],
+    "photo": [
+     "Creazione dell'uomo, della donna e peccato originale di Wiligelmo 1 - Bassorilievo della Genesi, Arte Romanica (photo by Mongolo1984 August 2015, edited by Paolo Villa May 2023 Change light, perspective, crop).jpg",
+     "Mongolo1984, edited by Paolo Villa",
+     "CC BY-SA 4.0",
+     "Wiligelmus: the creation of Adam and Eve and the first sin"
+    ],
+    "where": "On the west front and the sides.",
+    "see": "Long carved friezes of Genesis on the façade.",
+    "look": [
+     "The creation of Adam and Eve.",
+     "The life of St. Geminianus on the Princes’ Door.",
+     "King Arthur on the Fish Market Door."
+    ],
+    "pray": {
+     "note": "Before the creation of man.",
+     "title": "Genesis 2:7 (Douay-Rheims)",
+     "lines": [
+      "And the Lord God formed man of the slime of the earth: and breathed into his face the breath of life, and man became a living soul."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Genesis",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Genesis"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Around the carved doors, then inside to the crypt of St. Geminianus."
+    }
+   },
+   {
+    "id": "inside",
+    "kicker": "Interior",
+    "title": "The Screen, the Crib and the Crypt",
+    "paras": [
+     "Between the nave and the crypt runs Anselmo da Campione’s marble screen with the Passion of Christ, including the Last Supper; the pulpit is by Arrigo da Campione. The cathedral has two nativity groups by Modenese artists: Antonio Begarelli’s of 1527, and in the crypt Guido Mazzoni’s of 1480, called the “Madonna della Pappa”. The remains of St. Geminianus are still shown in the crypt."
+    ],
+    "facts": [
+     [
+      "Nativity groups",
+      "Begarelli 1527, Mazzoni 1480"
+     ]
+    ],
+    "where": "In the nave and the crypt.",
+    "see": "A carved marble screen between the nave and the crypt.",
+    "look": [
+     "The Last Supper on the screen.",
+     "Mazzoni’s nativity in the crypt.",
+     "The tomb of St. Geminianus."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral stands on Piazza Grande in the centre of Modena. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Modena Cathedral",
+    "https://en.wikipedia.org/wiki/Modena_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "monica": {
   "id": "monica",
   "title": "Sant’Agostino",
@@ -12144,6 +12692,124 @@ export const inDepth = {
    ]
   ]
  },
+ "parma": {
+  "id": "parma",
+  "title": "Parma Cathedral",
+  "intro": "A pilgrim’s visit to Parma’s Romanesque cathedral, Correggio’s Assumption and Antelami’s Deposition.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Parma’s Cathedral of the Assumption",
+    "paras": [
+     "Parma Cathedral is dedicated to the Assumption of the Virgin. After a fire destroyed the early Christian basilica in 1058, Bishop Cadalo began a new cathedral; Pope Paschal II consecrated it in 1106. Damaged by the earthquake of 1117, it was restored. The wide sandstone façade, with three tiers of loggias and three doors, was finished in 1178; the lions under the columns were carved in 1281 by Giambono da Bissone, and the Gothic bell tower was added in 1284–1294. Beside it stands the eight-sided Baptistery."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "1106, Pope Paschal II"
+     ],
+     [
+      "Façade",
+      "1178"
+     ]
+    ],
+    "photo": [
+     "Cathedral facade, Parma, Italy, 2019, 01.jpg",
+     "Chris Olszewski",
+     "CC BY-SA 4.0",
+     "The façade of Parma Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque cathedral under Correggio’s painted heaven."
+    }
+   },
+   {
+    "id": "dome",
+    "kicker": "Dome",
+    "title": "Correggio’s Assumption",
+    "paras": [
+     "The great sight of the interior is Correggio’s fresco of the Assumption of the Virgin in the dome, painted in 1526–1530, a highly influential work of illusionistic painting. The apse has Girolamo Mazzola Bedoli’s Christ, Mary, Saints and Angels in Glory (1538–1544), and the nave walls are painted by Lattanzio Gambara and Bernardino Gatti."
+    ],
+    "facts": [
+     [
+      "Fresco",
+      "Correggio, 1526–1530"
+     ]
+    ],
+    "photo": [
+     "Cathedral (Parma) - Assumption by Correggio.jpg",
+     "Antonio da Correggio (photo on Wikimedia Commons)",
+     "CC BY-SA 4.0",
+     "Correggio’s Assumption in the dome"
+    ],
+    "where": "Look up into the dome over the crossing.",
+    "see": "The dome opening into a painted heaven.",
+    "pray": {
+     "note": "Under the Assumption.",
+     "title": "Canticle of Canticles 6:9 (Douay-Rheims)",
+     "lines": [
+      "Who is she that cometh forth as the morning rising, fair as the moon, bright as the sun, terrible as an army set in array?"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Song of Solomon",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Song_of_Solomon"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the nave to Correggio’s dome, Antelami’s Deposition and the crypt of St. Bernard."
+    }
+   },
+   {
+    "id": "antelami",
+    "kicker": "Transept",
+    "title": "Antelami’s Deposition and the Crypt",
+    "paras": [
+     "In the right transept is Benedetto Antelami’s relief of the Deposition (1178), once part of the pulpit. In the crypt, with fragments of ancient mosaics, is the monument of St. Bernard degli Uberti, bishop of Parma from 1106 to 1133 and patron of the diocese, made in 1544 by Prospero and Girolamo Clementi."
+    ],
+    "facts": [
+     [
+      "Deposition",
+      "Benedetto Antelami, 1178"
+     ],
+     [
+      "St. Bernard",
+      "Bishop 1106–1133"
+     ]
+    ],
+    "where": "In the right transept and the crypt.",
+    "see": "A carved relief of Christ taken down from the Cross.",
+    "look": [
+     "Antelami’s Deposition.",
+     "The monument of St. Bernard in the crypt."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral and baptistery stand on Piazza Duomo in Parma. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Parma Cathedral",
+    "https://en.wikipedia.org/wiki/Parma_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "paul-cross": {
   "id": "paul-cross",
   "title": "Santi Giovanni e Paolo",
@@ -12636,6 +13302,103 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "piacenza-duomo": {
+  "id": "piacenza-duomo",
+  "title": "Piacenza Cathedral",
+  "intro": "A pilgrim’s visit to Piacenza’s Romanesque cathedral and the crypt of St. Justina.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Cathedral of Mary and St. Justina",
+    "paras": [
+     "Piacenza Cathedral is dedicated to the Assumption and to St. Justina, co-patron of Piacenza since the ninth century. The first cathedral, the Domus Justinae, collapsed in the earthquake of 1117; the present church was built between 1122 and 1233 and is one of the finest Romanesque cathedrals of northern Italy, and the largest Romanesque church in Emilia-Romagna, 85 metres long.",
+     "The façade of pink Verona marble and golden stone is crossed by a gallery above three doors with Romanesque capitals and statues."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1122–1233"
+     ],
+     [
+      "Length",
+      "85 m"
+     ]
+    ],
+    "photo": [
+     "Duomo (Piacenza), facciata 04.jpg",
+     "Mongolo1984",
+     "CC BY-SA 4.0",
+     "The façade of Piacenza Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The great Romanesque cathedral of Piacenza and its martyr patron."
+    }
+   },
+   {
+    "id": "inside",
+    "kicker": "Interior",
+    "title": "The Nave, the Dome and the Crypt",
+    "paras": [
+     "Twenty-five massive pillars divide the nave and aisles. The frescoes are by Camillo Procaccini and Ludovico Carracci, and the dome was painted by Morazzone and Guercino. The crypt, on a Greek cross plan with 108 small Romanesque columns, keeps the relics of St. Justina."
+    ],
+    "facts": [
+     [
+      "Dome",
+      "Morazzone and Guercino"
+     ],
+     [
+      "Crypt",
+      "108 columns"
+     ]
+    ],
+    "where": "In the nave and the crypt.",
+    "see": "A forest of small columns in the crypt around the saint’s relics.",
+    "look": [
+     "Guercino’s paintings in the dome.",
+     "The relics of St. Justina in the crypt."
+    ],
+    "pray": {
+     "note": "At the relics of St. Justina.",
+     "title": "Apocalypse 2:10 (Douay-Rheims)",
+     "lines": [
+      "Fear none of those things which thou shalt suffer. Behold, the devil will cast some of you into prison that you may be tried: and you shall have tribulation ten days. Be thou faithful until death: and I will give thee the crown of life."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the nave, under the dome and down to the crypt."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in the centre of Piacenza. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Piacenza Cathedral",
+    "https://en.wikipedia.org/wiki/Piacenza_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -15164,6 +15927,149 @@ export const inDepth = {
    ]
   ]
  },
+ "san-petronio": {
+  "id": "san-petronio",
+  "title": "The Basilica of San Petronio",
+  "intro": "A pilgrim’s walk through Bologna’s great civic church, where the city’s patron, St. Petronius, now rests.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The City’s Church of St. Petronius",
+    "paras": [
+     "San Petronio dominates Piazza Maggiore. It is dedicated to St. Petronius, bishop of Bologna in the fifth century and patron of the city. The city council planned it in 1388 as a civic church; to make room, a whole neighbourhood with at least eight churches and towers was demolished. The first stone was laid on 7 June 1390 under the architect Antonio di Vincenzo. Work went on for centuries, a vast plan for a dome was abandoned, and the façade has never been finished.",
+     "The city handed the church to the diocese in 1929, and it was consecrated only in 1954. It measures 132 metres by 66, and 47 metres high. Since 2000 it has kept the relics of St. Petronius, brought from Santo Stefano, where the body had been kept until then; it already held his head."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "7 June 1390"
+     ],
+     [
+      "Consecrated",
+      "1954"
+     ],
+     [
+      "Size",
+      "132 × 66 m, 47 m high"
+     ]
+    ],
+    "photo": [
+     "Bologna Basilica di San Petronio Esterno Facciata 01.jpg",
+     "Zairon",
+     "CC BY-SA 4.0",
+     "The unfinished façade of San Petronio"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Bologna’s vast civic church and its patron saint."
+    }
+   },
+   {
+    "id": "door",
+    "kicker": "Façade",
+    "title": "Jacopo della Quercia’s Door",
+    "paras": [
+     "The main doorway was carved by Jacopo della Quercia of Siena, with Old Testament scenes on the pillars, eighteen prophets on the arch, New Testament scenes on the lintel, and the Madonna and Child with St. Ambrose and St. Petronius above. The side doors have Alfonso Lombardi’s Resurrection and Amico Aspertini’s Deposition."
+    ],
+    "where": "At the main door on Piazza Maggiore.",
+    "see": "A carved doorway in an unfinished front.",
+    "look": [
+     "The Old Testament scenes on the door pillars.",
+     "St. Petronius over the door."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the great door along the side chapels to the relics and the meridian line."
+    }
+   },
+   {
+    "id": "chapels",
+    "kicker": "Chapels",
+    "title": "The Chapels of the Magi and of St. Petronius",
+    "paras": [
+     "Twenty-two chapels open off the nave. In the chapel of St. Abbondio, in 1530, Pope Clement VII crowned the Emperor Charles V. The chapel of St. Petronius was designed by Alfonso Torreggiani to hold the relic of the saint’s head. The Bolognini chapel, or chapel of the Magi, has a carved and painted altar with twenty-seven figures by Jacopo di Paolo, and walls painted by Giovanni da Modena with the life of St. Petronius, the story of the Three Kings, and the Last Judgement with Paradise and Hell."
+    ],
+    "facts": [
+     [
+      "Coronation of Charles V",
+      "1530"
+     ]
+    ],
+    "photo": [
+     "Cappella Bolognini, “Il giudizio universale”, Giovanni da Modena.jpg",
+     "Paolapla",
+     "CC BY-SA 4.0",
+     "Giovanni da Modena’s Last Judgement in the Bolognini chapel"
+    ],
+    "where": "Along the nave.",
+    "see": "Side chapels, one painted with heaven and hell.",
+    "look": [
+     "The relic of St. Petronius’s head.",
+     "Giovanni da Modena’s Last Judgement."
+    ],
+    "pray": {
+     "note": "In the city’s church.",
+     "title": "Matthew 5:14 (Douay-Rheims)",
+     "lines": [
+      "You are the light of the world. A city seated on a mountain cannot be hid."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "meridian",
+    "kicker": "Meridian",
+    "title": "Cassini’s Meridian Line",
+    "paras": [
+     "Along the floor of the left aisle runs the meridian line laid in 1655, calculated by the astronomer Giovanni Domenico Cassini. At 66.8 metres it is one of the largest astronomical instruments in the world: sunlight through a small hole 27.07 metres up in the wall falls on the line at local noon, its place and size changing through the year."
+    ],
+    "facts": [
+     [
+      "Laid",
+      "1655"
+     ],
+     [
+      "Length",
+      "66.8 m"
+     ]
+    ],
+    "photo": [
+     "Bologna-San Petronio-Meridiana di Cassini.jpg",
+     "MarkPagl",
+     "CC BY-SA 4.0",
+     "Cassini’s meridian line"
+    ],
+    "where": "In the floor of the left aisle.",
+    "see": "A long line set into the pavement."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Petronio is on Piazza Maggiore in the centre of Bologna. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Petronio Basilica",
+    "https://en.wikipedia.org/wiki/San_Petronio_Basilica"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "san-rocco-venice": {
   "id": "san-rocco-venice",
   "title": "San Rocco",
@@ -16482,6 +17388,226 @@ export const inDepth = {
    [
     "Wikipedia (Italian): Basilica dei Santi XII Apostoli",
     "https://it.wikipedia.org/wiki/Basilica_dei_Santi_XII_Apostoli"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "santo-stefano": {
+  "id": "santo-stefano",
+  "title": "Santo Stefano, the Seven Churches",
+  "intro": "A pilgrim’s walk through Bologna’s “Holy Jerusalem”, from the crypt of the martyrs to the image of Christ’s tomb.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Bologna’s “Holy Jerusalem”",
+    "paras": [
+     "The Basilica of Santo Stefano is a group of religious buildings known in Bologna as the “Seven Churches” and as “Holy Jerusalem”. Tradition says that St. Petronius, bishop in the fifth century, built it over a temple of Isis, wishing to recall the Church of the Holy Sepulchre in Jerusalem. The complex includes the church of the Crucifix, the Holy Sepulchre, the church of Sts. Vitale and Agricola, the Courtyard of Pilate, the church of the Trinity or Martyrium, and the Chapel of the Bandage."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "By tradition, St. Petronius, 5th century"
+     ],
+     [
+      "Status",
+      "Minor basilica"
+     ]
+    ],
+    "photo": [
+     "Santo Stefano sette chiese bologna.jpg",
+     "Brazeone",
+     "CC BY-SA 4.0",
+     "The churches of Santo Stefano on their piazza"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A copy of the holy places of Jerusalem in the heart of Bologna."
+    }
+   },
+   {
+    "id": "crucifix",
+    "kicker": "Church",
+    "title": "The Church of the Crucifix and the Crypt",
+    "paras": [
+     "The church of the Crucifix, of Lombard origin in the eighth century, has a single nave and a raised presbytery with a crucifix by Simone dei Crocifissi of about 1380. Beneath it is a five-aisled crypt; at its end the remains of the martyrs Sts. Vitale and Agricola rest in two urns on the altar. Legend says one of the crypt’s columns is exactly the height of Jesus."
+    ],
+    "where": "In the complex.",
+    "see": "A plain nave with steps up to the crucifix and down to the crypt.",
+    "look": [
+     "The urns of Sts. Vitale and Agricola.",
+     "The column said to match Christ’s height."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From church to church through the complex, as through the holy places of Jerusalem."
+    }
+   },
+   {
+    "id": "sepulchre",
+    "kicker": "Holy Sepulchre",
+    "title": "The Church of the Holy Sepulchre",
+    "paras": [
+     "The church of the Holy Sepulchre was built in the fifth century by Bishop Petronius as an image of the tomb of Christ in Jerusalem, and rebuilt early in the eleventh century by Benedictine monks after the Hungarian raids. It is an irregular octagon under a twelve-sided dome, with twelve columns. At its centre stands the shrine in which the relics of St. Petronius were found in 1141; his body was moved to San Petronio in 2000. The door of the Sepulchre is opened one week a year, after the Easter Vigil."
+    ],
+    "facts": [
+     [
+      "Relics found",
+      "1141"
+     ],
+     [
+      "Moved to San Petronio",
+      "2000"
+     ]
+    ],
+    "photo": [
+     "Edicola del Sepolcro con la tomba di San Petronio.jpg",
+     "Fabrizio Garrisi",
+     "CC BY-SA 4.0",
+     "The shrine of the Sepulchre and tomb of St. Petronius"
+    ],
+    "where": "In the complex.",
+    "see": "A round church with a tomb-shrine at its centre.",
+    "pray": {
+     "note": "At the image of the Holy Sepulchre.",
+     "title": "Matthew 28:6 (Douay-Rheims)",
+     "lines": [
+      "He is not here, for he is risen, as he said. Come, and see the place where the Lord was laid."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santo Stefano stands on Piazza Santo Stefano in Bologna. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santo Stefano, Bologna",
+    "https://en.wikipedia.org/wiki/Santo_Stefano,_Bologna"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "sarzana-duomo": {
+  "id": "sarzana-duomo",
+  "title": "Sarzana Cathedral",
+  "intro": "A pilgrim’s visit to Sarzana’s cathedral, with its relic of the Precious Blood and the painted cross of 1138.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Bishops of Luni Come to Sarzana",
+    "paras": [
+     "Sarzana Cathedral, dedicated to the Assumption, is now a co-cathedral of the Diocese of La Spezia-Sarzana-Brugnato. It was built as the seat of the bishops of Luni, who finally moved here in 1202 after several moves, on the site of the old parish church of San Basilio, whose battlemented bell tower survives. Building went on from 1204 to 1474, when Leonardo Riccomanni of Pietrasanta finished the upper façade, so the church mixes Romanesque and Gothic. It was made a minor basilica on 28 November 1947."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1204–1474"
+     ],
+     [
+      "Minor basilica",
+      "28 November 1947"
+     ]
+    ],
+    "photo": [
+     "Sarzana-cattedrale-facciata4.jpg",
+     "Davide Papalini",
+     "CC BY-SA 3.0",
+     "The white marble front of Sarzana Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque-Gothic cathedral with a famous relic and the oldest dated Tuscan crucifix."
+    }
+   },
+   {
+    "id": "blood",
+    "kicker": "Relic",
+    "title": "The Precious Blood and St. Andrew",
+    "paras": [
+     "The cathedral is known for a relic of St. Andrew and of the Blood of Christ, kept in the Chapel of the Most Precious Blood, south of the choir and high altar. Domenico Fiasella painted the Glory of the Most Precious Blood for the chapel of the relics, and also a Martyrdom of St. Andrew for the church."
+    ],
+    "where": "In the chapel south of the high altar.",
+    "see": "A Baroque chapel of the relics.",
+    "pray": {
+     "note": "Before the relic of the Precious Blood.",
+     "title": "John 6:56 (Douay-Rheims)",
+     "lines": [
+      "For my flesh is meat indeed: and my blood is drink indeed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the chapel of the Precious Blood, then across to the cross of Master Guglielmo."
+    }
+   },
+   {
+    "id": "cross",
+    "kicker": "Crucifix",
+    "title": "The Cross of Master Guglielmo",
+    "paras": [
+     "In the Baroque Chapel of the Cross, north of the high altar, hangs the cross of Master Guglielmo, dated 1138, the oldest dated Tuscan painted crucifix and a central work of Romanesque painting. It shows Christ triumphant, alive and victorious on the Cross, the type that came before the image of the suffering Christ."
+    ],
+    "facts": [
+     [
+      "Dated",
+      "1138"
+     ],
+     [
+      "Painter",
+      "Master Guglielmo"
+     ]
+    ],
+    "photo": [
+     "Sarzana - Crucifix by Master Guglielmo.jpg",
+     "Benjamin Smith",
+     "CC BY-SA 4.0",
+     "The cross of Master Guglielmo, 1138"
+    ],
+    "where": "In the Chapel of the Cross, north of the high altar.",
+    "see": "A painted cross with Christ upright and open-eyed."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in the centre of Sarzana. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sarzana Cathedral",
+    "https://en.wikipedia.org/wiki/Sarzana_Cathedral"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
