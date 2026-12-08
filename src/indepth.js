@@ -347,6 +347,104 @@ export const inDepth = {
    ]
   ]
  },
+ "agnes-montepulciano": {
+  "id": "agnes-montepulciano",
+  "title": "St. Agnes of Montepulciano",
+  "intro": "A pilgrim’s visit to the Church of St. Agnes in Montepulciano.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Agnes of Montepulciano",
+    "paras": [
+     "Agnes (28 January 1268 to 20 April 1317) was born into the Segni family at Gracciano near Montepulciano and entered a community of nuns at nine. She was prioress at Proceno at twenty and in 1306 was called back to lead the community at Montepulciano, which she brought into the Dominican Order. She was known for prayer, visions and making peace between the city’s families. Her body was found incorrupt when moved to the monastery church. Catherine of Siena made a pilgrimage here and called her “our mother, the glorious Agnes”. Benedict XIII canonised her in 1726.",
+     "The church was begun in 1306 at Agnes’s wish, outside the walls near the Porta al Prato, and first dedicated to Santa Maria Novella. The Dominican friars enlarged it after 1439, and it was rebuilt to Gregorio Monterchi’s design and reconsecrated in 1700."
+    ],
+    "facts": [
+     [
+      "Died",
+      "20 April 1317"
+     ],
+     [
+      "Canonised",
+      "1726"
+     ],
+     [
+      "Feast",
+      "20 April"
+     ]
+    ],
+    "photo": [
+     "Montepulciano, sant'agnese, esterno 02.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The Church of St. Agnes, Montepulciano"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church St. Agnes founded, where her body rests."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Saint",
+    "title": "The Tomb Behind the High Altar",
+    "paras": [
+     "Behind the high altar, in a monumental tomb of coloured marbles, lies the body of St. Agnes, crowned by a group of the saint with angels by Bernardo Ripa (1702) to a design by Andrea Pozzo."
+    ],
+    "where": "Behind the high altar.",
+    "pray": {
+     "note": "With St. Agnes.",
+     "title": "John 6:35 (Douay-Rheims)",
+     "lines": [
+      "I am the bread of life: he that cometh to me shall not hunger: and he that believeth in me shall never thirst."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the façade to the tomb behind the altar."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "The Rose Window",
+    "paras": [
+     "The front keeps its 14th-century doorway. The rose window, showing St. Agnes with a lamb, a cross and a lily, was made in 1539 by Maestro Bano di Michelangelo of Cortona."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is by the Porta al Prato in Montepulciano. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Agnes of Montepulciano",
+    "https://en.wikipedia.org/wiki/Agnes_of_Montepulciano"
+   ],
+   [
+    "Wikipedia (Italiano): Chiesa di Sant'Agnese (Montepulciano)",
+    "https://it.wikipedia.org/wiki/Chiesa_di_Sant%27Agnese_(Montepulciano)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "agnese": {
   "id": "agnese",
   "title": "Sant’Agnese fuori le mura",
@@ -1224,6 +1322,95 @@ export const inDepth = {
    ]
   ]
  },
+ "angela-foligno": {
+  "id": "angela-foligno",
+  "title": "St. Angela of Foligno",
+  "intro": "A pilgrim’s visit to San Francesco in Foligno and the shrine of St. Angela.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Teacher of Theologians",
+    "paras": [
+     "Angela of Foligno (1248 to 4 January 1309) was born into a wealthy family of Foligno, married and had several children. Around forty she had a vision of St. Francis and turned her life around; after her mother, husband and children died, she gave away her goods and joined the Third Order of St. Francis, probably in 1291. Her account of her spiritual life, the Memoriale, was dictated in her Umbrian dialect and written in Latin by a friar known only as “Brother A.” She is called Teacher of Theologians.",
+     "She was beatified in 1693, and Pope Francis declared her a saint by equivalent canonisation on 9 October 2013."
+    ],
+    "facts": [
+     [
+      "Died",
+      "4 January 1309"
+     ],
+     [
+      "Canonised",
+      "9 October 2013"
+     ],
+     [
+      "Feast",
+      "4 January"
+     ]
+    ],
+    "photo": [
+     "Angela of Foligno 1.jpg",
+     "17th-century print",
+     "Public domain",
+     "St. Angela of Foligno"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Franciscan church of Foligno, where St. Angela rests."
+    }
+   },
+   {
+    "id": "body",
+    "kicker": "Saint",
+    "title": "The Shrine of St. Angela",
+    "paras": [
+     "Her body rests in Foligno in the church of San Francesco, also the sanctuary of St. Angela. She was first buried in the common grave of the Franciscan tertiaries at the same church."
+    ],
+    "pray": {
+     "note": "With St. Angela.",
+     "title": "Philippians 3:8 (Douay-Rheims)",
+     "lines": [
+      "I count all things to be but loss for the excellent knowledge of Jesus Christ my Lord."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Philippians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Philippians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "The church of San Francesco and her shrine."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church of San Francesco is in the centre of Foligno. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Angela of Foligno",
+    "https://en.wikipedia.org/wiki/Angela_of_Foligno"
+   ],
+   [
+    "Wikipedia (Italiano): Angela da Foligno",
+    "https://it.wikipedia.org/wiki/Angela_da_Foligno"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "angela-merici": {
   "id": "angela-merici",
   "title": "Sant’Angela Merici, Brescia",
@@ -1935,6 +2122,115 @@ export const inDepth = {
    [
     "Wikipedia (English): Antoninus of Florence",
     "https://en.wikipedia.org/wiki/Antoninus_of_Florence"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "arezzo-duomo": {
+  "id": "arezzo-duomo",
+  "title": "Arezzo Cathedral",
+  "intro": "A pilgrim’s visit to Arezzo Cathedral, the arch of St. Donatus and the tomb of Gregory X.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Cathedral of St. Donatus",
+    "paras": [
+     "The first cathedral of Arezzo stood on the Pionta hill over the grave of St. Donatus, martyred in 363. In 1203 Pope Innocent III had the cathedral moved inside the walls. The relics of Donatus went elsewhere, to San Donato in Castiglione Messer Raimondo, but the cathedral is still dedicated to him. The present building was begun in 1277 and finished in 1511; the front dates from 1901 to 1914."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1277"
+     ],
+     [
+      "Completed",
+      "1511"
+     ]
+    ],
+    "photo": [
+     "Arezzo-cattedrale05.jpg",
+     "phil tazzini",
+     "CC BY-SA 2.0",
+     "Arezzo Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Gothic cathedral with the arch of St. Donatus and a pope’s tomb."
+    }
+   },
+   {
+    "id": "windows",
+    "kicker": "Windows",
+    "title": "Marcillat’s Windows",
+    "paras": [
+     "The seven stained-glass windows of the south aisle were made in 1516 to 1524 by Guillaume de Marcillat, who also painted biblical scenes on the vaults."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Down the aisles to Gregory X, the Magdalene and the arch of St. Donatus."
+    }
+   },
+   {
+    "id": "gregory",
+    "kicker": "Tomb",
+    "title": "Pope Gregory X",
+    "paras": [
+     "In the south aisle is the early 14th-century tomb of Pope Gregory X, who died in 1276."
+    ],
+    "where": "In the south aisle."
+   },
+   {
+    "id": "magdalene",
+    "kicker": "Painting",
+    "title": "Piero’s Mary Magdalene",
+    "paras": [
+     "Near the cenotaph of Guido Tarlati, lord of Arezzo until 1327, is Piero della Francesca’s Mary Magdalene, from the 1460s. Nearby, the neoclassical Chapel of the Madonna del Conforto, built from 1796, has terracottas by Andrea della Robbia."
+    ],
+    "look": [
+     "Piero della Francesca’s Mary Magdalene",
+     "The Chapel of the Madonna del Conforto"
+    ]
+   },
+   {
+    "id": "donatus",
+    "kicker": "Altar",
+    "title": "The Arch of St. Donatus",
+    "paras": [
+     "In the presbytery is the great Gothic marble arch of St. Donatus, carved by Florentine, Aretine and Sienese artists of the 14th century."
+    ],
+    "pray": {
+     "note": "With St. Donatus, martyr.",
+     "title": "Revelation 2:10 (Douay-Rheims)",
+     "lines": [
+      "Be thou faithful until death: and I will give thee the crown of life."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in Arezzo. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Arezzo Cathedral",
+    "https://en.wikipedia.org/wiki/Arezzo_Cathedral"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -3747,6 +4043,109 @@ export const inDepth = {
    ]
   ]
  },
+ "casa-caterina": {
+  "id": "casa-caterina",
+  "title": "House of St. Catherine",
+  "intro": "A pilgrim’s visit to the family house of St. Catherine of Siena.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Dyer’s House at Fontebranda",
+    "paras": [
+     "The Fontebranda quarter, named after its great fountain, was full of wool workers and dyers, among them Catherine’s father, the dyer Jacopo Benincasa. Soon after her canonisation in 1461 the commune bought the family house to make an oratory in her honour, and work began in 1464."
+    ],
+    "facts": [
+     [
+      "Oratory begun",
+      "1464"
+     ]
+    ],
+    "photo": [
+     "Santuario di santa caterina, portico dei Comuni d'Italia, 1941-47.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The Portico of the Communes of Italy"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The house where Catherine grew up, made into a shrine of chapels and loggias."
+    }
+   },
+   {
+    "id": "portico",
+    "kicker": "Entrance",
+    "title": "The Portico of the Communes",
+    "paras": [
+     "You enter through the Portico of the Communes of Italy, begun in 1941 to mark Catherine’s proclamation as patron of Italy in 1939; every Italian town gave the price of one brick. It was finished in 1947 and carries busts of the popes who honoured her, among them Paul VI, who named her Doctor of the Church in 1970, and John Paul II, who named her patron of Europe in 1999."
+    ],
+    "facts": [
+     [
+      "Portico",
+      "1941–1947"
+     ]
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the portico and loggias to the house and the Church of the Crucifix."
+    }
+   },
+   {
+    "id": "house",
+    "kicker": "House",
+    "title": "The House on Vicolo del Tiratoio",
+    "paras": [
+     "The house still faces Vicolo del Tiratoio, marked by a Renaissance stone doorway inscribed “Sponsae Kristi Catherine Domus”, the house of Catherine, bride of Christ. The first loggia was built in 1530 to 1550 by Giovan Battista Pelori."
+    ],
+    "where": "On Vicolo del Tiratoio."
+   },
+   {
+    "id": "crucifix",
+    "kicker": "Chapel",
+    "title": "The Crucifix of the Stigmata",
+    "paras": [
+     "The Church of the Crucifix was built in 1614 to 1623, by tradition on the Benincasa family’s garden, to house the crucifix before which Catherine received the stigmata in 1375. The cross, of the Pisan school from the second half of the 12th century, came from the church of Santa Cristina in Pisa, where the event took place."
+    ],
+    "pray": {
+     "note": "Before the crucifix of St. Catherine.",
+     "title": "John 15:5 (Douay-Rheims)",
+     "lines": [
+      "I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The sanctuary is on the Costa di Sant’Antonio in Siena. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Santuario di Santa Caterina (Siena)",
+    "https://it.wikipedia.org/wiki/Santuario_di_Santa_Caterina_(Siena)"
+   ],
+   [
+    "Wikipedia (English): Catherine of Siena",
+    "https://en.wikipedia.org/wiki/Catherine_of_Siena"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "castiglione": {
   "id": "castiglione",
   "title": "The Basilica of St. Aloysius",
@@ -4385,6 +4784,116 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "catherine-siena": {
+  "id": "catherine-siena",
+  "title": "San Domenico and St. Catherine",
+  "intro": "A pilgrim’s visit to San Domenico in Siena, where St. Catherine prayed and her head is kept.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Catherine’s Church",
+    "paras": [
+     "Catherine Benincasa was born in Siena on 25 March 1347, the daughter of a cloth dyer. A Dominican tertiary, mystic and diplomat, she dictated The Dialogue between 1377 and 1378 and died in Rome on 29 April 1380. She was buried at Santa Maria sopra Minerva, but her head was set in a gilt bronze bust and later carried in procession through Siena to this Dominican church.",
+     "Pius II canonised her in 1461. Pius XII named her patron of Italy, with St. Francis, in 1939; Paul VI declared her a Doctor of the Church on 4 October 1970.",
+     "San Domenico, the Basilica Cateriniana, was begun in 1226 to 1265 on the Camporegio hill and enlarged in the 14th century. Catherine attended Mass here."
+    ],
+    "facts": [
+     [
+      "Born",
+      "25 March 1347"
+     ],
+     [
+      "Died",
+      "29 April 1380"
+     ],
+     [
+      "Canonised",
+      "1461"
+     ],
+     [
+      "Feast",
+      "29 April"
+     ]
+    ],
+    "photo": [
+     "Siena - Basilica di San Domenico.jpg",
+     "Luca Aless",
+     "CC BY-SA 3.0",
+     "The Basilica of San Domenico, Siena"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The great brick Dominican church where Catherine prayed, and her head is kept."
+    }
+   },
+   {
+    "id": "volte",
+    "kicker": "Chapel",
+    "title": "The Chapel of the Vaults",
+    "paras": [
+     "The Cappella delle Volte is the old oratory of the Dominican Third Order, linked with many episodes of Catherine’s life. Its main wall has a portrait of the saint, and it houses Mattia Preti’s Canonisation of St. Catherine."
+    ],
+    "where": "Behind the front wall; the church is entered from the side.",
+    "part": {
+     "title": "The Walk",
+     "intro": "From the Chapel of the Vaults to the chapel of St. Catherine."
+    }
+   },
+   {
+    "id": "head",
+    "kicker": "Relic",
+    "title": "The Chapel of St. Catherine",
+    "paras": [
+     "In the Baroque chapel of St. Catherine on the right side, the altar keeps the saint’s head and thumb. Sodoma painted her fainting and ecstasy and the death of Niccolò di Tuldo for the chapel."
+    ],
+    "photo": [
+     "Coro della cappella di santa caterina, altare del 1606 con grata che custodisce la testa di santa caterina 01.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The altar with the head of St. Catherine"
+    ],
+    "where": "On the right side of the nave.",
+    "pray": {
+     "note": "With St. Catherine.",
+     "title": "Galatians 2:20 (Douay-Rheims)",
+     "lines": [
+      "And I live, now not I; but Christ liveth in me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Domenico is in Siena, near Catherine’s family house. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of San Domenico, Siena",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Domenico,_Siena"
+   ],
+   [
+    "Wikipedia (English): Catherine of Siena",
+    "https://en.wikipedia.org/wiki/Catherine_of_Siena"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -5470,6 +5979,100 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "collevalenza": {
+  "id": "collevalenza",
+  "title": "Sanctuary of Merciful Love",
+  "intro": "A pilgrim’s visit to the Sanctuary of Merciful Love at Collevalenza.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Mother Speranza and Merciful Love",
+    "paras": [
+     "On 18 August 1951 Mother Speranza of Jesus, foundress of the Handmaids of Merciful Love, settled in the village of Collevalenza, south-east of Todi, three days after founding the Sons of Merciful Love in Rome. Here she understood she was to build a sanctuary to God’s Merciful Love.",
+     "The Spanish architect Julio Lafuente designed it, and building began in 1953. The upper church was consecrated in 1965 by Cardinal Alfredo Ottaviani; the complex was finished in 1974. Pope John Paul II visited on 22 November 1981, celebrated Mass and made it a minor basilica."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1953"
+     ],
+     [
+      "Consecrated",
+      "1965"
+     ],
+     [
+      "Minor basilica",
+      "22 November 1981"
+     ]
+    ],
+    "photo": [
+     "Todi - Santuario dell'Amore Misericordioso - 2024-09-30 15-22-06 001.jpg",
+     "Louis Gino Borsella",
+     "CC BY-SA 4.0",
+     "The Sanctuary of Merciful Love"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A modern sanctuary of God’s mercy, where Mother Speranza is buried."
+    }
+   },
+   {
+    "id": "crucifix",
+    "kicker": "Chapel",
+    "title": "The Crucifix of Merciful Love",
+    "paras": [
+     "The Chapel of Merciful Love, also called the Church of the Crucifix, has a crucifix of 1930 over the altar, in which Mother Speranza wanted to show the love of Jesus for all people."
+    ],
+    "pray": {
+     "note": "Before the Merciful Love.",
+     "title": "1 John 4:16 (Douay-Rheims)",
+     "lines": [
+      "God is charity: and he that abideth in charity, abideth in God, and God in him."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 1 John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/1_John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "The Crucifix chapel, the basilica and the crypt."
+    }
+   },
+   {
+    "id": "crypt",
+    "kicker": "Tomb",
+    "title": "The Crypt of Mother Speranza",
+    "paras": [
+     "Mother Speranza died on 8 February 1983 and was buried in the crypt, which is dedicated to Mary Mediatrix; her tomb is behind the altar. Since 6 April 2013 the sanctuary has also kept a relic of St. John Paul II, a piece of cloth with his blood."
+    ],
+    "where": "In the crypt, behind the altar."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The sanctuary is just outside Collevalenza, a village of the comune of Todi. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Santuario dell'Amore Misericordioso",
+    "https://it.wikipedia.org/wiki/Santuario_dell%27Amore_Misericordioso"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -7263,6 +7866,113 @@ export const inDepth = {
    ]
   ]
  },
+ "galgano": {
+  "id": "galgano",
+  "title": "Montesiepi and St. Galgano",
+  "intro": "A pilgrim’s visit to the round chapel of Montesiepi and the sword of St. Galgano.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Knight and the Sword",
+    "paras": [
+     "Galgano Guidotti (1148 to 3 December 1181) was born at Chiusdino, became a knight and is said to have lived wildly before his conversion. The legend says that when he protested he could no more give up his life than split a rock with a sword, he thrust his blade at the ground and it slid into the stone, where it remains. He lived as a hermit on Montesiepi and died in 1181.",
+     "A round chapel was built over his tomb by 1184–1185. His canonisation process, begun in 1185, was the first formal process conducted by the Roman Church. Cistercian monks took over Montesiepi in 1184, and by 1220 the great abbey of San Galgano stood below."
+    ],
+    "facts": [
+     [
+      "Died",
+      "3 December 1181"
+     ],
+     [
+      "Chapel",
+      "1184–1185"
+     ]
+    ],
+    "photo": [
+     "Rotonda di Montesiepi 02.JPG",
+     "Sailko",
+     "CC BY 3.0",
+     "The round chapel of Montesiepi"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The round hermitage chapel where a knight’s sword stands in the rock."
+    }
+   },
+   {
+    "id": "rotonda",
+    "kicker": "Chapel",
+    "title": "The Rotonda",
+    "paras": [
+     "The chapel is round, with a dome of concentric rings of brick and travertine. In the centre is the rock with St. Galgano’s sword."
+    ],
+    "photo": [
+     "Rotonda di Montesiepi,spada nella roccia - panoramio.jpg",
+     "cisko66",
+     "CC BY 3.0",
+     "The sword in the stone"
+    ],
+    "pray": {
+     "note": "At the sword of St. Galgano.",
+     "title": "Matthew 26:52 (Douay-Rheims)",
+     "lines": [
+      "Put up again thy sword into its place: for all that take the sword shall perish with the sword."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the rotunda, then the side chapel and the abbey ruins below."
+    }
+   },
+   {
+    "id": "lorenzetti",
+    "kicker": "Frescoes",
+    "title": "The Lorenzetti Chapel",
+    "paras": [
+     "To the left of the entrance is a side chapel added in the early 14th century and painted by Ambrogio Lorenzetti between 1334 and 1336."
+    ]
+   },
+   {
+    "id": "abbey",
+    "kicker": "Abbey",
+    "title": "The Abbey of San Galgano",
+    "paras": [
+     "Below the hill are the ruins of the Cistercian abbey of San Galgano, built by 1220. His cloak is kept in the church of Santuccio in Siena."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Montesiepi is in the comune of Chiusdino, province of Siena. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Galgano Guidotti",
+    "https://en.wikipedia.org/wiki/Galgano_Guidotti"
+   ],
+   [
+    "Wikipedia (Italiano): Cappella di San Galgano a Montesiepi",
+    "https://it.wikipedia.org/wiki/Cappella_di_San_Galgano_a_Montesiepi"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "gemma": {
   "id": "gemma",
   "title": "Shrine of St. Gemma Galgani",
@@ -7893,6 +8603,105 @@ export const inDepth = {
    [
     "Wikipedia (English): Santa Maria delle Grazie, Milan",
     "https://en.wikipedia.org/wiki/Santa_Maria_delle_Grazie,_Milan"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "greccio": {
+  "id": "greccio",
+  "title": "Sanctuary of Greccio",
+  "intro": "A pilgrim’s visit to Greccio, where St. Francis made the first Christmas crib.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Franciscan Bethlehem",
+    "paras": [
+     "Greccio is one of four Franciscan shrines of the Rieti valley, and the oldest. Tradition places Francis’s first visit in 1209 or 1217, but his presence is first documented in 1223. The legend says the place was chosen when a child threw a burning brand that landed on a rock owned by Giovanni Velita, lord of Greccio.",
+     "On Christmas Eve 1223, with Velita’s help, Francis held a living re-enactment of the birth of Christ at the cave where he was staying. The legend says the figure of the Child came to life. Francis returned from late September 1224 into 1226."
+    ],
+    "facts": [
+     [
+      "First crib",
+      "Christmas Eve 1223"
+     ],
+     [
+      "Altitude",
+      "665 m"
+     ]
+    ],
+    "photo": [
+     "Sanctuary of Greccio.jpg",
+     "Fiat 500e",
+     "CC BY 4.0",
+     "The Sanctuary of Greccio on its rock"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The rock shrine where St. Francis made the first crib."
+    }
+   },
+   {
+    "id": "crib",
+    "kicker": "Chapel",
+    "title": "The Chapel of the Crib",
+    "paras": [
+     "Soon after Francis’s canonisation, in 1228 to 1229, a church was built around the cave of the Nativity. The chapel keeps a 13th-century painting of the preparation of the crib. A corridor from it leads to the old friary, with 14th-century frescoes of the Nativity and St. John the Baptist."
+    ],
+    "photo": [
+     "Grotta del Presepe!.jpg",
+     "Fiaba77",
+     "CC BY-SA 4.0",
+     "The cave of the crib at Greccio"
+    ],
+    "pray": {
+     "note": "At the crib.",
+     "title": "Luke 2:7 (Douay-Rheims)",
+     "lines": [
+      "And she brought forth her firstborn son, and wrapped him up in swaddling clothes, and laid him in a manger; because there was no room for them in the inn."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "The crib chapel, then the friars’ old rooms."
+    }
+   },
+   {
+    "id": "friary",
+    "kicker": "Friary",
+    "title": "Francis’s Cell and the Dormitory",
+    "paras": [
+     "The old friary keeps the tiny cell where Francis slept, cut in the bare rock, and the friars’ dormitory, a room seven metres by two. The upper church was built in 1906."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Greccio is about 15 km from Rieti. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sanctuary of Greccio",
+    "https://en.wikipedia.org/wiki/Sanctuary_of_Greccio"
+   ],
+   [
+    "Wikipedia (Italiano): Santuario di Greccio",
+    "https://it.wikipedia.org/wiki/Santuario_di_Greccio"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -11599,6 +12408,113 @@ export const inDepth = {
    ]
   ]
  },
+ "margaret-cortona": {
+  "id": "margaret-cortona",
+  "title": "Basilica of St. Margaret, Cortona",
+  "intro": "A pilgrim’s visit to the basilica of St. Margaret of Cortona.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Penitent of Cortona",
+    "paras": [
+     "Margaret (1247 to 22 February 1297) was born at Laviano. At seventeen she ran away with a young knight and lived with him for nine years, bearing a son. When he was murdered she turned to penance, was refused by her father and found help with the Franciscan friars at Cortona. She became a Franciscan tertiary, cared for the poor and sick, and gave herself to prayer. Pope Benedict XIII canonised her on 16 May 1728.",
+     "Building of a church in her honour began in 1297 beside the little church of San Basilio, which she had restored, to a design by Giovanni Pisano. The present basilica is a 19th-century rebuilding, with a front finished in 1897; only the rose window, bell tower and choir walls remain of the old church. It became a minor basilica in August 1927."
+    ],
+    "facts": [
+     [
+      "Died",
+      "22 February 1297"
+     ],
+     [
+      "Canonised",
+      "16 May 1728"
+     ],
+     [
+      "Feast",
+      "22 February"
+     ]
+    ],
+    "photo": [
+     "Cortona, basilica di santa margherita, esterno 01.jpg",
+     "Sailko",
+     "CC BY-SA 4.0",
+     "The Basilica of St. Margaret, Cortona"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The hilltop basilica of Cortona’s patron, a penitent of the Third Order of St. Francis."
+    }
+   },
+   {
+    "id": "body",
+    "kicker": "Saint",
+    "title": "St. Margaret Above the High Altar",
+    "paras": [
+     "Her body is kept in an urn above the high altar, framed in silver and glass paste. The sources give different dates for when it came here: the Italian account says the church received her body around 1330, while the English one says it was exhumed in 1456 and housed in the basilica from then."
+    ],
+    "where": "Above the high altar.",
+    "pray": {
+     "note": "With St. Margaret, penitent.",
+     "title": "John 8:11 (Douay-Rheims)",
+     "lines": [
+      "Neither will I condemn thee. Go, and now sin no more."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the high altar, the crucifix that spoke and the old tomb."
+    }
+   },
+   {
+    "id": "crucifix",
+    "kicker": "Crucifix",
+    "title": "The Crucifix of St. Margaret",
+    "paras": [
+     "On the altar to the right of the high altar is the crucifix called St. Margaret’s. Local tradition holds that it is the crucifix before which she prayed in San Francesco and which spoke to her."
+    ]
+   },
+   {
+    "id": "tomb",
+    "kicker": "Monument",
+    "title": "The Marble Tomb of 1362",
+    "paras": [
+     "In the chapel of the left transept is her sculpted marble tomb by Agnolo and Francesco di Pietro (1362), showing scenes from her life."
+    ],
+    "where": "In the left transept."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica stands on Piazzale Santa Margherita in Cortona. Franciscan friars have cared for it since 1389. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Margaret of Cortona",
+    "https://en.wikipedia.org/wiki/Margaret_of_Cortona"
+   ],
+   [
+    "Wikipedia (Italiano): Basilica di Santa Margherita (Cortona)",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Margherita_(Cortona)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "mark": {
   "id": "mark",
   "title": "St. Mark’s Basilica",
@@ -13645,6 +14561,108 @@ export const inDepth = {
    [
     "Wikipedia (Italiano): Maria Maddalena de’ Pazzi",
     "https://it.wikipedia.org/wiki/Maria_Maddalena_de%27_Pazzi"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "perugia-duomo": {
+  "id": "perugia-duomo",
+  "title": "Perugia Cathedral",
+  "intro": "A pilgrim’s visit to Perugia Cathedral, with the Holy Ring and St. Bernardine’s pulpit.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Lawrence and St. Herculanus",
+    "paras": [
+     "Perugia Cathedral, dedicated from the start to St. Lawrence and St. Herculanus, was planned in 1300 by Fra Bevignate, begun in 1345 and completed in 1490. Its marble facing was never finished. Its flank faces the main square, the Fontana Maggiore and the Palazzo dei Priori."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1345–1490"
+     ]
+    ],
+    "photo": [
+     "Catedral de perugia.jpg",
+     "Tetraktys",
+     "CC BY 3.0",
+     "Perugia Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The cathedral on Perugia’s main square, where St. Bernardine preached."
+    }
+   },
+   {
+    "id": "pulpit",
+    "kicker": "Outside",
+    "title": "St. Bernardine’s Pulpit",
+    "paras": [
+     "On the unfinished side wall is a pulpit made of ancient fragments and Cosmatesque mosaic, from which St. Bernardine of Siena preached in 1425 and 1427."
+    ],
+    "where": "On the side facing the main square.",
+    "pray": {
+     "note": "With St. Bernardine, preacher of the Holy Name.",
+     "title": "Philippians 2:10 (Douay-Rheims)",
+     "lines": [
+      "That in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Philippians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Philippians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the outdoor pulpit into the church, to the Holy Ring, the popes’ tomb and Barocci."
+    }
+   },
+   {
+    "id": "ring",
+    "kicker": "Relic",
+    "title": "The Holy Ring",
+    "paras": [
+     "The first chapel keeps the Holy Ring, venerated as the wedding ring of the Virgin, which was taken from Chiusi in 1473. Its reliquary is counted among the masterworks of Renaissance goldsmiths."
+    ],
+    "where": "In the first chapel."
+   },
+   {
+    "id": "popes",
+    "kicker": "Tomb",
+    "title": "The Popes’ Sarcophagus",
+    "paras": [
+     "In the Sacrament Chapel, designed by Alessi (1576), a marble sarcophagus holds the remains of Pope Martin IV, who died at Perugia in 1285, and relics of Innocent III and Urban IV. Opposite the baptistery chapel is the venerated Madonna delle Grazie by Giannicola di Paolo."
+    ]
+   },
+   {
+    "id": "barocci",
+    "kicker": "Painting",
+    "title": "Barocci’s Deposition",
+    "paras": [
+     "The right aisle ends at the Chapel of St. Bernardino, whose altar has the church’s most important work, Federico Barocci’s Deposition from the Cross (1567–1569)."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on the main square of Perugia. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Perugia Cathedral",
+    "https://en.wikipedia.org/wiki/Perugia_Cathedral"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -19459,6 +20477,220 @@ export const inDepth = {
    ]
   ]
  },
+ "siena-duomo": {
+  "id": "siena-duomo",
+  "title": "Siena Cathedral",
+  "intro": "A pilgrim’s visit to Siena Cathedral, its marble floor and the Madonna del Voto.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Siena’s Church of Our Lady",
+    "paras": [
+     "Siena Cathedral has been a Marian church from its earliest days and is now dedicated to the Assumption. It was designed and built between 1215 and 1263 on the site of an earlier church, and its dome was completed in 1264. The Black Death halted a great plan to enlarge it in 1348. Nicola and Giovanni Pisano, Donatello, Pinturicchio, Ghiberti and Bernini all worked on it.",
+     "The striped white and dark marble recalls Siena’s colours, black and white."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1215–1263"
+     ],
+     [
+      "Dome",
+      "1264"
+     ]
+    ],
+    "photo": [
+     "Duomo di Siena-9635.jpg",
+     "Raimond Spekking",
+     "CC BY-SA 4.0",
+     "Siena Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A striped marble cathedral given over to the Virgin."
+    }
+   },
+   {
+    "id": "floor",
+    "kicker": "Floor",
+    "title": "The Marble Pavement",
+    "paras": [
+     "The whole floor is covered by inlaid marble panels, 56 in all, made from the 14th to the 16th centuries by about forty artists, most of them Sienese. Vasari called it the most beautiful pavement ever made."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Over the pavement to the pulpit, the choir window and the Chigi Chapel."
+    }
+   },
+   {
+    "id": "pulpit",
+    "kicker": "Pulpit",
+    "title": "Nicola Pisano’s Pulpit",
+    "paras": [
+     "The pulpit, one of the few original works to survive, was made in 1265 to 1268 by Nicola Pisano and his followers."
+    ],
+    "facts": [
+     [
+      "Made",
+      "1265–1268"
+     ]
+    ]
+   },
+   {
+    "id": "window",
+    "kicker": "Choir",
+    "title": "Duccio’s Assumption Window",
+    "paras": [
+     "The round window in the choir was made in 1288 to designs by Duccio and shows the Assumption of Mary. It is one of the earliest surviving Italian stained-glass windows. Duccio’s Maestà of 1308 to 1311, the enthroned Madonna and Child with saints and angels, was placed directly beneath it."
+    ],
+    "pray": {
+     "note": "With Mary, assumed into heaven.",
+     "title": "Revelation 12:1 (Douay-Rheims)",
+     "lines": [
+      "And a great sign appeared in heaven: A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    }
+   },
+   {
+    "id": "voto",
+    "kicker": "Chapel",
+    "title": "The Madonna del Voto",
+    "paras": [
+     "In the right transept is the Chigi Chapel, or Chapel of the Madonna del Voto, commissioned in 1659 by the Sienese pope Alexander VII. Johann Paul Schor built the round chapel with its gilded dome to Bernini’s design. The Madonna del Voto is at the back of the chapel."
+    ],
+    "where": "In the right transept."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on Piazza del Duomo. Check opening hours and entry rules before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Siena Cathedral",
+    "https://en.wikipedia.org/wiki/Siena_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "siena-hosts": {
+  "id": "siena-hosts",
+  "title": "San Francesco and the Hosts of Siena",
+  "intro": "A pilgrim’s visit to San Francesco in Siena and the hosts kept since 1730.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Stolen Hosts of 1730",
+    "paras": [
+     "The Basilica of San Francesco in Siena was built in about 1228 to 1255 and enlarged into a large Gothic church in the 14th and 15th centuries. After a fire in 1655 and a restoration of 1885 to 1892 its interior is plain; the neo-Gothic front is from the early 20th century.",
+     "On 14 August 1730, the eve of the Assumption, thieves stole the silver pyx from this church with 351 consecrated hosts. On 17 August the hosts were found whole in an alms box in the church of Santa Maria di Provenzano, and the next day they were carried back here in procession. They have been examined many times since, first on 14 April 1780 and again in 1914 at the wish of Pope Pius X, and found still intact. There are 223 today; the rest were used in the examinations."
+    ],
+    "facts": [
+     [
+      "Theft",
+      "14 August 1730"
+     ],
+     [
+      "Hosts found",
+      "17 August 1730"
+     ],
+     [
+      "Hosts kept today",
+      "223"
+     ]
+    ],
+    "photo": [
+     "SienaSanFrancesco.JPG",
+     "Gabbg82",
+     "Public domain",
+     "The Basilica of San Francesco, Siena"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Franciscan basilica that keeps hosts consecrated in 1730."
+    }
+   },
+   {
+    "id": "hosts",
+    "kicker": "Eucharist",
+    "title": "The Miraculous Hosts",
+    "paras": [
+     "The hosts are kept in the basilica, where they have remained since their return in procession on 18 August 1730."
+    ],
+    "pray": {
+     "note": "Before the Blessed Sacrament.",
+     "title": "John 6:51 (Douay-Rheims)",
+     "lines": [
+      "I am the living bread which came down from heaven."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the hosts, then the frescoes and paintings around the church."
+    }
+   },
+   {
+    "id": "art",
+    "kicker": "Art",
+    "title": "Lorenzetti and the City Gates",
+    "paras": [
+     "On the inside of the front wall are two great fragmentary frescoes from the city gates: a Coronation of the Virgin by Sassetta and Sano di Pietro (1447–1450) and a Nativity by Sodoma (1531). The church also has a Crucifixion by Pietro Lorenzetti and a fresco by his brother Ambrogio. In the right transept is a 14th-century marble St. Francis from the old front."
+    ],
+    "look": [
+     "Pietro Lorenzetti’s Crucifixion",
+     "The frescoes from the city gates",
+     "The marble St. Francis in the right transept"
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is in Siena. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of San Francesco, Siena",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Francesco,_Siena"
+   ],
+   [
+    "Wikipedia (Italiano): Miracolo eucaristico di Siena",
+    "https://it.wikipedia.org/wiki/Miracolo_eucaristico_di_Siena"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "sotto-il-monte": {
   "id": "sotto-il-monte",
   "title": "Birthplace of St. John XXIII",
@@ -19582,6 +20814,104 @@ export const inDepth = {
    [
     "Wikipedia (English): Pope John XXIII",
     "https://en.wikipedia.org/wiki/Pope_John_XXIII"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "spoleto-duomo": {
+  "id": "spoleto-duomo",
+  "title": "Spoleto Cathedral",
+  "intro": "A pilgrim’s visit to Spoleto Cathedral and its letter of St. Francis.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Cathedral of the Assumption",
+    "paras": [
+     "Spoleto Cathedral, dedicated to the Assumption, was built from the second half of the 12th century after Frederick Barbarossa’s troops destroyed the city and its earlier cathedral of St. Primianus. The porch and bell tower were added in the 15th and 16th centuries."
+    ],
+    "photo": [
+     "Duomo (Spoleto) - Facade.jpg",
+     "Fiat 500e",
+     "CC BY 4.0",
+     "The front of Spoleto Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque cathedral with a letter in St. Francis’s own hand."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "The Mosaic of Solsternus",
+    "paras": [
+     "High on the front is a mosaic of Christ blessing, signed by Solsternus in 1207."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the mosaic front to Lippi’s apse and the Chapel of the Relics."
+    }
+   },
+   {
+    "id": "apse",
+    "kicker": "Apse",
+    "title": "Filippo Lippi’s Life of the Virgin",
+    "paras": [
+     "The apse is painted with four scenes from the life of the Virgin, begun in 1467 by Filippo Lippi and finished two years later by his pupils. Lippi is buried in the south transept. The church also has an altar cross by Alberto Sozio dated 1187 and frescoes by Pinturicchio in the Eroli Chapel."
+    ],
+    "look": [
+     "Lippi’s apse frescoes",
+     "Sozio’s cross of 1187",
+     "Pinturicchio in the Eroli Chapel"
+    ]
+   },
+   {
+    "id": "letter",
+    "kicker": "Relic",
+    "title": "The Letter of St. Francis",
+    "paras": [
+     "In the Chapel of the Relics is an autograph letter of St. Francis of Assisi to Brother Leo, dated to 1222 and kept in a 19th-century shrine."
+    ],
+    "where": "In the Chapel of the Relics.",
+    "pray": {
+     "note": "The blessing St. Francis wrote out for Brother Leo.",
+     "title": "Numbers 6:24–26 (Douay-Rheims)",
+     "lines": [
+      "The Lord bless thee, and keep thee.",
+      "The Lord shew his face to thee, and have mercy on thee.",
+      "The Lord turn his countenance to thee, and give thee peace."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Numbers",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Numbers"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on Piazza del Duomo in Spoleto. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Spoleto Cathedral",
+    "https://en.wikipedia.org/wiki/Spoleto_Cathedral"
+   ],
+   [
+    "Wikipedia (Italiano): Duomo di Spoleto",
+    "https://it.wikipedia.org/wiki/Duomo_di_Spoleto"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -21576,6 +22906,108 @@ export const inDepth = {
    ]
   ]
  },
+ "todi-fortunato": {
+  "id": "todi-fortunato",
+  "title": "San Fortunato, Todi",
+  "intro": "A pilgrim’s visit to San Fortunato in Todi and the tomb of Jacopone.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Franciscans of Todi",
+    "paras": [
+     "San Fortunato stands at the top of a broad flight of steps in Todi. A Romanesque church here was in existence before 1198, when Pope Innocent III consecrated an altar to St. Cassian. In June 1292 the commune decided to rebuild it in Gothic style for the Franciscans. Work stopped with the plague of 1348, resumed in the 15th century under Giovanni di Santuccio of Firenzuola, and ended with the upper front unfinished.",
+     "The church keeps relics of St. Fortunatus, a 6th-century bishop of Todi, and the tomb of the Franciscan poet Jacopone da Todi."
+    ],
+    "facts": [
+     [
+      "Rebuilding decided",
+      "June 1292"
+     ],
+     [
+      "Bell tower completed",
+      "1460"
+     ]
+    ],
+    "photo": [
+     "Todi - S.Fortunato.jpg",
+     "gaspa",
+     "CC BY 2.0",
+     "San Fortunato, Todi"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Gothic Franciscan church with the tomb of Jacopone da Todi."
+    }
+   },
+   {
+    "id": "portal",
+    "kicker": "Portal",
+    "title": "The Gothic Portal",
+    "paras": [
+     "The central doorway (1415–1458) has richly carved spiral pilasters with leaves, animals, saints and apostles; the Angel Gabriel and the Virgin of the Annunciation at its sides are attributed to followers of Jacopo della Quercia. Two stone lions from the old Romanesque doorway are now holy-water stoups."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the portal, past Masolino’s Madonna, down to the crypt."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "Masolino’s Madonna",
+    "paras": [
+     "In the third chapel on the right is a fresco fragment of the Madonna and Child with angels painted in 1432 by Masolino da Panicale. The sixth chapel, of St. Francis, has frescoes from about 1340 by a follower of Giotto."
+    ]
+   },
+   {
+    "id": "crypt",
+    "kicker": "Crypt",
+    "title": "The Tomb of Jacopone",
+    "paras": [
+     "In the crypt under the presbytery is a mausoleum with the remains of Jacopone da Todi, St. Cassian and other patron saints. Faenzone painted Jacopone’s face on the crypt wall."
+    ],
+    "where": "In the crypt under the presbytery.",
+    "pray": {
+     "note": "With Jacopone and the Franciscans of Todi.",
+     "title": "Matthew 5:3 (Douay-Rheims)",
+     "lines": [
+      "Blessed are the poor in spirit: for theirs is the kingdom of heaven."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Fortunato is near Piazza del Popolo in Todi. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Fortunato, Todi",
+    "https://en.wikipedia.org/wiki/San_Fortunato,_Todi"
+   ],
+   [
+    "Wikipedia (Italiano): Chiesa di San Fortunato (Todi)",
+    "https://it.wikipedia.org/wiki/Chiesa_di_San_Fortunato_(Todi)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "torcello": {
   "id": "torcello",
   "title": "Torcello Cathedral",
@@ -22314,6 +23746,92 @@ export const inDepth = {
    [
     "Wikipedia (Italiano): Chiesa di Santa Maria Maggiore (Trento)",
     "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_Maggiore_(Trento)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "valentine-terni": {
+  "id": "valentine-terni",
+  "title": "Basilica of St. Valentine, Terni",
+  "intro": "A pilgrim’s visit to the tomb of St. Valentine in Terni.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Tomb of St. Valentine",
+    "paras": [
+     "St. Valentine was a priest or bishop who ministered to persecuted Christians, was martyred, and was buried on the Via Flaminia on 14 February. He is patron of Terni.",
+     "The first church was built in the 4th century over his tomb, by an early Christian cemetery. It was destroyed by the Goths and rebuilt in the 7th century, then given to the Benedictines. In 742 the Lombard king Liutprand met Pope Zachary here. The present church dates from the 17th century: it was finished in 1618, when the saint’s remains were brought back from Terni Cathedral."
+    ],
+    "facts": [
+     [
+      "Present church",
+      "1618"
+     ],
+     [
+      "Feast",
+      "14 February"
+     ]
+    ],
+    "photo": [
+     "Saint-Valentine Terni.jpg",
+     "supergab",
+     "CC BY-SA 3.0",
+     "The Basilica of St. Valentine, Terni"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The basilica over the grave of St. Valentine, patron of Terni."
+    }
+   },
+   {
+    "id": "altar",
+    "kicker": "Altar",
+    "title": "The Confession of St. Valentine",
+    "paras": [
+     "The marble high altar was paid for by Archduke Leopold V of Austria after his visit in 1626 and completed in 1632. Behind it, in the choir, is the confession of St. Valentine, an altar built over the martyr’s tomb with a 17th-century painting of his martyrdom."
+    ],
+    "where": "Behind the high altar, in the choir.",
+    "pray": {
+     "note": "With St. Valentine, martyr.",
+     "title": "John 15:13 (Douay-Rheims)",
+     "lines": [
+      "Greater love than this no man hath, that a man lay down his life for his friends."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the high altar and the saint’s tomb."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is in Terni. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Basilica di San Valentino (Terni)",
+    "https://it.wikipedia.org/wiki/Basilica_di_San_Valentino_(Terni)"
+   ],
+   [
+    "Wikipedia (English): Saint Valentine",
+    "https://en.wikipedia.org/wiki/Saint_Valentine"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
