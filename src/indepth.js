@@ -547,6 +547,544 @@ export const inDepth = {
    ]
   ]
  },
+ "andrea-fratte": {
+  "id": "andrea-fratte",
+  "title": "Sant’Andrea delle Fratte",
+  "intro": "A pilgrim’s visit to Sant’Andrea delle Fratte, where in 1842 Alphonse Ratisbonne saw the Virgin Mary and where St. Maximilian Kolbe said his first Mass. It begins with the church’s history, then follows a visitor’s way: Borromini’s bell tower, the chapel of the Madonna of the Miracle, and Bernini’s two angels of the Passion. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "history",
+    "kicker": "Why here",
+    "title": "St. Andrew among the Hedges",
+    "paras": [
+     "A church of St. Andrew stood here by 1192, on the northern edge of medieval Rome among gardens: hence its name delle Fratte, of the thickets. It belonged first to Augustinian nuns and became the national church of the Scots until Scotland turned Protestant; in 1585 Pope Sixtus V gave it to the Minim friars of St. Francis of Paola, who still serve it.",
+     "The present church was begun in 1604 to the design of Gaspare Guerra. From 1653 Francesco Borromini built the apse, the drum of the dome and the bell tower; the façade was finished only in 1826, paid for by Cardinal Ercole Consalvi’s will. Pius XII made it a minor basilica in 1942."
+    ],
+    "facts": [
+     [
+      "First church",
+      "by 1192"
+     ],
+     [
+      "Begun",
+      "1604"
+     ],
+     [
+      "Minim friars",
+      "since 1585"
+     ]
+    ],
+    "photo": [
+     "Basilica di Sant'Andrea delle Fratte - esterno.jpg",
+     "Scanno12",
+     "CC BY 4.0",
+     "Sant’Andrea delle Fratte and Borromini’s bell tower"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Baroque church by Borromini, home of Bernini’s angels and the shrine of the Madonna of the Miracle."
+    }
+   },
+   {
+    "id": "tower",
+    "kicker": "Outside",
+    "title": "Borromini’s Bell Tower",
+    "paras": [
+     "Look up from the street at Borromini’s square bell tower of four stages, and at the drum of the dome he built behind it."
+    ],
+    "photo": [
+     "Fratte Roma 02.jpg",
+     "Miguel Hermoso Cuesta",
+     "CC BY-SA 3.0",
+     "Borromini’s bell tower and dome"
+    ],
+    "where": "In the street beside the church.",
+    "see": "A tall bell tower beside the drum of the dome.",
+    "look": [
+     "The four stages of the bell tower."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the nave, to the chapel of the Madonna of the Miracle, then to Bernini’s angels by the altar."
+    }
+   },
+   {
+    "id": "miracle",
+    "kicker": "Third chapel on the left",
+    "title": "The Madonna of the Miracle",
+    "paras": [
+     "On 20 January 1842, in this chapel, a young Jewish man, Alphonse Ratisbonne, said he saw the Virgin Mary, and he became a Catholic. In memory of it, the pews of the church face this altar. The chapel, by Domenico Bartolini, was richly remade in marble by Marcello Piacentini in 1950. Here, in 1918, St. Maximilian Kolbe celebrated his first Mass; he later founded the Militia Immaculatae and died a martyr at Auschwitz."
+    ],
+    "facts": [
+     [
+      "Apparition",
+      "20 January 1842"
+     ],
+     [
+      "Kolbe’s first Mass",
+      "1918"
+     ]
+    ],
+    "photo": [
+     "SantAndreaFratteCappellaMadonna-SteO153.jpg",
+     "SteO153",
+     "CC BY-SA 2.5",
+     "The chapel of the Madonna of the Miracle"
+    ],
+    "where": "In the third chapel on the left of the nave.",
+    "see": "A chapel rich in marble, with an image of Mary over the altar.",
+    "look": [
+     "The image of the Madonna of the Miracle.",
+     "The pews turned toward this chapel."
+    ],
+    "pray": {
+     "note": "Before the Madonna of the Miracle.",
+     "title": "Luke 1:28 (Douay-Rheims)",
+     "lines": [
+      "Hail, full of grace, the Lord is with thee: blessed art thou among women."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "angels",
+    "kicker": "Presbytery",
+    "title": "Bernini’s Angels",
+    "paras": [
+     "On either side of the presbytery stand two marble angels carved by Bernini in the late 1660s, the Angel with the Crown of Thorns and the Angel with the Superscription, the title nailed to the cross. They were made for the Ponte Sant’Angelo, but Pope Clement IX judged them too precious to leave out in the weather; copies went to the bridge, and the originals came here."
+    ],
+    "facts": [
+     [
+      "Angels",
+      "Bernini, late 1660s"
+     ],
+     [
+      "Made for",
+      "Ponte Sant’Angelo"
+     ]
+    ],
+    "photo": [
+     "Angel with the Crown of Thorns by Gianlorenzo Bernini.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "Bernini’s Angel with the Crown of Thorns"
+    ],
+    "where": "On both sides of the presbytery.",
+    "see": "Two tall white angels, each holding an instrument of the Passion.",
+    "look": [
+     "The crown of thorns.",
+     "The scroll with the inscription."
+    ],
+    "pray": {
+     "note": "Before the angels of the Passion.",
+     "title": "John 19:19 (Douay-Rheims)",
+     "lines": [
+      "And Pilate wrote a title also, and he put it upon the cross. And the writing was: JESUS OF NAZARETH, THE KING OF THE JEWS."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Sant’Andrea delle Fratte is on Via di Sant’Andrea delle Fratte, in central Rome. Also buried here is the painter Angelika Kauffmann. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Sant’Andrea delle Fratte",
+    "https://en.wikipedia.org/wiki/Sant%27Andrea_delle_Fratte"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Sant’Andrea delle Fratte",
+    "https://it.wikipedia.org/wiki/Basilica_di_Sant%27Andrea_delle_Fratte"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "angeli-martiri": {
+  "id": "angeli-martiri",
+  "title": "Santa Maria degli Angeli e dei Martiri",
+  "intro": "A pilgrim’s walk through the church Michelangelo shaped inside the Baths of Diocletian, dedicated to the Virgin, the angels and all the martyrs. It begins with the baths and the vision that led to the church, then follows a visitor’s way: through the brick entrance and the round vestibule, into the vast transept and along the meridian line, to the presbytery. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "baths",
+    "kicker": "Why here",
+    "title": "A Church in the Baths of Diocletian",
+    "paras": [
+     "The Baths of Diocletian, begun under Maximian in 297 and finished in 306. A tradition says Christian slaves built them. They fell into ruin after the aqueduct supplying them was cut in 537. In 1541 a Sicilian monk, Antonio del Duca, had a vision of these ruins, and for decades he urged the popes to approve a more formal veneration of the angels.",
+     "By a brief of 27 July 1561, Pope Pius IV ordered a church built in the ruins and dedicated to the Most Blessed Virgin, all the Angels and the Martyrs, known and unknown, with St. Philip Neri and St. Charles Borromeo among its promoters. Michelangelo adapted the great hall of the baths in 1563–1564; after his death his pupil Jacopo del Duca carried on, and Luigi Vanvitelli reworked the church in 1749. Carthusian monks held it from 1581 to 1873."
+    ],
+    "facts": [
+     [
+      "Baths",
+      "297–306"
+     ],
+     [
+      "Church ordered",
+      "27 July 1561"
+     ],
+     [
+      "Design",
+      "Michelangelo, 1563–1564"
+     ]
+    ],
+    "photo": [
+     "Mitoraj SMDA Roma.jpg",
+     "Ojwelch",
+     "CC0",
+     "Detail of Igor Mitoraj’s bronze doors"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Michelangelo’s last great building, made inside a Roman bath hall in honour of the angels and martyrs."
+    }
+   },
+   {
+    "id": "entrance",
+    "kicker": "Piazza della Repubblica",
+    "title": "The Entrance and the Round Vestibule",
+    "paras": [
+     "There is no real façade: you enter through a curved brick wall, one of the ancient exedras of the hot room of the baths, uncovered again in 1911. The bronze doors are by Igor Mitoraj (2006). The round vestibule holds the tombs of the painters Salvator Rosa and Carlo Maratta. Above, Narcissus Quagliata’s stained-glass dome Light and Time (2001), five metres wide, casts patterns that move across the floor with the sun."
+    ],
+    "facts": [
+     [
+      "Doors",
+      "Igor Mitoraj, 2006"
+     ],
+     [
+      "Glass dome",
+      "Narcissus Quagliata, 2001"
+     ]
+    ],
+    "photo": [
+     "Quagliata SMDA Roma.jpg",
+     "Ojwelch",
+     "CC0",
+     "The stained-glass dome Light and Time"
+    ],
+    "where": "On Piazza della Repubblica, through the bare brick entrance.",
+    "see": "A low round hall under a coloured glass dome.",
+    "look": [
+     "The bronze figures on Mitoraj’s doors.",
+     "The coloured light on the floor."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the round vestibule into the vast transept, along the meridian, to the presbytery."
+    }
+   },
+   {
+    "id": "transept",
+    "kicker": "Transept",
+    "title": "The Great Hall",
+    "paras": [
+     "Past Houdon’s larger-than-life St. Bruno (1766), of which Pope Clement XIV said it would speak if the Carthusian rule did not forbid it, opens the vast transept: the old hall of the baths, 90.8 metres long and 28 metres high. Michelangelo raised the floor to the street level of his day, so the huge red granite Roman columns stand partly buried.",
+     "On the walls hang great altarpieces brought from St. Peter’s, where mosaic copies replaced them: Muziano’s St. Jerome Preaching, Subleyras’s Mass of St. Basil, Costanzi’s Raising of Tabitha and Pietro Bianchi’s Immaculate Conception."
+    ],
+    "facts": [
+     [
+      "Transept",
+      "90.8 m long, 28 m high"
+     ],
+     [
+      "St. Bruno",
+      "Houdon, 1766"
+     ]
+    ],
+    "photo": [
+     "BSMA&M 15 05 2018 02.jpg",
+     "Effems",
+     "CC BY-SA 4.0",
+     "The transept of Santa Maria degli Angeli"
+    ],
+    "where": "In the transept, the great hall of the baths.",
+    "see": "A huge vaulted hall lined with granite columns and large paintings.",
+    "look": [
+     "The red granite columns.",
+     "Houdon’s St. Bruno.",
+     "The paintings from St. Peter’s."
+    ],
+    "pray": {
+     "note": "Among the martyrs, known and unknown.",
+     "title": "Hebrews 12:1 (Douay-Rheims)",
+     "lines": [
+      "And therefore we also having so great a cloud of witnesses over our head, laying aside every weight and sin which surrounds us, let us run by patience to the fight proposed to us."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Hebrews",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Hebrews"
+     ]
+    }
+   },
+   {
+    "id": "meridian",
+    "kicker": "Transept floor",
+    "title": "The Meridian Line",
+    "paras": [
+     "Across the floor runs a meridian line 45 metres long, in bronze set in marble, built in 1702 by Francesco Bianchini for Pope Clement XI to check the Gregorian calendar and predict the date of Easter. At solar noon a ray of sun through a small hole in the wall crosses the line: nearest the wall at the summer solstice, furthest at the winter solstice. Restored in 2002, it still works."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1702, Francesco Bianchini"
+     ],
+     [
+      "Length",
+      "45 m"
+     ]
+    ],
+    "photo": [
+     "Bianchini's meridian line with solar disc.jpg",
+     "Wikibob",
+     "Public domain",
+     "The sun on Bianchini’s meridian line"
+    ],
+    "where": "Running diagonally across the transept floor.",
+    "see": "A long bronze line set in the marble floor.",
+    "look": [
+     "The spot of sunlight at solar noon."
+    ]
+   },
+   {
+    "id": "presbytery",
+    "kicker": "Presbytery",
+    "title": "The Presbytery and Pius IV",
+    "paras": [
+     "Beyond the transept, the presbytery holds the tomb of Pius IV, who founded the church and wished it as his monument. In the twentieth century the church served for state ceremonies of the Kingdom of Italy and still hosts national funerals; General Armando Diaz and Admiral Paolo Thaon di Revel, commanders in the First World War, are buried here."
+    ],
+    "where": "At the far end, beyond the second vestibule.",
+    "see": "A deep choir with large paintings and the tomb of the pope who founded the church.",
+    "look": [
+     "The tomb of Pius IV."
+    ],
+    "pray": {
+     "note": "With the angels.",
+     "title": "Prayer",
+     "lines": [
+      "Holy Mary, Queen of Angels, pray for us."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza della Repubblica; the former Carthusian monastery is now a museum. Come near solar noon to see the sun on the meridian. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria degli Angeli e dei Martiri",
+    "https://en.wikipedia.org/wiki/Santa_Maria_degli_Angeli_e_dei_Martiri"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Maria degli Angeli e dei Martiri",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_degli_Angeli_e_dei_Martiri"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "bridget": {
+  "id": "bridget",
+  "title": "Santa Brigida",
+  "intro": "A pilgrim’s visit to the house on Piazza Farnese where St. Bridget of Sweden, patron of Europe, lived for nineteen years and died. It begins with her life in Rome and the house’s Swedish history, then follows a visitor’s way: the façade, the church, and the rooms of Bridget and her daughter Catherine. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "bridget",
+    "kicker": "Why here",
+    "title": "Bridget of Sweden in Rome",
+    "paras": [
+     "Bridget of Sweden (c. 1304–1373), a mystic and founder of the Bridgettine order, came to Rome for the Jubilee of 1350, braving a plague-stricken Europe with her daughter Catherine and a small group of priests and disciples. She stayed in this house, then the Palatium Magnum, as the guest of Francesca Papazurri, who became her close friend. Apart from pilgrimages, among them one to Jerusalem in 1373, she remained in Rome, urging the reform of the Church, and died here on 23 July 1373.",
+     "She was canonized in 1391 by Pope Boniface IX. On 1 October 1999 Pope John Paul II named her one of the patron saints of Europe."
+    ],
+    "facts": [
+     [
+      "Bridget",
+      "c. 1304–1373"
+     ],
+     [
+      "Canonized",
+      "1391"
+     ],
+     [
+      "Patron of Europe",
+      "1999"
+     ]
+    ],
+    "photo": [
+     "Santa Brigida (piazza Farnese).jpg",
+     "Rassah",
+     "CC BY-SA 2.0",
+     "Santa Brigida on Piazza Farnese"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The house where St. Bridget lived for nineteen years and died, and its Swedish story."
+    }
+   },
+   {
+    "id": "house",
+    "kicker": "1373 to today",
+    "title": "A Swedish House in Rome",
+    "paras": [
+     "After Bridget’s death the house was given to the order’s mother house at Vadstena and became a hospice for Swedish pilgrims. During the Reformation it sheltered Swedish Catholics in exile, among them Johannes Magnus, the last Catholic Archbishop of Sweden, and Olaus Magnus, who set up a press here and printed Bridget’s Revelations in 1557. Queen Christina of Sweden was its protectress during her exile, from 1673 until her death in 1689.",
+     "A church was built in 1513 by Peder Månsson, later a bishop in Sweden; the façade dates from 1705. The house passed through several hands until, in 1930, it returned to the Bridgettine sisters, who live here today. It is the Swedish national church in Rome."
+    ],
+    "facts": [
+     [
+      "Church built",
+      "1513"
+     ],
+     [
+      "Façade",
+      "1705"
+     ],
+     [
+      "Bridgettines returned",
+      "1930"
+     ]
+    ]
+   },
+   {
+    "id": "facade",
+    "kicker": "Piazza Farnese",
+    "title": "The Façade",
+    "paras": [
+     "The church faces Piazza Farnese, once part of the Campo de’ Fiori. The façade of 1705 carries statues of St. Bridget and her daughter St. Catherine by Andrea Fucigna. The neo-Romanesque bell tower was added in 1894."
+    ],
+    "facts": [
+     [
+      "Statues",
+      "Andrea Fucigna"
+     ]
+    ],
+    "where": "On Piazza Farnese.",
+    "see": "A small church front with two statues of women saints.",
+    "look": [
+     "The statues of Bridget and Catherine."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the church, then up to the rooms where Bridget and Catherine lived."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Inside",
+    "title": "The Church",
+    "paras": [
+     "The walls carry six Scenes from the Life of St. Bridget by Biagio Puccini (1702–1705), who also painted the ceiling with the Glory of St. Bridget around 1709–1711. Look at the holy water fonts by the door: one bears the Farnese lily, from Cardinal Odoardo Farnese, protector of the convent. Near the entrance, the neo-Gothic chapel of St. Richard Reynolds honours an English Bridgettine monk martyred in London in 1535. Below, the chapel of St. Catherine is used by the Church of Sweden for Lutheran services."
+    ],
+    "facts": [
+     [
+      "Paintings",
+      "Biagio Puccini, 1702–1711"
+     ],
+     [
+      "St. Richard Reynolds",
+      "martyred 1535"
+     ]
+    ],
+    "photo": [
+     "Regola - s Birgitta interno 1160015.JPG",
+     "Lalupa",
+     "CC BY-SA 3.0",
+     "The interior of Santa Brigida"
+    ],
+    "where": "In the single nave.",
+    "see": "A small nave with paintings of Bridget’s life and a painted ceiling.",
+    "look": [
+     "The Farnese lily on the holy water font.",
+     "The Glory of St. Bridget in the ceiling."
+    ]
+   },
+   {
+    "id": "rooms",
+    "kicker": "Upstairs",
+    "title": "The Rooms of St. Bridget and St. Catherine",
+    "paras": [
+     "The rooms of St. Bridget and of her daughter St. Catherine, first abbess of the Bridgettines, have been kept and can be visited. Each has been made into a chapel, with relics of the saint and paintings of her life; Édouard Brandon painted the room of St. Bridget. Bridget lived in these rooms for nineteen years."
+    ],
+    "where": "In the convent beside the church.",
+    "see": "Small rooms turned into chapels, with relics and paintings.",
+    "look": [
+     "The relics of Bridget and Catherine.",
+     "Brandon’s paintings of Bridget’s life."
+    ],
+    "pray": {
+     "note": "In the room where Bridget prayed.",
+     "title": "Luke 10:42 (Douay-Rheims)",
+     "lines": [
+      "But one thing is necessary. Mary hath chosen the best part, which shall not be taken away from her."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Brigida is on Piazza Farnese, a short walk from Campo de’ Fiori. Check opening hours, and ask ahead to see the rooms of the saints.",
+     "St. Bridget’s feast is 23 July."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "23 July"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Brigida, Rome",
+    "https://en.wikipedia.org/wiki/Santa_Brigida,_Rome"
+   ],
+   [
+    "Wikipedia (English): Bridget of Sweden",
+    "https://en.wikipedia.org/wiki/Bridget_of_Sweden"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "calasanz": {
   "id": "calasanz",
   "title": "San Pantaleo",
@@ -2178,6 +2716,443 @@ export const inDepth = {
    ]
   ]
  },
+ "cosmedin-valentine": {
+  "id": "cosmedin-valentine",
+  "title": "Santa Maria in Cosmedin",
+  "intro": "A pilgrim’s walk through the church of the Greek quarter by the Tiber, home of the Mouth of Truth and of relics venerated as St. Valentine’s. It begins with the diaconia and the twelfth-century renewal, then follows a visitor’s way: past the Mouth of Truth, into the nave and choir, to Valentine’s altar, down into Hadrian’s crypt, and to the mosaic of the Magi. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "greeks",
+    "kicker": "Why here",
+    "title": "The Church of the Greeks",
+    "paras": [
+     "Santa Maria in Cosmedin stands by the Tiber on the old Forum Boarium, Rome’s ancient cattle market. Under its crypt archaeologists found a platform of tufa that may belong to the Great Altar of Hercules. In the sixth and seventh centuries this became the Greek quarter of Rome, home to merchants and officials from the East and to refugees from war and persecution.",
+     "Around 550 a diaconia, a centre for feeding the poor, was built here. Pope Hadrian I rebuilt and enlarged it as a church of the Virgin around 780, with three apses in the Eastern manner. The name Cosmedin is traditionally said to come from the Greek kosmidion, ornament; newer scholarship links it to the monastery of Kosmidion in Constantinople, whose monks fled to Rome. Today the church serves the Melkite Greek Catholic community of Rome."
+    ],
+    "facts": [
+     [
+      "Diaconia",
+      "c. 550"
+     ],
+     [
+      "Church of Hadrian I",
+      "c. 780"
+     ],
+     [
+      "Rite today",
+      "Melkite Greek Catholic"
+     ]
+    ],
+    "photo": [
+     "01 Santa Maria in Cosmedin Nave.jpg",
+     "NateBergin",
+     "CC BY 4.0",
+     "The nave of Santa Maria in Cosmedin"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A welfare centre of the Greek quarter that became one of Rome’s best-kept medieval churches."
+    }
+   },
+   {
+    "id": "history",
+    "kicker": "1123–1899",
+    "title": "Callixtus II and the Restoration",
+    "paras": [
+     "After the Normans burned the area in 1084, Popes Gelasius II and Callixtus II renewed the church; Callixtus reconsecrated it in May 1123. The papal chamberlain Alfanus paid for the work: the bell tower, the portico, the Cosmatesque floor, the bishop’s throne and the enclosed choir. The seven-storey bell tower has stood since then without rebuilding.",
+     "A Baroque front was added in 1718. Between 1894 and 1899 the architect Giovanni Battista Giovenale removed it and all later changes, returning the outside to its twelfth-century form and the inside to its eighth-century shape with twelfth-century furnishings."
+    ],
+    "facts": [
+     [
+      "Reconsecrated",
+      "May 1123"
+     ],
+     [
+      "Restored",
+      "1894–1899"
+     ]
+    ]
+   },
+   {
+    "id": "bocca",
+    "kicker": "Portico",
+    "title": "The Mouth of Truth",
+    "paras": [
+     "In the open portico, on the north side, is the Bocca della Verità, the Mouth of Truth: a huge ancient marble mask, probably a drain cover showing the god Oceanus, brought here in the Middle Ages. A legend says that whoever puts a hand in its mouth and swears falsely will lose the hand. Also in the portico is the tomb of Alfanus."
+    ],
+    "facts": [
+     [
+      "Mask",
+      "ancient Roman marble"
+     ]
+    ],
+    "photo": [
+     "Rome (IT), Bocca della Verità -- 2013 -- 3479.jpg",
+     "Dietmar Rabich",
+     "CC BY-SA 4.0",
+     "The Bocca della Verità"
+    ],
+    "where": "Under the open portico, on the north side.",
+    "see": "A large round stone face with an open mouth.",
+    "look": [
+     "The open mouth of the mask.",
+     "The tomb of Alfanus nearby."
+    ],
+    "pray": {
+     "note": "At the Mouth of Truth.",
+     "title": "Ephesians 4:25 (Douay-Rheims)",
+     "lines": [
+      "Wherefore putting away lying, speak ye the truth every man with his neighbour; for we are members one of another."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Ephesians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Ephesians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the Mouth of Truth into the nave and choir, to St. Valentine’s altar, down to the crypt and into the sacristy."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave and choir",
+    "title": "The Nave and the Choir",
+    "paras": [
+     "Through the central door, carved by a Giovanni of Venice, you enter a dim nave of mismatched ancient columns. The Cosmatesque floor has a great disc of porphyry. In the second half of the nave is the schola cantorum, the walled choir, with two pulpits and a paschal candlestick on a crouching lion.",
+     "On the high altar, made from a red granite basin, Callixtus II placed relics in 1123. Above it rises the Gothic canopy by Deodato of the Cosmati (1294), and behind it the marble bishop’s throne with lion-headed arms. The three apses face east; their frescoes date from 1899. High on the nave walls, faint twelfth-century frescoes show the prophets Daniel and Ezekiel."
+    ],
+    "facts": [
+     [
+      "Canopy",
+      "Deodato of the Cosmati, 1294"
+     ],
+     [
+      "Altar dedicated",
+      "1123"
+     ]
+    ],
+    "where": "In the nave, before the choir enclosure.",
+    "see": "A low, dark basilica with a marble choir and a Gothic canopy over the altar.",
+    "look": [
+     "The porphyry disc in the floor.",
+     "The lion at the foot of the candlestick.",
+     "The bishop’s throne."
+    ]
+   },
+   {
+    "id": "valentine",
+    "kicker": "Left aisle",
+    "title": "The Relics of St. Valentine",
+    "paras": [
+     "In a side altar on the north side is a skull crowned with flowers, venerated as that of St. Valentine, a Roman priest martyred on 14 February in the third century. Since other Valentines were also remembered that day, which one it is cannot be certain. The church keeps relics of many other martyrs, among them the head of St. Adauctus."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "14 February"
+     ]
+    ],
+    "photo": [
+     "Skull of Saint Valentine - Flickr - seriykotik1970.jpg",
+     "seriykotik1970",
+     "CC BY-SA 2.0",
+     "The skull of St. Valentine"
+    ],
+    "where": "In a side altar on the left (north) side.",
+    "see": "A flower-crowned skull in a glass case.",
+    "look": [
+     "The flowers around the skull."
+    ],
+    "pray": {
+     "note": "At the relics of St. Valentine.",
+     "title": "1 John 4:16 (Douay-Rheims)",
+     "lines": [
+      "God is charity: and he that abideth in charity, abideth in God, and God in him."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 1 John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/1_John"
+     ]
+    }
+   },
+   {
+    "id": "crypt",
+    "kicker": "Below the choir",
+    "title": "The Crypt of Hadrian",
+    "paras": [
+     "Beneath the choir is the crypt Hadrian I dug from the tufa in the eighth century, perhaps the oldest crypt of its kind: a tiny basilica with columns too tall for it, sunk into the floor. Sixteen niches in the walls once held relics, and the stone blocks of the altar of Hercules are built into its walls."
+    ],
+    "facts": [
+     [
+      "Crypt",
+      "8th century"
+     ]
+    ],
+    "photo": [
+     "Crypt of Adrian - Santa Maria in Cosmedin - Rome, Italy - DSC00554.jpg",
+     "Daderot",
+     "Public domain",
+     "The crypt of Hadrian I"
+    ],
+    "where": "Down the double stair beneath the choir.",
+    "see": "A low room with columns and niches along the walls.",
+    "look": [
+     "The relic niches.",
+     "The ancient blocks in the walls."
+    ]
+   },
+   {
+    "id": "sacristy",
+    "kicker": "Right aisle",
+    "title": "The Mosaic of the Magi",
+    "paras": [
+     "The sacristy, at the start of the right aisle, keeps a mosaic of the Adoration of the Magi made in 706–707 for Pope John VII’s oratory in Old St. Peter’s. It was brought here in 1639 by order of Urban VIII and is the largest and best-preserved surviving piece of that chapel."
+    ],
+    "facts": [
+     [
+      "Mosaic",
+      "706–707"
+     ],
+     [
+      "Brought here",
+      "1639"
+     ]
+    ],
+    "where": "Through a door at the start of the right aisle.",
+    "see": "A small gold mosaic of the Virgin and Child, with an angel and a Magus’s hand.",
+    "look": [
+     "The hand of the first Magus offering his gift."
+    ],
+    "pray": {
+     "note": "Before the Magi.",
+     "title": "Matthew 2:11 (Douay-Rheims)",
+     "lines": [
+      "And entering into the house, they found the child with Mary his mother, and falling down they adored him."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Maria in Cosmedin is on Piazza della Bocca della Verità, near the Circus Maximus and the Tiber. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria in Cosmedin",
+    "https://en.wikipedia.org/wiki/Santa_Maria_in_Cosmedin"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Maria in Cosmedin",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Cosmedin"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "domitilla": {
+  "id": "domitilla",
+  "title": "Catacombs of Domitilla",
+  "intro": "A pilgrim’s visit to one of the largest Christian cemeteries of Rome, burial place of the soldier martyrs Nereus and Achilleus. It begins with the history of the catacomb, then follows the visitor’s way: the underground basilica, the fresco of Petronilla, and the painted galleries with the Good Shepherd. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "cemetery",
+    "kicker": "Why here",
+    "title": "The Cemetery of Domitilla",
+    "paras": [
+     "The catacomb takes its name from Flavia Domitilla, of the imperial family of Vespasian, on whose land it was dug. It is among the largest catacombs of Rome, with galleries stretching some 17 km on up to four levels and around 15,000 burials. The underground cemetery grew in the second and third centuries from separate family tombs, some of them pagan at first, that were later joined into one.",
+     "From ancient times it was known as the burial place of the martyrs Nereus and Achilleus, soldiers who, in a poem by Pope Damasus, turned from obeying the tyrant to Christ and died as martyrs. Pope Damasus made it a shrine at the end of the fourth century. In the ninth century Pope Leo III moved the martyrs’ relics inside the walls to the church of Santi Nereo e Achilleo, and the catacomb was abandoned. Antonio Bosio found it again in the late sixteenth century, and Giovanni Battista de Rossi studied it in the nineteenth."
+    ],
+    "facts": [
+     [
+      "Length",
+      "c. 17 km"
+     ],
+     [
+      "Burials",
+      "c. 15,000"
+     ],
+     [
+      "Galleries dug",
+      "2nd–3rd century"
+     ]
+    ],
+    "photo": [
+     "Catacombs of Domitila - Rome 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "A gallery in the Catacombs of Domitilla"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "One of the great Christian cemeteries of Rome, and the only one with an underground basilica."
+    }
+   },
+   {
+    "id": "basilica",
+    "kicker": "Entrance",
+    "title": "The Basilica of Nereus and Achilleus",
+    "paras": [
+     "The visit begins in the half-underground basilica built between 390 and 395 over the martyrs’ tomb, the only underground basilica in the Roman catacombs. It has three naves and an apse. Lost in the early Middle Ages, it was rediscovered by de Rossi in the 1870s. Of the canopy over the tomb, two small columns remain; the one inscribed Acilleus still shows, carved in marble, a soldier about to behead a man in a long tunic, with a laurel crown above, the sign of martyrdom."
+    ],
+    "facts": [
+     [
+      "Basilica",
+      "390–395"
+     ],
+     [
+      "Rediscovered",
+      "1870s"
+     ]
+    ],
+    "photo": [
+     "Basilica of saints Nereus and Achilleus - Catacombs of Domitilla - Rome 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "The underground basilica of Saints Nereus and Achilleus"
+    ],
+    "where": "Down the entrance stair, in the basilica.",
+    "see": "A roofless, half-buried church with columns and an apse.",
+    "look": [
+     "The column carved with the martyrdom of Achilleus."
+    ],
+    "pray": {
+     "note": "At the tomb of the soldier martyrs.",
+     "title": "2 Timothy 4:7 (Douay-Rheims)",
+     "lines": [
+      "I have fought a good fight, I have finished my course, I have kept the faith."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 2 Timothy",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Timothy"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the basilica, behind the apse to Petronilla, then into the painted galleries."
+    }
+   },
+   {
+    "id": "petronilla",
+    "kicker": "Behind the apse",
+    "title": "St. Petronilla and Veneranda",
+    "paras": [
+     "Behind the basilica a new region of tombs grew up in the fourth century, as Christians wished to be buried near the martyrs. Here an arcosolium painted around 356 shows the matron Veneranda being led into paradise by the martyr Petronilla, named in the caption Petronella mart(yr). Tradition made Petronilla the daughter of St. Peter, a mistake born from linking her name to Petrus. Her remains were later taken to the Vatican."
+    ],
+    "facts": [
+     [
+      "Fresco",
+      "c. 356"
+     ]
+    ],
+    "photo": [
+     "Veneranda e Santa Petronilla (Saint Petronilla leads the deceased Veneranda to paradise) light sharpen.jpg",
+     "Unknown artist, c. 356",
+     "Public domain",
+     "Petronilla leads Veneranda into paradise"
+    ],
+    "where": "In the cubicle behind the apse of the basilica.",
+    "see": "An arched tomb painted with two women, one leading the other.",
+    "look": [
+     "The caption with Petronilla’s name."
+    ]
+   },
+   {
+    "id": "galleries",
+    "kicker": "Galleries",
+    "title": "The Paintings of the Galleries",
+    "paras": [
+     "The paintings in the galleries show bakers at work, vines, Christ among the Apostles, Noah’s ark, Daniel among the lions, the Virgin and Child with the Magi, and the Good Shepherd. Pagan figures appear too: Orpheus charming the beasts with his lyre, and winged women standing for the seasons. The early region called the hypogeum of the Flavi, begun in the second century as a family tomb, has a broad painted gallery with large niches for sarcophagi."
+    ],
+    "photo": [
+     "Good Shepherd 04.jpg",
+     "Unknown artist, mid-4th century",
+     "Public domain",
+     "The Good Shepherd, Catacombs of Domitilla"
+    ],
+    "where": "In the underground galleries.",
+    "see": "Narrow passages lined with burial niches, and painted chambers.",
+    "look": [
+     "The Good Shepherd.",
+     "Christ and the twelve Apostles.",
+     "Orpheus with his lyre."
+    ],
+    "pray": {
+     "note": "Before the Good Shepherd.",
+     "title": "John 10:11 (Douay-Rheims)",
+     "lines": [
+      "I am the good shepherd. The good shepherd giveth his life for his sheep."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "pact",
+    "kicker": "1965",
+    "title": "The Pact of the Catacombs",
+    "paras": [
+     "On the evening of 16 November 1965, three weeks before the close of the Second Vatican Council, 42 bishops met here after Mass and signed the Pact of the Catacombs, pledging to live like the poorest of their people and to give up the trappings of wealth. More than 500 bishops added their names in the following months."
+    ],
+    "facts": [
+     [
+      "Pact",
+      "1965"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "A modern chapter in the catacomb’s story."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The entrance is on Via delle Sette Chiese, between the Appian and Ardeatine ways, near the Catacombs of St. Callixtus and San Sebastiano. It is one of the few Roman catacombs open to the public. Check opening days, times and guided tours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pact of the Catacombs",
+    "https://en.wikipedia.org/wiki/Pact_of_the_Catacombs"
+   ],
+   [
+    "Wikipedia (English): Catacombs of Domitilla",
+    "https://en.wikipedia.org/wiki/Catacombs_of_Domitilla"
+   ],
+   [
+    "Wikipedia (Italian): Catacombe di Domitilla",
+    "https://it.wikipedia.org/wiki/Catacombe_di_Domitilla"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "frances-rome": {
   "id": "frances-rome",
   "title": "Santa Francesca Romana",
@@ -2720,6 +3695,239 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "grottaferrata": {
+  "id": "grottaferrata",
+  "title": "Abbey of Grottaferrata",
+  "intro": "A pilgrim’s visit to the Greek abbey founded by St. Nilus in the Alban Hills in 1004, where monks have kept the Byzantine rite within the Catholic Church for a thousand years. It begins with its founders and long history, then follows a visitor’s way: through the fortress and courtyards, to the narthex mosaic, into the church and the frescoed chapel of the founders. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "nilus",
+    "kicker": "Why here",
+    "title": "St. Nilus and the Greek Monks",
+    "paras": [
+     "St. Nilus of Rossano, a monk born in Byzantine Calabria and Greek in language and rite, came to the Alban Hills and in 1004 founded a monastery here, fifty years before the split between the Catholic and Orthodox Churches. Tradition says the Virgin Mary appeared to him and asked for a church in her honour. Count Gregory of Tusculum gave him the site, a ruined Roman villa where an ancient tomb had been turned into a chapel; its iron window grilles gave the name Cryptaferrata, the iron-barred crypt, later Grottaferrata.",
+     "Nilus died the next year, on 26 December 1005. His disciple St. Bartholomew the Younger, honoured as the second founder, finished the work, and Pope John XIX dedicated the church to the Madonna on 17 December 1024."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "1004"
+     ],
+     [
+      "Nilus died",
+      "26 December 1005"
+     ],
+     [
+      "Church dedicated",
+      "17 December 1024"
+     ]
+    ],
+    "photo": [
+     "Grottaferrata-abbazia01.jpg",
+     "lepacifique",
+     "CC BY 2.0",
+     "The fortified abbey of Grottaferrata"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Greek abbey in the Alban Hills that has kept the Byzantine rite for a thousand years."
+    }
+   },
+   {
+    "id": "abbey",
+    "kicker": "1004 to today",
+    "title": "A Thousand Years of the Byzantine Rite",
+    "paras": [
+     "The abbey grew rich and suffered through centuries of wars between Romans and Tusculans, popes and antipopes, Colonna and Orsini. From 1462 it was held by absentee cardinal abbots: the Greek Cardinal Bessarion restored the church, and Giulio della Rovere, later Pope Julius II, built the castle walls that still surround it. Cardinal Francesco Barberini commissioned Bernini’s high altar, completed in 1665.",
+     "The Greek rite, faded by the twelfth century, was restored by Leo XIII in 1881, and Italo-Albanian monks from Sicily and Calabria brought new life. Since 1937 the monastery has been a territorial abbey of the Italo-Albanian Catholic Church, one of three Byzantine-rite jurisdictions in Italy. Its library holds the largest collection of pre-1600 Greek manuscripts of any monastery in Western Europe."
+    ],
+    "facts": [
+     [
+      "Walls",
+      "Giulio della Rovere"
+     ],
+     [
+      "Greek rite restored",
+      "1881"
+     ],
+     [
+      "Territorial abbey",
+      "1937"
+     ]
+    ]
+   },
+   {
+    "id": "courts",
+    "kicker": "Entrance",
+    "title": "The Fortress and the Courtyards",
+    "paras": [
+     "You enter through the fortifications of Giulio della Rovere, with their bastions. Courtyards lead to the portico designed by Antonio da Sangallo the Younger, an arcade of nine bays on slender columns. Beside the church rises the twelfth-century Romanesque bell tower of five storeys."
+    ],
+    "facts": [
+     [
+      "Portico",
+      "Antonio da Sangallo the Younger"
+     ],
+     [
+      "Bell tower",
+      "12th century"
+     ]
+    ],
+    "photo": [
+     "Grottaferrata 10 - 1.jpg",
+     "Gigi er Gigliola",
+     "CC0",
+     "The bell tower of the abbey"
+    ],
+    "where": "Through the gate in the abbey walls.",
+    "see": "Fortress walls, then quiet courtyards and a Renaissance arcade.",
+    "look": [
+     "The bastions.",
+     "The five storeys of arched windows on the bell tower."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the fortress and courtyards, into the narthex and the church, to the chapel of the founders."
+    }
+   },
+   {
+    "id": "narthex",
+    "kicker": "Narthex",
+    "title": "The Portal and the Mosaic",
+    "paras": [
+     "Behind the modern portico stands the ancient front. Over the marble portal is a twelfth-century Italo-Byzantine mosaic, and inside the narthex is a baptismal font resting on winged lions, of the tenth or eleventh century."
+    ],
+    "facts": [
+     [
+      "Mosaic",
+      "12th century"
+     ],
+     [
+      "Font",
+      "10th–11th century"
+     ]
+    ],
+    "photo": [
+     "GrottaferrataSNiloChiesaNarteceMosaico.jpg",
+     "MM",
+     "CC BY-SA 3.0",
+     "The mosaic over the portal"
+    ],
+    "where": "In the narthex, before the doors of the church.",
+    "see": "A carved marble doorway under a golden mosaic.",
+    "look": [
+     "The mosaic above the portal.",
+     "The winged lions under the font."
+    ]
+   },
+   {
+    "id": "church",
+    "kicker": "Church",
+    "title": "Santa Maria and the Apostles",
+    "paras": [
+     "Little of the medieval church shows inside, after later restorations, but over the triumphal arch survives a mosaic of the Twelve Apostles seated beside an empty throne. Some thirteenth-century frescoes were uncovered in 1904, for the ninth centenary, when the church was made a basilica. The Cosmatesque floor also remains. The church is dedicated to Santa Maria delle Grazie, and the Divine Liturgy is sung here in the Byzantine rite, with an iconostasis before the sanctuary."
+    ],
+    "facts": [
+     [
+      "Basilica",
+      "1904"
+     ]
+    ],
+    "photo": [
+     "GrottaferrataSNiloChiesaInternoMosaici.jpg",
+     "MM",
+     "CC BY-SA 3.0",
+     "The mosaic of the Apostles over the arch"
+    ],
+    "where": "In the nave of the abbey church.",
+    "see": "A nave with gold mosaics over the arch and an icon screen before the altar.",
+    "look": [
+     "The empty throne among the Apostles.",
+     "The Cosmatesque floor."
+    ],
+    "pray": {
+     "note": "With the monks who pray in the Eastern rite.",
+     "title": "Prayer",
+     "lines": [
+      "Lord Jesus Christ, Son of God, have mercy on me, a sinner."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "founders",
+    "kicker": "Side chapel",
+    "title": "The Chapel of St. Nilus",
+    "paras": [
+     "The chapel of St. Nilus and St. Bartholomew is painted with frescoes by Domenichino, commissioned by Cardinal Odoardo Farnese in 1608, telling stories of the two founders. The altarpiece of the Madonna and Child with St. Nilus and St. Bartholomew is by Annibale Carracci."
+    ],
+    "facts": [
+     [
+      "Frescoes",
+      "Domenichino, from 1608"
+     ],
+     [
+      "Altarpiece",
+      "Annibale Carracci"
+     ]
+    ],
+    "photo": [
+     "GrottaferrataSNiloChiesaCappSSNilo&Bartolom.jpg",
+     "MM",
+     "CC BY-SA 3.0",
+     "The chapel of Saints Nilus and Bartholomew"
+    ],
+    "where": "Off the nave of the church.",
+    "see": "A chapel covered in frescoes of the lives of the two founders.",
+    "look": [
+     "Domenichino’s scenes of St. Nilus.",
+     "Carracci’s altarpiece."
+    ],
+    "pray": {
+     "note": "With St. Nilus, the humble founder.",
+     "title": "Matthew 11:29 (Douay-Rheims)",
+     "lines": [
+      "Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest to your souls."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Grottaferrata is on the lower slopes of the Alban Hills, about 20 km south-east of Rome, near Frascati. The monks are a living Byzantine Catholic community, and visitors may join their liturgy. Check opening and liturgy times before you go.",
+     "The feast of St. Nilus is 26 September."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Nilus the Younger",
+    "https://en.wikipedia.org/wiki/Nilus_the_Younger"
+   ],
+   [
+    "Wikipedia (English): Grottaferrata (the abbey)",
+    "https://en.wikipedia.org/wiki/Grottaferrata"
+   ],
+   [
+    "Wikipedia (Italian): Abbazia territoriale di Santa Maria di Grottaferrata",
+    "https://it.wikipedia.org/wiki/Abbazia_territoriale_di_Santa_Maria_di_Grottaferrata"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -3896,6 +5104,229 @@ export const inDepth = {
    ]
   ]
  },
+ "lucina-gridiron": {
+  "id": "lucina-gridiron",
+  "title": "San Lorenzo in Lucina",
+  "intro": "A pilgrim’s walk through San Lorenzo in Lucina, built over the house of a Roman matron and home to relics of the gridiron of St. Lawrence. It begins with the house church and its history, then follows a visitor’s way: through the portico, to the chapel of the gridiron, past Bernini’s Fonseca chapel and Poussin’s tomb, to Guido Reni’s Crucifixion. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "lucina",
+    "kicker": "Why here",
+    "title": "The House of Lucina",
+    "paras": [
+     "The church takes its name from Lucina, a Roman matron of the fourth century who, tradition says, let the Christians worship in her house. Excavations between 1982 and 2000 found beneath the nave a second-century building turned into an apartment block in the fourth century, with a black and white mosaic floor, and nearby the round basin of an early Christian baptistery. Some of these rooms can be visited.",
+     "Pope Marcellus I is said to have hidden here during the persecution of Maxentius, and Pope Damasus I was elected here in 366. A Titulus Lucinae, dedicated to St. Lawrence, appears in the records of a Roman synod of 499."
+    ],
+    "facts": [
+     [
+      "Damasus elected here",
+      "366"
+     ],
+     [
+      "Titulus Lucinae",
+      "synod of 499"
+     ]
+    ],
+    "photo": [
+     "San Lorenzo in Lucina - esterno.jpg",
+     "DellaGherardesca",
+     "CC BY 4.0",
+     "San Lorenzo in Lucina on its piazza"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Roman house church of Lucina, and the relics of the deacon Lawrence kept here."
+    }
+   },
+   {
+    "id": "history",
+    "kicker": "1130–1908",
+    "title": "Paschal II to Pius IX",
+    "paras": [
+     "Pope Paschal II rebuilt the church in the early twelfth century; it was completed by 1130, and Celestine III consecrated it on 26 May 1196. In 1606 Paul V gave it to the Clerics Regular Minor, the order founded by St. Francis Caracciolo and his companions in 1588. Around 1650 Cosimo Fanzago remade the interior, turning three naves into one and the aisles into chapels for noble families.",
+     "In the nineteenth century Pius IX had the Baroque decoration of the nave replaced by frescoes by Roberto Bompiani, and the coffered ceiling dates from 1857. Pius X made the church a minor basilica in November 1908."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "26 May 1196"
+     ],
+     [
+      "Interior remade",
+      "Cosimo Fanzago, c. 1650"
+     ],
+     [
+      "Minor basilica",
+      "1908"
+     ]
+    ]
+   },
+   {
+    "id": "portico",
+    "kicker": "Piazza di San Lorenzo in Lucina",
+    "title": "The Portico and Bell Tower",
+    "paras": [
+     "The church faces a quiet square just off the Via del Corso. Its portico rests on six granite columns, and beside it, set back, rises a Romanesque bell tower of five storeys. Outside stands the bronze When I Was a Stranger by Timothy Schmalz, placed for the Jubilee of Mercy."
+    ],
+    "facts": [
+     [
+      "Portico",
+      "six granite columns"
+     ]
+    ],
+    "where": "In the square in front of the church.",
+    "see": "A columned porch with a rose window above, and a brick bell tower to the right.",
+    "look": [
+     "The Romanesque bell tower.",
+     "The Schmalz sculpture outside."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the portico, to the chapel of the gridiron, along the side chapels to the high altar and Reni’s Crucifixion."
+    }
+   },
+   {
+    "id": "gridiron",
+    "kicker": "First chapel on the right",
+    "title": "The Gridiron of St. Lawrence",
+    "paras": [
+     "St. Lawrence, deacon of Rome, was martyred in 258; tradition says he was roasted on a gridiron. The church keeps remains of that gridiron. The Italian sources place them under the altar of the first chapel on the right, where three paintings by Sigismondo Rosa and Giuseppe Creti tell his story; the English sources describe a reliquary below the high altar. The chains said to have bound him are in the parish museum."
+    ],
+    "facts": [
+     [
+      "Martyrdom",
+      "258"
+     ],
+     [
+      "Paintings",
+      "Sigismondo Rosa, Giuseppe Creti"
+     ]
+    ],
+    "where": "In the first chapel on the right as you enter.",
+    "see": "A chapel with three paintings of Lawrence and a reliquary beneath the altar.",
+    "look": [
+     "The remains of the gridiron beneath the altar."
+    ],
+    "pray": {
+     "note": "At the relics of the deacon who was burned.",
+     "title": "Isaiah 43:2 (Douay-Rheims)",
+     "lines": [
+      "When thou shalt walk in the fire, thou shalt not be burnt, and the flames shall not burn in thee."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Isaiah",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Isaiah"
+     ]
+    }
+   },
+   {
+    "id": "chapels",
+    "kicker": "Side chapels",
+    "title": "Bernini, Poussin and Vouet",
+    "paras": [
+     "The fourth chapel on the right is the Fonseca chapel, designed by Bernini for Gabriele Fonseca, physician to Innocent X; Bernini carved the bust of Fonseca, between 1668 and 1674. In the second chapel on the right lies the French painter Nicolas Poussin, with a monument given by Chateaubriand in 1830.",
+     "On the left, near the baptistery by Giuseppe Sardi, the chapel of St. Charles has Carlo Saraceni’s St. Charles Carrying the Holy Nail in Procession (1618). Another chapel has Simon Vouet’s two scenes of St. Francis, and Marco Benefial’s Death of St. Hyacinth Marescotti (1736)."
+    ],
+    "facts": [
+     [
+      "Fonseca chapel",
+      "Bernini"
+     ],
+     [
+      "Poussin’s monument",
+      "1830"
+     ]
+    ],
+    "photo": [
+     "Gabriele Fonseca.jpg",
+     "Torvindus",
+     "CC BY-SA 3.0",
+     "Bernini’s bust of Gabriele Fonseca"
+    ],
+    "where": "Along both sides of the nave.",
+    "see": "Family chapels, each with its own paintings and tombs.",
+    "look": [
+     "Bernini’s bust of Fonseca.",
+     "Poussin’s monument.",
+     "Saraceni’s procession of the Holy Nail."
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "High altar",
+    "title": "Reni’s Crucifixion",
+    "paras": [
+     "Above the high altar, designed by Carlo Rainaldi in 1669 and framed by six black marble columns, hangs Guido Reni’s Christ on the Cross (1639–40). In the apse behind is the marble throne of Paschal II, whose inscription records the bringing of relics of St. Lawrence to the church. The painted ceiling shows Christ with Pope Damasus, St. Lawrence and Lucina."
+    ],
+    "facts": [
+     [
+      "Crucifix",
+      "Guido Reni, 1639–40"
+     ],
+     [
+      "Altar",
+      "Carlo Rainaldi, 1669"
+     ]
+    ],
+    "photo": [
+     "San Lorenzo in Lucina (Rome) - Interior HDR.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The nave and high altar"
+    ],
+    "where": "At the end of the nave.",
+    "see": "Christ on the cross against a dark sky, between black columns.",
+    "look": [
+     "Reni’s dark sky.",
+     "The throne of Paschal II in the apse."
+    ],
+    "pray": {
+     "note": "Before Reni’s Christ.",
+     "title": "2 Corinthians 4:16 (Douay-Rheims)",
+     "lines": [
+      "For which cause we faint not; but though our outward man is corrupted, yet the inward man is renewed day by day."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 2 Corinthians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Corinthians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Lorenzo in Lucina is two blocks behind the Palazzo Montecitorio, just off the Via del Corso. It is a parish church; the excavations beneath are open only at certain times. Check opening hours before you go.",
+     "St. Lawrence’s feast is 10 August."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "10 August"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Lorenzo in Lucina",
+    "https://en.wikipedia.org/wiki/San_Lorenzo_in_Lucina"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di San Lorenzo in Lucina",
+    "https://it.wikipedia.org/wiki/Basilica_di_San_Lorenzo_in_Lucina"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "maggiore": {
   "id": "maggiore",
   "title": "Santa Maria Maggiore",
@@ -4516,6 +5947,151 @@ export const inDepth = {
    ]
   ]
  },
+ "mamertine": {
+  "id": "mamertine",
+  "title": "Mamertine Prison",
+  "intro": "A short pilgrim’s visit to Rome’s ancient prison under the Capitoline, where tradition says Saints Peter and Paul were held before their martyrdom. It begins with the history of the Tullianum, then takes you down from the upper cell into the lower dungeon, to the spring and the altar of the apostles. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "prison",
+    "kicker": "Why here",
+    "title": "The Tullianum",
+    "paras": [
+     "On the slope of the Capitoline Hill, facing the Forum, is Rome’s oldest prison. Livy says its lowest level, the Tullianum, was made under King Ancus Marcius in the seventh century BC; its name may come from tullus, a spring of water, for water still seeps into it. It was not a place for long sentences but a holding cell before execution: Jugurtha of Numidia and the Gaul Vercingetorix ended their lives here.",
+     "Christian tradition holds that St. Peter and St. Paul were held here. The Catholic Encyclopedia notes that there is little firsthand evidence for it, and that Paul awaited trial in a house in the Campus Martius. The place was turned into chapels around the eighth century, when the name Carcere Mamertino first appears; another tradition says Pope Sylvester I made it a church in 314."
+    ],
+    "facts": [
+     [
+      "Lower cell",
+      "7th century BC (Livy)"
+     ],
+     [
+      "Christian chapels",
+      "c. 8th century"
+     ]
+    ],
+    "photo": [
+     "Mamertine Prison.jpg",
+     "Chris 73",
+     "CC BY-SA 3.0",
+     "The Mamertine Prison below San Giuseppe dei Falegnami"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Rome’s ancient state prison, and the tradition that the apostles were held in it."
+    }
+   },
+   {
+    "id": "upper",
+    "kicker": "Upper room",
+    "title": "The Upper Cell",
+    "paras": [
+     "The front, in blocks of travertine, dates from the early Empire; its cornice carries the names of the consuls Gaius Vibius Rufinus and Marcus Cocceius Nerva, who restored it in AD 22. Inside is a vaulted trapezoid room of the second century BC. A hole in the floor, now covered by a grille, was once the only way into the cell below: prisoners were lowered through it."
+    ],
+    "facts": [
+     [
+      "Façade",
+      "AD 22"
+     ],
+     [
+      "Upper room",
+      "2nd century BC"
+     ]
+    ],
+    "photo": [
+     "Hole in Mamertine Prison.JPG",
+     "Unknown",
+     "Public domain",
+     "The opening between the upper and lower cells"
+    ],
+    "where": "Below the church of San Giuseppe dei Falegnami, down a flight of steps.",
+    "see": "A low vaulted stone room with a grated hole in the floor.",
+    "look": [
+     "The hole in the floor.",
+     "The consuls’ names on the cornice outside."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Down from the upper cell into the Tullianum, to the spring and the altar of the apostles."
+    }
+   },
+   {
+    "id": "tullianum",
+    "kicker": "Lower cell",
+    "title": "The Tullianum and the Spring",
+    "paras": [
+     "A modern stair now leads down to the Tullianum, a round chamber of peperino blocks laid without mortar. Here, the story goes, Peter and Paul made a spring flow, converted their jailers Processus and Martinian, and baptised them; the two guards later died as martyrs. The spring is older than the story, but the water still rises here. A legend also says Peter struck his head on the wall as he came down, leaving its print in the stone, protected by a grille since 1720.",
+     "On the altar are busts of Peter and Paul and an upside-down cross, recalling Peter’s crucifixion head downward. The apostles were not put to death here: Peter was taken to the Vatican Hill and Paul to the Aquae Salviae, now Tre Fontane."
+    ],
+    "facts": [
+     [
+      "Jailers",
+      "Processus and Martinian"
+     ],
+     [
+      "Grille over the print",
+      "1720"
+     ]
+    ],
+    "photo": [
+     "Campitelli - Mamertinum Tullianum 1040078.JPG",
+     "Lalupa",
+     "CC BY-SA 3.0",
+     "The Tullianum, with the spring, altar and column"
+    ],
+    "where": "At the bottom of the stair, in the lowest cell.",
+    "see": "A small round stone chamber with a well, a column and an altar.",
+    "look": [
+     "The spring in the floor.",
+     "The upside-down cross on the altar.",
+     "The column beside the altar."
+    ],
+    "pray": {
+     "note": "In the prison of the apostles.",
+     "title": "Acts 12:7 (Douay-Rheims)",
+     "lines": [
+      "And behold an angel of the Lord stood by him: and a light shined in the room: and he striking Peter on the side, raised him up, saying: Arise quickly. And the chains fell off from his hands."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Mamertine Prison is a museum owned by the Vicariate of Rome, at the foot of the Capitoline on Via dell’Arco di Settimio, beside the Roman Forum. Above it stands the church of San Giuseppe dei Falegnami. The stairs are steep and the cells cramped. Check opening hours and tickets before you go."
+    ],
+    "facts": [
+     [
+      "Owner",
+      "Vicariate of Rome"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Mamertine Prison",
+    "https://en.wikipedia.org/wiki/Mamertine_Prison"
+   ],
+   [
+    "Wikipedia (Italian): Carcere Mamertino",
+    "https://it.wikipedia.org/wiki/Carcere_Mamertino"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "monica": {
   "id": "monica",
   "title": "Sant’Agostino",
@@ -4776,6 +6352,258 @@ export const inDepth = {
    [
     "OpenStreetMap contributors (site plan positions)",
     "https://www.openstreetmap.org/way/798082894"
+   ],
+   [
+    "Esri World Imagery (site plan)",
+    "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "pantheon": {
+  "id": "pantheon",
+  "title": "Pantheon",
+  "intro": "A pilgrim’s walk through the Pantheon, the Roman temple of all the gods that became, in 609, the church of St. Mary and the Martyrs. It begins with its history, then follows a visitor’s way: through the portico, under the dome and its open eye, to the high altar and its icon, and to the tombs of Raphael and the kings of Italy. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "temple",
+    "kicker": "Why here",
+    "title": "From All the Gods to All the Saints",
+    "paras": [
+     "The Pantheon was first built under Augustus by Marcus Agrippa, whose name is still on the front. After it burned, Emperor Hadrian rebuilt it, probably dedicating it around AD 126, and kept Agrippa’s inscription. Its name comes from the Greek for “of all the gods”. It is one of the best-preserved buildings of ancient Rome, largely because it has never stopped being used.",
+     "In 609 the Byzantine emperor Phocas gave the temple to Pope Boniface IV, who consecrated it on 13 May 609 as a church of St. Mary and the Martyrs, Santa Maria ad Martyres. Twenty-eight cartloads of martyrs’ relics are said to have been brought from the catacombs and laid in a porphyry basin under the high altar, and Boniface placed an icon of the Mother of God in the sanctuary."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "Hadrian, c. AD 126"
+     ],
+     [
+      "Consecrated",
+      "13 May 609"
+     ],
+     [
+      "Church name",
+      "Santa Maria ad Martyres"
+     ]
+    ],
+    "photo": [
+     "Pantheon portico and dome, Rome.jpg",
+     "Nhartmannphotos",
+     "CC BY-SA 4.0",
+     "The portico and dome of the Pantheon"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Roman temple of all the gods that became a church of Mary and the martyrs."
+    }
+   },
+   {
+    "id": "portico",
+    "kicker": "Piazza della Rotonda",
+    "title": "The Portico",
+    "paras": [
+     "The portico stands on great granite Corinthian columns, eight in the front rank and two groups of four behind, under a pediment carrying Agrippa’s name. In the seventeenth century Pope Urban VIII had the huge bronze beams of the portico roof melted down, most of it for cannon at Castel Sant’Angelo; it is said that some went to Bernini’s canopy in St. Peter’s."
+    ],
+    "facts": [
+     [
+      "Columns",
+      "16, granite"
+     ],
+     [
+      "Bronze removed",
+      "Urban VIII, 1623–1644"
+     ]
+    ],
+    "where": "Under the portico, before the entrance.",
+    "see": "A forest of granite columns and, beyond, the entrance to the rotunda.",
+    "look": [
+     "Agrippa’s name on the front.",
+     "The ceiling of the porch, stripped of its bronze."
+    ],
+    "plan": [
+     41.898904,
+     12.476805
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the portico into the rotunda, under the oculus, to the high altar and the tombs of Raphael and the kings."
+    }
+   },
+   {
+    "id": "dome",
+    "kicker": "Rotunda",
+    "title": "The Dome and the Oculus",
+    "paras": [
+     "Inside, the height to the oculus and the width of the circle are the same, 43.3 metres; a sphere of that size would fit exactly within. Almost two thousand years on, it is still the world’s largest unreinforced concrete dome. Its coffers run in five rings of 28. The open eye at the top, 30 Roman feet across, is the only window: light moves around the walls through the day, and rain falls to drains in the floor.",
+     "On Pentecost, firefighters on the roof pour red rose petals through the oculus."
+    ],
+    "facts": [
+     [
+      "Diameter and height",
+      "43.3 m"
+     ],
+     [
+      "Coffers",
+      "5 rings of 28"
+     ]
+    ],
+    "photo": [
+     "Pantheon (Rome), Dome interior.jpg",
+     "Wilfredo Rodríguez (Wilfredor)",
+     "CC0",
+     "The dome and oculus of the Pantheon"
+    ],
+    "where": "In the centre of the rotunda, under the open oculus.",
+    "see": "A vast round hall under a coffered dome, open to the sky at the top.",
+    "look": [
+     "The disc of light from the oculus.",
+     "The small drain holes in the floor."
+    ],
+    "pray": {
+     "note": "Under the open sky of the dome.",
+     "title": "Acts 2:3–4 (Douay-Rheims)",
+     "lines": [
+      "And there appeared to them parted tongues as it were of fire, and it sat upon every one of them: and they were all filled with the Holy Ghost."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    },
+    "plan": [
+     41.898597,
+     12.476821
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "Apse",
+    "title": "The High Altar and the Icon",
+    "paras": [
+     "The present high altar and apse were made for Pope Clement XI (1700–1721) by Alessandro Specchi; the choir dates from 1840. In the apse hangs a Byzantine icon of the Virgin and Child, traditionally the one Phocas gave Boniface IV in 609; some sources say what hangs here is a copy.",
+     "Around the walls, the chapels hold an Annunciation attributed to Melozzo da Forlì (first chapel on the right), a canvas of Phocas giving the Pantheon to Boniface IV (1750), and the chapel of St. Joseph of the Confraternity of the Virtuosi, an artists’ brotherhood whose members included Bernini."
+    ],
+    "facts": [
+     [
+      "Altar",
+      "Alessandro Specchi, for Clement XI"
+     ],
+     [
+      "Choir",
+      "1840, Luigi Poletti"
+     ]
+    ],
+    "photo": [
+     "Pantheon High Alter 2 (14831174884).jpg",
+     "daryl_mitchell",
+     "CC BY-SA 2.0",
+     "The high altar and icon of the Madonna"
+    ],
+    "where": "Opposite the entrance, across the rotunda.",
+    "see": "A gilded apse with the image of the Madonna above the altar.",
+    "look": [
+     "The icon of the Virgin and Child.",
+     "The Annunciation in the first chapel on the right."
+    ],
+    "pray": {
+     "note": "Before Mary, Queen of Martyrs.",
+     "title": "Prayer",
+     "lines": [
+      "Holy Mary, Queen of Martyrs, pray for us."
+     ],
+     "src": null
+    },
+    "plan": [
+     41.898444,
+     12.476829
+    ]
+   },
+   {
+    "id": "raphael",
+    "kicker": "Left side",
+    "title": "The Tomb of Raphael",
+    "paras": [
+     "In the third niche on the left lie the bones and ashes of the painter Raphael. Above the tomb stands the Madonna del Sasso, Our Lady of the Rock, so called because she rests a foot on a stone, commissioned by Raphael and carved by Lorenzetto in 1524. The present arrangement dates from 1811 and the bust of Raphael from 1833. The painter Annibale Carracci, the composer Arcangelo Corelli and the architect Baldassare Peruzzi are also buried in the Pantheon."
+    ],
+    "facts": [
+     [
+      "Madonna del Sasso",
+      "Lorenzetto, 1524"
+     ]
+    ],
+    "photo": [
+     "Pantheon-raphaels-tomb.jpg",
+     "Ricardo André Frantz",
+     "CC BY-SA 3.0",
+     "The tomb of Raphael"
+    ],
+    "where": "On the left side of the rotunda.",
+    "see": "A marble Madonna above a sarcophagus, with a bust of Raphael beside it.",
+    "look": [
+     "Raphael’s sarcophagus.",
+     "The Madonna’s foot on the stone."
+    ],
+    "plan": [
+     41.898544,
+     12.477053
+    ]
+   },
+   {
+    "id": "kings",
+    "kicker": "Chapels",
+    "title": "The Tombs of the Kings",
+    "paras": [
+     "After the unification of Italy, two kings were buried here: Victor Emmanuel II (died 1878) in the second chapel on the right, under a bronze plaque with a Roman eagle by Manfredo Manfredi, and Umberto I with Queen Margherita in the chapel opposite, designed by Giuseppe Sacconi. The guards of honour of the royal tombs still keep watch."
+    ],
+    "facts": [
+     [
+      "Victor Emmanuel II",
+      "died 1878"
+     ],
+     [
+      "Umberto I",
+      "tomb by Giuseppe Sacconi"
+     ]
+    ],
+    "where": "The second chapel on the right, and the chapel facing it on the left.",
+    "see": "Two large royal tombs in bronze and alabaster.",
+    "look": [
+     "The Roman eagle on Victor Emmanuel’s tomb.",
+     "The lamp burning above it."
+    ],
+    "plan": [
+     41.89859,
+     12.47658
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Pantheon is on Piazza della Rotonda, in the centre of Rome. It is state property and also a church where Mass is celebrated. Check opening hours and tickets before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "plan": {
+   "note": "Positions are approximate."
+  },
+  "refs": [
+   [
+    "Wikipedia (English): Pantheon, Rome",
+    "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ],
+   [
+    "OpenStreetMap contributors (site plan positions)",
+    "https://www.openstreetmap.org/relation/3374342"
    ],
    [
     "Esri World Imagery (site plan)",
@@ -5275,6 +7103,1016 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "popolo": {
+  "id": "popolo",
+  "title": "Santa Maria del Popolo",
+  "intro": "A pilgrim’s walk through the church at Rome’s northern gate, founded where legend says Pope Paschal II drove out the demons of Nero’s tomb. It begins with its legend and history, then follows a visitor’s way: up the nave to the Madonna del Popolo, to Raphael’s Chigi Chapel, and to Caravaggio’s Peter and Paul in the Cerasi Chapel. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "nero",
+    "kicker": "Why here",
+    "title": "Nero’s Walnut Tree",
+    "paras": [
+     "Santa Maria del Popolo stands just inside the Porta del Popolo, where the Via Flaminia, the great road from the north, entered Rome; for most travellers it was the first church they reached. Its legend says that Nero was buried here at the foot of the Pincian Hill, and that a huge walnut tree grew over his tomb, haunted by demons who tormented passers-by.",
+     "Pope Paschal II, after three days of fasting, dreamt of the Virgin Mary. In 1099 he led the clergy and people of Rome here in procession, exorcised the place, struck the tree at its root and had Nero’s remains thrown into the Tiber. On the spot he laid the first stone of an altar, in a chapel built in three days."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "1099 (legend)"
+     ],
+     [
+      "Run by",
+      "Augustinians"
+     ]
+    ],
+    "photo": [
+     "Santa Maria del Popolo Fassade.JPG",
+     "Peter1936F",
+     "CC BY-SA 3.0",
+     "Santa Maria del Popolo on Piazza del Popolo"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A church at Rome’s northern gate, rebuilt by the Della Rovere popes and filled with Renaissance and Baroque art."
+    }
+   },
+   {
+    "id": "rebuild",
+    "kicker": "1230–1661",
+    "title": "Icon, Popes and Painters",
+    "paras": [
+     "Pope Gregory IX brought here the icon of the Madonna, then thought to be painted by St. Luke, in a solemn procession after a plague, probably after the Tiber flood of 1230, and the plague ceased. In 2018 restorers found on it the signature of Filippo Rusuti. Pope Sixtus IV della Rovere rebuilt the whole church between 1472 and 1477 with three aisles, side chapels and an octagonal dome; the Della Rovere oak replaced, as it were, Nero’s walnut. His nephew Julius II had Bramante build a new choir behind the high altar (1505–1510).",
+     "Martin Luther, an Augustinian friar, came to Rome in 1510–1511; one biographer believed he stayed in this friary, though newer biographers doubt it. In the seventeenth century Cardinal Fabio Chigi, later Pope Alexander VII, had Bernini complete his family chapel, finished by 1661."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "1472–1477, Sixtus IV"
+     ],
+     [
+      "Choir",
+      "Bramante, 1505–1510"
+     ]
+    ]
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Nave and the High Altar",
+    "paras": [
+     "The nave, flanked by chapels of the families of the Renaissance popes and cardinals, leads to the high altar, commissioned in 1473 for the icon of the Madonna del Popolo. Behind is Bramante’s choir, with Pinturicchio’s frescoes on the vault and stained glass by Guillaume de Marcillat."
+    ],
+    "facts": [
+     [
+      "High altar",
+      "1473"
+     ],
+     [
+      "Choir vault",
+      "Pinturicchio"
+     ]
+    ],
+    "where": "At the head of the nave, before the high altar.",
+    "see": "A Renaissance nave leading to the high altar.",
+    "look": [
+     "The icon of the Madonna del Popolo.",
+     "The Pinturicchio vault behind the altar."
+    ],
+    "pray": {
+     "note": "Before the Madonna del Popolo.",
+     "title": "Luke 1:48 (Douay-Rheims)",
+     "lines": [
+      "Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the nave to the icon of the Madonna, then to the Chigi Chapel and Caravaggio’s Cerasi Chapel."
+    }
+   },
+   {
+    "id": "chigi",
+    "kicker": "Second chapel on the left",
+    "title": "The Chigi Chapel",
+    "paras": [
+     "The banker Agostino Chigi had Raphael design this octagonal funeral chapel from 1507, dedicated to Our Lady of Loreto. In the dome are mosaics of the Creation of the World made from Raphael’s cartoons; the statues of Jonah and Elijah are by Lorenzetto. More than a century later Bernini completed it for Fabio Chigi, adding Habakkuk and the Angel and Daniel and the Lion."
+    ],
+    "facts": [
+     [
+      "Design",
+      "Raphael, from 1507"
+     ],
+     [
+      "Completed",
+      "Bernini, 1650s–1661"
+     ]
+    ],
+    "photo": [
+     "Santa Maria del Popolo (Rome) - Dome of Chigi chapel HDR.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The dome of the Chigi Chapel"
+    ],
+    "where": "The second chapel on the left side of the nave.",
+    "see": "A small octagonal domed chapel with statues of prophets.",
+    "look": [
+     "The Creation mosaics in the dome.",
+     "Bernini’s Habakkuk and the Angel.",
+     "Daniel with the lion."
+    ]
+   },
+   {
+    "id": "cerasi",
+    "kicker": "Left of the high altar",
+    "title": "The Cerasi Chapel",
+    "paras": [
+     "In 1600 Tiberio Cerasi, treasurer of Pope Clement VIII, bought this chapel beside the high altar; Carlo Maderno rebuilt it in 1600–1601. On its side walls hang Caravaggio’s Conversion of St. Paul and Crucifixion of St. Peter, the greatest treasures of the church. On the altar is Annibale Carracci’s Assumption of the Virgin."
+    ],
+    "facts": [
+     [
+      "Paintings",
+      "Caravaggio, 1600–1601"
+     ],
+     [
+      "Altarpiece",
+      "Annibale Carracci"
+     ]
+    ],
+    "photo": [
+     "Conversion of Saint Paul - Cerasi Chapel - Santa Maria del Popolo - Rome 2015.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "Caravaggio’s Conversion of St. Paul"
+    ],
+    "where": "In the left transept, beside the high altar.",
+    "see": "A small chapel with two dark, dramatic canvases facing each other.",
+    "look": [
+     "Paul thrown to the ground.",
+     "Peter raised on his cross."
+    ],
+    "pray": {
+     "note": "Before Caravaggio’s Paul.",
+     "title": "Acts 9:4 (Douay-Rheims)",
+     "lines": [
+      "And falling on the ground, he heard a voice saying to him: Saul, Saul, why persecutest thou me?"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on the north side of Piazza del Popolo, next to the city gate. It is a parish church run by the Augustinians. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria del Popolo",
+    "https://en.wikipedia.org/wiki/Santa_Maria_del_Popolo"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "prassede": {
+  "id": "prassede",
+  "title": "Santa Prassede",
+  "intro": "A pilgrim’s walk through the church of St. Praxedes, near St. Mary Major, built by Pope Paschal I in the ninth century and still glowing with his mosaics. It begins with the story of the sisters who cared for the martyrs, then follows a visitor’s way: down the nave to the apse, into the golden chapel of St. Zeno, to the column of the scourging, and down to the crypt. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "sisters",
+    "kicker": "Why here",
+    "title": "Praxedes and Pudentiana",
+    "paras": [
+     "Tradition tells of a Roman senator, Pudens, converted by St. Peter, whose daughters Praxedes and Pudentiana gave shelter to persecuted Christians and buried the martyrs in defiance of Roman law. When those they hid were discovered and killed, Praxedes gathered their bodies for burial in the Catacomb of Priscilla on the Via Salaria, where she and her sister were also laid. It is said she gathered the martyrs’ blood with a sponge and poured it into a well.",
+     "A titulus Praxedis, a house church under her name, is recorded on an inscription of 491, and tradition says the cardinal’s title was founded by Pope Evaristus about 112. Remains of a Roman building lie some nine metres below the present floor."
+    ],
+    "facts": [
+     [
+      "Titulus recorded",
+      "491"
+     ],
+     [
+      "Title founded",
+      "c. 112 (tradition)"
+     ]
+    ],
+    "photo": [
+     "Basilica di Santa Prassede - esterno.jpg",
+     "Rione I Monti",
+     "CC BY 4.0",
+     "Santa Prassede, near St. Mary Major"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Two sisters who cared for the martyrs, and the ninth-century pope who filled their church with mosaics."
+    }
+   },
+   {
+    "id": "paschal",
+    "kicker": "817–1198",
+    "title": "The Church of Paschal I",
+    "paras": [
+     "Pope Hadrian I renewed the old titulus around 780. The church you see was rebuilt from the ground by Pope Paschal I from 817 to receive the bones of martyrs he brought in from the catacombs, those of Praxedes and Pudentiana among them. Paschal hired a team of mosaicists for the apse and arches, and built a funeral chapel for his mother, Theodora. Its plan copies the first St. Peter’s, with a nave, two aisles, a transept and an apse.",
+     "In 1198 Pope Innocent III gave the church and monastery to the Vallombrosan monks, a Benedictine reform inspired by St. John Gualbert, who still serve it more than 800 years later. In the thirteenth century three great arches were built across the nave to strengthen it, and the bell tower was added. Later cardinals left their mark, among them St. Charles Borromeo, who rebuilt the entrance stair and the sacristy."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "Paschal I, from 817"
+     ],
+     [
+      "Vallombrosans",
+      "since 1198"
+     ]
+    ]
+   },
+   {
+    "id": "entrance",
+    "kicker": "Courtyard and nave",
+    "title": "The Courtyard and the Nave",
+    "paras": [
+     "The façade cannot be seen from the street. From Via di San Martino ai Monti a long stair runs down through an old Romanesque porch into a courtyard, the remains of the early Christian forecourt; the brick front, stripped of its plaster in 1937, has three round-arched windows of the first church.",
+     "Inside, twenty-four columns divide the nave from the aisles, crossed by the three thirteenth-century arches. Between 1594 and 1596 Cardinal Alessandro de’ Medici, later Pope Leo XI, had the nave walls painted with eight scenes of the Passion. The Cosmatesque-style floor dates from 1918; a large porphyry disc marks where once stood a well recalling the one in which Praxedes kept the martyrs’ blood."
+    ],
+    "facts": [
+     [
+      "Passion frescoes",
+      "1594–1596"
+     ],
+     [
+      "Floor",
+      "1918"
+     ]
+    ],
+    "photo": [
+     "Santa Prassede (Rome) - Interior.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The nave of Santa Prassede"
+    ],
+    "where": "Most visitors enter by the side door on Via di Santa Prassede; the old front lies in a courtyard reached by a stair.",
+    "see": "A columned nave crossed by three tall arches, leading to a golden apse.",
+    "look": [
+     "The porphyry disc in the floor.",
+     "The Passion scenes high on the walls."
+    ],
+    "pray": {
+     "note": "At the place of the well of the martyrs.",
+     "title": "Revelation 7:14 (Douay-Rheims)",
+     "lines": [
+      "These are they who are come out of great tribulation, and have washed their robes, and have made them white in the blood of the Lamb."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the nave to the apse mosaics, into the chapel of St. Zeno and the column of the flagellation, and down to the crypt."
+    }
+   },
+   {
+    "id": "apse",
+    "kicker": "Apse and arches",
+    "title": "The Mosaics of Paschal I",
+    "paras": [
+     "In the apse, Christ stands at the centre, flanked by St. Peter and St. Paul presenting Praxedes and Pudentiana. On the far left is Paschal himself, with the square halo of a living man, offering a model of the church; an inscription below prays that his gift may win him a place in heaven.",
+     "On the arch above, the four symbols of the Gospel writers, the lion, man, bull and eagle, surround the Lamb on a throne, with crowds of the saved holding wreaths of victory. On the outer triumphal arch is the heavenly Jerusalem, a walled city with Christ among angels, the Apostles, Mary, John the Baptist and Praxedes. The young Alfred, future king of England, is said to have been deeply moved by this church when he came to Rome with his father around 855."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "Paschal I, 9th century"
+     ]
+    ],
+    "photo": [
+     "Apse mosaics - Santa Prassede - Rome, Italy - DSC05778.jpg",
+     "Daderot",
+     "Public domain",
+     "The apse mosaics of Santa Prassede"
+    ],
+    "where": "At the head of the nave, above the high altar.",
+    "see": "Gold mosaics: Christ among the saints, and the Lamb on the arch above.",
+    "look": [
+     "Paschal’s square halo.",
+     "The two sisters, presented by Peter and Paul.",
+     "The Lamb on the throne."
+    ]
+   },
+   {
+    "id": "zeno",
+    "kicker": "Right aisle",
+    "title": "The Chapel of St. Zeno",
+    "paras": [
+     "Off the right aisle opens the chapel Paschal built as a tomb for his mother, Theodora, and dedicated to St. Zeno. It is one of the rare Roman chapels of the ninth century still covered with mosaics in the Byzantine manner, a small room glowing with gold."
+    ],
+    "facts": [
+     [
+      "Built",
+      "Paschal I, 9th century"
+     ]
+    ],
+    "photo": [
+     "Mosaic of the vault of the chapel of San Zeno (IX century).jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The mosaic vault of the chapel of St. Zeno"
+    ],
+    "where": "Off the right aisle, through a doorway framed in mosaic.",
+    "see": "A small chapel covered in gold mosaics.",
+    "look": [
+     "The mosaic vault.",
+     "The walls covered in saints."
+    ]
+   },
+   {
+    "id": "column",
+    "kicker": "Beside the chapel",
+    "title": "The Column of the Flagellation",
+    "paras": [
+     "In a niche between the chapel of St. Zeno and the right aisle is a short column, about 63 centimetres high, venerated as part of the pillar at which Christ was scourged. Cardinal Giovanni Colonna brought it to Rome from Jerusalem in 1223. It stands in a bronze shrine of 1898 designed by Duilio Cambellotti. As with many relics of the Passion, its authenticity cannot be proven."
+    ],
+    "facts": [
+     [
+      "Brought to Rome",
+      "1223"
+     ],
+     [
+      "Shrine",
+      "Duilio Cambellotti, 1898"
+     ]
+    ],
+    "photo": [
+     "Monti - santa Prassede colonna flagellazione 01396.JPG",
+     "Lalupa",
+     "CC BY-SA 3.0",
+     "The column of the flagellation"
+    ],
+    "where": "In a niche beside the chapel of St. Zeno.",
+    "see": "A short stone column inside a bronze and glass case.",
+    "look": [
+     "The bronze shrine by Cambellotti."
+    ],
+    "pray": {
+     "note": "Before the column of the scourging.",
+     "title": "Isaiah 53:5 (Douay-Rheims)",
+     "lines": [
+      "But he was wounded for our iniquities, he was bruised for our sins: the chastisement of our peace was upon him, and by his bruises we are healed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Isaiah",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Isaiah"
+     ]
+    }
+   },
+   {
+    "id": "crypt",
+    "kicker": "Below the altar",
+    "title": "The Crypt of the Martyrs",
+    "paras": [
+     "Below the presbytery lies the crypt, rebuilt in 1728–1734 when the old relics were searched for. A corridor lined with four sarcophagi ends at a Cosmatesque altar. Earlier, two of the sarcophagi bore inscriptions saying they held the bodies of Praxedes and Pudentiana."
+    ],
+    "facts": [
+     [
+      "Crypt rebuilt",
+      "1728–1734"
+     ]
+    ],
+    "photo": [
+     "S Prassede Krypta Rome W1.JPG",
+     "Welleschik",
+     "CC BY-SA 3.0",
+     "The crypt of Santa Prassede"
+    ],
+    "where": "Below the high altar.",
+    "see": "A narrow corridor with ancient sarcophagi and a small altar.",
+    "look": [
+     "The sarcophagi along the walls.",
+     "The Cosmatesque altar."
+    ],
+    "pray": {
+     "note": "With the martyrs gathered here.",
+     "title": "Prayer",
+     "lines": [
+      "St. Praxedes and St. Pudentiana, pray for us."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Prassede is a short walk from St. Mary Major, on Via di Santa Prassede. The chapel of St. Zeno is small and dim, so allow time for your eyes to adjust. Check opening hours before you go.",
+     "St. Praxedes’s feast is 21 July."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "21 July"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Prassede",
+    "https://en.wikipedia.org/wiki/Santa_Prassede"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Prassede",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Prassede"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "priscilla": {
+  "id": "priscilla",
+  "title": "Catacomb of Priscilla",
+  "intro": "A pilgrim’s visit to the Queen of the Catacombs on the Via Salaria, resting place of martyrs and popes, with the oldest known paintings of the Virgin Mary. It begins with the catacomb’s history, then follows the visitor’s way: the basilica of St. Sylvester, and down into the Greek Chapel, the image of Mary, and the cubicle of the Veiled Woman. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "queen",
+    "kicker": "Why here",
+    "title": "The Queen of the Catacombs",
+    "paras": [
+     "Under the Via Salaria, in what was a Roman quarry, the Catacomb of Priscilla runs for kilometres on three levels, up to 35 metres deep, with some 40,000 burials from the late second to the fourth century. Its name may come from Priscilla, a woman of the Acilii Glabriones family who gave the land; the family name appears in the tombs.",
+     "Old guidebooks for pilgrims say seven early popes and more than three hundred martyrs were buried here, and in antiquity it was called the Queen of the Catacombs. Popes Marcellinus and Marcellus I are among those known to have been laid here. The bones of Saints Praxedes and Pudentiana rested here until Pope Paschal I moved them in the ninth century, and in 1802 remains venerated as St. Philomena were found here."
+    ],
+    "facts": [
+     [
+      "In use",
+      "late 2nd–4th century"
+     ],
+     [
+      "Depth",
+      "up to 35 m, three levels"
+     ]
+    ],
+    "photo": [
+     "Madonna catacomb.jpg",
+     "Unknown artist, 3rd century",
+     "Public domain",
+     "The Virgin and Child, perhaps the oldest known image of Mary"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The catacomb of the martyrs and popes on the Via Salaria, with the oldest known paintings of Mary."
+    }
+   },
+   {
+    "id": "basilica",
+    "kicker": "Entrance",
+    "title": "The Basilica of St. Sylvester",
+    "paras": [
+     "The modern entrance is through the house of the Benedictine Sisters of Priscilla, built in 1929, who care for the site. Above the catacomb Pope Sylvester I built a basilica in the fourth century; it fell into ruin and was forgotten. Its remains were found in 1890, and in 1906 walls and a roof were raised on the old foundations, making a new basilica on the plan of the old. Beside it a museum holds hundreds of fragments of sarcophagi from the excavations."
+    ],
+    "facts": [
+     [
+      "Basilica found",
+      "1890"
+     ],
+     [
+      "Rebuilt",
+      "1906"
+     ],
+     [
+      "Sisters’ house",
+      "1929"
+     ]
+    ],
+    "where": "At the entrance on Via Salaria.",
+    "see": "A plain basilica above ground and a room of carved sarcophagus fragments.",
+    "look": [
+     "The sarcophagus fragments in the museum."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Down into the galleries: the Greek Chapel, the image of Mary, and the cubicle of the Veiled Woman."
+    }
+   },
+   {
+    "id": "greek",
+    "kicker": "Galleries",
+    "title": "The Greek Chapel",
+    "paras": [
+     "The Greek Chapel is a small room divided by an arch and painted in the Pompeian manner with false marble and stucco. Its scenes are among the oldest known of their kind: the Adoration of the Magi, the raising of Lazarus, the healing of a paralysed man, Daniel among the lions, Susanna and the elders, the three young men in the furnace, and Moses striking the rock. Here too is the Fractio Panis, a meal of breaking bread, often read as the Eucharist; scholars disagree about who the figures are."
+    ],
+    "facts": [
+     [
+      "Paintings",
+      "2nd–3rd century"
+     ]
+    ],
+    "photo": [
+     "Agape feast 05.jpg",
+     "Unknown artist",
+     "Public domain",
+     "The Fractio Panis in the Greek Chapel"
+    ],
+    "where": "In the underground galleries.",
+    "see": "A small painted room with Bible scenes.",
+    "look": [
+     "The breaking of the bread.",
+     "The three young men in the fire."
+    ],
+    "pray": {
+     "note": "Before the breaking of the bread.",
+     "title": "Luke 24:30 (Douay-Rheims)",
+     "lines": [
+      "And it came to pass, whilst he was at table with them, he took bread, and blessed, and brake, and gave to them."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "madonna",
+    "kicker": "Galleries",
+    "title": "The Oldest Image of Mary",
+    "paras": [
+     "On the ceiling of a niche over a venerated tomb is a painting from the early third century of Mary seated with the Child on her lap, while a prophet beside her points to a star. Sources disagree on the prophet: some name Isaiah, others Balaam. It may be the oldest known painting of the Virgin Mary."
+    ],
+    "facts": [
+     [
+      "Painting",
+      "early 3rd century"
+     ]
+    ],
+    "where": "In a niche in the oldest part of the cemetery.",
+    "see": "A faded painting of a mother and child, with a man pointing to a star.",
+    "look": [
+     "The star above Mary."
+    ],
+    "pray": {
+     "note": "Before the oldest image of Mary.",
+     "title": "Numbers 24:17 (Douay-Rheims)",
+     "lines": [
+      "A star shall rise out of Jacob and a sceptre shall spring up from Israel."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Numbers",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Numbers"
+     ]
+    }
+   },
+   {
+    "id": "velata",
+    "kicker": "Galleries",
+    "title": "The Cubicle of the Veiled Woman",
+    "paras": [
+     "This third-century room takes its name from a lunette painting of a veiled woman praying with her arms raised, probably the woman buried here, shown also at other moments of her life. Around her are Old Testament scenes of rescue, the three young men in the fire, Isaac spared and Jonah saved from the sea monster, and in the centre of the ceiling the Good Shepherd carrying a kid on his shoulders. The scenes are read in different ways, for example as a marriage and a motherhood, or as the veiling of a consecrated virgin."
+    ],
+    "facts": [
+     [
+      "Room",
+      "3rd century"
+     ]
+    ],
+    "photo": [
+     "Orante (particolare), catacombe di priscilla, cubicolo della velatio, roma (metà III secolo).jpg",
+     "Unknown artist, mid-3rd century",
+     "Public domain",
+     "The veiled woman at prayer"
+    ],
+    "where": "In the underground galleries.",
+    "see": "A small chamber with a woman praying, arms raised, on the end wall.",
+    "look": [
+     "The praying woman’s raised arms.",
+     "The Good Shepherd on the ceiling."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The entrance is at Via Salaria 430, by Villa Ada, north of the city centre. Check opening days and times before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catacomb of Priscilla",
+    "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla"
+   ],
+   [
+    "Wikipedia (Italian): Catacombe di Priscilla",
+    "https://it.wikipedia.org/wiki/Catacombe_di_Priscilla"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "pudenziana": {
+  "id": "pudenziana",
+  "title": "Santa Pudenziana",
+  "intro": "A pilgrim’s walk through Santa Pudenziana, by tradition the house where St. Peter stayed with the senator Pudens and his daughters, and home of one of the oldest Christian mosaics in Rome. It begins with its traditions and history, then follows a visitor’s way: down into the courtyard, to the apse mosaic of Christ among the Apostles, and to the chapels of St. Peter and the Caetani. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "pudens",
+    "kicker": "Why here",
+    "title": "The House of Pudens",
+    "paras": [
+     "For centuries this was held to be the oldest church in Rome. Tradition says it stands over the house of the senator Pudens, whom St. Paul greets in his Second Letter to Timothy; Pudens and his daughters Pudentiana and Praxedes were converted by St. Peter, who is said to have lived here for seven years. Roman walls lie some nine metres below the floor.",
+     "Scholars still debate its origins. Restorations in the 1940s suggested the church was set inside second-century Roman baths and became a church at the end of the fourth century under Pope Siricius; more recent studies doubt the baths. In the records of the synod of 499 it is the titulus Pudentis. Pudentiana’s name appears in early martyrologies and in the list of the Catacomb of Priscilla, where she was buried with her sister."
+    ],
+    "facts": [
+     [
+      "Became a church",
+      "late 4th century"
+     ],
+     [
+      "Titulus Pudentis",
+      "synod of 499"
+     ]
+    ],
+    "photo": [
+     "Santa Pudenziana - esterno.jpg",
+     "Rione I Monti",
+     "CC BY 4.0",
+     "Santa Pudenziana, below street level"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A church by tradition built on the house where St. Peter stayed, with one of the oldest Christian mosaics in Rome."
+    }
+   },
+   {
+    "id": "history",
+    "kicker": "1200s–1803",
+    "title": "Bell Tower, Volterra and Caetani",
+    "paras": [
+     "Under Innocent III in the early thirteenth century the church received its high altar, choir enclosure and Romanesque bell tower. Cardinal Enrico Caetani, titular from 1586, had Francesco da Volterra remake the building by 1588, replacing the timber roof with vaults, dividing the space into three naves and adding a dome painted by Pomarancio. In 1803 Cardinal Lorenzo Litta moved the remains of St. Pudentiana to the high altar. Today the church is a national church in Rome for Filipinos."
+    ],
+    "facts": [
+     [
+      "Bell tower",
+      "early 13th century"
+     ],
+     [
+      "Rebuilt",
+      "1586–1588, Francesco da Volterra"
+     ]
+    ]
+   },
+   {
+    "id": "entrance",
+    "kicker": "Entrance",
+    "title": "The Courtyard and the Portal",
+    "paras": [
+     "The church lies below the modern street. You go through iron gates and down nineteenth-century steps into a small courtyard. Over the entrance is a marble frieze from an eleventh-century portal, a notable piece of medieval sculpture, showing Pastor, Pudentiana, Praxedes and their father Pudens. The façade itself dates from 1870."
+    ],
+    "facts": [
+     [
+      "Frieze",
+      "11th century"
+     ],
+     [
+      "Façade",
+      "1870"
+     ]
+    ],
+    "where": "At the iron gates, looking down into the courtyard.",
+    "see": "A sunken courtyard and a church front with a carved frieze over the door.",
+    "look": [
+     "The four figures of the frieze.",
+     "The Romanesque bell tower."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Down into the courtyard, through the nave to the apse mosaic, and to the chapels of St. Peter and the Caetani."
+    }
+   },
+   {
+    "id": "mosaic",
+    "kicker": "Apse",
+    "title": "The Apse Mosaic",
+    "paras": [
+     "The apse mosaic, from around the end of the fourth century (scholars place it under Siricius or Innocent I), is among the oldest Christian mosaics in Rome; the historian Gregorovius called it the most beautiful in the city. It was heavily restored in the sixteenth century.",
+     "Christ sits on a jewelled throne in a golden toga like a Roman teacher, holding a book with the words “The Lord, preserver of the church of Pudentiana”. The Apostles, in senators’ togas, sit around him, and two women crown Peter and Paul. Behind rise the buildings of a city, read as the heavenly Jerusalem, and above, a great jewelled cross on a hill among the symbols of the four Evangelists, the oldest such images that survive, against an evening sky."
+    ],
+    "facts": [
+     [
+      "Mosaic",
+      "c. 390–417"
+     ],
+     [
+      "Restored",
+      "16th century"
+     ]
+    ],
+    "photo": [
+     "Apsis mosaic, Santa Pudenziana, Rome W2.JPG",
+     "Welleschik",
+     "CC BY-SA 3.0",
+     "The apse mosaic of Santa Pudenziana"
+    ],
+    "where": "Before the high altar, looking into the apse.",
+    "see": "Christ enthroned among the Apostles, under a golden cross and a sunset sky.",
+    "look": [
+     "The words in Christ’s book.",
+     "The two women with wreaths.",
+     "The winged man, lion, ox and eagle in the sky."
+    ],
+    "pray": {
+     "note": "Before Christ the teacher.",
+     "title": "2 Timothy 4:21 (Douay-Rheims)",
+     "lines": [
+      "Make haste to come before winter. Eubulus and Pudens, and Linus and Claudia, and all the brethren, salute thee."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 2 Timothy",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Timothy"
+     ]
+    }
+   },
+   {
+    "id": "peter",
+    "kicker": "Left of the apse",
+    "title": "The Chapel of St. Peter",
+    "paras": [
+     "Left of the apse, the chapel of St. Peter keeps part of a wooden table at which, tradition says, Peter celebrated the Eucharist in the house of Pudens; the rest is said to be set in the papal altar of St. John Lateran. Over the altar is Giacomo della Porta’s Christ Giving the Keys to St. Peter (1594). Bronze plaques record the tradition that Peter was a guest here and first offered bread and wine in Rome."
+    ],
+    "facts": [
+     [
+      "Altar group",
+      "Giacomo della Porta, 1594"
+     ]
+    ],
+    "where": "In the chapel to the left of the apse.",
+    "see": "A small chapel with a marble group of Christ and Peter and a wooden relic.",
+    "look": [
+     "The wooden table relic.",
+     "The bronze plaques."
+    ],
+    "pray": {
+     "note": "Where Peter is said to have broken bread.",
+     "title": "Prayer",
+     "lines": [
+      "St. Peter, pray for us."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "caetani",
+    "kicker": "Left aisle",
+    "title": "The Caetani Chapel",
+    "paras": [
+     "Off the left aisle opens the splendid Caetani chapel, built from 1588 by Volterra for Cardinal Caetani on the site of the oratory of St. Pastor, the first place of Christian worship here. It is lined with rare marbles and has mosaics from cartoons by Cristoforo Roncalli (finished 1595); over the entrance, a mosaic shows Praxedes and Pudentiana gathering the blood and bodies of the martyrs. On the altar is a marble Adoration of the Magi by Pietro Paolo Olivieri."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "1588–1593"
+     ],
+     [
+      "Mosaics",
+      "after Roncalli, 1595"
+     ]
+    ],
+    "photo": [
+     "San Pudenziana.036.JPG",
+     "Georges Jansoone (JoJan)",
+     "CC BY 3.0",
+     "Praxedes and Pudentiana gathering the blood of the martyrs"
+    ],
+    "where": "Off the left aisle.",
+    "see": "A rich chapel of coloured marbles and gold mosaics.",
+    "look": [
+     "The sisters gathering the martyrs’ blood.",
+     "The marble Adoration of the Magi."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Pudenziana is near the Viminal Hill, in the Monti district; Santa Prassede, the church of her sister, is nearby. The church is under renovation, due to finish in 2027, so parts may be closed. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Pudenziana",
+    "https://en.wikipedia.org/wiki/Santa_Pudenziana"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Pudenziana",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Pudenziana"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "quo-vadis": {
+  "id": "quo-vadis",
+  "title": "Domine Quo Vadis",
+  "intro": "A short pilgrim’s stop on the Appian Way, where tradition says St. Peter, fleeing Rome, met Christ and turned back to his martyrdom. It begins with the story and the church, then walks you inside to the footprints, the frescoes and the bust of the novelist who made the story famous. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Lord, Where Are You Going?",
+    "paras": [
+     "The Acts of Peter, an apocryphal writing of the second century, tells that Peter was fleeing Rome and Nero’s persecution when he met Christ on the road. Peter asked, “Domine, quo vadis?”, “Lord, where are you going?” Christ answered, “Eo Romam iterum crucifigi”, “I am going to Rome to be crucified again.” Peter understood, turned back, and went to his martyrdom.",
+     "Tradition places the meeting here, about 800 metres outside the Porta San Sebastiano, where the Via Ardeatina branches off the Appian Way. A small chapel stood on the spot from the ninth century; the present church, officially Santa Maria in Palmis, dates from 1637. Across the road lay the sacred field of Rediculus, the Roman god of safe return, where travellers prayed before long journeys."
+    ],
+    "facts": [
+     [
+      "First chapel",
+      "9th century"
+     ],
+     [
+      "Present church",
+      "1637"
+     ],
+     [
+      "Official name",
+      "Santa Maria in Palmis"
+     ]
+    ],
+    "photo": [
+     "Domine quo vadis (Santa Maria in Palmis) - esterno.jpg",
+     "SonyGM",
+     "CC BY 4.0",
+     "The church of Domine Quo Vadis on the Appian Way"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The story of Peter’s flight and return, and the little church that marks the spot."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Via Appia Antica",
+    "title": "The Façade",
+    "paras": [
+     "The small seventeenth-century front, with pilasters and a pediment, carries the Barberini arms. An inscription above the door once invited travellers in to see the Lord’s footprint and to leave alms for candles and oil; Pope Gregory XVI found its tone unfitting and had it removed in 1845."
+    ],
+    "facts": [
+     [
+      "Inscription removed",
+      "1845"
+     ]
+    ],
+    "where": "On the Via Appia Antica, where the road forks.",
+    "see": "A small church front with a pediment and a large window over the door.",
+    "look": [
+     "The Barberini arms at the top."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the single nave to the footprints, the altar and the bust of Sienkiewicz."
+    }
+   },
+   {
+    "id": "footprints",
+    "kicker": "Centre of the nave",
+    "title": "The Footprints",
+    "paras": [
+     "In the middle of the floor is a marble slab with two footprints, popularly held to be those of Christ; the name in Palmis refers to the soles of his feet. This is a copy; the original is kept in the nearby Basilica of San Sebastiano. Scholars see it as a Roman ex voto, an offering a traveller left to Rediculus for a safe journey, like one in the Capitoline Museums. The story of Peter spread in popular devotion thanks to these prints."
+    ],
+    "facts": [
+     [
+      "Original",
+      "in San Sebastiano"
+     ],
+     [
+      "Length",
+      "27.5 cm"
+     ]
+    ],
+    "photo": [
+     "I piedi del quo vadis.jpg",
+     "Lalupa",
+     "Public domain",
+     "The footprints in the church of Quo Vadis"
+    ],
+    "where": "In the centre of the nave floor.",
+    "see": "A small marble slab with the outline of two bare feet.",
+    "look": [
+     "The size of the feet."
+    ],
+    "pray": {
+     "note": "Where Peter turned back.",
+     "title": "John 21:18 (Douay-Rheims)",
+     "lines": [
+      "When thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and lead thee whither thou wouldst not."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "altar",
+    "kicker": "Altar and walls",
+    "title": "The Altar and the Frescoes",
+    "paras": [
+     "Over the altar is an image of the Madonna, with frescoes of the Crucifixion of Christ on the right and of the Crucifixion of Peter on the left. In the lunette above, Giuseppe Fratalocchi painted the meeting of Jesus and Peter; on the side walls Ercole Ruspi repeated the same subjects in 1862. A plaque recalls the visit of Pope John Paul II on 22 March 1982.",
+     "By the entrance is a bronze bust of Henryk Sienkiewicz, the Polish author of the novel Quo Vadis (1896), who is said to have been inspired to write it here. The church is served by the Congregation of St. Michael the Archangel."
+    ],
+    "facts": [
+     [
+      "John Paul II’s visit",
+      "22 March 1982"
+     ],
+     [
+      "Sienkiewicz’s novel",
+      "1896"
+     ]
+    ],
+    "where": "At the end of the single nave.",
+    "see": "A small altar between two crucifixion scenes.",
+    "look": [
+     "The meeting of Jesus and Peter in the lunette.",
+     "The bust of Sienkiewicz."
+    ],
+    "pray": {
+     "note": "With Peter, who asked the way.",
+     "title": "John 13:36 (Douay-Rheims)",
+     "lines": [
+      "Lord, whither goest thou? Jesus answered: Whither I go, thou canst not follow me now; but thou shalt follow hereafter."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on the Via Appia Antica, about 800 metres beyond the Porta San Sebastiano, on the way to the Catacombs of St. Callixtus and San Sebastiano, where the original footprints are kept. Visit it together with them. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria in Palmis",
+    "https://en.wikipedia.org/wiki/Santa_Maria_in_Palmis"
+   ],
+   [
+    "Wikipedia (Italian): Chiesa del Domine Quo Vadis",
+    "https://it.wikipedia.org/wiki/Chiesa_del_Domine_Quo_Vadis"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -5972,6 +8810,435 @@ export const inDepth = {
    ]
   ]
  },
+ "santa-sabina": {
+  "id": "santa-sabina",
+  "title": "Santa Sabina",
+  "intro": "A pilgrim’s walk through Santa Sabina on the Aventine, the best-preserved early Christian basilica in Rome and the mother house of the Dominicans. It begins with Sabina and St. Dominic, then follows a visitor’s way: the fifth-century cypress doors, the bright nave and its mosaic inscription, the choir, and the chapels of St. Hyacinth and St. Catherine. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "sabina",
+    "kicker": "Why here",
+    "title": "Sabina and the Aventine",
+    "paras": [
+     "The church stands on the Aventine Hill over early imperial houses, one of them said to be that of Sabina, a Roman matron converted by her servant Serapia. Tradition says Serapia was beheaded in 119 and Sabina in 126, under Hadrian. A Dalmatian priest, Peter of Illyria, built the basilica between 422 and 432, near a temple of Juno.",
+     "It is the oldest basilica in Rome to keep its original columned plan with an apse, and restorers in 1914–1919 and 1936–1938 removed later additions to bring back its first plain beauty. It is the station church for Ash Wednesday, where Lent begins."
+    ],
+    "facts": [
+     [
+      "Built",
+      "422–432"
+     ],
+     [
+      "Station church",
+      "Ash Wednesday"
+     ]
+    ],
+    "photo": [
+     "Santa Sabina (Rome) - Esterno.jpg",
+     "Fiat 500e",
+     "CC BY-SA 4.0",
+     "Santa Sabina on the Aventine"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The early Christian basilica on the Aventine and the home of St. Dominic and his friars in Rome."
+    }
+   },
+   {
+    "id": "dominic",
+    "kicker": "1220 to today",
+    "title": "The House of the Dominicans",
+    "paras": [
+     "Pope Honorius III approved St. Dominic’s Order of Preachers in 1216 and in 1220 invited Dominic to live at Santa Sabina; the convent was formally handed over on 5 June 1222. It is still the mother house of the Dominicans. St. Thomas Aquinas lived here from 1265 to 1268, and St. Hyacinth and Pope St. Pius V also lived in the convent. Dominic’s cell, enlarged, has become a chapel, and the old refectory where Aquinas ate still survives."
+    ],
+    "facts": [
+     [
+      "Dominicans",
+      "since 1220"
+     ],
+     [
+      "Aquinas here",
+      "1265–1268"
+     ]
+    ]
+   },
+   {
+    "id": "doors",
+    "kicker": "Narthex",
+    "title": "The Cypress Doors",
+    "paras": [
+     "The church has no façade of its own: you enter from a side porch, or through the narthex, part of the old courtyard now inside the convent. There stand the carved cypress-wood doors of the fifth century, generally dated 430–432. Eighteen of the panels survive, all but one with Bible scenes, among them one of the earliest known images of the Crucifixion, Christ between the two thieves."
+    ],
+    "facts": [
+     [
+      "Doors",
+      "5th century, cypress"
+     ],
+     [
+      "Panels",
+      "18 surviving"
+     ]
+    ],
+    "photo": [
+     "Battenti in cipresso di santa sabina, V secolo, 01 crocifissione 2.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The Crucifixion panel of the doors"
+    ],
+    "where": "In the narthex, at the main door of the church.",
+    "see": "Tall wooden doors carved in small square panels.",
+    "look": [
+     "The Crucifixion panel.",
+     "Moses and the Exodus."
+    ],
+    "pray": {
+     "note": "Before the oldest Crucifixion.",
+     "title": "Luke 23:42 (Douay-Rheims)",
+     "lines": [
+      "Lord, remember me when thou shalt come into thy kingdom."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the carved doors into the bright nave, to the mosaic inscription, the choir and the two chapels."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Nave of Light",
+    "paras": [
+     "Inside, twenty-four matching Corinthian columns carry arches, among the first in Rome to use arches instead of a straight beam. The sources disagree on where the columns came from: the English sources say the Temple of Juno, the Italian an unfinished late imperial monument. High windows of selenite fill the nave with soft light, much as in the fifth century.",
+     "Over the entrance, a mosaic inscription in gold on blue records the founding under Pope Celestine I; beside it two women stand for the Church from the Jews and the Church from the Gentiles. In the floor is the mosaic tomb slab of Muñoz of Zamora, master of the Dominicans, of 1300."
+    ],
+    "facts": [
+     [
+      "Columns",
+      "24"
+     ],
+     [
+      "Tomb of Muñoz of Zamora",
+      "1300"
+     ]
+    ],
+    "photo": [
+     "Santa Sabina (Roma) - Interior.jpg",
+     "ThePhotografer",
+     "CC BY-SA 4.0",
+     "The nave of Santa Sabina"
+    ],
+    "where": "In the nave; turn around to see the inscription over the door.",
+    "see": "A tall, bright nave of white columns and arches.",
+    "look": [
+     "The two women of the inscription.",
+     "Muñoz’s tomb slab in the floor."
+    ],
+    "pray": {
+     "note": "Before the Church of Jews and Gentiles.",
+     "title": "Galatians 3:28 (Douay-Rheims)",
+     "lines": [
+      "There is neither Jew nor Greek: there is neither bond nor free: there is neither male nor female. For you are all one in Christ Jesus."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "apse",
+    "kicker": "Choir and apse",
+    "title": "The Choir and the Apse",
+    "paras": [
+     "Near the altar, the schola cantorum was rebuilt in 1936 from fragments of the ninth-century enclosure. It includes a slab from the lid of the marble chest that held the relics of Sabina, Serapia and other martyrs. In the apse, a fresco by Taddeo Zuccari of Christ with the Apostles and the saints buried here probably repeats the subject of the lost fifth-century mosaic."
+    ],
+    "facts": [
+     [
+      "Choir rebuilt",
+      "1936"
+     ],
+     [
+      "Apse fresco",
+      "Taddeo Zuccari"
+     ]
+    ],
+    "photo": [
+     "Santa Sabina (Rome) - Altar.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The altar and apse"
+    ],
+    "where": "At the end of the nave.",
+    "see": "A marble choir enclosure and an altar with a red porphyry front.",
+    "look": [
+     "The carved panels of the choir.",
+     "The porphyry front of the altar."
+    ]
+   },
+   {
+    "id": "chapels",
+    "kicker": "Side chapels",
+    "title": "St. Hyacinth and St. Catherine",
+    "paras": [
+     "Two Baroque chapels face each other across the nave. On the right, the chapel of St. Hyacinth, built soon after his canonization in 1594, has frescoes by Federico Zuccari and an altarpiece by Lavinia Fontana (1600). On the left, the chapel of St. Catherine of Siena (1671) has a copy of Sassoferrato’s Madonna of the Rosary with St. Dominic and St. Catherine; the original is in the basilica’s museum."
+    ],
+    "facts": [
+     [
+      "St. Hyacinth chapel",
+      "after 1594"
+     ],
+     [
+      "St. Catherine chapel",
+      "1671"
+     ]
+    ],
+    "where": "Off the right and left aisles.",
+    "see": "Two small domed chapels, richly painted.",
+    "look": [
+     "Lavinia Fontana’s altarpiece.",
+     "The Madonna of the Rosary."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Sabina is on the Aventine, next to the Giardino degli Aranci, the orange garden with its view over Rome. It is a short walk from Santi Bonifacio e Alessio and the Knights of Malta. Check opening hours before you go."
+    ],
+    "pray": {
+     "note": "On Ash Wednesday.",
+     "title": "Joel 2:12 (Douay-Rheims)",
+     "lines": [
+      "Be converted to me with all your heart, in fasting, and in weeping, and in mourning."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Joel",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Joel"
+     ]
+    },
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Sabina",
+    "https://en.wikipedia.org/wiki/Santa_Sabina"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Sabina",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Sabina"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "santi-apostoli": {
+  "id": "santi-apostoli",
+  "title": "Santi Apostoli",
+  "intro": "A pilgrim’s walk through the Basilica of the Twelve Apostles, where the relics of St. Philip and St. James the Less are kept. It begins with its sixth-century founding and Renaissance rebuilding, then follows a visitor’s way: the portico and Canova’s monument, the Baroque nave, the relics in the confessio, and Canova’s tomb of Clement XIV. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "apostles",
+    "kicker": "Why here",
+    "title": "Philip and James",
+    "paras": [
+     "A first church of the Holy Apostles was built under Pope Julius I in the fourth century near Trajan’s Forum. Its successor, on this site, was built by Pope Pelagius I with the help of the general Narses to give thanks for victory over the Ostrogoths in 552, and was dedicated around 570 by Pope John III to the Apostles Philip and James the Less, whose relics it keeps. Later it was dedicated to all twelve Apostles.",
+     "Ruined by the earthquake of 1348, it was restored by Pope Martin V Colonna in 1417; the Franciscans took charge in 1463, and Sixtus IV and his nephew Giuliano della Rovere rebuilt it in 1471–1484. Today it is the mother church of the Conventual Franciscans, whose world headquarters stand next door."
+    ],
+    "facts": [
+     [
+      "Dedicated",
+      "c. 570"
+     ],
+     [
+      "Franciscans",
+      "since 1463"
+     ],
+     [
+      "Station church",
+      "Friday of the first week of Lent"
+     ]
+    ],
+    "photo": [
+     "Basilica dei Santi Apostoli.JPG",
+     "LPLT",
+     "CC BY-SA 3.0",
+     "The portico of Santi Apostoli"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church of the Apostles Philip and James, rebuilt by Renaissance popes and home of the Conventual Franciscans."
+    }
+   },
+   {
+    "id": "portico",
+    "kicker": "Piazza dei Santi Apostoli",
+    "title": "The Portico",
+    "paras": [
+     "The fifteenth-century portico is by Baccio Pontelli; in 1665 Carlo Rainaldi closed its upper arches and set statues on top, and Giuseppe Valadier finished the façade in 1827. Under the portico is an ancient relief of an eagle holding an oak wreath, and opposite, Antonio Canova’s monument to his friend the engraver Giovanni Volpato: Friendship weeping before his bust."
+    ],
+    "facts": [
+     [
+      "Portico",
+      "Baccio Pontelli, 15th century"
+     ],
+     [
+      "Volpato monument",
+      "Antonio Canova"
+     ]
+    ],
+    "where": "Under the portico on Piazza dei Santi Apostoli.",
+    "see": "A deep arcaded porch with statues along the top.",
+    "look": [
+     "The Roman eagle relief.",
+     "Canova’s weeping Friendship."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the portico into Fontana’s Baroque nave, to the high altar and the relics, and to Canova’s tomb of Clement XIV."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Baroque Nave",
+    "paras": [
+     "Pope Clement XI had Carlo Fontana remake the interior, finished in 1714. On the vault Baciccio painted the Triumph of the Franciscan Order, and above the sanctuary Giovanni Odazzi painted the Fall of Lucifer and his Angels (1709). By a pier on the right is a monument holding the heart of Maria Clementina Sobieska, wife of James Stuart, the Old Pretender, who prayed here every morning when he lived nearby."
+    ],
+    "facts": [
+     [
+      "Interior",
+      "Carlo Fontana, 1714"
+     ],
+     [
+      "Vault",
+      "Baciccio"
+     ]
+    ],
+    "photo": [
+     "Basilica dei Santi Apostoli (Roma) - Interior.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The nave of Santi Apostoli"
+    ],
+    "where": "In the wide nave.",
+    "see": "A broad Baroque nave under a painted vault.",
+    "look": [
+     "The falling angels above the sanctuary.",
+     "The Sobieska monument."
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "High altar and confessio",
+    "title": "The Relics of the Apostles",
+    "paras": [
+     "The altarpiece by Domenico Maria Muratori shows the martyrdoms of Philip and James. Beneath, in the confessio built in 1871, the relics of the two Apostles were found again under the high altar during the works; they had been brought from the catacombs in the ninth century, and an inscription records a pope carrying them on his shoulders, barefoot, to the church. The walls are painted with copies of catacomb paintings.",
+     "Of Melozzo da Forlì’s Ascension, painted in the apse around 1472, only fragments remain: the figure of Christ is now in the Quirinal Palace, and other pieces are in the sacristy of St. Peter’s and the Vatican Museums."
+    ],
+    "facts": [
+     [
+      "Confessio",
+      "1871"
+     ],
+     [
+      "Melozzo’s Ascension",
+      "c. 1472"
+     ]
+    ],
+    "where": "Before the high altar, and down the steps to the confessio.",
+    "see": "A tall altarpiece of two martyrdoms, and a crypt below lined with early Christian images.",
+    "look": [
+     "The martyrdoms of Philip and James.",
+     "The copies of catacomb paintings in the confessio."
+    ],
+    "pray": {
+     "note": "At the relics of Philip and James.",
+     "title": "John 14:8–9 (Douay-Rheims)",
+     "lines": [
+      "Philip saith to him: Lord, shew us the Father, and it is enough for us. Jesus saith to him: Philip, he that seeth me seeth the Father also."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "clement",
+    "kicker": "Left aisle",
+    "title": "Canova’s Tomb of Clement XIV",
+    "paras": [
+     "At the end of the left aisle, by the sacristy door, is the tomb of Pope Clement XIV (1769–1774), Antonio Canova’s first major work in Rome (1783–1787), with the statue of the pope and figures of Temperance and Clemency. Behind the chapel of St. Anthony on the right side is the funeral chapel of Cardinal Bessarion, painted by Antoniazzo Romano in 1467."
+    ],
+    "facts": [
+     [
+      "Tomb",
+      "Canova, 1783–1787"
+     ],
+     [
+      "Bessarion chapel",
+      "1467"
+     ]
+    ],
+    "photo": [
+     "Santi Apostoli Bessarion Kapelle.jpg",
+     "Peter1936F",
+     "CC BY-SA 3.0",
+     "The Bessarion chapel"
+    ],
+    "where": "At the end of the left aisle.",
+    "see": "A white marble pope above two allegorical figures.",
+    "look": [
+     "Temperance and Clemency."
+    ],
+    "pray": {
+     "note": "With all the Apostles.",
+     "title": "Prayer",
+     "lines": [
+      "Holy Apostles of Christ, pray for us."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santi Apostoli is on Piazza dei Santi Apostoli, beside Palazzo Colonna. It is the station church for Friday of the first week of Lent. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santi Apostoli, Rome",
+    "https://en.wikipedia.org/wiki/Santi_Apostoli,_Rome"
+   ],
+   [
+    "Wikipedia (Italian): Basilica dei Santi XII Apostoli",
+    "https://it.wikipedia.org/wiki/Basilica_dei_Santi_XII_Apostoli"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "scala-santa": {
   "id": "scala-santa",
   "title": "The Holy Stairs",
@@ -6217,6 +9484,241 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "sebastian": {
+  "id": "sebastian",
+  "title": "San Sebastiano fuori le mura",
+  "intro": "A pilgrim’s walk at the shrine of St. Sebastian on the Appian Way, where Peter and Paul were remembered together in the third century. It begins with the history of the Basilica of the Apostles, then follows a visitor’s way: through the nave, to the stone of the Quo Vadis footprints and Bernini’s Christ, to the martyr’s chapel, and down into the catacombs. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "apostles",
+    "kicker": "Why here",
+    "title": "The Basilica of the Apostles",
+    "paras": [
+     "Beside the Via Appia, over a cemetery dug into the soft tufa, the memory of Saints Peter and Paul was honoured together around the year 258: pilgrims scratched prayers to the two apostles on the walls of a meeting place here. In the fourth century Constantine built over the spot a great basilica, called the Basilica Apostolorum, shaped like a circus with a rounded end.",
+     "St. Sebastian, the soldier martyred under Diocletian, was buried in this cemetery, and the church came to bear his name. His remains were taken to St. Peter’s in 826; soon after, Saracen raiders destroyed the church. Pope Nicholas I rebuilt it, and Honorius III reconsecrated the altar when he gave it to the Cistercians."
+    ],
+    "facts": [
+     [
+      "Apostles honoured here",
+      "c. 258"
+     ],
+     [
+      "Basilica",
+      "4th century, Constantinian"
+     ],
+     [
+      "Sebastian’s remains to St. Peter’s",
+      "826"
+     ]
+    ],
+    "photo": [
+     "San Sebastiano fuori le mura (Rome).jpg",
+     "NikonZ7II",
+     "CC BY-SA 4.0",
+     "San Sebastiano fuori le mura on the Via Appia"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "How a cemetery on the Appian Way became a shrine of the apostles and of a soldier saint."
+    }
+   },
+   {
+    "id": "borghese",
+    "kicker": "1609–1613",
+    "title": "The Borghese Church",
+    "paras": [
+     "The church you see was built for Cardinal Scipione Borghese, nephew of Pope Paul V, by Flaminio Ponzio and, after him, Giovanni Vasanzio. Work began in 1609. The façade, finished in 1613, reuses granite columns from the Constantinian basilica. In 1933 the old side aisles were walled off; they now hold the entrance to the catacombs and a museum of inscriptions.",
+     "For centuries San Sebastiano was one of the Seven Churches of Rome that pilgrims visited on foot in a single day, the walk St. Philip Neri made popular from 1553. The Via delle Sette Chiese still links it to St. Paul’s. In the Jubilee of 2000 the shrine of Divino Amore took its place on the list."
+    ],
+    "facts": [
+     [
+      "Architects",
+      "Flaminio Ponzio, Giovanni Vasanzio"
+     ],
+     [
+      "Façade",
+      "1613"
+     ],
+     [
+      "Seven Churches",
+      "until 2000"
+     ]
+    ]
+   },
+   {
+    "id": "nave",
+    "kicker": "Inside",
+    "title": "The Nave and the High Altar",
+    "paras": [
+     "The single nave is bright and plain. The high altar is Ponzio’s work, and beside it stand busts of St. Peter and St. Paul by Nicolas Cordier, a reminder that the two apostles were first honoured here."
+    ],
+    "facts": [
+     [
+      "Busts",
+      "Nicolas Cordier"
+     ]
+    ],
+    "photo": [
+     "Saint Sebastian outside the walls - Interno.jpg",
+     "Livioandronico2013",
+     "CC BY-SA 4.0",
+     "The nave of San Sebastiano"
+    ],
+    "where": "Through the porch, in the single nave.",
+    "see": "A white nave leading to the high altar.",
+    "look": [
+     "The busts of Peter and Paul at the altar.",
+     "The carved ceiling."
+    ],
+    "pray": {
+     "note": "Where Peter and Paul were remembered together.",
+     "title": "2 Timothy 4:7 (Douay-Rheims)",
+     "lines": [
+      "I have fought a good fight, I have finished my course, I have kept the faith."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 2 Timothy",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Timothy"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the nave, to the chapel of the footprints, the martyr’s chapel and down to the catacombs."
+    }
+   },
+   {
+    "id": "relics",
+    "kicker": "Right side",
+    "title": "The Chapel of the Relics",
+    "paras": [
+     "On the right, the chapel of relics (1625) keeps a stone with the imprint of two feet, which tradition links to the Quo Vadis story: Peter, fleeing Rome, met Christ on the Appian Way, asked where he was going, and turned back to his death. The chapel also holds an arrow and part of the column associated with St. Sebastian’s martyrdom.",
+     "Nearby is Bernini’s marble bust of the Saviour, the Salvator Mundi, his last masterpiece, rediscovered in 2001 in the convent next to the church. Further along, the Albani chapel (1706–1712) has a painting of St. Fabian by Pietro Papaleo."
+    ],
+    "facts": [
+     [
+      "Relics chapel",
+      "1625"
+     ],
+     [
+      "Salvator Mundi",
+      "Bernini, rediscovered 2001"
+     ]
+    ],
+    "photo": [
+     "Jesus of Gian Lorenzo Bernini in San Sebastiano fuori le mura (Rome).jpg",
+     "Gian Lorenzo Bernini (sculpture)",
+     "CC BY-SA 4.0",
+     "Bernini’s Salvator Mundi"
+    ],
+    "where": "Along the right side of the nave.",
+    "see": "A stone with two footprints, relics of the martyr, and Bernini’s bust of Christ.",
+    "look": [
+     "The footprints in the stone.",
+     "The arrow of St. Sebastian.",
+     "Bernini’s Salvator Mundi."
+    ],
+    "pray": {
+     "note": "Before the stone of the footprints.",
+     "title": "John 13:36 (Douay-Rheims)",
+     "lines": [
+      "Simon Peter saith to him: Lord, whither goest thou? Jesus answered: Whither I go, thou canst not follow me now; but thou shalt follow hereafter."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "martyr",
+    "kicker": "Left side",
+    "title": "The Chapel of St. Sebastian",
+    "paras": [
+     "Across the nave, the chapel of St. Sebastian was designed by Ciro Ferri in 1672. Under its altar lies Giuseppe Giorgetti’s marble statue of the martyr, pierced by arrows, above relics of the saint. On the same side, look for an inscription Pope Damasus wrote for the martyr Eutychius, cut in the elegant letters of his carver, Furius Dionysius Filocalus."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "Ciro Ferri, 1672"
+     ],
+     [
+      "Statue",
+      "Giuseppe Giorgetti"
+     ]
+    ],
+    "where": "On the left side of the nave.",
+    "see": "A white marble Sebastian lying beneath the altar.",
+    "look": [
+     "The arrows in the statue.",
+     "The Damasus inscription and its lettering."
+    ],
+    "pray": {
+     "note": "At the altar of the martyr.",
+     "title": "Prayer",
+     "lines": [
+      "St. Sebastian, pray for us."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "catacombs",
+    "kicker": "Below",
+    "title": "The Catacombs",
+    "paras": [
+     "From the old aisles a guided visit leads down into the catacombs, where the word catacomb itself was born: the place was known as in catacumbas, from Greek words meaning close to the hollow. Here are the galleries, the Roman tombs older than the church and the triclia, a covered hall for funeral meals whose walls carry more than 600 graffiti calling on Peter and Paul."
+    ],
+    "photo": [
+     "Catacombe 2.jpg",
+     "Vincent de Groot",
+     "CC BY-SA 4.0",
+     "A gallery in the catacombs of San Sebastiano"
+    ],
+    "where": "Entrance from the walled-off aisles beside the church.",
+    "see": "Narrow galleries cut into the tufa.",
+    "look": [
+     "Prayers to Peter and Paul scratched on the walls."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Sebastiano stands on the Via Appia Antica, outside the Aurelian walls, near the Catacombs of St. Callixtus and the Quo Vadis chapel. The catacombs can be seen only with a guide. Check opening hours before you go.",
+     "St. Sebastian’s feast is 20 January."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "20 January"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Sebastiano fuori le mura",
+    "https://en.wikipedia.org/wiki/San_Sebastiano_fuori_le_mura"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di San Sebastiano fuori le mura",
+    "https://it.wikipedia.org/wiki/Basilica_di_San_Sebastiano_fuori_le_mura"
+   ],
+   [
+    "Wikipedia (English): Catacombs of San Sebastiano",
+    "https://en.wikipedia.org/wiki/Catacombs_of_San_Sebastiano"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -8007,5 +11509,639 @@ export const inDepth = {
     "approach"
    ]
   }
+ },
+ "stefano-rotondo": {
+  "id": "stefano-rotondo",
+  "title": "Santo Stefano Rotondo",
+  "intro": "A pilgrim’s walk through the first round church of Rome, built for St. Stephen the first martyr and now the Hungarians’ church. It begins with its fifth-century founding and later history, then follows a visitor’s way: the portico, the great circle ringed with frescoes of martyrdom, the chapel of Primus and Felician, and the Hungarian chapel. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "stephen",
+    "kicker": "Why here",
+    "title": "A Round Church for the First Martyr",
+    "paras": [
+     "On the Caelian Hill stands the first church in Rome built on a round plan, unique in the late Roman world. It was dedicated to St. Stephen, the first martyr, whose body had been found in the Holy Land a few decades before. Begun under Pope Leo I (the roof beams have been dated to around 455), it was consecrated by Pope Simplicius between 468 and 483, probably with money from the wealthy Valerii family, whose villa stood nearby.",
+     "The original church had a high central drum, 22 metres tall and 22 wide, ringed by columns and ambulatories, with four chapels forming a Greek cross. Excavations in 1969–1975 showed it was always a church, not a converted pagan temple as once believed."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "468–483, Pope Simplicius"
+     ],
+     [
+      "Central drum",
+      "22 m high, 22 m wide"
+     ]
+    ],
+    "photo": [
+     "Santo Stefano Rotondo - esterno.jpg",
+     "PubblicUsername",
+     "CC BY 4.0",
+     "Santo Stefano Rotondo on the Caelian Hill"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The first round church of Rome, dedicated to St. Stephen the protomartyr and to St. Stephen of Hungary."
+    }
+   },
+   {
+    "id": "hungary",
+    "kicker": "1139 to today",
+    "title": "Ruin and the Hungarians",
+    "paras": [
+     "Pope Innocent II restored the church in 1139–1143, giving up the outer ring and adding the great arches that cross the central space. By the fifteenth century it had lost its roof. In 1454 Pope Nicholas V gave it to the Pauline Fathers, the only Catholic order founded by Hungarians, and it was restored under Bernardo Rossellino. Since 1580 it has been the church of the German-Hungarian College, and it is Hungary’s national church in Rome, dedicated also to St. Stephen, first king of Hungary."
+    ],
+    "facts": [
+     [
+      "Restored",
+      "1139–1143; 1450s"
+     ],
+     [
+      "Pauline Fathers",
+      "1454"
+     ]
+    ]
+   },
+   {
+    "id": "portico",
+    "kicker": "Via di Santo Stefano Rotondo",
+    "title": "The Portico",
+    "paras": [
+     "Though round inside, the church looks like a cross from outside. The entrance portico of five arches on tall ancient granite columns was added by Innocent II in the twelfth century."
+    ],
+    "where": "At the entrance on Via di Santo Stefano Rotondo.",
+    "see": "A low porch of five arches on granite columns.",
+    "look": [
+     "The ancient granite columns of the porch."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the round nave, around the ring of martyrdom frescoes, to the chapels of Primus and Felician and of St. Stephen of Hungary."
+    }
+   },
+   {
+    "id": "round",
+    "kicker": "Inside",
+    "title": "The Ring of Martyrs",
+    "paras": [
+     "Inside you stand in a great circle of ancient columns under the high drum, crossed by Innocent II’s arches. Around the outer wall run 34 frescoes of the martyrdoms of the early Church, painted by Niccolò Circignani (Pomarancio) and Antonio Tempesta for Pope Gregory XIII. Each scene has an inscription naming the martyr and the emperor who ordered the death, with a verse from the Bible. The cycle, begun in 1583, opens with the Massacre of the Innocents and the Crucifixion, followed by the stoning of Stephen. The marble altar in the centre is by Bernardo Rossellino, and around it an octagonal screen painted by Pomarancio tells the story of St. Stephen and his cult in Hungary; there is also an ancient chair said to be of Pope Gregory the Great."
+    ],
+    "facts": [
+     [
+      "Frescoes",
+      "34 scenes, 16th century"
+     ],
+     [
+      "Altar",
+      "Bernardo Rossellino"
+     ]
+    ],
+    "photo": [
+     "Santo Stefano Rotondo - interno.jpg",
+     "PubblicUsername",
+     "CC BY 4.0",
+     "The round interior of Santo Stefano Rotondo"
+    ],
+    "where": "In the central round space.",
+    "see": "A circle of columns under a high drum, with painted scenes all around the walls.",
+    "look": [
+     "The inscriptions under each fresco.",
+     "The arches across the centre.",
+     "The yellow scenes on the altar screen."
+    ],
+    "pray": {
+     "note": "Among the martyrs.",
+     "title": "Acts 7:58 (Douay-Rheims)",
+     "lines": [
+      "And they stoned Stephen, invoking, and saying: Lord Jesus, receive my spirit."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    }
+   },
+   {
+    "id": "primo",
+    "kicker": "Side chapel",
+    "title": "The Chapel of Primus and Felician",
+    "paras": [
+     "In 648 Pope Theodore I built this chapel and brought here the relics of the martyrs Primus and Felician, burying his father here too. Its seventh-century mosaic shows the two martyrs either side of a jewelled cross."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "648, Pope Theodore I"
+     ],
+     [
+      "Mosaic",
+      "7th century"
+     ]
+    ],
+    "photo": [
+     "04 San Stefano Chapel.jpg",
+     "NateBergin",
+     "CC BY 4.0",
+     "The chapel of Saints Primus and Felician"
+    ],
+    "where": "In the side chapel off the ring.",
+    "see": "A small apse with a gold mosaic of a jewelled cross between two saints.",
+    "look": [
+     "The jewelled cross."
+    ],
+    "pray": {
+     "note": "With Primus and Felician.",
+     "title": "Matthew 5:10 (Douay-Rheims)",
+     "lines": [
+      "Blessed are they that suffer persecution for justice’ sake: for theirs is the kingdom of heaven."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "hungarian",
+    "kicker": "Side chapel",
+    "title": "The Hungarian Chapel",
+    "paras": [
+     "When the old Hungarian church by St. Peter’s was pulled down in 1778, Pope Pius VI built a chapel here for the Hungarians, dedicated to St. Stephen, their first king, whose feast is 20 August. Its frescoes date from 1776; beneath, restorers found the coloured marble floor of the late antique church, restored in 2006. Here too is the tomb of the Hungarian archdeacon János Lászai (1523), inscribed “Rome is everybody’s fatherland”."
+    ],
+    "facts": [
+     [
+      "St. Stephen of Hungary",
+      "feast 20 August"
+     ]
+    ],
+    "where": "In the chapel dedicated to St. Stephen of Hungary.",
+    "see": "A painted chapel with an ancient marble floor.",
+    "look": [
+     "The late antique marble floor.",
+     "Lászai’s Renaissance tomb."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santo Stefano Rotondo is on the Caelian Hill. Below it lies a second-century Mithraeum, still closed to the public. Check opening hours before you go; the frescoes are vivid, so be ready for scenes of martyrdom."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santo Stefano Rotondo",
+    "https://en.wikipedia.org/wiki/Santo_Stefano_Rotondo"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santo Stefano Rotondo al Celio",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santo_Stefano_Rotondo_al_Celio"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "trastevere": {
+  "id": "trastevere",
+  "title": "Santa Maria in Trastevere",
+  "intro": "A pilgrim’s walk through Santa Maria in Trastevere, one of the oldest churches of Mary in Rome. It begins with Pope Callixtus and the story of the fountain of oil, then follows a visitor’s way: from the square and its façade mosaic, up the nave of ancient columns, to the apse where Christ crowns his mother, and to the ancient icon of the Madonna della Clemenza. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "callixtus",
+    "kicker": "Why here",
+    "title": "The Church of Callixtus",
+    "paras": [
+     "Santa Maria in Trastevere is one of the oldest churches in Rome dedicated to the Virgin Mary; the inscription on its bishop’s throne even claims it was the first. Tradition says Pope Callixtus I (died 222) founded a house church here about 220, on the site of the Taberna meritoria, a refuge for retired soldiers, where oil was said to have sprung from the ground. When Christians and tavern-keepers disputed the land, Emperor Alexander Severus is said to have ruled that he preferred it to belong to those who honoured God.",
+     "Pope Julius I rebuilt it on a larger scale around 340. The present church was raised on the old foundations by Pope Innocent II in 1138–1143, partly with columns and stone from the Baths of Caracalla. Callixtus I, Julius I and Innocent II all rest here."
+    ],
+    "facts": [
+     [
+      "House church",
+      "c. 220 (tradition)"
+     ],
+     [
+      "Rebuilt",
+      "1138–1143, Innocent II"
+     ]
+    ],
+    "photo": [
+     "01 Santa Maria in Trastevere Facade.jpg",
+     "NateBergin",
+     "CC BY 4.0",
+     "The façade of Santa Maria in Trastevere"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "One of the oldest churches of Mary in Rome, glowing with twelfth- and thirteenth-century mosaics."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Piazza di Santa Maria",
+    "title": "The Façade and the Wise Virgins",
+    "paras": [
+     "The church faces a square with an octagonal fountain already shown on a map of 1472. Carlo Fontana rebuilt the portico in 1702, crowned with statues of four popes. High on the façade a thirteenth-century mosaic shows Mary enthroned, nursing the Child, between ten women carrying lamps. At the top of the twelfth-century Romanesque bell tower, a small mosaic of the Madonna and Child looks down from a niche."
+    ],
+    "facts": [
+     [
+      "Portico",
+      "Carlo Fontana, 1702"
+     ],
+     [
+      "Façade mosaic",
+      "13th century"
+     ]
+    ],
+    "where": "In the square, by the fountain, looking at the façade.",
+    "see": "A golden mosaic band across the top of the façade, over a columned portico.",
+    "look": [
+     "Mary nursing the Child.",
+     "The women with lamps.",
+     "The small mosaic at the top of the bell tower."
+    ],
+    "plan": [
+     41.88943,
+     12.469922
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the square into the columned nave, to the apse mosaics and the ancient icon."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Nave of Ancient Columns",
+    "paras": [
+     "The nave keeps its early plan. Twenty-two granite columns from the Baths of Caracalla divide it from the aisles; in 1870 the faces of Egyptian gods found on some capitals were chiselled off. Above is the wooden coffered ceiling designed by Domenichino, with his Assumption of the Virgin (1617) in the centre. Along the left aisle, the Avila chapel by Antonio Gherardi (1680) is one of the most inventive small spaces of late Baroque Rome, lit from a hidden chamber above."
+    ],
+    "facts": [
+     [
+      "Columns",
+      "22, from the Baths of Caracalla"
+     ],
+     [
+      "Ceiling",
+      "Domenichino, 1617"
+     ]
+    ],
+    "where": "Halfway up the nave.",
+    "see": "Two rows of ancient columns leading to a mosaic apse.",
+    "look": [
+     "Domenichino’s Assumption in the ceiling.",
+     "The capitals of the columns.",
+     "The dome of the Avila chapel."
+    ],
+    "plan": [
+     41.88943,
+     12.469544
+    ]
+   },
+   {
+    "id": "apse",
+    "kicker": "Apse",
+    "title": "The Apse Mosaics",
+    "paras": [
+     "In the apse, a twelfth-century mosaic shows Christ and the Virgin seated on one throne, Christ crowning his mother, with Pope Innocent II on the left holding a model of the church. Both hold scrolls with words from the Song of Songs. Below are twelve lambs and the Lamb of God. On the arch are the prophets Isaiah and Jeremiah and the symbols of the four Evangelists.",
+     "Beneath, Pietro Cavallini’s mosaic scenes of the Life of the Virgin (1291) show a new sense of weight and solidity in the figures."
+    ],
+    "facts": [
+     [
+      "Apse mosaic",
+      "1140–1143"
+     ],
+     [
+      "Life of the Virgin",
+      "Pietro Cavallini, 1291"
+     ]
+    ],
+    "photo": [
+     "Santa Maria in Trastevere Apse Mosaic.jpg",
+     "NateBergin",
+     "CC BY 4.0",
+     "The apse mosaic of Christ and the Virgin enthroned"
+    ],
+    "where": "Before the high altar, looking up into the apse.",
+    "see": "A gold apse with Christ and Mary on one throne, and Bible scenes below.",
+    "look": [
+     "The scrolls with words from the Song of Songs.",
+     "Innocent II with the model of the church.",
+     "Cavallini’s scenes of Mary’s life."
+    ],
+    "pray": {
+     "note": "Before Christ and his mother enthroned.",
+     "title": "Song of Solomon 2:6 (Douay-Rheims)",
+     "lines": [
+      "His left hand is under my head, and his right hand shall embrace me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Song of Solomon",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Song_of_Solomon"
+     ]
+    },
+    "plan": [
+     41.88943,
+     12.469122
+    ]
+   },
+   {
+    "id": "clemenza",
+    "kicker": "Altemps chapel",
+    "title": "The Madonna della Clemenza",
+    "paras": [
+     "In the Altemps chapel, built at the end of the sixteenth century for Cardinal Mark Sittich Altemps, is the icon of the Madonna della Clemenza: the Virgin enthroned with the Child, painted in hot wax. It is dated between the sixth and the ninth century and is one of the oldest Marian icons in existence."
+    ],
+    "facts": [
+     [
+      "Icon",
+      "6th–9th century"
+     ],
+     [
+      "Chapel",
+      "late 16th century"
+     ]
+    ],
+    "where": "In the chapel beside the sanctuary.",
+    "see": "An ancient icon of Mary enthroned.",
+    "look": [
+     "Mary’s steady, frontal gaze."
+    ],
+    "pray": {
+     "note": "Before the Mother of Mercy.",
+     "title": "Prayer",
+     "lines": [
+      "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death."
+     ],
+     "src": null
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on Piazza di Santa Maria in Trastevere, at the heart of the old neighbourhood across the Tiber. It is a parish and a place of pilgrimage, especially on 15 August, the Assumption. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "plan": {
+   "note": "Positions are approximate."
+  },
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria in Trastevere",
+    "https://en.wikipedia.org/wiki/Santa_Maria_in_Trastevere"
+   ],
+   [
+    "Wikipedia (Italian): Basilica di Santa Maria in Trastevere",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_in_Trastevere"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ],
+   [
+    "OpenStreetMap contributors (site plan positions)",
+    "https://www.openstreetmap.org/way/51368975"
+   ],
+   [
+    "Esri World Imagery (site plan)",
+    "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "tre-fontane": {
+  "id": "tre-fontane",
+  "title": "Tre Fontane Abbey",
+  "intro": "A pilgrim’s walk at the place where, by ancient tradition, St. Paul was beheaded. It begins with the story of the three fountains and the monks who have kept the site, then follows a visitor’s way: through the Arch of Charlemagne to the Cistercian abbey church, to the octagonal Scala Coeli, and on to the church of the three springs. At each stop you will find where you are, what you see, details to look for, the story, and a prayer.",
+  "chapters": [
+   {
+    "id": "paul",
+    "kicker": "Why here",
+    "title": "Where Paul Was Beheaded",
+    "paras": [
+     "An ancient tradition holds that St. Paul was beheaded in this valley, then called Aquae Salviae, by order of Nero, and the Italian sources give the traditional date of 29 June 67. Legend says his head struck the ground three times, and at each place a spring burst out: the three fountains that give the abbey its name. Another tradition later prevailed that placed his death on the Via Ostiense, where he was buried and where St. Paul’s Outside the Walls now stands; but an oratory recalling his beheading stood here from early times.",
+     "The site holds three churches: the abbey church of Saints Vincent and Anastasius, the church of St. Paul at the three fountains, and Santa Maria Scala Coeli."
+    ],
+    "facts": [
+     [
+      "Martyrdom",
+      "29 June 67 (tradition)"
+     ],
+     [
+      "Ancient name",
+      "Aquae Salviae"
+     ]
+    ],
+    "photo": [
+     "Tre Fontane Roma fc01.jpg",
+     "Fczarnowski",
+     "CC BY-SA 3.0",
+     "The Tre Fontane Abbey"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The place of St. Paul’s martyrdom, and the monks who have kept it for fourteen centuries."
+    }
+   },
+   {
+    "id": "monks",
+    "kicker": "626 to today",
+    "title": "Greeks, Cistercians and Trappists",
+    "paras": [
+     "Pope Honorius I built a church and monastery here in 626. In the seventh century Eastern monks fleeing persecution found refuge here, and the head of St. Anastasius, a Persian soldier martyred in 624, became its first great relic. Charlemagne was said to have given the abbey vast lands in the Maremma. In 1140 Innocent II entrusted it to St. Bernard of Clairvaux, who sent Cistercians under Abbot Peter Bernard of Paganelli, five years later Pope Eugene III.",
+     "Abandoned after 1812, the valley was so malarial it was called the graveyard of the Roman Campagna. In 1868 Trappist monks came from La Grande Trappe; they drained the land and planted eucalyptus trees, and made it healthy again. They still live here, raise the lambs whose wool is woven into the pallia of new archbishops, and since 2015 brew Trappist beer."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "626, Honorius I"
+     ],
+     [
+      "Cistercians",
+      "1140"
+     ],
+     [
+      "Trappists",
+      "since 1868"
+     ]
+    ]
+   },
+   {
+    "id": "gate",
+    "kicker": "Entrance",
+    "title": "The Arch of Charlemagne",
+    "paras": [
+     "The abbey was built like a fortified monastery. You enter through the gatehouse called the Arch of Charlemagne, after the frescoes once inside it recalling his legendary gift of lands. The monks live in enclosure, so the monastery and cloister, on the left of the abbey church, can rarely be visited."
+    ],
+    "photo": [
+     "Tre Fontane Roma fc03.jpg",
+     "Fczarnowski",
+     "CC BY-SA 3.0",
+     "The courtyard of the Tre Fontane Abbey"
+    ],
+    "where": "At the entrance to the abbey grounds, on Viale del Martirio di San Paolo.",
+    "see": "A medieval gatehouse leading into the abbey grounds.",
+    "look": [
+     "The gatehouse arches.",
+     "The fortress-like walls."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the gate to the abbey church, then to Scala Coeli and the church of the three fountains."
+    }
+   },
+   {
+    "id": "abbey",
+    "kicker": "Abbey church",
+    "title": "Saints Vincent and Anastasius",
+    "paras": [
+     "The abbey church keeps almost unchanged the form the Cistercians gave it in the twelfth century: plain, solid and built of brick, with pointed vaults that were then almost unknown in Rome. Honorius III consecrated it in 1221. Relics of St. Vincent of Saragossa came in 1370. The only decoration is the large figures of the Apostles painted on the piers of the nave."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "1221"
+     ],
+     [
+      "St. Anastasius",
+      "martyred 624, feast 22 January"
+     ]
+    ],
+    "photo": [
+     "Tre Fontane Roma fc14.jpg",
+     "Fczarnowski",
+     "CC BY-SA 3.0",
+     "The church of Saints Vincent and Anastasius"
+    ],
+    "where": "Straight ahead after the gate.",
+    "see": "A bare brick nave with Apostles painted on the piers.",
+    "look": [
+     "The Apostles on the piers.",
+     "The pointed vaults over the side chapels."
+    ]
+   },
+   {
+    "id": "scala",
+    "kicker": "Second church",
+    "title": "Santa Maria Scala Coeli",
+    "paras": [
+     "This octagonal church by Giacomo della Porta (1582–1584) replaced an oratory over a crypt where the tribune Zeno and his soldiers, put to death by Diocletian, were said to lie. Its name, Ladder of Heaven, recalls a vision of St. Bernard in 1138, in which Our Lady welcomed souls climbing to heaven on a ladder. The apse mosaic follows designs by Giovanni de’ Vecchi.",
+     "In the crypt, through a small window on the left of the altar, you can see a pagan altar of the goddess Dia; through the window on the right, traces of an old Christian cemetery said to be St. Paul’s last prison."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1582–1584, Giacomo della Porta"
+     ],
+     [
+      "Bernard’s vision",
+      "1138"
+     ]
+    ],
+    "photo": [
+     "Apse mosaic (Santa Maria Scala Coeli).jpg",
+     "Sibeaster",
+     "Public domain",
+     "The apse mosaic of Santa Maria Scala Coeli (1591)"
+    ],
+    "where": "The small octagonal church near the abbey church.",
+    "see": "An eight-sided church with a mosaic apse, and a crypt below.",
+    "look": [
+     "The words Scala Coeli over the door.",
+     "The two small windows in the crypt."
+    ],
+    "pray": {
+     "note": "At the Ladder of Heaven.",
+     "title": "Genesis 28:12 (Douay-Rheims)",
+     "lines": [
+      "And he saw in his sleep a ladder standing upon the earth, and the top thereof touching heaven: the angels also of God ascending and descending by it."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Genesis",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Genesis"
+     ]
+    }
+   },
+   {
+    "id": "fountains",
+    "kicker": "Third church",
+    "title": "The Church of the Three Fountains",
+    "paras": [
+     "The third church is that of St. Paul, rebuilt by Giacomo della Porta in 1599 for Cardinal Pietro Aldobrandini. It is a single wide nave, with three niches over the three springs, where the water no longer flows since 1950. In the floor is a Roman mosaic of the Four Seasons from Ostia. A Crucifixion by Guido Reni once hung in the left chapel; the French took it in 1797, and the painting in its place is a copy."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "1599, Giacomo della Porta"
+     ],
+     [
+      "Springs dry since",
+      "1950"
+     ]
+    ],
+    "photo": [
+     "Tre Fontane Roma fc16.jpg",
+     "Fczarnowski",
+     "CC BY-SA 3.0",
+     "The church of St. Paul at the Three Fountains"
+    ],
+    "where": "The third church of the abbey grounds.",
+    "see": "A wide, shallow church with three shrines along one wall.",
+    "look": [
+     "The three fountain shrines.",
+     "The mosaic of the Four Seasons."
+    ],
+    "pray": {
+     "note": "Where Paul gave his life for Christ.",
+     "title": "Philippians 1:21 (Douay-Rheims)",
+     "lines": [
+      "For to me, to live is Christ; and to die is gain."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Philippians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Philippians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The abbey is in the south of Rome, on Viale del Martirio di San Paolo, south of St. Paul’s Outside the Walls. The monks sell their Trappist beer. Across the road is the Grotto of the Three Fountains, where in 1947 Bruno Cornacchiola said Our Lady appeared to him and his children. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Tre Fontane Abbey",
+    "https://en.wikipedia.org/wiki/Tre_Fontane_Abbey"
+   ],
+   [
+    "Wikipedia (Italian): Abbazia delle Tre Fontane",
+    "https://it.wikipedia.org/wiki/Abbazia_delle_Tre_Fontane"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
  }
 };
