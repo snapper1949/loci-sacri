@@ -1822,6 +1822,126 @@ export const inDepth = {
    ]
   ]
  },
+ "antoninus": {
+  "id": "antoninus",
+  "title": "San Marco and St. Antoninus",
+  "intro": "A pilgrim’s visit to San Marco in Florence, the convent of Fra Angelico and the tomb of St. Antoninus.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Medici, the Dominicans and Antoninus",
+    "paras": [
+     "San Marco stands where a Vallombrosan monastery stood in the 13th century, later held by Sylvestrine monks. In 1437 Cosimo de’ Medici brought in Dominicans from Fiesole and commissioned Michelozzo to rebuild the convent, and the church was dedicated on the night of Epiphany 1443 in the presence of Pope Eugene IV. Fra Angelico painted the friars’ cells, and Girolamo Savonarola later lived here as prior.",
+     "Antoninus (Antonio Pierozzi, 1 March 1389 to 2 May 1459) helped found the priory as vicar of his Dominican congregation. He became Archbishop of Florence in 1446, lived by the Dominican rule, and visited every parish on foot. Pope Pius II conducted his funeral, and Pope Adrian VI canonised him on 31 May 1523."
+    ],
+    "facts": [
+     [
+      "Dedicated",
+      "Epiphany 1443"
+     ],
+     [
+      "St. Antoninus",
+      "1389–1459"
+     ],
+     [
+      "Canonised",
+      "31 May 1523"
+     ]
+    ],
+    "photo": [
+     "Firenze, san marco, facciata 02.jpg",
+     "Sailko",
+     "CC BY 3.0",
+     "The front of San Marco"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Dominican church and convent, with the tomb of the archbishop who founded it."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Church",
+    "title": "Fra Angelico’s Crucifix",
+    "paras": [
+     "The church has a single nave with side chapels designed by Giambologna. The crucifix over the high altar (1425–1428) is by Fra Angelico, and over the second altar on the right is a Madonna with Saints by Fra Bartolomeo. The philosopher Pico della Mirandola is buried here."
+    ],
+    "look": [
+     "Fra Angelico’s crucifix on the high altar",
+     "Fra Bartolomeo’s Madonna with Saints"
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the church to St. Antoninus’s chapel, then the convent."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Saint",
+    "title": "The Chapel of St. Antoninus",
+    "paras": [
+     "His body lies in the Chapel of St. Antoninus, also called the Salviati Chapel, completed by Giambologna in May 1589. Domenico Passignano frescoed it with the translation and funeral of the saint."
+    ],
+    "where": "In the chapel of St. Antoninus.",
+    "pray": {
+     "note": "With St. Antoninus, friend of the poor.",
+     "title": "Matthew 25:40 (Douay-Rheims)",
+     "lines": [
+      "Amen I say to you, as long as you did it to one of these my least brethren, you did it to me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "convent",
+    "kicker": "Convent",
+    "title": "The Cells of Fra Angelico",
+    "paras": [
+     "The convent, now the Museo Nazionale di San Marco, keeps the friars’ cells painted by Fra Angelico with Benozzo Gozzoli and others, the cell kept for Cosimo de’ Medici, and Michelozzo’s library on the first floor."
+    ],
+    "photo": [
+     "Angelico - Annunciation - San Marco north corridor.jpg",
+     "Fra Angelico",
+     "Public domain",
+     "Fra Angelico’s Annunciation in the convent of San Marco"
+    ],
+    "look": [
+     "The painted cells of the dormitory",
+     "Michelozzo’s library"
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on Piazza San Marco; the museum is entered from the Cloister of St. Antoninus. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Marco, Florence",
+    "https://en.wikipedia.org/wiki/San_Marco,_Florence"
+   ],
+   [
+    "Wikipedia (English): Antoninus of Florence",
+    "https://en.wikipedia.org/wiki/Antoninus_of_Florence"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "bakhita": {
   "id": "bakhita",
   "title": "Shrine of St. Josephine Bakhita",
@@ -3514,6 +3634,119 @@ export const inDepth = {
    ]
   ]
  },
+ "carmine-florence": {
+  "id": "carmine-florence",
+  "title": "Santa Maria del Carmine",
+  "intro": "A pilgrim’s visit to the Carmine in Florence, with Masaccio’s Brancacci Chapel and the Corsini Chapel.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Carmelites of the Oltrarno",
+    "paras": [
+     "Santa Maria del Carmine was founded by Carmelite friars from Pisa, and building began in 1268. A fire in 1771 destroyed the interior, which was rebuilt in Rococo style in 1782; the front was never finished. The sacristy and the Brancacci Chapel survived the fire."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1268"
+     ],
+     [
+      "Fire",
+      "1771"
+     ],
+     [
+      "Rebuilt",
+      "1782"
+     ]
+    ],
+    "photo": [
+     "Piazza del Carmine, veduta sulla chiesa del carmine.jpg",
+     "Francesco Bini",
+     "CC BY-SA 4.0",
+     "Santa Maria del Carmine"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Carmelite church with the Brancacci Chapel and the tomb of St. Andrew Corsini."
+    }
+   },
+   {
+    "id": "brancacci",
+    "kicker": "Chapel",
+    "title": "The Brancacci Chapel",
+    "paras": [
+     "Masolino began the chapel for the merchant Felice Brancacci in 1425 and was soon joined by his pupil Masaccio; Filippino Lippi finished the cycle. The frescoes tell the life of St. Peter. The scenes mostly by Masaccio include the Tribute Money, St. Peter Healing with his Shadow and the Expulsion from Paradise."
+    ],
+    "photo": [
+     "The Tribute Money by Masaccio.jpg",
+     "Masaccio",
+     "Public domain",
+     "Masaccio’s Tribute Money"
+    ],
+    "look": [
+     "The Tribute Money",
+     "St. Peter Healing with his Shadow",
+     "The Expulsion from Paradise"
+    ],
+    "pray": {
+     "note": "With St. Peter.",
+     "title": "Acts 3:6 (Douay-Rheims)",
+     "lines": [
+      "Silver and gold I have none; but what I have, I give thee: In the name of Jesus Christ of Nazareth, arise, and walk."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the Brancacci Chapel and then the Corsini Chapel."
+    }
+   },
+   {
+    "id": "corsini",
+    "kicker": "Saint",
+    "title": "St. Andrew Corsini",
+    "paras": [
+     "Andrew Corsini (30 November 1302 to 6 January 1373 or 1374) joined the Carmelites at this church after a rebuke from his mother, later became prior of his convent, and was Bishop of Fiesole from 1349. Pope Urban VIII canonised him on 22 April 1629. In 1675 the Corsini family built the Corsini Chapel in this church as a fitting resting place for his remains."
+    ],
+    "facts": [
+     [
+      "Canonised",
+      "22 April 1629"
+     ]
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church is on Piazza del Carmine in the Oltrarno. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria del Carmine, Florence",
+    "https://en.wikipedia.org/wiki/Santa_Maria_del_Carmine,_Florence"
+   ],
+   [
+    "Wikipedia (English): Andrew Corsini",
+    "https://en.wikipedia.org/wiki/Andrew_Corsini"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "castiglione": {
   "id": "castiglione",
   "title": "The Basilica of St. Aloysius",
@@ -3720,6 +3953,119 @@ export const inDepth = {
    [
     "Wikipedia (English): Catherine of Bologna",
     "https://en.wikipedia.org/wiki/Catherine_of_Bologna"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "catherine-ricci": {
+  "id": "catherine-ricci",
+  "title": "St. Catherine de’ Ricci, Prato",
+  "intro": "A pilgrim’s visit to the convent church in Prato where St. Catherine de’ Ricci rests.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Catherine de’ Ricci",
+    "paras": [
+     "Catherine de’ Ricci was born in Florence on 23 April 1522. She entered the Dominican convent of San Vincenzo in Prato at thirteen, received the habit in May 1535, and became prioress at 25. She corresponded with St. Philip Neri. She died in Prato on 2 February 1590, was beatified in 1732 and canonised by Pope Benedict XIV in 1746."
+    ],
+    "facts": [
+     [
+      "Born",
+      "23 April 1522, Florence"
+     ],
+     [
+      "Died",
+      "2 February 1590, Prato"
+     ],
+     [
+      "Canonised",
+      "1746"
+     ],
+     [
+      "Feast",
+      "13 February"
+     ]
+    ],
+    "photo": [
+     "Piazza San Domenico - Basilica dei SS.Vincenzo e Caterina de Ricci.jpg",
+     "Eliocommons",
+     "CC BY-SA 3.0",
+     "The Basilica of Saints Vincent and Catherine de’ Ricci"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The convent church where a Dominican mystic lived and lies today."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Basilica",
+    "title": "Saints Vincent and Catherine",
+    "paras": [
+     "The convent of San Vincenzo was founded in 1503. Its church, now the Basilica of Saints Vincent and Catherine de’ Ricci, was rebuilt in 1732 to 1735. Pope John Paul II visited in 1986."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "1503"
+     ],
+     [
+      "Church rebuilt",
+      "1732–1735"
+     ]
+    ],
+    "where": "On Piazza San Domenico, Prato.",
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the basilica and to the saint’s altar."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Tomb",
+    "title": "St. Catherine’s Altar",
+    "paras": [
+     "Her incorrupt body lies in a silver urn under the altar. A relief by Ticciati shows Catherine embraced by the Crucified."
+    ],
+    "where": "At the altar of the saint.",
+    "see": "The silver urn beneath the altar.",
+    "pray": {
+     "note": "With St. Catherine, before the Cross.",
+     "title": "Galatians 6:14 (Douay-Rheims)",
+     "lines": [
+      "But God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza San Domenico in Prato, a short walk from the cathedral. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Catherine de’ Ricci",
+    "https://en.wikipedia.org/wiki/Catherine_de%27_Ricci"
+   ],
+   [
+    "Wikipedia (Italiano): Monastero di San Vincenzo (Prato)",
+    "https://it.wikipedia.org/wiki/Monastero_di_San_Vincenzo_(Prato)"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -6914,6 +7260,118 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "gemma": {
+  "id": "gemma",
+  "title": "Shrine of St. Gemma Galgani",
+  "intro": "A pilgrim’s visit to the shrine of St. Gemma Galgani in Lucca.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Gemma of Lucca",
+    "paras": [
+     "Gemma Galgani was born on 12 March 1878 at Camigliano near Lucca and died in Lucca on 11 April 1903, aged 25. From 8 June 1899 she bore the marks of the stigmata, and she spent her last years living with the Giannini family. She was canonised in 1940.",
+     "Her body rests in the sanctuary church of the Passionist nuns in via di Tiglio, Lucca."
+    ],
+    "facts": [
+     [
+      "Born",
+      "12 March 1878, Camigliano"
+     ],
+     [
+      "Died",
+      "11 April 1903, Lucca"
+     ],
+     [
+      "Canonised",
+      "1940"
+     ]
+    ],
+    "photo": [
+     "Lucca, monastero-santuario di Gemma Galgani 01.JPG",
+     "sailko",
+     "CC BY 2.5",
+     "The monastery-sanctuary of St. Gemma Galgani"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The shrine of a young laywoman of Lucca who lived the Passion."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Sanctuary",
+    "title": "The Passionist Church",
+    "paras": [
+     "The present church was begun in 1935 to a design by Italo Baccelli and completed in 1965, with a dome by Adriano Marabini. The altarpiece and mosaics are by Primo Conti."
+    ],
+    "facts": [
+     [
+      "Built",
+      "1935–1965"
+     ]
+    ],
+    "where": "In via di Tiglio, Lucca.",
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the church and to the high altar where Gemma rests."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Tomb",
+    "title": "St. Gemma Under the High Altar",
+    "paras": [
+     "Her body lies under the high altar in an urn by the sculptor Francesco Nagni."
+    ],
+    "where": "At the high altar.",
+    "see": "The urn of St. Gemma beneath the altar.",
+    "pray": {
+     "note": "With St. Gemma, before the Crucified.",
+     "title": "Galatians 2:19 (Douay-Rheims)",
+     "lines": [
+      "For I, through the law, am dead to the law, that I may live to God: with Christ I am nailed to the cross."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The sanctuary is in via di Tiglio, a short way outside the walls of Lucca. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "11 April"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Gemma Galgani",
+    "https://en.wikipedia.org/wiki/Gemma_Galgani"
+   ],
+   [
+    "Wikipedia (Italiano): Monastero-santuario di Santa Gemma Galgani",
+    "https://it.wikipedia.org/wiki/Monastero-santuario_di_Santa_Gemma_Galgani"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -12810,6 +13268,103 @@ export const inDepth = {
    ]
   ]
  },
+ "passignano": {
+  "id": "passignano",
+  "title": "Badia a Passignano",
+  "intro": "A pilgrim’s visit to the Chianti abbey where St. John Gualbert died.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Where St. John Gualbert Died",
+    "paras": [
+     "The Abbey of San Michele Arcangelo a Passignano, in the Chianti hills, took the Vallombrosan rule in the 11th century through John Gualbert, who died here on 12 July 1073. Its dedication to St. Michael suggests a Lombard foundation. Destroyed and rebuilt several times, it looks more like a castle than a monastery, inside 15th-century walls with corner towers.",
+     "On 10 October 1210, on the order of Pope Innocent III, the founder’s relics were raised and parts taken for reliquaries in other Vallombrosan houses. After the monks were suppressed it became a villa in the late 19th century; since 1986 it has belonged to the Vallombrosan monks again."
+    ],
+    "facts": [
+     [
+      "St. John Gualbert died",
+      "12 July 1073"
+     ],
+     [
+      "Relics raised",
+      "10 October 1210"
+     ],
+     [
+      "Monks returned",
+      "1986"
+     ]
+    ],
+    "photo": [
+     "Badiaapassignano panorama.jpg",
+     "Vignaccia76",
+     "CC BY-SA 3.0",
+     "The Badia a Passignano"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The fortified abbey in the Chianti where the founder of Vallombrosa died."
+    }
+   },
+   {
+    "id": "chapel",
+    "kicker": "Saint",
+    "title": "The Chapel of St. John Gualbert",
+    "paras": [
+     "The abbey church, a Latin cross, was rebuilt from the later 16th century and painted by the painter called Passignano and by Alessandro Allori. The chapel of St. John Gualbert, decorated by Giovanni Maria Butteri to Allori’s design, was opened in 1580, when the saint’s remains were examined."
+    ],
+    "pray": {
+     "note": "With St. John Gualbert, who spared his brother’s killer.",
+     "title": "Matthew 5:44 (Douay-Rheims)",
+     "lines": [
+      "Love your enemies: do good to them that hate you: and pray for them that persecute and calumniate you:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "The abbey church and the saint’s chapel."
+    }
+   },
+   {
+    "id": "supper",
+    "kicker": "Refectory",
+    "title": "Ghirlandaio’s Last Supper",
+    "paras": [
+     "In 1476 the brothers Domenico and Davide Ghirlandaio painted the Last Supper in the monks’ refectory."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Passignano is in the comune of Barberino Tavarnelle, in the metropolitan city of Florence. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Abbazia di San Michele Arcangelo a Passignano",
+    "https://it.wikipedia.org/wiki/Abbazia_di_San_Michele_Arcangelo_a_Passignano"
+   ],
+   [
+    "Wikipedia (English): John Gualbert",
+    "https://en.wikipedia.org/wiki/John_Gualbert"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "paul-cross": {
   "id": "paul-cross",
   "title": "Santi Giovanni e Paolo",
@@ -13000,6 +13555,100 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "pazzi": {
+  "id": "pazzi",
+  "title": "St. Mary Magdalene de’ Pazzi",
+  "intro": "A pilgrim’s visit to the Carmelite monastery at Careggi, where St. Mary Magdalene de’ Pazzi rests.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Mary Magdalene de’ Pazzi",
+    "paras": [
+     "Caterina Lucrezia de’ Pazzi was born in Florence on 2 April 1566 into one of the city’s wealthiest noble families. She chose the Carmelite monastery of Santa Maria degli Angeli because its rule allowed daily Communion, was accepted as a novice on 30 January 1583 and took the name Sister Mary Magdalene. Her confessor had her ecstasies dictated to her sisters, who filled five large volumes.",
+     "She died on 25 May 1607, aged 41, and was buried in the choir of the monastery chapel. Her body was declared incorrupt in 1668, and Pope Clement IX canonised her on 28 April 1669."
+    ],
+    "facts": [
+     [
+      "Born",
+      "2 April 1566, Florence"
+     ],
+     [
+      "Died",
+      "25 May 1607"
+     ],
+     [
+      "Canonised",
+      "28 April 1669"
+     ],
+     [
+      "Feast",
+      "25 May"
+     ]
+    ],
+    "photo": [
+     "Careggi, monastero di Santa Maria Maddalena dei Pazzi (villa il pino), 00.jpg",
+     "Sailko",
+     "CC BY-SA 4.0",
+     "The Carmelite monastery at Careggi"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Florentine Carmelite mystic, kept by her sisters on the hill of Careggi."
+    }
+   },
+   {
+    "id": "body",
+    "kicker": "Saint",
+    "title": "Her Incorrupt Body",
+    "paras": [
+     "Her incorrupt body is now in the Carmelite monastery of Santa Maria degli Angeli and Santa Maria Maddalena de’ Pazzi in the Careggi district of Florence."
+    ],
+    "where": "In the monastery church at Careggi.",
+    "pray": {
+     "note": "With St. Mary Magdalene de’ Pazzi.",
+     "title": "1 John 4:16 (Douay-Rheims)",
+     "lines": [
+      "God is charity: and he that abideth in charity, abideth in God, and God in him."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 1 John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/1_John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "The monastery church where she rests."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "This is a monastery of cloistered nuns in the Careggi area of Florence. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Mary Magdalene de’ Pazzi",
+    "https://en.wikipedia.org/wiki/Mary_Magdalene_de%27_Pazzi"
+   ],
+   [
+    "Wikipedia (Italiano): Maria Maddalena de’ Pazzi",
+    "https://it.wikipedia.org/wiki/Maria_Maddalena_de%27_Pazzi"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -13520,6 +14169,136 @@ export const inDepth = {
    [
     "Santuario di Pietralba (official site)",
     "https://www.pietralba.it"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "pisa-duomo": {
+  "id": "pisa-duomo",
+  "title": "Pisa Cathedral",
+  "intro": "A pilgrim’s visit to Pisa Cathedral and the tomb of St. Rainerius, patron of travellers.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Cathedral of the Field of Miracles",
+    "paras": [
+     "Pisa Cathedral, dedicated to the Assumption, was begun in 1064 by the architect Buscheto and consecrated in 1118 by Pope Gelasius II. It stands with the baptistery and the leaning bell tower in the Piazza del Duomo.",
+     "Its patron saint is Rainerius of Pisa (c. 1115/1117 to 1160), the son of a Pisan merchant, who was a travelling musician in his youth and later a preacher. He is patron of Pisa and of travellers, and his body was carried in triumph through the city to the cathedral when he died."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1064"
+     ],
+     [
+      "Consecrated",
+      "1118"
+     ],
+     [
+      "St. Rainerius feast",
+      "17 June"
+     ]
+    ],
+    "photo": [
+     "Pisa Cathedral 2014.jpg",
+     "Perituss",
+     "CC0",
+     "Pisa Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque cathedral that keeps the body of the city’s pilgrim saint."
+    }
+   },
+   {
+    "id": "door",
+    "kicker": "Entrance",
+    "title": "The Gate of St. Rainerius",
+    "paras": [
+     "The faithful have entered from the beginning through the Gate of St. Rainerius, in the south transept, which faces the bell tower."
+    ],
+    "where": "In the south transept, facing the leaning tower.",
+    "part": {
+     "title": "The Walk",
+     "intro": "From the Gate of St. Rainerius to the pulpit, the apse and the saint’s altar."
+    }
+   },
+   {
+    "id": "pulpit",
+    "kicker": "Pulpit",
+    "title": "Giovanni Pisano’s Pulpit",
+    "paras": [
+     "The carved pulpit by Giovanni Pisano was made between 1302 and 1310. It was dismantled between 1599 and 1601 and only reassembled and returned to the cathedral in 1926.",
+     "The lamp in the centre of the nave is called Galileo’s lamp: legend says the scientist worked out his idea of the pendulum while watching it swing."
+    ],
+    "facts": [
+     [
+      "Pulpit",
+      "1302–1310"
+     ],
+     [
+      "Reassembled",
+      "1926"
+     ]
+    ],
+    "look": [
+     "The pulpit’s carved scenes",
+     "Galileo’s lamp"
+    ]
+   },
+   {
+    "id": "apse",
+    "kicker": "Apse",
+    "title": "The Apse Mosaic",
+    "paras": [
+     "The great apse mosaic shows Christ enthroned with the Virgin and St. John. The face of St. John was made by Cimabue in 1302 and survived the fire of 1595."
+    ],
+    "where": "Looking up into the apse."
+   },
+   {
+    "id": "rainerius",
+    "kicker": "Saint",
+    "title": "St. Rainerius, Pilgrim",
+    "paras": [
+     "In 1689 the body of St. Rainerius was moved to an altar of the cathedral. On the altar of the Blessed Sacrament chapel is a large silver ciborium designed by Giovanni Battista Foggini (1678–86)."
+    ],
+    "pray": {
+     "note": "With St. Rainerius, for all pilgrims and travellers.",
+     "title": "Hebrews 13:14 (Douay-Rheims)",
+     "lines": [
+      "For we have not here a lasting city, but we seek one that is to come."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Hebrews",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Hebrews"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is in Piazza del Duomo, Pisa. Check opening hours and entry rules before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Pisa Cathedral",
+    "https://en.wikipedia.org/wiki/Pisa_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Rainerius",
+    "https://en.wikipedia.org/wiki/Rainerius"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -14306,6 +15085,122 @@ export const inDepth = {
    [
     "Wikipedia (Italian): Basilica di Santa Prassede",
     "https://it.wikipedia.org/wiki/Basilica_di_Santa_Prassede"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "prato-girdle": {
+  "id": "prato-girdle",
+  "title": "Prato Cathedral and the Holy Girdle",
+  "intro": "A pilgrim’s visit to Prato Cathedral and the chapel of the Holy Girdle of Our Lady.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Girdle of Our Lady",
+    "paras": [
+     "Prato Cathedral, dedicated to St. Stephen, is documented from 994. It keeps the Holy Girdle (Sacra Cintola), a belt which, by tradition, the Virgin Mary gave to St. Thomas at her Assumption. Tradition says it was brought to Prato in the 13th century."
+    ],
+    "facts": [
+     [
+      "First documented",
+      "994"
+     ]
+    ],
+    "photo": [
+     "Duomo Cattedrale Santo Stefano facciata e pulpito Donatello Prato.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "Prato Cathedral, with its outdoor pulpit"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A cathedral built around a relic of Our Lady, with a pulpit made for showing it."
+    }
+   },
+   {
+    "id": "pulpit",
+    "kicker": "Pulpit",
+    "title": "The Outdoor Pulpit",
+    "paras": [
+     "On the front is an outdoor pulpit, built by Michelozzo and decorated by Donatello in 1428 to 1438. Its original reliefs have been in the cathedral museum since 1967. Over the main door is a glazed terracotta lunette by Andrea della Robbia of the Madonna with saints, St. Stephen among them."
+    ],
+    "facts": [
+     [
+      "Pulpit",
+      "1428–1438"
+     ]
+    ],
+    "where": "On the outside of the front.",
+    "part": {
+     "title": "The Walk",
+     "intro": "From the outdoor pulpit to the chapel of the Girdle and the frescoes of the main chapel."
+    }
+   },
+   {
+    "id": "girdle",
+    "kicker": "Relic",
+    "title": "The Chapel of the Holy Girdle",
+    "paras": [
+     "The chapel of the Holy Girdle is under the last arch of the north aisle, next to the inside of the front wall. Agnolo Gaddi painted its frescoes between 1392 and 1395."
+    ],
+    "facts": [
+     [
+      "Frescoes",
+      "Agnolo Gaddi, 1392–1395"
+     ]
+    ],
+    "photo": [
+     "La Sacra Cintola (Duomo di Prato).jpg",
+     "Unknown author",
+     "Public domain",
+     "Our Lady giving her girdle to St. Thomas"
+    ],
+    "where": "At the entrance end of the north aisle.",
+    "pray": {
+     "note": "With Mary, assumed into heaven.",
+     "title": "Luke 1:48 (Douay-Rheims)",
+     "lines": [
+      "Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "lippi",
+    "kicker": "Frescoes",
+    "title": "Filippo Lippi’s Choir",
+    "paras": [
+     "The main chapel holds Filippo Lippi and Fra Diamante’s frescoes of the stories of St. Stephen and St. John the Baptist. A young Paolo Uccello worked with the Master of Prato on the frescoes of the Assumption chapel (1435–1436). The marble pulpit inside is by Antonio Rossellino and Mino da Fiesole, from 1469 to 1473."
+    ],
+    "look": [
+     "Lippi’s stories of St. Stephen and St. John",
+     "The inner pulpit of 1469–1473"
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on Piazza del Duomo in Prato. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Prato Cathedral",
+    "https://en.wikipedia.org/wiki/Prato_Cathedral"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -15927,6 +16822,251 @@ export const inDepth = {
    ]
   ]
  },
+ "san-lorenzo-florence": {
+  "id": "san-lorenzo-florence",
+  "title": "Basilica of San Lorenzo",
+  "intro": "A pilgrim’s visit to San Lorenzo, Florence’s first cathedral and the Medici parish church.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Florence’s First Cathedral",
+    "paras": [
+     "The first church on this site was consecrated in 393 by St. Ambrose, and for three hundred years it was the city’s cathedral. In the 11th century it was rebuilt in Romanesque form. From around 1419, with money from Giovanni di Bicci de’ Medici, Filippo Brunelleschi began the present church, which was largely finished by 1459.",
+     "San Lorenzo was the parish church of the Medici and is the burial place of the principal members of the family from Cosimo the Elder to Cosimo III. St. Zenobius, the first bishop of Florence, was first buried here before his body was moved to Santa Reparata."
+    ],
+    "facts": [
+     [
+      "First consecrated",
+      "393, by St. Ambrose"
+     ],
+     [
+      "Present church",
+      "from c. 1419"
+     ]
+    ],
+    "photo": [
+     "Florencia, Italia - panoramio (2).jpg",
+     "Nelson Pérez",
+     "CC BY-SA 3.0",
+     "The Basilica of San Lorenzo"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Medici parish church, on the site of a church consecrated by St. Ambrose."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "Donatello’s Pulpits",
+    "paras": [
+     "In the nave stand two pulpits with bronze reliefs by Donatello, his last works. In the north aisle is Desiderio da Settignano’s Sacrament tabernacle, and in the south aisle Bronzino’s fresco of the Martyrdom of St. Lawrence."
+    ],
+    "look": [
+     "Donatello’s two bronze pulpits",
+     "Desiderio’s Sacrament tabernacle",
+     "Bronzino’s Martyrdom of St. Lawrence"
+    ],
+    "pray": {
+     "note": "Before the martyrdom of St. Lawrence, deacon of the poor.",
+     "title": "2 Corinthians 9:7 (Douay-Rheims)",
+     "lines": [
+      "Every one as he hath determined in his heart, not with sadness, or of necessity: for God loveth a cheerful giver."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), 2 Corinthians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/2_Corinthians"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the nave to the transept, the Old Sacristy and the Medici chapels."
+    }
+   },
+   {
+    "id": "transept",
+    "kicker": "Transept",
+    "title": "Lippi’s Annunciation and the Old Sacristy",
+    "paras": [
+     "In the Martelli Chapel in the left transept is Fra Filippo Lippi’s Annunciation altarpiece. Brunelleschi’s Old Sacristy, decorated by Donatello, opens off the transept."
+    ],
+    "look": [
+     "Lippi’s Annunciation",
+     "The Old Sacristy"
+    ]
+   },
+   {
+    "id": "medici",
+    "kicker": "Chapels",
+    "title": "The Medici Chapels",
+    "paras": [
+     "Behind the church are the Medici Chapels: Michelangelo’s New Sacristy and the Chapel of the Princes. Around fifty lesser members of the family are buried in the crypt. Michelangelo also designed the Laurentian Library, part of the same complex."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza San Lorenzo, in the market district. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of San Lorenzo, Florence",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Lorenzo,_Florence"
+   ],
+   [
+    "Wikipedia (English): Zenobius of Florence",
+    "https://en.wikipedia.org/wiki/Zenobius_of_Florence"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "san-miniato": {
+  "id": "san-miniato",
+  "title": "San Miniato al Monte",
+  "intro": "A pilgrim’s visit to San Miniato al Monte, the hill basilica of Florence’s first martyr.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Florence’s First Martyr",
+    "paras": [
+     "Minias is venerated as the first Christian martyr of Florence. The legend makes him an Armenian prince who served in the Roman army, became a hermit, and was beheaded under Emperor Decius around 250; it says he picked up his head, crossed the Arno and climbed this hill to his hermitage. His story is uncertain, and the tale of the head was first recorded by Giovanni Villani.",
+     "A chapel stood here by the 8th century. Bishop Alibrando (Hildebrand) began the present church in 1013, with gifts from Emperor Henry II. The monastery passed from Benedictines to the Cluniacs and in 1373 to the Olivetans, who still keep it."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1013"
+     ],
+     [
+      "Olivetans since",
+      "1373"
+     ]
+    ],
+    "photo": [
+     "Sanminiato.jpg",
+     "",
+     "Public domain",
+     "San Miniato al Monte above Florence"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque basilica on the hill, over the grave of Florence’s first martyr."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Chapel of the Crucifix",
+    "paras": [
+     "The marble floor dates from 1207. In the middle of the nave stands Michelozzo’s Chapel of the Crucifix (1448), with a vault by Luca della Robbia. It once housed a miraculous crucifix, now in Santa Trinita. The story of St. John Gualbert tells how, after he forgave his brother’s killer, he prayed in this church and the figure on the crucifix bowed its head to him."
+    ],
+    "facts": [
+     [
+      "Floor",
+      "1207"
+     ],
+     [
+      "Chapel of the Crucifix",
+      "1448"
+     ]
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the nave, down into the crypt and up to the choir."
+    }
+   },
+   {
+    "id": "crypt",
+    "kicker": "Crypt",
+    "title": "The Crypt of St. Minias",
+    "paras": [
+     "The crypt is the oldest part of the church. Its altar is said to hold the bones of St. Minias, though there is evidence they were taken to Metz before the church was built. The vaults have frescoes by Taddeo Gaddi."
+    ],
+    "where": "Under the raised choir.",
+    "pray": {
+     "note": "With St. Minias, martyr.",
+     "title": "Revelation 2:10 (Douay-Rheims)",
+     "lines": [
+      "Be thou faithful until death: and I will give thee the crown of life."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    }
+   },
+   {
+    "id": "choir",
+    "kicker": "Choir",
+    "title": "The Choir and the Apse",
+    "paras": [
+     "The raised choir has a Romanesque pulpit and screen of 1207. The apse mosaic of 1297 shows Christ between the Virgin and St. Minias. In the sacristy Spinello Aretino painted the life of St. Benedict (1387)."
+    ],
+    "photo": [
+     "San Miniato al Monte (Florence) - Apsidal Mosaic.JPG",
+     "Divot",
+     "Public domain",
+     "The apse mosaic of Christ, the Virgin and St. Minias"
+    ],
+    "look": [
+     "The pulpit and screen of 1207",
+     "The apse mosaic",
+     "The sacristy frescoes"
+    ]
+   },
+   {
+    "id": "portugal",
+    "kicker": "Chapel",
+    "title": "The Chapel of the Cardinal of Portugal",
+    "paras": [
+     "Off the left of the nave, the chapel built in 1460 to 1468 holds the tomb of Cardinal James of Lusitania, who died in Florence in 1459. It is the work of Antonio Manetti, the Rossellino brothers, Baldovinetti, the Pollaiuolo brothers and Luca della Robbia."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica stands on one of the highest points of Florence, south of the Arno. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Miniato al Monte",
+    "https://en.wikipedia.org/wiki/San_Miniato_al_Monte"
+   ],
+   [
+    "Wikipedia (English): Minias of Florence",
+    "https://en.wikipedia.org/wiki/Minias_of_Florence"
+   ],
+   [
+    "Wikipedia (English): John Gualbert",
+    "https://en.wikipedia.org/wiki/John_Gualbert"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "san-petronio": {
   "id": "san-petronio",
   "title": "The Basilica of San Petronio",
@@ -16495,6 +17635,115 @@ export const inDepth = {
    ]
   ]
  },
+ "santa-croce-florence": {
+  "id": "santa-croce-florence",
+  "title": "Basilica of Santa Croce",
+  "intro": "A pilgrim’s visit to the Franciscan basilica of Santa Croce, with Giotto’s chapels and the tombs of famous Italians.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Franciscans of Florence",
+    "paras": [
+     "Santa Croce is the principal Franciscan church of Florence and the largest Franciscan church in the world. Legend says St. Francis himself founded it. The present church was begun on 12 May 1294, possibly by Arnolfo di Cambio, and Pope Eugene IV consecrated it in 1442. Its plan is a Tau cross, a symbol of St. Francis.",
+     "It is the burial place of Michelangelo, Galileo, Machiavelli, Foscolo and Rossini, and is known as the Temple of the Italian Glories. The neo-Gothic front dates from 1857 to 1863."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "12 May 1294"
+     ],
+     [
+      "Consecrated",
+      "1442"
+     ]
+    ],
+    "photo": [
+     "ITA Firenze Basilica di Santa Croce 2.jpg",
+     "Grueslayer",
+     "CC BY-SA 4.0",
+     "The Basilica of Santa Croce"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Franciscan basilica of chapels by Giotto and the tombs of famous Italians."
+    }
+   },
+   {
+    "id": "tombs",
+    "kicker": "Nave",
+    "title": "The Tombs and Cenotaphs",
+    "paras": [
+     "In the church are the tombs and memorials of the famous, including Michelangelo, Galileo and Machiavelli, and a memorial to Dante, who is buried in Ravenna."
+    ],
+    "look": [
+     "Michelangelo’s tomb",
+     "Galileo’s tomb",
+     "Dante’s memorial"
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Down the nave past the tombs, to Giotto’s chapels, then out to the cloister."
+    }
+   },
+   {
+    "id": "giotto",
+    "kicker": "Chapels",
+    "title": "Giotto’s Chapels",
+    "paras": [
+     "Many of the sixteen chapels were painted by Giotto and his pupils. The Bardi Chapel holds his cycle of the life of St. Francis, which was plastered over in the 16th century and damaged. In the Peruzzi Chapel, Leonetto Tintori uncovered Giotto’s original painting between 1958 and 1961."
+    ],
+    "photo": [
+     "Giotto. Stigmatization of Saint Francis. Bardi Chapel.jpg",
+     "Giotto",
+     "Public domain",
+     "Giotto’s Stigmatisation of St. Francis"
+    ],
+    "pray": {
+     "note": "With St. Francis.",
+     "title": "Galatians 6:17 (Douay-Rheims)",
+     "lines": [
+      "I bear the marks of the Lord Jesus in my body."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Galatians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Galatians"
+     ]
+    }
+   },
+   {
+    "id": "pazzi",
+    "kicker": "Cloister",
+    "title": "The Pazzi Chapel",
+    "paras": [
+     "In the main cloister is the Pazzi Chapel, built as the friars’ chapter house and completed in the 1470s, in a design in which Brunelleschi was involved."
+    ],
+    "where": "In the first cloister."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza di Santa Croce, about 800 metres south-east of the Duomo. Check opening hours and entry rules before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Croce, Florence",
+    "https://en.wikipedia.org/wiki/Santa_Croce,_Florence"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "santa-croce": {
   "id": "santa-croce",
   "title": "Santa Croce in Gerusalemme",
@@ -16959,6 +18208,118 @@ export const inDepth = {
    [
     "Wikipedia (Italiano): Monastero di Santa Giulia",
     "https://it.wikipedia.org/wiki/Monastero_di_Santa_Giulia"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "santa-maria-novella": {
+  "id": "santa-maria-novella",
+  "title": "Santa Maria Novella",
+  "intro": "A pilgrim’s visit to Florence’s great Dominican church, with Masaccio’s Trinity and Giotto’s Crucifix.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Dominicans of Florence",
+    "paras": [
+     "In 1221 the diocese gave the Dominican John of Salerno the oratory of Santa Maria delle Vigne, then outside the walls. The friars built a new church, Santa Maria Novella. The article that is our source gives the start of building as about 1276 in one place and 1290 in another. It took almost two hundred years, and Pope Eugene IV consecrated the church in 1420. Benedict XV made it a minor basilica in 1919.",
+     "Leon Battista Alberti designed the upper part of the green and white marble front, finished in 1470."
+    ],
+    "facts": [
+     [
+      "Given to the Dominicans",
+      "1221"
+     ],
+     [
+      "Consecrated",
+      "1420"
+     ],
+     [
+      "Upper façade",
+      "Alberti, 1470"
+     ]
+    ],
+    "photo": [
+     "Florencia - Firenze - Basilica de Santa Maria Novella - Exterior - 01.jpg",
+     "Xosema",
+     "CC BY-SA 4.0",
+     "The front of Santa Maria Novella"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The great Dominican church of Florence, with two works that changed painting."
+    }
+   },
+   {
+    "id": "trinity",
+    "kicker": "Fresco",
+    "title": "Masaccio’s Holy Trinity",
+    "paras": [
+     "Masaccio’s Holy Trinity is counted the first monumental Renaissance painting to use linear perspective."
+    ],
+    "photo": [
+     "Masaccio - Trinity - Santa Maria Novella.jpg",
+     "Masaccio",
+     "Public domain",
+     "Masaccio’s Holy Trinity"
+    ],
+    "pray": {
+     "note": "Before the Trinity.",
+     "title": "Matthew 28:19 (Douay-Rheims)",
+     "lines": [
+      "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "From the Trinity to Giotto’s Crucifix and the family chapels."
+    }
+   },
+   {
+    "id": "giotto",
+    "kicker": "Crucifix",
+    "title": "Giotto’s Crucifix",
+    "paras": [
+     "Giotto’s Crucifix changed the way Christ on the cross was shown for two centuries after it."
+    ]
+   },
+   {
+    "id": "chapels",
+    "kicker": "Chapels",
+    "title": "Chapels and Windows",
+    "paras": [
+     "Rich Florentine families paid for the building and were given funeral chapels inside, among them the Tornabuoni and Strozzi chapels. The Strozzi Chapel keeps 15th-century stained glass designed by Filippino Lippi. The painter Domenico Ghirlandaio is buried in one of the arcades along the outside front."
+    ],
+    "look": [
+     "The Tornabuoni Chapel",
+     "The Strozzi Chapel windows",
+     "The Spanish Chapel"
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The church faces Piazza Santa Maria Novella, in Florence. Check opening hours and entry rules before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria Novella",
+    "https://en.wikipedia.org/wiki/Santa_Maria_Novella"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -20960,6 +22321,103 @@ export const inDepth = {
    ]
   ]
  },
+ "vallombrosa": {
+  "id": "vallombrosa",
+  "title": "Vallombrosa Abbey",
+  "intro": "A pilgrim’s visit to Vallombrosa, the forest abbey of St. John Gualbert.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Forest of St. John Gualbert",
+    "paras": [
+     "John Gualbert (Giovanni Gualberto, c. 985 to 12 July 1073) was a Florentine nobleman who, on a Good Friday, spared the man who had killed his brother. He became a Benedictine at San Miniato, left in protest at simony, and settled at Vallombrosa, where he founded his own community. One source dates the founding to 1036, another to 1038. He had his monks plant trees, mostly firs and pines. Pope Celestine III canonised him in 1193.",
+     "A wooden hut was followed by a stone church in 1058. The abbey took its present form at the end of the 15th century and became the mother house of the Vallombrosan Order."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "1036 or 1038"
+     ],
+     [
+      "Stone church",
+      "1058"
+     ],
+     [
+      "Canonised",
+      "1193"
+     ]
+    ],
+    "photo": [
+     "Reggello - Chiesa di Santa Maria Assunta - 2024-09-01 22-20-50 001.jpg",
+     "Anna.Massini",
+     "CC BY-SA 4.0",
+     "The abbey church of Vallombrosa"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The forest mother house of the Vallombrosan monks."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Church",
+    "title": "The Abbey Church",
+    "paras": [
+     "The walled precinct is entered through an 18th-century gate. Gherardo Silvani completed the church front in 1644. Inside, Giuseppe Antonio Fabrini painted the frescoes (1779–1781), and the high altar has an Assumption by Volterrano."
+    ],
+    "pray": {
+     "note": "With St. John Gualbert, who forgave.",
+     "title": "Matthew 5:44 (Douay-Rheims)",
+     "lines": [
+      "Love your enemies: do good to them that hate you: and pray for them that persecute and calumniate you:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the gate to the abbey church."
+    }
+   },
+   {
+    "id": "history",
+    "kicker": "Later",
+    "title": "Galileo and Milton",
+    "paras": [
+     "Galileo was educated here between 1575 and 1578. Milton’s line about the autumn leaves of Vallombrosa in Paradise Lost drew many travellers, though it is unlikely he stayed here. The monks still run a pharmacy selling teas and liqueurs."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Vallombrosa is in the comune of Reggello, about 30 km south-east of Florence, in the forested Apennines. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Vallombrosa Abbey",
+    "https://en.wikipedia.org/wiki/Vallombrosa_Abbey"
+   ],
+   [
+    "Wikipedia (English): John Gualbert",
+    "https://en.wikipedia.org/wiki/John_Gualbert"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "verona-duomo": {
   "id": "verona-duomo",
   "title": "Verona Cathedral",
@@ -21284,6 +22742,130 @@ export const inDepth = {
    [
     "Wikipedia (Italian): Veronica Giuliani",
     "https://it.wikipedia.org/wiki/Veronica_Giuliani"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "volto-santo": {
+  "id": "volto-santo",
+  "title": "Lucca Cathedral and the Holy Face",
+  "intro": "A pilgrim’s visit to St. Martin’s Cathedral in Lucca and its 8th-century Holy Face.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Martin’s and the Holy Face",
+    "paras": [
+     "Lucca Cathedral, dedicated to St. Martin, was rebuilt from 1060 by Bishop Anselm, later Pope Alexander II, and consecrated in 1070. The west front was begun in 1204 by Guido Bigarelli.",
+     "Its great treasure is the Holy Face, a life-size crucifix of painted wood. Legend says Nicodemus carved it and that it reached Lucca in 782, though another telling gives 742. Radiocarbon dating places it between 770 and 880, so it is an 8th-century work."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "1070"
+     ],
+     [
+      "Holy Face dated",
+      "770–880 (radiocarbon)"
+     ]
+    ],
+    "photo": [
+     "Lucca Cattedrale di San Martino Esterno Facciata 1.jpg",
+     "Zairon",
+     "CC BY 4.0",
+     "The front of St. Martin’s Cathedral, Lucca"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque cathedral built around one of the oldest crucifixes of the West."
+    }
+   },
+   {
+    "id": "porch",
+    "kicker": "Porch",
+    "title": "The Porch and the Labyrinth",
+    "paras": [
+     "The porch holds a small labyrinth from the 12th or 13th century."
+    ],
+    "where": "In the porch, before the doors.",
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the porch to the Holy Face, then the works of art around the church."
+    }
+   },
+   {
+    "id": "volto",
+    "kicker": "Crucifix",
+    "title": "The Holy Face",
+    "paras": [
+     "The Holy Face is kept in an octagonal tempietto made by Matteo Civitali in 1484, in the left aisle. Each year on 13 September the city honours it with the Luminara, a candlelit evening procession."
+    ],
+    "facts": [
+     [
+      "Tempietto",
+      "Matteo Civitali, 1484"
+     ],
+     [
+      "Luminara",
+      "13 September"
+     ]
+    ],
+    "photo": [
+     "Volto Santo de Lucca.JPG",
+     "Joanbanjo",
+     "CC BY-SA 3.0",
+     "The Holy Face of Lucca"
+    ],
+    "where": "In the left aisle.",
+    "see": "A small marble temple holding the robed Christ on the cross.",
+    "pray": {
+     "note": "Before the Holy Face.",
+     "title": "John 19:37 (Douay-Rheims)",
+     "lines": [
+      "They shall look on him whom they pierced."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "art",
+    "kicker": "Art",
+    "title": "Ilaria and the Paintings",
+    "paras": [
+     "The cathedral holds the tomb of Ilaria del Carretto and paintings by Domenico Ghirlandaio, Fra Bartolomeo and Tintoretto, whose Last Supper is here."
+    ],
+    "look": [
+     "The tomb of Ilaria del Carretto",
+     "Tintoretto’s Last Supper"
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on Piazza San Martino inside the walls of Lucca. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Lucca Cathedral",
+    "https://en.wikipedia.org/wiki/Lucca_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Holy Face of Lucca",
+    "https://en.wikipedia.org/wiki/Holy_Face_of_Lucca"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -21898,6 +23480,267 @@ export const inDepth = {
    [
     "Chiese Vive Verona: The Basilica of San Zeno",
     "https://www.chieseverona.it/en/our-churches/the-basilica-of-san-zeno"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "zenobius": {
+  "id": "zenobius",
+  "title": "Florence Cathedral and St. Zenobius",
+  "intro": "A pilgrim’s visit to Florence Cathedral and the shrine of its first bishop, St. Zenobius.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The First Bishop of Florence",
+    "paras": [
+     "Zenobius was born into a Florentine noble family, baptised by Bishop Theodore, and served Pope Damasus I in Rome at the urging of St. Ambrose. He became the first bishop of Florence. His biographer gives his death as 424, but since he names Innocent I as pope, the date is uncertain; there are grounds to think he died on 25 May 417.",
+     "He was first buried at San Lorenzo and was moved in the 9th century to Santa Reparata, the church on whose site the present cathedral was built. Tradition says that as his bier passed the Baptistery, it touched a dead elm that burst into leaf in winter; the Column of San Zanobi marks the spot."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "25 May"
+     ]
+    ],
+    "photo": [
+     "Firenze - Cattedrale di Santa Maria del Fiore - 2023-09-21 20-43-59 001.jpg",
+     "FrancescoSchiraldi85",
+     "CC BY-SA 4.0",
+     "Florence Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The cathedral of Florence, built over the tomb of its first bishop."
+    }
+   },
+   {
+    "id": "cathedral",
+    "kicker": "Cathedral",
+    "title": "Santa Maria del Fiore",
+    "paras": [
+     "The cathedral was begun in 1296 to a design by Arnolfo di Cambio and completed by 1436 with Brunelleschi’s dome. After Arnolfo’s death building slowed for almost fifty years; the finding of St. Zenobius’s relics in Santa Reparata in 1330 gave it new impetus."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "1296"
+     ],
+     [
+      "Dome completed",
+      "1436"
+     ]
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Up the nave to the altar of St. Zenobius, under the dome."
+    }
+   },
+   {
+    "id": "column",
+    "kicker": "Outside",
+    "title": "The Column of San Zanobi",
+    "paras": [
+     "In Piazza San Giovanni near the Baptistery stands the Column of San Zanobi, which recalls the miracle of the elm."
+    ],
+    "where": "In Piazza San Giovanni, near the Baptistery."
+   },
+   {
+    "id": "shrine",
+    "kicker": "Saint",
+    "title": "The Altar of St. Zenobius",
+    "paras": [
+     "His altar is at the back of the middle of the three apses. Its bronze shrine, designed around 1440, is a masterpiece by Lorenzo Ghiberti and holds the urn with his relics. The central relief shows him raising a dead child. Above it hangs Giovanni Balducci’s Last Supper."
+    ],
+    "where": "At the back of the central apse.",
+    "see": "A bronze shrine with reliefs of the saint’s miracles.",
+    "pray": {
+     "note": "With St. Zenobius, shepherd of Florence.",
+     "title": "John 10:11 (Douay-Rheims)",
+     "lines": [
+      "I am the good shepherd. The good shepherd giveth his life for his sheep."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "dome",
+    "kicker": "Dome",
+    "title": "The Last Judgment",
+    "paras": [
+     "Inside the dome is the Last Judgment, begun by Giorgio Vasari in 1572 and finished in 1579 after his death by Federico Zuccari and others."
+    ],
+    "see": "Some 3,600 square metres of painting around the inside of the dome."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral is on Piazza del Duomo. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Florence Cathedral",
+    "https://en.wikipedia.org/wiki/Florence_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Zenobius of Florence",
+    "https://en.wikipedia.org/wiki/Zenobius_of_Florence"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "zita": {
+  "id": "zita",
+  "title": "San Frediano and St. Zita",
+  "intro": "A pilgrim’s visit to San Frediano in Lucca, with the shrine of St. Zita and the tomb of its founding bishop.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "An Irish Bishop and a Lucchese Servant",
+    "paras": [
+     "The Basilica of San Frediano stands on the site of a church of St. Vincent built in the 6th century by Fridianus, an Irish bishop of Lucca, who was buried there. The church passed to the Augustinian canons, whose order was recognised by Pope Paschal II in 1104, and the present Romanesque building dates from 1112 to 1147.",
+     "Zita (c. 1212 to 27 April 1272) went into service with the Fatinelli family of Lucca at the age of twelve and stayed with them for the rest of her life. She is the patron saint of maids and domestic servants. Her body was exhumed in 1580 and found incorrupt, and she was canonised in 1696."
+    ],
+    "facts": [
+     [
+      "Present church",
+      "1112–1147"
+     ],
+     [
+      "St. Zita",
+      "c. 1212 – 27 April 1272"
+     ],
+     [
+      "Canonised",
+      "1696"
+     ]
+    ],
+    "photo": [
+     "Basilica di San Frediano Lucca.jpg",
+     "Myrabella",
+     "Public domain",
+     "The Basilica of San Frediano with its mosaic front"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "A Romanesque basilica that keeps the bishop who founded it and the servant saint of Lucca."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "The Ascension Mosaic",
+    "paras": [
+     "The upper front carries a large mosaic of the Ascension of Christ, from the 13th or 14th century, designed by Berlinghiero Berlinghieri."
+    ],
+    "where": "In the square, looking up at the front.",
+    "see": "Christ rising above the twelve apostles in gold mosaic.",
+    "part": {
+     "title": "The Walk",
+     "intro": "From the mosaic front to the font, the chapel of St. Zita and the high altar."
+    }
+   },
+   {
+    "id": "font",
+    "kicker": "Baptism",
+    "title": "The Fonte Lustrale",
+    "paras": [
+     "At the entrance stands the huge 12th-century Romanesque font known as the Fonte Lustrale: a bowl covered by a small temple, resting on pillars inside a circular basin. It is the work of master Roberto, whose signature is on the basin, and two unknown masters."
+    ],
+    "where": "Inside, at the entrance.",
+    "pray": {
+     "note": "At the font, remember your own baptism.",
+     "title": "Colossians 3:23 (Douay-Rheims)",
+     "lines": [
+      "Whatsoever you do, do it from the heart, as to the Lord, and not to men:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Colossians",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Colossians"
+     ]
+    }
+   },
+   {
+    "id": "zita",
+    "kicker": "Saint",
+    "title": "The Chapel of St. Zita",
+    "paras": [
+     "In a chapel on the right side of the church, the incorrupt body of St. Zita lies on brocade in a glass shrine. On her feast, 27 April, the people of Lucca bring bread and flowers to the church in her honour."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "27 April"
+     ]
+    ],
+    "photo": [
+     "Lucca Zita San Frediano.jpg",
+     "Myrabella",
+     "CC BY-SA 3.0",
+     "The body of St. Zita in her shrine"
+    ],
+    "where": "In a chapel on the right side.",
+    "see": "The saint lying in a glass shrine.",
+    "pray": {
+     "note": "With St. Zita, for all who work in service of others.",
+     "title": "Matthew 25:21 (Douay-Rheims)",
+     "lines": [
+      "Well done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "frediano",
+    "kicker": "Tomb",
+    "title": "St. Frediano Under the High Altar",
+    "paras": [
+     "The remains of St. Frediano, the founder, lie under the main altar."
+    ],
+    "where": "At the high altar."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Frediano is on the piazza of the same name inside the walls of Lucca. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of San Frediano",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Frediano"
+   ],
+   [
+    "Wikipedia (English): Zita",
+    "https://en.wikipedia.org/wiki/Zita"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
