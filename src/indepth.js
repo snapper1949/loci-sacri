@@ -1213,7 +1213,7 @@ export const inDepth = {
      "Donatello’s Gattamelata."
     ],
     "plan": [
-     45.401276,
+     45.401423,
      11.88018
     ],
     "part": {
@@ -1256,8 +1256,8 @@ export const inDepth = {
      ]
     },
     "plan": [
-     45.401589,
-     11.880815
+     45.401671,
+     11.880849
     ]
    },
    {
@@ -1289,8 +1289,8 @@ export const inDepth = {
      "Altichiero’s Crucifixion."
     ],
     "plan": [
-     45.401243,
-     11.880954
+     45.401315,
+     11.88092
     ]
    },
    {
@@ -1317,7 +1317,7 @@ export const inDepth = {
      "Briosco’s Easter candlestick."
     ],
     "plan": [
-     45.401492,
+     45.401531,
      11.881265
     ]
    },
@@ -8716,7 +8716,7 @@ export const inDepth = {
     ],
     "plan": [
      45.434548,
-     12.339237
+     12.339437
     ],
     "part": {
      "title": "The Walk",
@@ -8748,7 +8748,7 @@ export const inDepth = {
     ],
     "plan": [
      45.434552,
-     12.339363
+     12.339563
     ]
    },
    {
@@ -8787,7 +8787,7 @@ export const inDepth = {
     },
     "plan": [
      45.434557,
-     12.339531
+     12.339731
     ]
    },
    {
@@ -8811,7 +8811,7 @@ export const inDepth = {
     ],
     "plan": [
      45.434564,
-     12.339804
+     12.340004
     ]
    },
    {
@@ -8855,7 +8855,7 @@ export const inDepth = {
     },
     "plan": [
      45.434762,
-     12.339814
+     12.340014
     ]
    },
    {
@@ -8905,8 +8905,8 @@ export const inDepth = {
      ]
     },
     "plan": [
-     45.434574,
-     12.34014
+     45.434573,
+     12.340288
     ]
    },
    {
