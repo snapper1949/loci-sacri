@@ -6421,8 +6421,8 @@ export const inDepth = {
      "The ceiling of the porch, stripped of its bronze."
     ],
     "plan": [
-     41.898904,
-     12.476805
+     41.898994,
+     12.476695
     ],
     "part": {
      "title": "The Walk",
@@ -6471,8 +6471,8 @@ export const inDepth = {
      ]
     },
     "plan": [
-     41.898597,
-     12.476821
+     41.898687,
+     12.476711
     ]
    },
    {
@@ -6514,8 +6514,8 @@ export const inDepth = {
      "src": null
     },
     "plan": [
-     41.898444,
-     12.476829
+     41.898534,
+     12.476719
     ]
    },
    {
@@ -6544,8 +6544,8 @@ export const inDepth = {
      "The Madonna’s foot on the stone."
     ],
     "plan": [
-     41.898544,
-     12.477053
+     41.898634,
+     12.476943
     ]
    },
    {
@@ -6572,8 +6572,8 @@ export const inDepth = {
      "The lamp burning above it."
     ],
     "plan": [
-     41.89859,
-     12.47658
+     41.89868,
+     12.47647
     ]
    },
    {
@@ -11768,7 +11768,7 @@ export const inDepth = {
      "The small mosaic at the top of the bell tower."
     ],
     "plan": [
-     41.88943,
+     41.8895,
      12.469922
     ],
     "part": {
@@ -11801,7 +11801,7 @@ export const inDepth = {
      "The dome of the Avila chapel."
     ],
     "plan": [
-     41.88943,
+     41.8895,
      12.469544
     ]
    },
@@ -11848,7 +11848,7 @@ export const inDepth = {
      ]
     },
     "plan": [
-     41.88943,
+     41.8895,
      12.469122
     ]
    },
