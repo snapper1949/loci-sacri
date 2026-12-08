@@ -1131,6 +1131,278 @@ export const inDepth = {
    ]
   ]
  },
+ "anthony": {
+  "id": "anthony",
+  "title": "Basilica of St. Anthony",
+  "intro": "A pilgrim’s walk through “il Santo”, the basilica built over the tomb of St. Anthony of Padua. It begins with his life, then goes from Donatello’s Gattamelata to Anthony’s tomb, the Chapel of St. James, Donatello’s altar and the relic of his tongue.",
+  "chapters": [
+   {
+    "id": "anthony",
+    "kicker": "Why here",
+    "title": "St. Anthony of Padua",
+    "paras": [
+     "Fernando Martins de Bulhões was born in Lisbon on 15 August 1195. As a Franciscan friar, Anthony, he became famous for his preaching and his knowledge of Scripture, and for his care for the poor and the sick. He founded a convent in Padua in 1229. He died on 13 June 1231, aged 35, at the Poor Clares’ monastery at Arcella, on his way back to Padua, and was buried, as he wished, in the little church of Santa Maria Mater Domini.",
+     "Gregory IX canonized him at Spoleto on 30 May 1232, less than a year after his death, one of the quickest canonizations in the Church’s history. Pius XII named him a Doctor of the Church on 16 January 1946. He is invoked above all to find what is lost, a custom traced to a story of a stolen book of psalms in Bologna."
+    ],
+    "facts": [
+     [
+      "Anthony",
+      "1195–1231"
+     ],
+     [
+      "Canonized",
+      "30 May 1232"
+     ],
+     [
+      "Feast",
+      "13 June"
+     ]
+    ],
+    "photo": [
+     "Sant'Antonio (Padua) - Facade.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The façade of the Basilica of St. Anthony"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Who Anthony was, and how “il Santo” grew around his tomb."
+    }
+   },
+   {
+    "id": "basilica",
+    "kicker": "1232 to today",
+    "title": "Il Santo",
+    "paras": [
+     "Work on the basilica, known in Padua simply as “il Santo”, began around 1232, a year after Anthony’s death; the sources give 1301 or 1310 for its completion, with changes to the ambulatory and choir until the mid-fifteenth century. The little church where Anthony was first buried became the Chapel of the Madonna Mora inside it. It was begun as a single nave with domes like St. Mark’s in Venice, then aisles and a Gothic apse with nine radiating chapels were added. Its domes were raised high like those of St. Mark’s, and its many small bell towers have been compared to minarets."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "c. 1232"
+     ],
+     [
+      "Completed",
+      "1301 or 1310"
+     ]
+    ]
+   },
+   {
+    "id": "piazza",
+    "kicker": "Piazza del Santo",
+    "title": "The Façade and the Gattamelata",
+    "paras": [
+     "The brick façade has a Romanesque centre, four deep Gothic recesses and an arcaded balcony across its width. In the square stands Donatello’s bronze equestrian statue of the commander Gattamelata on its tall base."
+    ],
+    "facts": [
+     [
+      "Statue",
+      "Donatello, Gattamelata"
+     ]
+    ],
+    "photo": [
+     "Statue of Gattamelata by Donatello - Padua 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "Donatello’s Gattamelata on Piazza del Santo"
+    ],
+    "where": "On Piazza del Santo, in front of the basilica.",
+    "see": "A broad brick front with domes and small towers rising behind, and a bronze horseman in the square.",
+    "look": [
+     "The arcaded balcony across the façade.",
+     "Donatello’s Gattamelata."
+    ],
+    "plan": [
+     45.401276,
+     11.88018
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the square to Anthony’s tomb, across to the Chapel of St. James, to Donatello’s altar, and to the relics in the Treasury."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Left transept",
+    "title": "The Tomb of St. Anthony",
+    "paras": [
+     "Since 1350 Anthony’s body has lain in its own chapel in the transept, the Chapel of St. Anthony. Its decoration is attributed to Tullio Lombardo, who also carved two of the marble reliefs of the saint’s miracles that line its walls: the miser’s heart and the repentant son. The third relief, Anthony raising a murdered man, is by Girolamo Campagna; the statues are by Tiziano Aspetti. In 1981 Pope John Paul II allowed a scientific study of the remains."
+    ],
+    "facts": [
+     [
+      "Here since",
+      "1350"
+     ],
+     [
+      "Reliefs",
+      "Tullio Lombardo, Campagna"
+     ]
+    ],
+    "where": "In the chapel on the left side of the church, opposite the Chapel of St. James.",
+    "see": "A marble chapel with large carved scenes of Anthony’s miracles around the tomb.",
+    "look": [
+     "The relief of the miser’s heart.",
+     "The relief of the raised man by Campagna."
+    ],
+    "pray": {
+     "note": "At the tomb of Anthony.",
+     "title": "Isaiah 50:4 (Douay-Rheims)",
+     "lines": [
+      "The Lord hath given me a learned tongue, that I should know how to uphold by word him that is weary."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Isaiah",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Isaiah"
+     ]
+    },
+    "plan": [
+     45.401589,
+     11.880815
+    ]
+   },
+   {
+    "id": "james",
+    "kicker": "Right side",
+    "title": "The Chapel of St. James",
+    "paras": [
+     "Opposite Anthony’s tomb is the large Gothic Chapel of St. James, commissioned by Bonifacio Lupi in the 1370s and frescoed by Altichiero da Zevio with the story of St. James and a great Crucifixion. With the chapel of Blessed Luca Belludi, it is part of the UNESCO World Heritage site of Padua’s fourteenth-century fresco cycles, inscribed in 2021."
+    ],
+    "facts": [
+     [
+      "Frescoes",
+      "Altichiero, 1370s"
+     ],
+     [
+      "UNESCO",
+      "2021"
+     ]
+    ],
+    "photo": [
+     "Padova, basilica di Sant'Antonio - Cappella di San Giacomo - Affreschi 02.jpg",
+     "Syrio",
+     "CC BY-SA 4.0",
+     "Altichiero’s frescoes in the Chapel of St. James"
+    ],
+    "where": "On the right side of the church, facing Anthony’s chapel.",
+    "see": "A Gothic chapel whose walls are covered with frescoes.",
+    "look": [
+     "Altichiero’s Crucifixion."
+    ],
+    "plan": [
+     45.401243,
+     11.880954
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "High altar",
+    "title": "Donatello’s Altar",
+    "paras": [
+     "The high altar is by Donatello, with his bronze Madonna and Child, six statues of saints and four reliefs of the life of St. Anthony. Near it stands Andrea Briosco’s great Easter candlestick, finished in 1515 and counted his masterwork. In the Chapel of the Blessed Sacrament in the right aisle lie Gattamelata and his son."
+    ],
+    "facts": [
+     [
+      "Altar",
+      "Donatello"
+     ],
+     [
+      "Candlestick",
+      "Andrea Briosco, 1515"
+     ]
+    ],
+    "where": "At the high altar.",
+    "see": "A bronze Madonna among saints above the altar.",
+    "look": [
+     "Donatello’s bronze reliefs of Anthony’s miracles.",
+     "Briosco’s Easter candlestick."
+    ],
+    "plan": [
+     45.401492,
+     11.881265
+    ]
+   },
+   {
+    "id": "treasury",
+    "kicker": "Treasury",
+    "title": "The Relic of the Tongue",
+    "paras": [
+     "The Baroque Treasury Chapel, begun in 1691 by Filippo Parodi, a pupil of Bernini, keeps relics of St. Anthony. When his body was exhumed thirty years after his death it had turned to dust, but his tongue was found still fresh, a sign, it was said, of his gift of preaching. His chin and tongue are shown in gold reliquaries."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "1691, Filippo Parodi"
+     ]
+    ],
+    "where": "In the Treasury Chapel.",
+    "see": "A Baroque chapel lined with reliquaries.",
+    "look": [
+     "The reliquary of the tongue."
+    ]
+   },
+   {
+    "id": "madonna",
+    "kicker": "Madonnas",
+    "title": "The Madonna Mora and the Madonna del Pilastro",
+    "paras": [
+     "In the old church of Santa Maria Mater Domini, now the Chapel of the Madonna Mora, stands Rainaldino di Puy-l’Évêque’s statue of the Madonna and Child of 1396, named “Mora” for her dark hair and olive skin. On a pier near the left aisle is the Madonna del Pilastro, a fresco of the mid-fourteenth century by Stefano da Ferrara."
+    ],
+    "facts": [
+     [
+      "Madonna Mora",
+      "1396"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "The Madonnas of the basilica."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The basilica is on Piazza del Santo in Padua, a day trip from Venice. The feast of St. Anthony is 13 June. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "13 June"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "plan": {
+   "note": "Positions are approximate."
+  },
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of Saint Anthony of Padua",
+    "https://en.wikipedia.org/wiki/Basilica_of_Saint_Anthony_of_Padua"
+   ],
+   [
+    "Wikipedia (English): Anthony of Padua",
+    "https://en.wikipedia.org/wiki/Anthony_of_Padua"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ],
+   [
+    "OpenStreetMap contributors (site plan positions)",
+    "https://www.openstreetmap.org/way/27198535"
+   ],
+   [
+    "Esri World Imagery (site plan)",
+    "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
  "bonaventure-bagnoregio": {
   "id": "bonaventure-bagnoregio",
   "title": "St. Bonaventure in Bagnoregio",
@@ -6114,6 +6386,156 @@ export const inDepth = {
    ]
   ]
  },
+ "leopold-mandic": {
+  "id": "leopold-mandic",
+  "title": "Sanctuary of St. Leopold Mandić",
+  "intro": "A short pilgrim’s visit to the Capuchin friary in Padua where St. Leopold Mandić heard confessions for decades, and the cell that survived the bombs of 1944.",
+  "chapters": [
+   {
+    "id": "leopold",
+    "kicker": "Why here",
+    "title": "St. Leopold Mandić",
+    "paras": [
+     "Bogdan Mandić was born on 12 May 1866 at Herceg Novi on the Bay of Kotor, the twelfth child of a Croatian Catholic family. Frail, only 1.35 metres tall, with a stutter and a clumsy walk, he joined the Capuchins and took the name Leopold. He was ordained in 1890 in the Salute in Venice. Too weak-voiced to preach, he gave himself to hearing confessions, often for twelve to fifteen hours a day.",
+     "From 1906 until his death he lived in the Capuchin friary of Santa Croce in Padua, apart from a year in prison during the First World War because he would not renounce his Croatian nationality. He longed to see the Catholic and Orthodox Churches reunited. He died on 30 July 1942. Paul VI beatified him in 1976, and John Paul II canonized him on 16 October 1983."
+    ],
+    "facts": [
+     [
+      "Leopold",
+      "1866–1942"
+     ],
+     [
+      "In Padua",
+      "1906–1942"
+     ],
+     [
+      "Canonized",
+      "16 October 1983"
+     ]
+    ],
+    "photo": [
+     "Santuario di San Leopoldo Mandic - 1.jpg",
+     "Marcok",
+     "CC BY-SA 4.0",
+     "The Sanctuary of St. Leopold Mandić in Padua"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The small Capuchin confessor whose cell survived the bombs."
+    }
+   },
+   {
+    "id": "cell",
+    "kicker": "Cell",
+    "title": "The Cell-Confessional",
+    "paras": [
+     "For almost half his life Leopold sat in his cell-confessional, two metres by three, welcoming above all the poor and sinners. He had foretold: “The church and the friary will be hit by the bombs, but not this little cell.” On 14 May 1944 bombing destroyed the church and part of the friary, but the cell and confessional were left standing. The sanctuary was built to keep it."
+    ],
+    "facts": [
+     [
+      "Size",
+      "About 2 × 3 m"
+     ],
+     [
+      "Bombing",
+      "14 May 1944"
+     ]
+    ],
+    "photo": [
+     "Santuario di San Leopoldo Mandic - 2.jpg",
+     "Marcok",
+     "CC BY-SA 4.0",
+     "Inside the Sanctuary of St. Leopold"
+    ],
+    "where": "In the cell beside the friary church.",
+    "see": "A tiny room where Leopold heard confessions.",
+    "look": [
+     "How small the cell is."
+    ],
+    "pray": {
+     "note": "In the cell where Leopold heard confessions.",
+     "title": "John 20:23 (Douay-Rheims)",
+     "lines": [
+      "Whose sins you shall forgive, they are forgiven them; and whose sins you shall retain, they are retained."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "To the cell where Leopold heard confessions, and the chapel where he lies."
+    }
+   },
+   {
+    "id": "tomb",
+    "kicker": "Chapel",
+    "title": "The Tomb of St. Leopold",
+    "paras": [
+     "Since 1963 Leopold’s body has rested in the chapel dedicated to him beside the Capuchin church. With his cell, it has become a place of pilgrimage. During the Jubilee of Mercy in 2015–2016, at Pope Francis’s request, his body was brought to Rome with that of Padre Pio as an example to confessors."
+    ],
+    "facts": [
+     [
+      "Here since",
+      "1963"
+     ]
+    ],
+    "where": "In the chapel beside the church.",
+    "see": "A chapel with the saint’s tomb.",
+    "look": [
+     "The tomb of the saint."
+    ],
+    "pray": {
+     "note": "At Leopold’s tomb, with his prayer for unity.",
+     "title": "John 17:21 (Douay-Rheims)",
+     "lines": [
+      "That they all may be one, as thou, Father, in me, and I in thee; that they also may be one in us; that the world may believe that thou hast sent me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The sanctuary is at the Capuchin friary of Santa Croce in Padua. Leopold’s liturgical memorial is 30 July, but in Padua his feast is kept on 12 May, after a novena; the sanctuary also keeps the Week of Prayer for Christian Unity, 18–25 January. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast in Padua",
+      "12 May"
+     ],
+     [
+      "Memorial",
+      "30 July"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Leopold Mandić",
+    "https://en.wikipedia.org/wiki/Leopold_Mandi%C4%87"
+   ],
+   [
+    "Wikipedia (Italian): Leopoldo Mandić",
+    "https://it.wikipedia.org/wiki/Leopoldo_Mandi%C4%87"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "lorenzo": {
   "id": "lorenzo",
   "title": "San Lorenzo fuori le mura",
@@ -6908,6 +7330,541 @@ export const inDepth = {
    ]
   ]
  },
+ "lucy": {
+  "id": "lucy",
+  "title": "Sanctuary of St. Lucy",
+  "intro": "A short pilgrim’s visit to San Geremia in Venice, where the body of St. Lucy of Syracuse has rested since 1861.",
+  "chapters": [
+   {
+    "id": "lucy",
+    "kicker": "Why here",
+    "title": "St. Lucy of Syracuse",
+    "paras": [
+     "Lucy was a young Christian of Syracuse in Sicily, martyred in 304 during the persecution of Diocletian. She is one of the women named in the Roman Canon of the Mass, and her feast is 13 December. In medieval accounts her eyes were torn out before her death.",
+     "Her body did not stay in Sicily. The sources tell its journey differently: one says Pope Stephen II sent her relics to Constantinople in the eighth century for safety from the Saracens, another that the Byzantine general George Maniakes took them there in 1039 after retaking Sicily. Both agree that after the capture of Constantinople in 1204 Doge Enrico Dandolo had them brought to Venice."
+    ],
+    "facts": [
+     [
+      "Martyred",
+      "304, Syracuse"
+     ],
+     [
+      "To Venice",
+      "After 1204"
+     ],
+     [
+      "Feast",
+      "13 December"
+     ]
+    ],
+    "photo": [
+     "San Geremia (Venice) view from Grand canal.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "San Geremia seen from the Grand Canal"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Sicilian martyr whose body found its way to Venice, and the church that keeps it now."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "San Geremia",
+    "title": "The Church of San Geremia",
+    "paras": [
+     "San Geremia stands in Cannaregio, its apse on the Grand Canal between Palazzo Labia and Palazzo Flangini. The first church here dates from the eleventh century; rebuilt under Doge Sebastiano Ziani, it was consecrated in 1292. The present church was designed by Carlo Corbellini in 1753, and its façades were finished in 1861. The brick bell tower, perhaps of the twelfth century, keeps two narrow Romanesque windows at its base.",
+     "Lucy’s body came here in 1861, when her own church, Santa Lucia, was pulled down to make way for the railway station, which still bears her name. In 2018 San Geremia became the diocesan Sanctuary of St. Lucy."
+    ],
+    "facts": [
+     [
+      "Present church",
+      "1753, Carlo Corbellini"
+     ],
+     [
+      "Lucy here since",
+      "1861"
+     ],
+     [
+      "Sanctuary",
+      "2018"
+     ]
+    ],
+    "photo": [
+     "San Geremia (Venezia).jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "San Geremia on its campo"
+    ],
+    "where": "On the campo of San Geremia, near the railway station.",
+    "see": "A large classical church with a plain brick bell tower beside it.",
+    "look": [
+     "The Romanesque windows at the foot of the bell tower."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the church and to the chapel where Lucy lies."
+    }
+   },
+   {
+    "id": "chapel",
+    "kicker": "Chapel",
+    "title": "The Chapel of St. Lucy",
+    "paras": [
+     "The chapel that holds Lucy’s urn was built with material from Palladio’s church of Santa Lucia, demolished in 1861. Her remains have lain in the present case since 11 July 1863. In 1955 the Patriarch of Venice, Angelo Roncalli, the future Pope John XXIII, had a silver mask placed over her face to protect it from dust.",
+     "On 7 November 1981 armed thieves stole her body and demanded a ransom. The police recovered it, with no ransom paid, on the night of 13 December, her feast day. The people of Syracuse still ask for her to come home."
+    ],
+    "facts": [
+     [
+      "In this case since",
+      "11 July 1863"
+     ],
+     [
+      "Silver mask",
+      "1955"
+     ]
+    ],
+    "photo": [
+     "San Geremia (Venezia) Interno.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The interior of San Geremia"
+    ],
+    "where": "In the chapel of St. Lucy inside San Geremia.",
+    "see": "The urn with the saint’s body, her face covered by a silver mask.",
+    "look": [
+     "The silver mask given by the future John XXIII."
+    ],
+    "pray": {
+     "note": "At Lucy’s urn, asking for clear sight of body and soul.",
+     "title": "Matthew 5:8 (Douay-Rheims)",
+     "lines": [
+      "Blessed are the clean of heart: for they shall see God."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "art",
+    "kicker": "Interior",
+    "title": "The High Altar and Its Art",
+    "paras": [
+     "The high altar has statues of St. Peter and St. Jeremiah by Giovanni Ferrari (1798), before a monochrome fresco of two angels holding up the globe by Agostino Mengozzi Colonna. On the fourth altar is Palma the Younger’s Virgin at the Crowning of Venice by St. Magnus, the bishop of Oderzo whose relics were already here in 1206. There are also statues of the Madonna of the Rosary by Giovanni Maria Morlaiter and the Immaculate Conception by Giovanni Marchiori."
+    ],
+    "facts": [
+     [
+      "Statues",
+      "Giovanni Ferrari, 1798"
+     ]
+    ],
+    "photo": [
+     "San Geremia (Venezia) Altar.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The high altar of San Geremia"
+    ],
+    "where": "At the high altar and side altars.",
+    "see": "A classical interior with statues around the altar.",
+    "look": [
+     "The angels holding up the globe.",
+     "Palma the Younger’s painting with St. Magnus."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Geremia stands near the Santa Lucia railway station. Lucy’s feast is 13 December. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "13 December"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Lucy of Syracuse",
+    "https://en.wikipedia.org/wiki/Lucy_of_Syracuse"
+   ],
+   [
+    "Wikipedia (English): San Geremia, Venice",
+    "https://en.wikipedia.org/wiki/San_Geremia,_Venice"
+   ],
+   [
+    "Wikipedia (Italian): Chiesa dei Santi Geremia e Lucia",
+    "https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Geremia_e_Lucia"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "luke-padua": {
+  "id": "luke-padua",
+  "title": "Basilica of Santa Giustina",
+  "intro": "A pilgrim’s visit to the great abbey church of Padua that keeps the bodies of St. Luke the Evangelist, St. Matthias the Apostle and St. Justina.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "St. Justina and Her Abbey",
+    "paras": [
+     "The Basilica of Santa Giustina stands on Prato della Valle in Padua, over the tomb of St. Justina, martyred in 304. In the sixth century the Ostrogothic prefect Venantius Opilio built a fine basilica here, with an oratory of St. Prosdocimus, Padua’s first bishop. Before the year 1000 a Benedictine community took over the monastery beside it and made it a great abbey; in the fifteenth century Abbot Ludovico Barbo began here the reform that founded the Cassinese Congregation.",
+     "The old church largely fell in the earthquake of 1117. A new church was begun in 1501, and the work dragged on for over a century; Paduans still say “as slow as the building of Santa Giustina”. It was consecrated on 14 March 1606 and is still one of the largest churches in the world. It keeps the relics of St. Luke the Evangelist, St. Matthias the Apostle, St. Prosdocimus, the Holy Innocents and St. Justina herself."
+    ],
+    "facts": [
+     [
+      "Justina martyred",
+      "304"
+     ],
+     [
+      "Present church",
+      "1501–1606"
+     ],
+     [
+      "Relics",
+      "Luke, Matthias, Justina"
+     ]
+    ],
+    "photo": [
+     "Abbazia di Santa Giustina.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The Abbey of Santa Giustina on Prato della Valle"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The great Benedictine abbey church that keeps the bodies of an Evangelist and an Apostle."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Nave and Veronese",
+    "paras": [
+     "The vast interior is crowned at the end of the apse by a gilded frame of 1576, built to hold Paolo Veronese’s Martyrdom of St. Justina (1572), one of his most complex works: the saint among her executioners, with Christ in glory and a crowd of angels breaking in from above. The church also has paintings by Sebastiano Ricci and Luca Giordano."
+    ],
+    "facts": [
+     [
+      "Veronese",
+      "Martyrdom of St. Justina, 1572"
+     ]
+    ],
+    "photo": [
+     "Santa Giustina (Padua) - Nave.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The nave of Santa Giustina"
+    ],
+    "where": "In the nave, looking to the apse.",
+    "see": "A huge church with Veronese’s great painting far ahead.",
+    "look": [
+     "Christ in glory at the top of Veronese’s painting."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the nave to the tombs of St. Luke and St. Matthias in the transepts, and the ancient chapel of St. Prosdocimus."
+    }
+   },
+   {
+    "id": "luke",
+    "kicker": "Transept",
+    "title": "The Tomb of St. Luke",
+    "paras": [
+     "The relics of St. Luke the Evangelist rest in an ark of 1313, of the Pisan-Venetian school, commissioned by Abbot Gualpertino Mussato and moved here from the old Gothic chapel in 1562. It is made of serpentine and Veronese marble, with eight alabaster reliefs of angels and symbols of the saint, who is shown writing. (The Italian account places it in the left transept in one section and the right in another.) Above it is a sixteenth-century copy of the Madonna Costantinopolitana, an icon that tradition says Luke painted; the original is kept in the monastery."
+    ],
+    "facts": [
+     [
+      "Ark",
+      "1313"
+     ],
+     [
+      "Moved here",
+      "1562"
+     ]
+    ],
+    "photo": [
+     "Abbazia di Santa Giustina (St Luc).jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The ark of St. Luke the Evangelist"
+    ],
+    "where": "In the transept, at the marble ark.",
+    "see": "A marble and alabaster tomb raised on columns.",
+    "look": [
+     "Luke writing, in the alabaster reliefs.",
+     "The Madonna Costantinopolitana above."
+    ],
+    "pray": {
+     "note": "At the tomb of the Evangelist.",
+     "title": "Luke 1:3 (Douay-Rheims)",
+     "lines": [
+      "It seemed good to me also, having diligently attained to all things from the beginning, to write to thee in order, most excellent Theophilus."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "matthias",
+    "kicker": "Opposite transept",
+    "title": "The Tomb of St. Matthias",
+    "paras": [
+     "Facing the ark of St. Luke is the ark of St. Matthias the Apostle, of Greek and African marble, finished in 1562 by Giovanni Francesco de Surdis with reliefs of the Apostles; part of his body lies here. Behind it a door leads to the Corridor of the Martyrs."
+    ],
+    "facts": [
+     [
+      "Ark",
+      "1562, de Surdis"
+     ]
+    ],
+    "where": "In the transept opposite St. Luke.",
+    "see": "A marble ark with an altar against it.",
+    "look": [
+     "The Apostles carved on the ark."
+    ],
+    "pray": {
+     "note": "At the tomb of the Apostle chosen by lot.",
+     "title": "Acts 1:26 (Douay-Rheims)",
+     "lines": [
+      "And they gave them lots, and the lot fell upon Matthias, and he was numbered with the eleven apostles."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    }
+   },
+   {
+    "id": "prosdocimus",
+    "kicker": "Sacello",
+    "title": "The Chapel of St. Prosdocimus",
+    "paras": [
+     "From the Corridor of the Martyrs you reach the chapel of St. Prosdocimus, one of the oldest buildings standing in the Veneto: a sixth-century Greek-cross chapel, the only surviving part of Opilio’s basilica. The first bishops of Padua were buried here, Prosdocimus among them, in an altar of 1564 made from a Roman sarcophagus. Above it is a fifth-century portrait of the saint as a Roman noble, and before it a sixth-century marble screen still in its original place."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "6th century"
+     ],
+     [
+      "Portrait",
+      "5th century"
+     ]
+    ],
+    "photo": [
+     "Santa Giustina (Padua) - The Shrine of Saint Prosdocimus.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The chapel of St. Prosdocimus"
+    ],
+    "where": "Through the Corridor of the Martyrs.",
+    "see": "A small domed chapel with painted vaults and an ancient marble screen.",
+    "look": [
+     "The portrait of Prosdocimus as a Roman noble.",
+     "The sixth-century marble screen."
+    ]
+   },
+   {
+    "id": "lukechapel",
+    "kicker": "Old chapel",
+    "title": "The Chapel of St. Luke",
+    "paras": [
+     "The fourteenth-century Chapel of St. Luke once held his ark and Mantegna’s St. Luke Polyptych (1453–1454), now in the Brera in Milan; its walls were frescoed with Luke’s story by Giovanni Storlato in 1436. Here in 1684 was buried Elena Lucrezia Cornaro Piscopia, the first woman in the world to earn a university degree."
+    ],
+    "facts": [
+     [
+      "Frescoes",
+      "1436"
+     ],
+     [
+      "Burial",
+      "Elena Cornaro Piscopia, 1684"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "The old chapel of St. Luke."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santa Giustina is on Prato della Valle in Padua. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italian): Basilica di Santa Giustina",
+    "https://it.wikipedia.org/wiki/Basilica_di_Santa_Giustina"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "madonna-corona": {
+  "id": "madonna-corona",
+  "title": "Our Lady of the Crown",
+  "intro": "A pilgrim’s guide to the sanctuary built into the cliffs of Monte Baldo above the Adige valley, home of a small stone Pietà of 1432.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "A Shrine in the Cliff",
+    "paras": [
+     "The Sanctuary of Our Lady of the Crown clings to a sheer rock face 775 metres above sea level on Monte Baldo, looking down on the Adige valley. It lies in the municipality of Ferrara di Monte Baldo, near Spiazzi, in the diocese of Verona.",
+     "By the eleventh and twelfth centuries the place was a hermitage linked to the abbey of San Zeno in Verona, and around 1200 a chapel of “Santa Maria de monte Bloto”, St. Mary of Monte Baldo, is recorded here. In 1437 it passed to the Knights of Malta, who held it until 1806. A small church was built between 1480 and 1522, stairways and a bridge were cut into the rock in the sixteenth century, and the church was rebuilt from 1625 to 1680. Its name comes from the half-circle, or crown, of rock around it."
+    ],
+    "facts": [
+     [
+      "Altitude",
+      "775 m"
+     ],
+     [
+      "Knights of Malta",
+      "1437–1806"
+     ],
+     [
+      "Present church",
+      "1625–1680, enlarged since"
+     ]
+    ],
+    "photo": [
+     "Madonna della Corona Sanctuary - Ferrara di Monte Baldo, Verona, Italy - July 19, 2014 01.jpg",
+     "Giorgio Galeotti",
+     "CC BY 4.0",
+     "The sanctuary set into the cliff"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "How a hermitage on a cliff became one of Verona’s great Marian shrines."
+    }
+   },
+   {
+    "id": "legend",
+    "kicker": "Tradition",
+    "title": "The Statue from Rhodes",
+    "paras": [
+     "A local legend says the statue of the Pietà was kept on the island of Rhodes and was carried by angels to Monte Baldo in 1522 to save it from the Turks of Suleiman the Magnificent. People saw a light and heard angels singing from the cliff, let themselves down on ropes, found the statue, and built a chapel on the spot.",
+     "The statue itself tells a plainer story. It bears the inscription “HOC OPUS FECIT FIERI LODOVICUS D CASTROBARCO D 1432”: it was given by Lodovico Castelbarco, a nobleman of Rovereto, in 1432. The Italian account suggests the legend grew from the name of the Knights of Rhodes, who looked after the hermitage in the fifteenth century."
+    ],
+    "facts": [
+     [
+      "Statue",
+      "Painted stone Pietà, 70 cm"
+     ],
+     [
+      "Dated",
+      "1432"
+     ]
+    ],
+    "where": "At the Sacellum Pietatis, near the sanctuary.",
+    "see": "A small six-sided shrine built, by tradition, where the statue was found."
+   },
+   {
+    "id": "church",
+    "kicker": "Sanctuary",
+    "title": "The Church in the Rock",
+    "paras": [
+     "The church has three aisles; the wall of the left aisle and the apse are cut into the living rock. Above the high altar, the little Pietà is set into the rock wall within a crown of thorns with golden rays and groups of angels, the work of the Veronese architect Raffaele Bonente, who also made the Stations of the Cross along the road down to the sanctuary.",
+     "The church also keeps a fresco of the Madonna and Child attributed to the thirteenth century, the oldest image venerated here, and 167 ex-votos, the oldest from 1547. Below the church is the chapel of Confessions, joined to it by a Scala Santa. Pope St. John Paul II made the sanctuary a minor basilica in July 1982 and visited on 17 April 1988."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "4 June 1978"
+     ],
+     [
+      "Minor basilica",
+      "1982"
+     ],
+     [
+      "Papal visit",
+      "17 April 1988"
+     ]
+    ],
+    "photo": [
+     "Ferrara di Monte Baldo, santuario della Madonna della Corona 01.jpg",
+     "Syrio",
+     "CC BY-SA 4.0",
+     "The sanctuary of Our Lady of the Crown"
+    ],
+    "where": "Inside the sanctuary.",
+    "see": "A church whose apse is bare rock, with the small statue high above the altar.",
+    "look": [
+     "The Pietà of 1432 above the altar.",
+     "The thirteenth-century Madonna and Child.",
+     "The ex-votos."
+    ],
+    "pray": {
+     "note": "Before the Pietà.",
+     "title": "Luke 1:48 (Douay-Rheims)",
+     "lines": [
+      "Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "part": {
+     "title": "The Walk",
+     "intro": "Down to the sanctuary, into the church in the rock, and to the shrine of the finding."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "The Way to the Sanctuary",
+    "paras": [
+     "Pilgrims once came only by a climb of 1,614 steps from Brentino in the Adige valley; the sanctuary can now also be reached by a road. Bonente’s bronze Stations of the Cross line the road down to it. Check opening hours before you go."
+    ],
+    "photo": [
+     "Steps - Near Madonna della Corona Sanctuary - Ferrara di Monte Baldo, Verona, Italy - July 19, 2014 01.jpg",
+     "Giorgio Galeotti",
+     "CC BY 4.0",
+     "Steps near the sanctuary"
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (Italiano): Santuario della Madonna della Corona",
+    "https://it.wikipedia.org/wiki/Santuario_della_Madonna_della_Corona"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "maggiore": {
   "id": "maggiore",
   "title": "Santa Maria Maggiore",
@@ -7673,6 +8630,352 @@ export const inDepth = {
    ]
   ]
  },
+ "mark": {
+  "id": "mark",
+  "title": "St. Mark’s Basilica",
+  "intro": "A pilgrim’s walk through the golden basilica built to keep the body of St. Mark the Evangelist. It begins with the coming of his relics to Venice, then goes from the façade through the narthex and under the great domes to his altar and the Pala d’Oro.",
+  "chapters": [
+   {
+    "id": "mark",
+    "kicker": "Why here",
+    "title": "The Body of St. Mark",
+    "paras": [
+     "Medieval chronicles tell how two Venetian merchants carried the body of St. Mark the Evangelist, without its head, out of Alexandria in Egypt and brought it to Venice in 828 or 829. Doge Giustiniano Participazio left orders in his will for a church to keep the relics, built beside the doge’s fortified residence; it was finished by 836. St. Mark became the patron of the city; his symbol is the winged lion.",
+     "Until the fall of the Republic in 1797 the basilica was the doge’s own chapel, joined to the Doge’s Palace, rather than the bishop’s church. It became the cathedral of the Patriarch of Venice only in 1807. In 1968 part of St. Mark’s relics were returned to the Coptic Church of Alexandria as a sign of goodwill."
+    ],
+    "facts": [
+     [
+      "Relics arrived",
+      "828/829"
+     ],
+     [
+      "Cathedral since",
+      "1807"
+     ]
+    ],
+    "photo": [
+     "Facade of St. Mark's Basilica-Venice.jpg",
+     "Yair Haklai",
+     "CC BY-SA 4.0",
+     "The western façade of St. Mark’s"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "How the Evangelist’s body came to Venice, and how the doges’ chapel grew into a church of gold."
+    }
+   },
+   {
+    "id": "history",
+    "kicker": "829 to today",
+    "title": "Three Churches",
+    "paras": [
+     "The first church, modelled like the later ones on the Church of the Holy Apostles in Constantinople, was damaged by fire in 976 during a revolt against Doge Pietro IV Candiano, and repaired. The present church, the third, was begun probably in 1063 under Doge Domenico Contarini, with brick domes in place of wooden ones. It was dedicated on 8 October 1094, when St. Mark’s relics were placed in the new crypt.",
+     "Built of plain brick, it was later clothed in marble, precious stones and columns, many of them taken from Constantinople after the Fourth Crusade of 1204. In the thirteenth century the low domes were capped with tall lead-covered shells and lanterns, which give the church its outline today. Its mosaics span some eight hundred years of styles."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "Probably 1063"
+     ],
+     [
+      "Dedicated",
+      "8 October 1094"
+     ]
+    ]
+   },
+   {
+    "id": "facade",
+    "kicker": "Piazza San Marco",
+    "title": "The Western Façade",
+    "paras": [
+     "Five deep portals open in the lower part of the façade, framed by two tiers of precious columns, mostly spoils from the Fourth Crusade. The mosaics in the side lunettes tell the translation of St. Mark’s body: from right to left, its removal from Egypt, its arrival in Venice, its veneration by the doge, and its laying in the church. Only the last, on the far left, survives from the thirteenth century.",
+     "Above, a Gothic crown of the late fourteenth and early fifteenth centuries carries statues of St. Mark, the Evangelists, and the Virgin and the Angel Gabriel, recalling the legend that Venice was founded on the feast of the Annunciation, 25 March 421. In the central arch the winged lion holds a book with the words Pax tibi Marce evangelista meus, “Peace to you, Mark, my Evangelist.” The four ancient bronze horses taken from Constantinople were set high over the entrance."
+    ],
+    "facts": [
+     [
+      "Portals",
+      "Five"
+     ],
+     [
+      "Oldest mosaic",
+      "13th century, far left"
+     ]
+    ],
+    "photo": [
+     "(Venice) St. Mark's Basilica, lunette - The body of St. Mark is received in Venice, ca. 1660 by Pietro Vecchia.jpg",
+     "Archaeodontosaurus",
+     "CC BY-SA 4.0",
+     "The body of St. Mark is received in Venice, façade mosaic of about 1660"
+    ],
+    "where": "In St. Mark’s Square, facing the basilica.",
+    "see": "A broad front of five arched doorways, gold mosaics and marble columns, with domes behind.",
+    "look": [
+     "The thirteenth-century mosaic over the far left door.",
+     "The lion with Pax tibi Marce.",
+     "The horses over the central arch."
+    ],
+    "plan": [
+     45.434548,
+     12.339237
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the square through the narthex into the golden church, past the domes to St. Mark’s altar."
+    }
+   },
+   {
+    "id": "narthex",
+    "kicker": "Narthex",
+    "title": "The Narthex and Genesis",
+    "paras": [
+     "You enter through the narthex, the porch that wraps around the west end. Its domes and vaults, planned in the thirteenth century, tell the stories of Genesis and Exodus: the Creation, the Tower of Babel, and the lives of Noah, Abraham, Joseph and Moses. On either side of the entrance to the church are the sacrifice of Abel and the hospitality of Abraham, chosen because they point to Christ’s death and the Eucharist. The scenes follow closely the Cotton Genesis, a Greek illustrated manuscript of the fourth or fifth century."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "13th century"
+     ],
+     [
+      "Model",
+      "Cotton Genesis"
+     ]
+    ],
+    "where": "In the porch inside the main doors.",
+    "see": "A low arched porch with small gold domes full of Bible stories.",
+    "look": [
+     "The Creation scenes in the first dome.",
+     "Abraham’s hospitality beside the church door."
+    ],
+    "plan": [
+     45.434552,
+     12.339363
+    ]
+   },
+   {
+    "id": "pentecost",
+    "kicker": "Nave",
+    "title": "The Dome of Pentecost",
+    "paras": [
+     "Inside, the church is a Greek cross with five domes, the nave stretched to make room for state processions. Over the western arm is the Dome of Pentecost: at its centre an empty throne with a book and a dove, and silver rays falling on the twelve Apostles seated around the rim, each with a flame on his head. The walls below tell the Apostles’ missions and martyrdoms. On the western vault are the Apocalypse and the Last Judgement."
+    ],
+    "facts": [
+     [
+      "Domes",
+      "Five"
+     ],
+     [
+      "Western dome",
+      "Pentecost"
+     ]
+    ],
+    "where": "In the nave, just inside the church.",
+    "see": "A dim church glowing with gold, under the first great dome.",
+    "look": [
+     "The flames on the Apostles’ heads.",
+     "The empty throne at the top of the dome."
+    ],
+    "pray": {
+     "note": "Under the Dome of Pentecost.",
+     "title": "Acts 2:3 (Douay-Rheims)",
+     "lines": [
+      "And there appeared to them parted tongues as it were of fire, and it sat upon every one of them."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Acts",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Acts"
+     ]
+    },
+    "plan": [
+     45.434557,
+     12.339531
+    ]
+   },
+   {
+    "id": "ascension",
+    "kicker": "Crossing",
+    "title": "The Dome of the Ascension",
+    "paras": [
+     "The central dome, from the late twelfth century, shows Christ rising, carried by four angels, above the Virgin, two angels and the twelve Apostles, with the Four Evangelists in the corners. Around it, the vaults tell the life of Christ: his infancy, Baptism and Transfiguration towards the altar, his Passion and Resurrection towards the door. The transepts carry his miracles and the life of the Virgin."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "Late 12th century"
+     ]
+    ],
+    "where": "At the crossing, under the central dome.",
+    "see": "The largest dome, with Christ in a circle at its height.",
+    "look": [
+     "Christ ascending in the centre.",
+     "The Evangelists writing in the four corners."
+    ],
+    "plan": [
+     45.434564,
+     12.339804
+    ]
+   },
+   {
+    "id": "nicopeia",
+    "kicker": "North transept",
+    "title": "The Madonna Nicopeia",
+    "paras": [
+     "On the altar of the north transept is the Madonna Nicopeia, “Bringer of Victory”, a Byzantine icon of the late eleventh or early twelfth century, most likely taken from Constantinople after 1204. In the fourteenth century it was framed with enamels and may have been carried in procession against the Black Death; by the sixteenth century it was honoured as the protector of Venice, and it was set on this altar in 1617."
+    ],
+    "facts": [
+     [
+      "Icon",
+      "Late 11th or early 12th century"
+     ],
+     [
+      "On this altar",
+      "1617"
+     ]
+    ],
+    "photo": [
+     "Nicopeia.jpg",
+     "Unknown author",
+     "Public domain",
+     "The Madonna Nicopeia"
+    ],
+    "where": "At the altar of the left (north) transept.",
+    "see": "A small dark icon of Mary and the Child in a jewelled frame.",
+    "look": [
+     "The enamels around the icon."
+    ],
+    "pray": {
+     "note": "Before the Madonna Nicopeia.",
+     "title": "Luke 1:28 (Douay-Rheims)",
+     "lines": [
+      "Hail, full of grace, the Lord is with thee: blessed art thou among women."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    },
+    "plan": [
+     45.434762,
+     12.339814
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "Presbytery",
+    "title": "St. Mark’s Altar and the Pala d’Oro",
+    "paras": [
+     "Against the piers on either side of the chancel stand the altars of St. Paul and St. James; the pier behind the altar of St. James is where St. Mark’s relics are said to have been found again in 1094. The chancel is closed by a Gothic screen of 1394 with a bronze and silver crucifix, the Virgin, St. Mark and the Twelve Apostles. Beyond it is the high altar, where St. Mark’s relics have rested since 1835. Its canopy stands on four carved columns with scenes of Christ and the Virgin, of disputed date. Behind the altar is the Pala d’Oro, the golden altarpiece of Byzantine enamels on gilded silver, ordered from Constantinople in 1102 and installed in 1105. In the apse, Christ the Pantocrator looks down above Sts. Nicholas, Peter, Mark and Hermagoras.",
+     "Over the altar the Dome of Emmanuel shows a young Christ among the stars, with the Virgin and the prophets beneath."
+    ],
+    "facts": [
+     [
+      "Relics here since",
+      "1835"
+     ],
+     [
+      "Pala d’Oro",
+      "1102–1105"
+     ],
+     [
+      "Screen",
+      "1394"
+     ]
+    ],
+    "photo": [
+     "Venezia Basilica di San Marco Innen Pala d'Oro 2.jpg",
+     "Zairon",
+     "CC BY-SA 4.0",
+     "The Pala d’Oro"
+    ],
+    "where": "Behind the screen, at the high altar.",
+    "see": "A raised altar under a carved canopy, with a wall of gold and enamel behind it.",
+    "look": [
+     "The tiny enamel saints of the Pala d’Oro.",
+     "The carved columns of the canopy.",
+     "Christ Pantocrator in the apse."
+    ],
+    "pray": {
+     "note": "At the tomb of the Evangelist.",
+     "title": "Mark 16:15 (Douay-Rheims)",
+     "lines": [
+      "Go ye into the whole world, and preach the gospel to every creature."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Mark",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Mark"
+     ]
+    },
+    "plan": [
+     45.434574,
+     12.34014
+    ]
+   },
+   {
+    "id": "baptistery",
+    "kicker": "Baptistery",
+    "title": "The Baptistery",
+    "paras": [
+     "The baptistery was probably adapted under Doge Giovanni Soranzo (1312–1328), and decorated by Doge Andrea Dandolo, both buried here. Its mosaics tell the life of John the Baptist; above Sansovino’s bronze font, the Apostles baptize the peoples of the world. The altar is a block of granite said to be the rock from which Christ preached at Tyre."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "14th century"
+     ],
+     [
+      "Font",
+      "Sansovino"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "The baptistery and the treasures beyond the main route."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "St. Mark’s stands at the east end of St. Mark’s Square. The feast of St. Mark is 25 April. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "25 April"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "plan": {
+   "note": "Positions are approximate."
+  },
+  "refs": [
+   [
+    "Wikipedia (English): St Mark’s Basilica",
+    "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica"
+   ],
+   [
+    "Wikipedia (English): Mark the Evangelist",
+    "https://en.wikipedia.org/wiki/Mark_the_Evangelist"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ],
+   [
+    "OpenStreetMap contributors (site plan positions)",
+    "https://www.openstreetmap.org/way/138800932"
+   ],
+   [
+    "Esri World Imagery (site plan)",
+    "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
  "monica": {
   "id": "monica",
   "title": "Sant’Agostino",
@@ -7937,6 +9240,150 @@ export const inDepth = {
    [
     "Esri World Imagery (site plan)",
     "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+   ]
+  ]
+ },
+ "padua-duomo": {
+  "id": "padua-duomo",
+  "title": "Padua Cathedral",
+  "intro": "A short pilgrim’s visit to Padua’s cathedral and its baptistery, painted by Giusto de’ Menabuoi with one of the great fresco cycles of the fourteenth century.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Cathedral of Padua",
+    "paras": [
+     "Padua’s cathedral, dedicated to the Assumption of the Virgin, stands on Piazza Duomo beside the bishop’s palace. The present church is the third on the site. The first, built after the Edict of Milan of 313, was destroyed by the earthquake of 3 January 1117; a Romanesque cathedral by the architect Macillo replaced it and was consecrated on 24 April 1180.",
+     "The present church was begun in 1522 with a new presbytery. Its design has long been linked with Michelangelo: the canons approved his model for the presbytery on 2 January 1551, though the English account says the work was really carried out by Andrea della Valle and Agostino Righetto. Building went on for two centuries, and the cathedral was consecrated on 25 August 1754; the façade was never finished."
+    ],
+    "facts": [
+     [
+      "First cathedral",
+      "After 313"
+     ],
+     [
+      "Present church",
+      "1522–1754"
+     ],
+     [
+      "Consecrated",
+      "25 August 1754"
+     ]
+    ],
+    "photo": [
+     "Duomo (Padua) - Facade.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The unfinished façade of the cathedral and the baptistery"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Padua’s mother church and the baptistery beside it."
+    }
+   },
+   {
+    "id": "cathedral",
+    "kicker": "Interior",
+    "title": "The Cathedral and Its Saints",
+    "paras": [
+     "The church is a Latin cross with an octagonal dome, begun in 1756. It keeps the bodies of three saints of Padua: St. Daniel, St. Leoninus and St. Gregorio Barbarigo. On the bell tower a Roman inscription names the Fabian clan, recalling Padua’s ancient history."
+    ],
+    "facts": [
+     [
+      "Dome",
+      "Begun 1756"
+     ],
+     [
+      "Relics",
+      "Sts. Daniel, Leoninus, Gregorio Barbarigo"
+     ]
+    ],
+    "photo": [
+     "(Padova) Duomo - L'altare di San Lorenzo Giustiniani.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "A side altar in Padua Cathedral"
+    ],
+    "where": "Inside the cathedral.",
+    "see": "A large classical church under an eight-sided dome.",
+    "look": [
+     "The altars of the saints of Padua."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the cathedral, then into the baptistery and its painted Paradise."
+    }
+   },
+   {
+    "id": "baptistery",
+    "kicker": "Baptistery",
+    "title": "The Baptistery of Giusto de’ Menabuoi",
+    "paras": [
+     "Beside the cathedral stands the baptistery of St. John the Baptist, consecrated in 1281. In the 1370s it was made the mausoleum of Francesco il Vecchio da Carrara, lord of Padua, and his wife Fina Buzzaccarini, who had it painted by Giusto de’ Menabuoi in 1375–1376. In the dome, Christ Pantocrator and the Mother of God are ringed by wheel upon wheel of angels and saints with golden haloes; the walls tell the lives of John the Baptist, Mary and Jesus, with the Apocalypse around the altar. The frescoes also show the Romanesque cathedral that once stood here. The baptistery is part of the UNESCO World Heritage site of Padua’s fourteenth-century fresco cycles."
+    ],
+    "facts": [
+     [
+      "Consecrated",
+      "1281"
+     ],
+     [
+      "Frescoes",
+      "Giusto de’ Menabuoi, 1375–1376"
+     ],
+     [
+      "UNESCO",
+      "2021"
+     ]
+    ],
+    "photo": [
+     "Battistero di Padova, interno, doppia cupola-edit.jpg",
+     "Edgar Jiménez, edited by MenkinAlRire",
+     "CC BY-SA 2.0",
+     "The domes of the baptistery painted by Giusto de’ Menabuoi"
+    ],
+    "where": "In the baptistery beside the cathedral.",
+    "see": "A building beside the cathedral whose dome is painted as a whirl of saints around Christ.",
+    "look": [
+     "The rings of saints in the dome.",
+     "The old cathedral in the background of the frescoes."
+    ],
+    "pray": {
+     "note": "Under the painted Paradise.",
+     "title": "Matthew 5:8 (Douay-Rheims)",
+     "lines": [
+      "Blessed are the clean of heart: for they shall see God."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral and baptistery are on Piazza Duomo in central Padua. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Padua Cathedral",
+    "https://en.wikipedia.org/wiki/Padua_Cathedral"
+   ],
+   [
+    "Wikipedia (English): Padua Baptistery",
+    "https://en.wikipedia.org/wiki/Padua_Baptistery"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
    ]
   ]
  },
@@ -10166,6 +11613,195 @@ export const inDepth = {
    ]
   ]
  },
+ "salute": {
+  "id": "salute",
+  "title": "Santa Maria della Salute",
+  "intro": "A pilgrim’s visit to the domed church Venice vowed to Our Lady of Health during the plague of 1630, from the steps on the Grand Canal to the icon on the high altar.",
+  "chapters": [
+   {
+    "id": "vow",
+    "kicker": "Why here",
+    "title": "A Vow in Time of Plague",
+    "paras": [
+     "From the summer of 1630 to 1631 the plague killed nearly a third of Venice: 46,000 people in the city and some 94,000 across the lagoon. Displays of the Blessed Sacrament, prayers and processions had not stopped it. On 22 October 1630 the Senate vowed to build a church not to a plague saint but to the Virgin Mary, Our Lady of Health, the Salute, protector of the Republic, and to visit it every year.",
+     "Of eleven designs, the Senate chose that of the 26-year-old Baldassare Longhena, who wrote that he had made “a church in the form of a rotunda”, shaped like a crown for the Virgin. Work began in 1631, and the church was finished in 1681, the year before Longhena died. It stands at the Punta della Dogana, where the Grand Canal meets the basin of St. Mark’s."
+    ],
+    "facts": [
+     [
+      "Vowed",
+      "22 October 1630"
+     ],
+     [
+      "Built",
+      "1631–1681"
+     ],
+     [
+      "Architect",
+      "Baldassare Longhena"
+     ]
+    ],
+    "photo": [
+     "Santa Maria della Salute from Hotel Monaco.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "Santa Maria della Salute across the Grand Canal"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church Venice vowed to Our Lady after the great plague of 1630."
+    }
+   },
+   {
+    "id": "exterior",
+    "kicker": "Outside",
+    "title": "The Crown on the Water",
+    "paras": [
+     "The Salute is a great octagon with two domes and a pair of bell towers behind, built of Istrian stone and marmorino on a platform said to rest on a million wooden piles. At the top of the front stands the Virgin Mary, and the façade carries statues of St. George, St. Theodore, the Evangelists, the Prophets, and Judith with the head of Holofernes. Its dome soon became an emblem of Venice, painted by Canaletto, Guardi, Turner and Sargent."
+    ],
+    "facts": [
+     [
+      "Plan",
+      "Octagon"
+     ],
+     [
+      "Piles",
+      "About 1,000,000"
+     ]
+    ],
+    "photo": [
+     "Basilica Santa Maria della Salute Dorsoduro Venezia.jpg",
+     "Wolfgang Moroder",
+     "CC BY 3.0",
+     "The Salute at the Punta della Dogana"
+    ],
+    "where": "In front of the basilica, by the Grand Canal.",
+    "see": "A great domed octagon at the water’s edge, with two bell towers behind.",
+    "look": [
+     "The Virgin at the top of the façade.",
+     "The Evangelists on the front."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the octagon, to the icon on the high altar and Titian’s paintings in the sacristy."
+    }
+   },
+   {
+    "id": "interior",
+    "kicker": "Octagon",
+    "title": "The Octagon",
+    "paras": [
+     "Inside, eight chapels radiate around a central space ringed by a balustrade with statues of saints, a design that recalls Byzantine churches such as San Vitale. The building is full of Marian symbols: the great dome is her crown, and the eight sides recall the eight points of her star. The three altars to the right of the entrance carry Luca Giordano’s Presentation, Assumption and Nativity of the Virgin; the third altar on the left has Titian’s Pentecost."
+    ],
+    "facts": [
+     [
+      "Chapels",
+      "Eight"
+     ],
+     [
+      "Paintings",
+      "Luca Giordano, Titian"
+     ]
+    ],
+    "where": "In the round central space under the dome.",
+    "see": "An octagon with chapels all around and the altar ahead.",
+    "look": [
+     "Luca Giordano’s three Marian altarpieces, on the right.",
+     "Titian’s Pentecost, third altar on the left."
+    ]
+   },
+   {
+    "id": "altar",
+    "kicker": "High altar",
+    "title": "The Madonna of Health",
+    "paras": [
+     "The Baroque high altar, designed by Longhena himself, frames a Byzantine icon of the Madonna and Child of the twelfth or thirteenth century, the Panagia Mesopantitissa, “Madonna the Mediator”. It came from Candia in Crete after the city fell to the Ottomans; the English account gives 1669 and 1670 for its arrival, brought by Francesco Morosini. Around it Josse de Corte’s marble group of 1670 shows the Queen of Heaven driving out the Plague."
+    ],
+    "facts": [
+     [
+      "Icon",
+      "12th or 13th century"
+     ],
+     [
+      "Statues",
+      "Josse de Corte, 1670"
+     ]
+    ],
+    "photo": [
+     "Santa Maria della Salute (Venice) - Main altar.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The high altar by Longhena, with the icon and de Corte’s statues"
+    ],
+    "where": "At the high altar, beyond the octagon.",
+    "see": "A theatrical marble group around an icon of Mary and the Child.",
+    "look": [
+     "The Plague fleeing from the Virgin.",
+     "The Byzantine icon at the centre."
+    ],
+    "pray": {
+     "note": "Before the Madonna della Salute.",
+     "title": "Luke 1:48 (Douay-Rheims)",
+     "lines": [
+      "Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "sacristy",
+    "kicker": "Sacristy",
+    "title": "Titian in the Great Sacristy",
+    "paras": [
+     "The great sacristy holds the most works by Titian: the altarpiece of St. Mark enthroned with Sts. Cosmas, Damian, Sebastian and Roch, the plague saints; the ceiling paintings of David and Goliath, Abraham and Isaac, and Cain and Abel; and tondi of the Doctors of the Church and the Evangelists. Here too is Tintoretto’s Marriage at Cana of 1561, with his self-portrait."
+    ],
+    "facts": [
+     [
+      "Titian",
+      "Altarpiece and ceiling"
+     ],
+     [
+      "Tintoretto",
+      "Marriage at Cana, 1561"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "Titian and Tintoretto in the sacristy."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The Salute is in Dorsoduro, at the tip of the Punta della Dogana. On 21 November, the Festa della Madonna della Salute, Venetians cross the Grand Canal on a bridge of boats to give thanks for the end of the plague, still one of the great days of the city. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Festa della Salute",
+      "21 November"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santa Maria della Salute",
+    "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "san-clemente": {
   "id": "san-clemente",
   "title": "San Clemente",
@@ -10716,6 +12352,357 @@ export const inDepth = {
    [
     "Wikipedia (English): San Damiano cross",
     "https://en.wikipedia.org/wiki/San_Damiano_cross"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "san-giorgio-maggiore": {
+  "id": "san-giorgio-maggiore",
+  "title": "San Giorgio Maggiore",
+  "intro": "A short pilgrim’s visit to Palladio’s white church on the Benedictine island across from St. Mark’s, with Tintoretto’s Last Supper at the altar.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Benedictines’ Island",
+    "paras": [
+     "The island of San Giorgio Maggiore lies across the water from St. Mark’s. It had a church of St. George early on (the sources give about 790, or by 829), and in 982 Doge Tribuno Memmo gave the whole island to the Benedictine monk Giovanni Morosini, who drained its marshes, founded the monastery and became its first abbot. After the capture of Constantinople in 1204, relics of St. Lucy were brought to this monastery. An earthquake destroyed the buildings in 1223, and they were rebuilt.",
+     "Andrea Palladio came to Venice in 1560 while the monks’ refectory was being rebuilt. In 1565 he was asked for a model of a new church; it was approved in 1566 and the first stone laid that year. The body of the church stood by 1575, the choir was built in 1580–1589, and the façade, begun in 1599 to Palladio’s model, was finished in 1610, thirty years after his death."
+    ],
+    "facts": [
+     [
+      "Monastery",
+      "982"
+     ],
+     [
+      "Church",
+      "1566–1610"
+     ],
+     [
+      "Architect",
+      "Andrea Palladio"
+     ]
+    ],
+    "photo": [
+     "Basilica di San Giorgio facciata a Venezia.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "San Giorgio Maggiore across the water"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Benedictine island across from St. Mark’s, and Palladio’s church of light."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "Palladio’s White Front",
+    "paras": [
+     "The brilliant white façade solves an old problem: how to fit a classical temple front to a church with a high nave and low aisles. Palladio set two fronts one over the other: a wide, low pediment across the whole width, and a tall, narrow one over the nave carried on giant columns. Beside the central door stand St. George and St. Stephen, to whom the church is also dedicated."
+    ],
+    "facts": [
+     [
+      "Façade",
+      "1599–1610"
+     ]
+    ],
+    "photo": [
+     "Basilica di San Giorgio Maggiore a Venezia Facciata d ingresso.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "The façade of San Giorgio Maggiore"
+    ],
+    "where": "On the quay in front of the church.",
+    "see": "A gleaming white classical front facing St. Mark’s across the water.",
+    "look": [
+     "The two pediments, one inside the other.",
+     "St. George and St. Stephen beside the door."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the white façade into the bright nave, to Tintoretto’s paintings of the Eucharist at the altar."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Interior",
+    "title": "The Bright Nave",
+    "paras": [
+     "Inside, the church is very bright, with massive columns and pilasters against plain white walls, combining a long nave with a cross plan and transepts. The Benedictines kept control of the chapels instead of selling them to families. On the first altar on the right is Jacopo Bassano’s Adoration of the Shepherds; in the south transept, Jacopo and Domenico Tintoretto’s Coronation of the Virgin with Saints; the chapel right of the high altar has Sebastiano Ricci’s Virgin and Child with Saints (1708)."
+    ],
+    "facts": [
+     [
+      "Ricci altarpiece",
+      "1708"
+     ]
+    ],
+    "where": "In the nave and transepts.",
+    "see": "A white, light-filled classical church.",
+    "look": [
+     "Bassano’s Adoration of the Shepherds.",
+     "Ricci’s altarpiece right of the sanctuary."
+    ]
+   },
+   {
+    "id": "tintoretto",
+    "kicker": "Presbytery",
+    "title": "Tintoretto’s Last Supper",
+    "paras": [
+     "On either side of the presbytery hang two great canvases by Tintoretto about the Eucharist, placed to be seen from the altar rail: The Last Supper, and The Jews in the Desert gathering the manna, God’s gift that foreshadows the Eucharist. In the Chapel of the Dead is his Entombment of Christ."
+    ],
+    "facts": [
+     [
+      "Paintings",
+      "Tintoretto"
+     ]
+    ],
+    "photo": [
+     "Tintoretto, Jacopo - Ultima cena - San Giorgio Maggiore.jpg",
+     "Jacopo Tintoretto",
+     "Public domain",
+     "Tintoretto’s Last Supper"
+    ],
+    "where": "At the altar rail, looking to either side.",
+    "see": "Two huge canvases facing each other across the sanctuary.",
+    "look": [
+     "The table of the Last Supper.",
+     "The manna falling in the desert."
+    ],
+    "pray": {
+     "note": "Before the Last Supper and the manna.",
+     "title": "John 6:32 (Douay-Rheims)",
+     "lines": [
+      "Amen, amen I say to you; Moses gave you not bread from heaven, but my Father giveth you the true bread from heaven."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), John",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/John"
+     ]
+    }
+   },
+   {
+    "id": "tower",
+    "kicker": "Campanile",
+    "title": "The Bell Tower",
+    "paras": [
+     "The first bell tower, of 1467, fell in 1774 and was rebuilt in neoclassical style by 1791. Today a lift goes to the top, with a wide view across Venice. The monastery is now the home of the Cini Foundation, known for its library."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "By 1791"
+     ]
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "The bell tower’s view, and the old monastery."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Giorgio Maggiore is on its own island, reached by boat from St. Mark’s. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Church of San Giorgio Maggiore",
+    "https://en.wikipedia.org/wiki/Church_of_San_Giorgio_Maggiore"
+   ],
+   [
+    "Wikipedia (English): San Giorgio Maggiore (island)",
+    "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore"
+   ],
+   [
+    "Wikipedia (English): Lucy of Syracuse",
+    "https://en.wikipedia.org/wiki/Lucy_of_Syracuse"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "san-rocco-venice": {
+  "id": "san-rocco-venice",
+  "title": "San Rocco",
+  "intro": "A short pilgrim’s visit to the church that keeps the relics of St. Roch, protector against plague, and the confraternity next door that Tintoretto filled with paintings.",
+  "chapters": [
+   {
+    "id": "roch",
+    "kicker": "Why here",
+    "title": "St. Roch, Helper in Time of Plague",
+    "paras": [
+     "The life of St. Roch is uncertain and full of legend. Tradition dates it to about 1295–1327; the English account gives about 1348 to 1376 or 1379. According to the Golden Legend he was born at Montpellier, the son of the city’s governor. Coming into Italy during an outbreak of plague, he nursed the sick in the hospitals of Acquapendente, Cesena, Rimini, Novara and Rome. Living in a hut in the woods, the story goes, he was saved when a nobleman’s dog brought him bread and licked his wounds. On his way home he was arrested at Voghera as a spy and died in prison without revealing his name.",
+     "He was invoked above all against the plague. His body, said to have been brought secretly to Venice, was solemnly received here in 1485; one source says from Voghera, tradition says from Montpellier. In 1576 he was declared a patron saint of the city, and every year on his feast, 16 August, the doge came here on pilgrimage."
+    ],
+    "facts": [
+     [
+      "Relics received",
+      "1485"
+     ],
+     [
+      "Patron of Venice",
+      "1576"
+     ],
+     [
+      "Feast",
+      "16 August"
+     ]
+    ],
+    "photo": [
+     "San Rocco Venezia (Facciata).jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The façade of San Rocco"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The pilgrim who nursed the plague-stricken, and the church and confraternity Venice built for him."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Campo San Rocco",
+    "title": "The Church Front",
+    "paras": [
+     "The church was built in 1489–1508 by Bartolomeo Bon the Younger, one of the plague churches of Venice, and much altered in 1725. Its façade (1765–1771, designed by Bernardino Maccarucci) is a gallery of Venetian sculpture: St. Roch by Giuseppe Bernardi on the top, a relief of St. Roch healing the plague-stricken by Giovanni Morlaiter, and statues of Venetian saints including Lorenzo Giustiniani, Gregorio Barbarigo, Gerardo Sagredo and Pietro Orseolo. Over the door is a bronze copy of the Glory of St. Roch; the marble original is inside."
+    ],
+    "facts": [
+     [
+      "Church",
+      "1489–1508"
+     ],
+     [
+      "Façade",
+      "1765–1771"
+     ]
+    ],
+    "where": "On Campo San Rocco, beside the Scuola Grande.",
+    "see": "A classical front full of statues, with St. Roch at the top.",
+    "look": [
+     "The relief of Roch healing the sick.",
+     "The Venetian saints in the niches."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the church to the tomb of St. Roch, then next door to Tintoretto’s great halls."
+    }
+   },
+   {
+    "id": "church",
+    "kicker": "Interior",
+    "title": "Tintoretto’s St. Roch",
+    "paras": [
+     "Inside, the chancel is hung with Tintoretto’s scenes of the saint: St. Roch healing the plague victims, comforted by an angel, in solitude, and healing the animals. On the walls of the nave are his Pool of Bethesda and St. Roch taken to prison, and Pordenone’s St. Christopher and St. Martin on horseback. The church keeps the relics of the saint, and a statue of St. Roch by Bartolomeo Bon."
+    ],
+    "facts": [
+     [
+      "Paintings",
+      "Tintoretto, Pordenone"
+     ]
+    ],
+    "photo": [
+     "San Rocco Venezia (Interno) - “Tomba con pala d’altare” di San Rocco.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The altar and tomb of St. Roch"
+    ],
+    "where": "At the high altar and in the chancel.",
+    "see": "Large canvases of the saint’s life around the altar.",
+    "look": [
+     "Tintoretto’s St. Roch healing the plague victims.",
+     "The Pool of Bethesda."
+    ],
+    "pray": {
+     "note": "At the tomb of St. Roch, who served the sick.",
+     "title": "Matthew 25:36 (Douay-Rheims)",
+     "lines": [
+      "Naked, and you covered me: sick, and you visited me: I was in prison, and you came to me."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "scuola",
+    "kicker": "Scuola Grande",
+    "title": "The Scuola Grande di San Rocco",
+    "paras": [
+     "Next door is the Scuola Grande, home of a confraternity of wealthy citizens founded in 1478 to help in times of plague. Its building went up between 1515 and 1560 under a series of architects. From 1564 to 1587 Tintoretto, with his son Domenico and assistants, covered its halls with paintings, among the finest of his life.",
+     "On the ground floor the paintings honour the Virgin. In the great Upper Hall the ceiling tells the Old Testament and the walls the New, from the Fall to the Redemption. In the Sala dell’Albergo hangs his vast Crucifixion."
+    ],
+    "facts": [
+     [
+      "Confraternity",
+      "1478"
+     ],
+     [
+      "Tintoretto",
+      "1564–1587"
+     ]
+    ],
+    "photo": [
+     "Scuola Grande di San Rocco (Venice) - Il Salone Maggiore.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The Upper Hall of the Scuola Grande di San Rocco"
+    ],
+    "where": "In the building beside the church, upstairs.",
+    "see": "Great halls with every wall and ceiling filled with Tintoretto’s canvases.",
+    "look": [
+     "The Crucifixion in the Sala dell’Albergo.",
+     "The Last Supper in the Upper Hall."
+    ],
+    "part": {
+     "title": "Going Deeper",
+     "intro": "Tintoretto’s cycle in the confraternity next door."
+    }
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Rocco is in the sestiere of San Polo, beside the Frari. The feast of St. Roch is 16 August. Check opening hours before you go."
+    ],
+    "facts": [
+     [
+      "Feast",
+      "16 August"
+     ]
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Rocco, Venice",
+    "https://en.wikipedia.org/wiki/San_Rocco,_Venice"
+   ],
+   [
+    "Wikipedia (English): Scuola Grande di San Rocco",
+    "https://en.wikipedia.org/wiki/Scuola_Grande_di_San_Rocco"
+   ],
+   [
+    "Wikipedia (English): Saint Roch",
+    "https://en.wikipedia.org/wiki/Saint_Roch"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
@@ -14227,6 +16214,153 @@ export const inDepth = {
    ]
   ]
  },
+ "torcello": {
+  "id": "torcello",
+  "title": "Torcello Cathedral",
+  "intro": "A short pilgrim’s visit to Santa Maria Assunta on Torcello, founded in 639, with the oldest mosaics in the Venetian lagoon.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Oldest Church in the Lagoon",
+    "paras": [
+     "Santa Maria Assunta on the island of Torcello is among the oldest churches in the Veneto and the former cathedral of the diocese of Torcello. An ancient inscription records its founding in 639 by Isaac, exarch of Ravenna, when Torcello still rivalled young Venice. It was rebuilt in 864 under Bishop Adeodatus II, who added the side apses, the tiered bench for the clergy in the main apse and the crypt beneath it, and again in 1008 under Bishop Orso Orseolo, son of Doge Pietro Orseolo II, who raised the nave and built the arcades.",
+     "Of the first church only the central apse wall and part of the seventh-century baptistery survive."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "639"
+     ],
+     [
+      "Rebuilt",
+      "864 and 1008"
+     ]
+    ],
+    "photo": [
+     "Basilica di Santa Maria Assunta, Torcello.jpg",
+     "Till Niermann",
+     "CC BY 3.0",
+     "Santa Maria Assunta, Torcello"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The church of the lagoon’s first great town, and its mosaics."
+    }
+   },
+   {
+    "id": "outside",
+    "kicker": "Outside",
+    "title": "The Narthex and Santa Fosca",
+    "paras": [
+     "In front of the church is a narthex of the eleventh century, enlarged later, where traces of the old baptistery remain. The façade has twelve half-columns joined by arches, and a marble portal of about the year 1000. Beside it stands the martyrium of Santa Fosca, and the bell tower is of the eleventh century."
+    ],
+    "facts": [
+     [
+      "Bell tower",
+      "11th century"
+     ],
+     [
+      "Portal",
+      "c. 1000"
+     ]
+    ],
+    "where": "In front of the cathedral.",
+    "see": "A church with a porch in front, a tall bell tower, and Santa Fosca beside it.",
+    "look": [
+     "The marble doorway.",
+     "The bell tower."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Inside to the Last Judgement on the entrance wall and the golden Virgin in the apse."
+    }
+   },
+   {
+    "id": "judgement",
+    "kicker": "West wall",
+    "title": "The Last Judgement",
+    "paras": [
+     "Turn round inside the door. The whole west wall is covered with mosaic, made in the twelfth century: at the top the Crucifixion, then a powerful Harrowing of Hell with a great figure of Christ, and below, in four rows, the Last Judgement. They are the earliest surviving mosaics in the area of Venice."
+    ],
+    "facts": [
+     [
+      "Mosaics",
+      "12th century"
+     ]
+    ],
+    "photo": [
+     "Torcello Cathedral - Last Judgement.jpg",
+     "Gleb Simonov",
+     "CC0",
+     "The Last Judgement on the west wall"
+    ],
+    "where": "On the inside of the entrance wall.",
+    "see": "A wall of gold mosaic from floor to roof, with Christ in judgement.",
+    "look": [
+     "Christ breaking the gates of Hell.",
+     "The four rows of the Judgement."
+    ],
+    "pray": {
+     "note": "Before the Last Judgement.",
+     "title": "Matthew 25:31 (Douay-Rheims)",
+     "lines": [
+      "And when the Son of man shall come in his majesty, and all the angels with him, then shall he sit upon the seat of his majesty."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "apse",
+    "kicker": "Apse",
+    "title": "The Virgin in Gold",
+    "paras": [
+     "In the main apse stands the Virgin Hodegetria, holding the Child, alone against a vast gold ground, above a row of standing saints. The saints were made by Byzantine mosaicists in the late eleventh century; the Virgin was remade about a century later after an earthquake. The church also keeps the bishops’ throne of Altino, the tomb of St. Heliodorus, first bishop of Altino, and the skull of St. Cecilia as a relic."
+    ],
+    "facts": [
+     [
+      "Apse mosaic",
+      "11th–12th century"
+     ],
+     [
+      "Relic",
+      "Skull of St. Cecilia"
+     ]
+    ],
+    "where": "At the end of the nave, in the apse.",
+    "see": "A tall Virgin holding the Child on an immense gold background.",
+    "look": [
+     "The Virgin and Child alone in the gold.",
+     "The row of saints below."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Torcello is an island in the northern lagoon, reached by water bus from Venice. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Torcello Cathedral",
+    "https://en.wikipedia.org/wiki/Torcello_Cathedral"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "trastevere": {
   "id": "trastevere",
   "title": "Santa Maria in Trastevere",
@@ -14662,6 +16796,194 @@ export const inDepth = {
    ]
   ]
  },
+ "verona-duomo": {
+  "id": "verona-duomo",
+  "title": "Verona Cathedral",
+  "intro": "A short pilgrim’s visit to Verona’s cathedral, with Nicholaus’s carved porch, Titian’s Assumption and the Romanesque baptistery of San Giovanni in Fonte.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "Santa Maria Matricolare",
+    "paras": [
+     "Verona Cathedral is dedicated to the Blessed Virgin Mary. Its official name is Santa Maria Assunta, but it is also called Santa Maria Matricolare, after the early Christian church that stood here. Two early Christian churches on the site were destroyed by the earthquake of 1117, and the Romanesque cathedral that replaced them was consecrated on 13 September 1187. It has been changed many times since, but its plan has stayed the same.",
+     "The cathedral is the heart of a whole complex: the bishop’s palace, the canons’ cloister, the Chapter Library, the baptistery of San Giovanni in Fonte and the church of Sant’Elena, the last two joined to the cathedral by a portico."
+    ],
+    "facts": [
+     [
+      "Dedication",
+      "Santa Maria Assunta (Matricolare)"
+     ],
+     [
+      "Consecrated",
+      "13 September 1187"
+     ]
+    ],
+    "photo": [
+     "Facade - Duomo - Verona 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "The façade of Verona Cathedral"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Verona’s mother church and the old buildings gathered round it."
+    }
+   },
+   {
+    "id": "portal",
+    "kicker": "Façade",
+    "title": "The Porch of Nicholaus",
+    "paras": [
+     "The two-storey porch is the work of the twelfth-century sculptor Nicholaus, who also signed the doorway of San Zeno. It rests on the backs of two griffins. In the lunette the Virgin holds the Christ Child, between the Annunciation to the Shepherds and the Adoration of the Magi; on the lintel are Faith, Charity and Hope. Ten prophets stand in the doorposts and jambs, and the symbols of the four Evangelists and the Hand of God are set in the vault above. Beside the doorway stand the paladins Roland and Oliver, guardians of the Church."
+    ],
+    "facts": [
+     [
+      "Sculptor",
+      "Nicholaus, 12th century"
+     ]
+    ],
+    "photo": [
+     "Facade detail - Duomo - Verona 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "The porch of the cathedral"
+    ],
+    "where": "At the main door.",
+    "see": "A carved porch standing on two griffins.",
+    "look": [
+     "The Virgin and Child in the lunette.",
+     "The griffins under the columns.",
+     "Roland and Oliver beside the door."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the porch into the cathedral, then through the portico to the baptistery."
+    }
+   },
+   {
+    "id": "nave",
+    "kicker": "Interior",
+    "title": "The Nave and Titian’s Assumption",
+    "paras": [
+     "The interior takes its present look from fifteenth-century renovations: a nave and two aisles divided by tall pillars of red Verona marble carrying Gothic arches. The main chapel at the end is by Michele Sanmicheli.",
+     "In the Cartolari-Nichesola chapel, rebuilt around 1532 by Jacopo Sansovino for the Nichesola family, hangs Titian’s Assumption of the Virgin. It was taken during the French campaign in Italy of 1797 and later returned to Italy."
+    ],
+    "facts": [
+     [
+      "Pillars",
+      "Red Verona marble"
+     ],
+     [
+      "Main chapel",
+      "Michele Sanmicheli"
+     ],
+     [
+      "Assumption",
+      "Titian"
+     ]
+    ],
+    "photo": [
+     "Duomo (Verona) - Cartolari-Nichesola Chapel - L'assunzione del Tiziano.jpg",
+     "Didier Descouens",
+     "Public domain",
+     "Titian’s Assumption of the Virgin"
+    ],
+    "where": "In the Cartolari-Nichesola chapel.",
+    "see": "A tall Gothic nave with Renaissance chapels on each side.",
+    "look": [
+     "Titian’s Assumption in the Nichesola chapel."
+    ],
+    "pray": {
+     "note": "Before Titian’s Assumption.",
+     "title": "Apocalypse 12:1 (Douay-Rheims)",
+     "lines": [
+      "And a great sign appeared in heaven: A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars:"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Revelation",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Revelation"
+     ]
+    }
+   },
+   {
+    "id": "baptistery",
+    "kicker": "Baptistery",
+    "title": "San Giovanni in Fonte",
+    "paras": [
+     "The baptistery of San Giovanni in Fonte goes back to a Lombard-era church of the seventh or eighth century. Damaged by the earthquake of 1117, it was rebuilt in 1123 by Bishop Bernardo in Romanesque form. Unlike most baptisteries it is a true church with three aisles.",
+     "Its great font was carved at the end of the twelfth century, probably by Brioloto de Balneo, the master of San Zeno’s rose window. Its eight sides show the Annunciation, the Visitation, the Nativity, the Annunciation to the Shepherds, the Adoration of the Magi, Herod ordering the massacre, the Massacre of the Innocents, the Flight into Egypt and the Baptism of Christ."
+    ],
+    "facts": [
+     [
+      "Rebuilt",
+      "1123"
+     ],
+     [
+      "Font",
+      "Late 12th century, probably Brioloto"
+     ]
+    ],
+    "photo": [
+     "Verona San Giovanni in Fonte - Taufbecken Taufe im Jordan.jpg",
+     "Wolfgang Sauber",
+     "CC BY-SA 3.0",
+     "The Baptism of Christ on the font"
+    ],
+    "where": "Through the portico beside the cathedral.",
+    "see": "A small Romanesque church with a large eight-sided font.",
+    "look": [
+     "The Baptism of Christ on the font."
+    ]
+   },
+   {
+    "id": "library",
+    "kicker": "Library",
+    "title": "The Chapter Library",
+    "paras": [
+     "The Chapter Library of the cathedral is claimed to be the oldest library in the world still working. A scribe named Ursicinus, reader of the Church of Verona, signed a life of St. Martin of Tours in 517, the date usually taken for its founding. It keeps early Christian writings such as the Leonine Sacramentary, the oldest liturgical book of the Roman Rite."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "Traditionally 517"
+     ]
+    ],
+    "where": "In the cathedral complex.",
+    "see": "One of the buildings of the cathedral complex."
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "The cathedral stands in the heart of Verona’s historic centre. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Verona Cathedral",
+    "https://en.wikipedia.org/wiki/Verona_Cathedral"
+   ],
+   [
+    "Wikipedia (Italiano): Duomo di Verona",
+    "https://it.wikipedia.org/wiki/Duomo_di_Verona"
+   ],
+   [
+    "Wikipedia (Italiano): Battistero di San Giovanni in Fonte (Verona)",
+    "https://it.wikipedia.org/wiki/Battistero_di_San_Giovanni_in_Fonte_(Verona)"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
  "veronica-giuliani": {
   "id": "veronica-giuliani",
   "title": "Monastery of St. Veronica Giuliani",
@@ -14798,6 +17120,620 @@ export const inDepth = {
    [
     "Wikipedia (Italian): Veronica Giuliani",
     "https://it.wikipedia.org/wiki/Veronica_Giuliani"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "zaccaria": {
+  "id": "zaccaria",
+  "title": "San Zaccaria",
+  "intro": "A short pilgrim’s visit to the church that keeps the body of St. Zechariah, father of John the Baptist, with Bellini’s great altarpiece and the old church and crypt beside it.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Church of Zechariah",
+    "paras": [
+     "San Zaccaria is dedicated to Zechariah, the father of John the Baptist. In the early ninth century the Byzantine emperor Leo V the Armenian gave his body to Venice, and Doge Giustiniano Participazio founded a church to keep it, with a convent of Benedictine nuns beside it. Several doges are buried in the crypt.",
+     "The convent was rich and close to the doges: its nuns came mostly from noble families, and the abbess was often the doge’s relative. In 855 Pope Benedict III took refuge here and, in thanks, gave the nuns a famous collection of relics. In 1105 a fire destroyed the convent and, the chronicles say, more than a hundred nuns who had sheltered underground died of the smoke. Every Easter until 1797 the doge and his court came here in procession, a custom said to repay the nuns’ gift of land for St. Mark’s."
+    ],
+    "facts": [
+     [
+      "Founded",
+      "Early 9th century"
+     ],
+     [
+      "Fire",
+      "1105"
+     ],
+     [
+      "Patron",
+      "Zechariah"
+     ]
+    ],
+    "photo": [
+     "Chiesa di San Zaccaria Venezia.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The façade of San Zaccaria by Mauro Codussi"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The doges’ convent church that keeps the body of John the Baptist’s father."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Campo San Zaccaria",
+    "title": "The Façade",
+    "paras": [
+     "The church stands on its own campo, just off the waterfront southeast of St. Mark’s. Work on the “new church” opened on 10 June 1458 under Antonio Gambello, who began it in Gothic style; Mauro Codussi, hired in 1483, finished the upper façade with its arched windows and paired columns in early Renaissance style. The result blends late Gothic and Renaissance, crowned by a great round gable with the statue of St. Zechariah."
+    ],
+    "facts": [
+     [
+      "Begun",
+      "10 June 1458"
+     ],
+     [
+      "Codussi",
+      "From 1483"
+     ]
+    ],
+    "photo": [
+     "San Zaccaria (Bas relief nord).jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "A carved relief on the façade"
+    ],
+    "where": "On Campo San Zaccaria.",
+    "see": "A tall stone front in tiers of windows, topped by a round gable and a statue.",
+    "look": [
+     "The statue of Zechariah at the top.",
+     "The carved prophets on the lower tier."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Into the new church to Bellini’s altarpiece and Zechariah’s tomb, then through to the old church and its chapels."
+    }
+   },
+   {
+    "id": "bellini",
+    "kicker": "Nave",
+    "title": "Bellini’s Altarpiece",
+    "paras": [
+     "Inside, three aisles lead to an apse ringed by an ambulatory with tall Gothic windows, a northern feature found nowhere else in Venice. Nearly every wall is hung with paintings. The greatest is Giovanni Bellini’s Sacra conversazione of 1505, the San Zaccaria Altarpiece: the Virgin and Child enthroned, with saints around them.",
+     "The body of St. Zechariah lies in an urn on an altar of about 1660 by Alessandro Vittoria; the English account places it under the second altar on the right. Vittoria, who also carved the two holy-water stoups at the entrance, is buried in the church, his tomb marked by his self-portrait bust."
+    ],
+    "facts": [
+     [
+      "Bellini",
+      "1505"
+     ],
+     [
+      "Zechariah’s altar",
+      "c. 1660, Alessandro Vittoria"
+     ]
+    ],
+    "photo": [
+     "Pala di San Zaccaria (Venezia).jpg",
+     "Giovanni Bellini",
+     "Public domain",
+     "Giovanni Bellini’s San Zaccaria Altarpiece, 1505"
+    ],
+    "where": "In the church, at Bellini’s altarpiece and Zechariah’s altar.",
+    "see": "A tall painting of the Virgin enthroned among saints, in a church crowded with pictures.",
+    "look": [
+     "The saints gathered around the Virgin in Bellini’s painting.",
+     "The urn of St. Zechariah.",
+     "Vittoria’s self-portrait on his tomb."
+    ],
+    "pray": {
+     "note": "At the tomb of Zechariah, with his own canticle.",
+     "title": "Luke 1:68 (Douay-Rheims)",
+     "lines": [
+      "Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Luke",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Luke"
+     ]
+    }
+   },
+   {
+    "id": "tarasio",
+    "kicker": "Old church",
+    "title": "The Chapel of San Tarasio",
+    "paras": [
+     "To the right of the new church survive parts of the old one, which was not pulled down but left standing beside it. Its main chapel, built and decorated in 1440–1445 and now named after St. Tarasius, stands over the crypt. Its vault was frescoed in 1442–1444 by the Florentine Andrea del Castagno with Francesco da Faenza: God the Father among Zechariah, John the Baptist and the Evangelists, a work that marks the arrival of the Tuscan Renaissance in Venice."
+    ],
+    "facts": [
+     [
+      "Chapel",
+      "1440–1445"
+     ],
+     [
+      "Frescoes",
+      "Andrea del Castagno, 1442–1444"
+     ]
+    ],
+    "photo": [
+     "Crypt of San Zaccaria (Venice).jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The crypt of San Zaccaria"
+    ],
+    "where": "Through the right aisle, in the old church.",
+    "see": "A Gothic chapel with a painted vault, above the old crypt.",
+    "look": [
+     "Castagno’s frescoes in the vault."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Zaccaria is a few minutes’ walk from St. Mark’s Square, just off the waterfront. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): San Zaccaria",
+    "https://en.wikipedia.org/wiki/San_Zaccaria"
+   ],
+   [
+    "Wikipedia (Italian): Chiesa di San Zaccaria",
+    "https://it.wikipedia.org/wiki/Chiesa_di_San_Zaccaria"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "zanipolo": {
+  "id": "zanipolo",
+  "title": "Santi Giovanni e Paolo",
+  "intro": "A pilgrim’s walk through the great Dominican church where Venice held the funerals of its doges, with the relic of St. Catherine of Siena.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Church of the Doges",
+    "paras": [
+     "Santi Giovanni e Paolo, San Zanipolo to Venetians, is the great Dominican church of Venice, in the sestiere of Castello. It is dedicated not to the Apostles John and Paul but to two early Roman martyrs of those names. In 1246 Doge Jacopo Tiepolo gave the Dominicans this marshy land after dreaming of a flock of white doves flying over it. The first church was pulled down in 1333, when the present Gothic church was begun; it was completed and consecrated in 1430.",
+     "Built to hold great crowds, it became the church of state funerals: from the fifteenth century the funerals of all the doges were held here, and twenty-five doges are buried in it."
+    ],
+    "facts": [
+     [
+      "Land given",
+      "1246"
+     ],
+     [
+      "Built",
+      "1333–1430"
+     ],
+     [
+      "Doges buried",
+      "25"
+     ]
+    ],
+    "photo": [
+     "Basilica dei Santi Giovanni e Paolo Venezia facciata.jpg",
+     "Wolfgang Moroder",
+     "CC BY-SA 3.0",
+     "The façade of Santi Giovanni e Paolo"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "The Dominicans’ great brick church, where Venice buried its doges."
+    }
+   },
+   {
+    "id": "campo",
+    "kicker": "Campo",
+    "title": "The Façade and the Colleoni",
+    "paras": [
+     "The huge brick front is pierced by the great west doorway by Bartolomeo Bon. Beside the church stands Andrea del Verrocchio’s bronze equestrian statue of the commander Bartolomeo Colleoni (1483)."
+    ],
+    "facts": [
+     [
+      "Colleoni statue",
+      "Verrocchio, 1483"
+     ]
+    ],
+    "photo": [
+     "Exterior of Santi Giovanni e Paolo (Venice) - Tomb of Jacopo e Lorenzo Tiepolo.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The tomb of Doges Jacopo and Lorenzo Tiepolo on the façade"
+    ],
+    "where": "On Campo Santi Giovanni e Paolo.",
+    "see": "A tall brick Gothic front with a great carved doorway, and a bronze horseman nearby.",
+    "look": [
+     "Bartolomeo Bon’s doorway.",
+     "Verrocchio’s Colleoni."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "Through the vast nave past the doges’ tombs, to the relic of St. Catherine and the chapels."
+    }
+   },
+   {
+    "id": "tombs",
+    "kicker": "Nave",
+    "title": "The Tombs of the Doges",
+    "paras": [
+     "The vast interior is lined with funerary monuments. Pietro Lombardo carved the tombs of Doge Pietro Mocenigo on the west wall and of Doges Pasquale Malipiero and Nicolò Marcello in the north aisle; Tullio Lombardo made the monument of Doge Andrea Vendramin on the north wall of the choir. Among those buried here are Doge Marino Faliero, beheaded in 1355, the painters Gentile and Giovanni Bellini, and Marco Antonio Bragadin, the general flayed alive by the Turks in 1571, whose tomb holds only his skin."
+    ],
+    "facts": [
+     [
+      "Tombs",
+      "Pietro and Tullio Lombardo"
+     ]
+    ],
+    "where": "Along the aisles and around the choir.",
+    "see": "A huge Gothic nave lined with marble tombs.",
+    "look": [
+     "The Mocenigo tomb on the entrance wall.",
+     "The Vendramin monument by the choir."
+    ]
+   },
+   {
+    "id": "catherine",
+    "kicker": "Relics",
+    "title": "The Foot of St. Catherine of Siena",
+    "paras": [
+     "The church’s chief relic is a foot of St. Catherine of Siena, the Dominican saint. In the south aisle is Giovanni Bellini’s altarpiece of the Dominican preacher St. Vincent Ferrer, and in its own chapel the Madonna della Pace, a Byzantine image honoured as miraculous."
+    ],
+    "facts": [
+     [
+      "Chief relic",
+      "Foot of St. Catherine"
+     ],
+     [
+      "Bellini",
+      "St. Vincent Ferrer altarpiece"
+     ]
+    ],
+    "photo": [
+     "Polittico di san vincenzo ferrer 01.jpg",
+     "Giovanni Bellini",
+     "Public domain",
+     "Giovanni Bellini’s St. Vincent Ferrer altarpiece"
+    ],
+    "where": "In the south (right) aisle and its chapels.",
+    "see": "Side altars and chapels with paintings and relics.",
+    "look": [
+     "The St. Vincent Ferrer altarpiece.",
+     "The Madonna della Pace in her chapel."
+    ],
+    "pray": {
+     "note": "Before the relic of Catherine, who carried the Gospel far.",
+     "title": "Romans 10:15 (Douay-Rheims)",
+     "lines": [
+      "How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things!"
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Romans",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Romans"
+     ]
+    }
+   },
+   {
+    "id": "chapels",
+    "kicker": "Chapels",
+    "title": "St. Dominic and the Rosary",
+    "paras": [
+     "The Chapel of St. Dominic has five large bronze reliefs of his miracles by Giuseppe Maria Mazza and Piazzetta’s St. Dominic in Glory on the ceiling. The Chapel of the Rosary, built in 1582 to remember the victory of Lepanto, lost its paintings by Tintoretto, Titian, Bellini and Palma the Younger in a fire in 1867; its ceiling now carries Veronese’s Assumption, Annunciation and Adoration of the Magi. In the south transept are Lorenzo Lotto’s St. Antoninus Giving Alms and a Coronation of the Virgin."
+    ],
+    "facts": [
+     [
+      "Rosary chapel",
+      "1582"
+     ],
+     [
+      "Fire",
+      "1867"
+     ]
+    ],
+    "photo": [
+     "Interior of Santi Giovanni e Paolo (Venice) - Chapel of St. Dominic - Part left.jpg",
+     "Didier Descouens",
+     "CC BY-SA 4.0",
+     "The Chapel of St. Dominic"
+    ],
+    "where": "In the side chapels.",
+    "see": "Two rich chapels, one with bronze reliefs and one with painted ceilings.",
+    "look": [
+     "Piazzetta’s St. Dominic in Glory.",
+     "Lotto’s St. Antoninus giving alms."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "Santi Giovanni e Paolo is in Castello. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Santi Giovanni e Paolo, Venice",
+    "https://en.wikipedia.org/wiki/Santi_Giovanni_e_Paolo,_Venice"
+   ],
+   [
+    "Douay-Rheims Bible (Challoner), Wikisource",
+    "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+   ]
+  ]
+ },
+ "zeno-verona": {
+  "id": "zeno-verona",
+  "title": "The Basilica of St. Zeno",
+  "intro": "A pilgrim’s walk through Verona’s great Romanesque abbey church, from the bronze doors to the tomb of the city’s fisherman bishop.",
+  "chapters": [
+   {
+    "id": "story",
+    "kicker": "Why here",
+    "title": "The Church over St. Zeno’s Tomb",
+    "paras": [
+     "St. Zeno, the eighth bishop of Verona, died between 372 and 380, and a church was built over his tomb. Bishop Ratold and King Pepin of Italy rebuilt it, judging the old church too poor for the city’s patron; it was consecrated on 8 December 806, and on 21 May 807 the saint’s body was moved into the crypt.",
+     "The Magyars, who raided northern Italy between 899 and 933, damaged the church, and in 967 Bishop Ratherius began a new rebuilding. The great Romanesque church that stands today was raised in the late eleventh and twelfth centuries, a work interrupted by the earthquake of 1117. In 1973 it was made a minor basilica."
+    ],
+    "facts": [
+     [
+      "St. Zeno",
+      "Bishop of Verona, died 372–380"
+     ],
+     [
+      "Consecrated",
+      "8 December 806"
+     ],
+     [
+      "Minor basilica",
+      "1973"
+     ]
+    ],
+    "photo": [
+     "Facade of San Zeno - Verona 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "The Romanesque façade of San Zeno"
+    ],
+    "part": {
+     "title": "Before You Go",
+     "intro": "Verona’s patron saint and the abbey church raised over his grave."
+    }
+   },
+   {
+    "id": "facade",
+    "kicker": "Façade",
+    "title": "The Wheel of Fortune and the Porch",
+    "paras": [
+     "The great rose window of the façade is called the “Wheel of Fortune”; it is the work of the stonecutter Brioloto de Balneo. Below it, the porch carries the twelve months of the year with the work of each month, beginning with March. Under the lunette, master Niccolò carved the miracles of St. Zeno: the freeing of the emperor Gallienus’s daughter from a demon, a man saved as he fell into the Adige with his cart, and the fish that Zeno the fisherman gave away.",
+     "On either side of the porch run panels of stone reliefs. Those on the left are given to master Guglielmo and his assistants, those on the right to master Niccolò and his workshop."
+    ],
+    "facts": [
+     [
+      "Rose window",
+      "Brioloto de Balneo"
+     ],
+     [
+      "Reliefs",
+      "Masters Guglielmo and Niccolò"
+     ]
+    ],
+    "photo": [
+     "San Zeno Maggiore - Verona - West facade and rose window - 2026 - 04.jpg",
+     "NorbertNagel",
+     "CC BY-SA 4.0",
+     "The “Wheel of Fortune” rose window"
+    ],
+    "where": "In the piazza in front of the church.",
+    "see": "A plain Romanesque front with a large round window and a porch on two columns.",
+    "look": [
+     "The rose window, the “Wheel of Fortune”.",
+     "The months of the year on the porch.",
+     "St. Zeno’s miracles under the lunette, including the fish."
+    ],
+    "part": {
+     "title": "The Walk",
+     "intro": "From the bronze doors through the nave, up to the chancel and down to the saint’s tomb, then out through the cloister."
+    }
+   },
+   {
+    "id": "doors",
+    "kicker": "Portal",
+    "title": "The Bronze Doors",
+    "paras": [
+     "The main doorway is closed by a celebrated bronze portal made at different times by several masters. It has 73 bronze panels of various sizes nailed to wooden doors without an obvious order. Of the 48 largest, 42 show scenes from the Old and New Testaments, four show miracles of St. Zeno, and two serve as handles."
+    ],
+    "facts": [
+     [
+      "Panels",
+      "73"
+     ],
+     [
+      "Large panels",
+      "48: 42 Bible scenes, 4 miracles of Zeno, 2 handles"
+     ]
+    ],
+    "photo": [
+     "Verona, Basilica di San Zeno, bronze door 004.JPG",
+     "Mattana",
+     "CC BY-SA 3.0",
+     "Panels of the bronze door"
+    ],
+    "where": "At the main entrance.",
+    "see": "Two wooden doors covered in small bronze pictures.",
+    "look": [
+     "The scenes from the life of St. Zeno among the Bible stories."
+    ]
+   },
+   {
+    "id": "nave",
+    "kicker": "Nave",
+    "title": "The Nave and Its Ship’s Hull Ceiling",
+    "paras": [
+     "Inside, rows of cross-shaped piers alternating with columns divide the church into three aisles; many capitals were reused from Roman buildings. Overhead is a wooden ceiling shaped like the hull of a ship, made between 1385 and 1389 during the Gothic renewal and counted a work of art in its own right.",
+     "In 1870 the screen between the lower church and the chancel was rebuilt, and thirteen medieval statues of Christ, apostles and evangelists were set on its balustrade."
+    ],
+    "facts": [
+     [
+      "Ceiling",
+      "1385–1389"
+     ],
+     [
+      "Screen statues",
+      "13 medieval figures"
+     ]
+    ],
+    "photo": [
+     "Verona, basilica di San Zeno - Interno 01.jpg",
+     "Syrio",
+     "CC BY-SA 4.0",
+     "The nave of San Zeno"
+    ],
+    "where": "In the nave.",
+    "see": "A long nave under a wooden ceiling, with steps up to the chancel and down to the crypt.",
+    "look": [
+     "The ship’s hull ceiling.",
+     "Christ and the apostles on the screen."
+    ]
+   },
+   {
+    "id": "mantegna",
+    "kicker": "Chancel",
+    "title": "Mantegna’s Altarpiece",
+    "paras": [
+     "On the high altar stands the San Zeno Altarpiece by Andrea Mantegna, counted a masterpiece of Italian Renaissance painting. Its upper part shows the Madonna and Child with saints, and its predella showed scenes from the life of Jesus. Napoleon’s troops took the altarpiece in 1797; the upper part came back after several years, but the predella stayed in France, and what is seen in the church is a copy by Paolino Caliari, a descendant of Paolo Veronese.",
+     "In the small left apse is the marble statue of the patron known as “San Zeno che ride”, the laughing St. Zeno, carved by an unknown twelfth-century artist and dear to the people of Verona."
+    ],
+    "facts": [
+     [
+      "Altarpiece",
+      "Andrea Mantegna"
+     ],
+     [
+      "Taken",
+      "1797"
+     ],
+     [
+      "Predella",
+      "Copy (originals in France)"
+     ]
+    ],
+    "photo": [
+     "Pala di San Zeno by Andrea Mantegna - San Zeno - Verona 2016.jpg",
+     "José Luiz",
+     "CC BY-SA 4.0",
+     "Mantegna’s San Zeno Altarpiece"
+    ],
+    "where": "Up the steps in the raised chancel.",
+    "see": "A large painted altarpiece behind the high altar.",
+    "look": [
+     "The Madonna and Child among the saints.",
+     "The laughing St. Zeno in the small left apse."
+    ]
+   },
+   {
+    "id": "crypt",
+    "kicker": "Crypt",
+    "title": "The Tomb of St. Zeno",
+    "paras": [
+     "The body of St. Zeno rests in the crypt beneath the chancel, where it was laid in 807. When the tomb was later opened, the remains were placed in a gilded wooden urn with glass sides and later dressed in red silk episcopal vestments. By tradition this crypt is where Shakespeare’s Romeo and Juliet were married."
+    ],
+    "facts": [
+     [
+      "Translation",
+      "21 May 807"
+     ]
+    ],
+    "photo": [
+     "San Zeno Maggiore - Verona - Reliquary of Saint Zeno in crypt - 2026 - 13.jpg",
+     "NorbertNagel",
+     "CC BY-SA 4.0",
+     "The reliquary of St. Zeno beneath the crypt altar"
+    ],
+    "where": "Down the steps under the chancel.",
+    "see": "A low crypt with many columns and the saint’s urn under the altar.",
+    "look": [
+     "St. Zeno in his bishop’s vestments."
+    ],
+    "pray": {
+     "note": "At the tomb of the fisherman bishop.",
+     "title": "Matthew 4:19 (Douay-Rheims)",
+     "lines": [
+      "And he saith to them: Come ye after me, and I will make you to be fishers of men."
+     ],
+     "src": [
+      "Douay-Rheims (Challoner), Matthew",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+     ]
+    }
+   },
+   {
+    "id": "cloister",
+    "kicker": "Cloister",
+    "title": "The Cloister and the Oratory of St. Benedict",
+    "paras": [
+     "The abbey cloister holds sarcophagi and funeral plaques, among them the tomb of Giuseppe della Scala of 1313, with a fresco by a painter of Giotto’s school. From the cloister one reaches the oratory of St. Benedict, which reuses carved stones of the fifth to sixth century."
+    ],
+    "facts": [
+     [
+      "Della Scala tomb",
+      "1313"
+     ]
+    ],
+    "photo": [
+     "San Zeno Maggiore - Verona - Cloister gallery - 2026 - 06.jpg",
+     "NorbertNagel",
+     "CC BY-SA 4.0",
+     "A gallery of the cloister"
+    ],
+    "where": "Beside the church.",
+    "see": "A quiet arcaded cloister.",
+    "look": [
+     "The della Scala tomb.",
+     "The entrance to the oratory of St. Benedict."
+    ]
+   },
+   {
+    "id": "visit",
+    "kicker": "Practical",
+    "title": "Visiting as a Pilgrim",
+    "paras": [
+     "San Zeno stands in Piazza San Zeno in Verona. Check opening hours before you go."
+    ],
+    "part": {
+     "title": "Plan Your Visit",
+     "intro": ""
+    }
+   }
+  ],
+  "refs": [
+   [
+    "Wikipedia (English): Basilica of San Zeno",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Zeno"
+   ],
+   [
+    "Chiese Vive Verona: The Basilica of San Zeno",
+    "https://www.chieseverona.it/en/our-churches/the-basilica-of-san-zeno"
    ],
    [
     "Douay-Rheims Bible (Challoner), Wikisource",
