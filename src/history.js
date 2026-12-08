@@ -291,6 +291,30 @@ export const historyEvents = [
   ]
  },
  {
+  "id": "leonine-city",
+  "year": 849,
+  "label": "846–852",
+  "era": "middle",
+  "title": "Saracens raid Rome, and Leo IV walls in St. Peter's",
+  "where": "Rome and Ostia",
+  "places": [
+   "st-peter",
+   "st-paul"
+  ],
+  "certainty": "documented",
+  "text": "In 846 Saracen raiders plundered the outskirts of Rome and sacked the basilicas of St. Peter and St. Paul, which stood outside the city walls. Pope Leo IV repaired the walls and was the first to enclose the Vatican hill; the work was finished and blessed in 852, and the new quarter was called the Leonine City after him. In 849, while the walls were going up, a Saracen fleet sailing for Rome was destroyed off Ostia by the allied ships of Rome, Naples, Amalfi and Gaeta, helped by a storm. Raphael later painted the Battle of Ostia.",
+  "refs": [
+   [
+    "Wikipedia: Battle of Ostia",
+    "https://en.wikipedia.org/wiki/Battle_of_Ostia"
+   ],
+   [
+    "Wikipedia: Muslim raid on Rome",
+    "https://en.wikipedia.org/wiki/Muslim_raid_on_Rome"
+   ]
+  ]
+ },
+ {
   "id": "canossa",
   "year": 1077,
   "label": "1077",
@@ -310,6 +334,61 @@ export const historyEvents = [
    [
     "Wikipedia: Investiture Controversy",
     "https://en.wikipedia.org/wiki/Investiture_Controversy"
+   ]
+  ]
+ },
+ {
+  "id": "first-crusade",
+  "year": 1095,
+  "label": "1095–1099",
+  "era": "middle",
+  "title": "Urban II calls the First Crusade",
+  "where": "Piacenza, then Clermont in France",
+  "places": [],
+  "lat": 45.0526,
+  "lng": 9.693,
+  "certainty": "documented",
+  "text": "In March 1095, at a great council held outside Piacenza, Blessed Urban II heard envoys of the Byzantine emperor Alexius I ask for help against the Seljuk Turks, and many of those present promised aid. That November, at the Council of Clermont in France, the pope called for an armed pilgrimage to free Jerusalem and the Churches of Asia, with a plenary indulgence for those who went out of devotion alone; the crowd answered “Deus lo volt”, God wills it. The crusaders took Jerusalem on 15 July 1099. The Catholic Encyclopedia does not hide that they then killed its inhabitants regardless of age or sex.",
+  "refs": [
+   [
+    "Wikipedia: Council of Piacenza",
+    "https://en.wikipedia.org/wiki/Council_of_Piacenza"
+   ],
+   [
+    "Wikipedia: Council of Clermont",
+    "https://en.wikipedia.org/wiki/Council_of_Clermont"
+   ],
+   [
+    "Wikipedia: Siege of Jerusalem (1099)",
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+   ]
+  ]
+ },
+ {
+  "id": "fourth-crusade",
+  "year": 1204,
+  "label": "1202–1204",
+  "era": "middle",
+  "title": "The Fourth Crusade turns on Constantinople",
+  "where": "Venice, Zara and Constantinople",
+  "places": [
+   "mark",
+   "andrew"
+  ],
+  "certainty": "documented",
+  "text": "The Fourth Crusade gathered at Venice, which in 1201 had contracted to carry the army by sea. Unable to pay, the crusaders helped Venice take the Catholic city of Zara in 1202, and then, against the urging of Innocent III that they go on to the Holy Land, sailed to Constantinople. They stormed it on 12 April 1204 and plundered its churches. Venice received half the booty: the bronze horses of St. Mark's came from the city's Hippodrome, and relics passed to churches across the West, among them the body of St. Andrew, brought to Amalfi by Cardinal Pietro Capuano (1208 in most sources; the Catholic Encyclopedia gives 1206). In Athens in 2001, St. John Paul II asked forgiveness for the sins of Catholics against the Orthodox and named this sack as an especially painful memory.",
+  "refs": [
+   [
+    "John Paul II, Address to Archbishop Christodoulos of Athens (4 May 2001)",
+    "https://www.vatican.va/content/john-paul-ii/en/speeches/2001/may/documents/hf_jp-ii_spe_20010504_archbishop-athens.html"
+   ],
+   [
+    "Wikipedia: Fourth Crusade",
+    "https://en.wikipedia.org/wiki/Fourth_Crusade"
+   ],
+   [
+    "Wikipedia: Horses of Saint Mark",
+    "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark"
    ]
   ]
  },
@@ -398,6 +477,29 @@ export const historyEvents = [
    [
     "Wikipedia: Transubstantiation",
     "https://en.wikipedia.org/wiki/Transubstantiation"
+   ]
+  ]
+ },
+ {
+  "id": "francis-sultan",
+  "year": 1219,
+  "label": "1219",
+  "era": "middle",
+  "title": "Francis meets the Sultan",
+  "where": "Damietta, Egypt; he sailed from Ancona",
+  "places": [
+   "francis"
+  ],
+  "certainty": "documented",
+  "text": "During the Fifth Crusade, after the friars' chapter of May 1219, Francis of Assisi sailed from Ancona with eleven companions and joined the crusader army besieging Damietta in Egypt. He preached to the Christian soldiers, then crossed to the enemy camp, was taken prisoner and brought before Sultan al-Kamil, who, as Jacques de Vitry wrote, received him with courtesy. In Fratelli tutti (2020), Pope Francis held up this visit, made “at the time of the Crusades”, as a sign of a love that sought to embrace everyone.",
+  "refs": [
+   [
+    "Pope Francis, Fratelli tutti, no. 3 (2020)",
+    "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
+   ],
+   [
+    "Wikipedia: Siege of Damietta (1218–1219)",
+    "https://en.wikipedia.org/wiki/Siege_of_Damietta_(1218%E2%80%931219)"
    ]
   ]
  },
@@ -616,6 +718,56 @@ export const historyEvents = [
   ]
  },
  {
+  "id": "belgrade-noon-bell",
+  "year": 1456,
+  "label": "1456",
+  "era": "renaissance",
+  "title": "The noon bell and the relief of Belgrade",
+  "where": "Rome; the battle was at Belgrade",
+  "places": [],
+  "lat": 41.9016,
+  "lng": 12.4561,
+  "certainty": "documented",
+  "text": "As the Ottoman sultan Mehmed II advanced on Belgrade, Pope Callixtus III preached a crusade and ordered church bells rung at midday, so that the faithful would pray for the crusaders. On 22 July 1456 an army led by John Hunyadi, spurred on by the papal legate Carvajal and the Italian friar St. John of Capistrano, defeated the Turks at Belgrade. The pope's noon bell is not the same devotion as the Angelus, though the two are often linked.",
+  "refs": [
+   [
+    "Wikipedia: Siege of Belgrade (1456)",
+    "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)"
+   ],
+   [
+    "Wikipedia: Angelus",
+    "https://en.wikipedia.org/wiki/Angelus"
+   ]
+  ]
+ },
+ {
+  "id": "otranto",
+  "year": 1480,
+  "label": "1480",
+  "era": "renaissance",
+  "title": "The Martyrs of Otranto",
+  "where": "Otranto, Apulia",
+  "places": [
+   "otranto"
+  ],
+  "certainty": "documented",
+  "text": "On 28 July 1480 an Ottoman force under Gedik Ahmed Pasha landed beneath the walls of Otranto. When the city fell, the attackers broke into the cathedral, where the archbishop, Stefano, was killed. On 14 August about 800 men who had survived the siege, refusing to deny their faith, were beheaded on a hill outside the city; tradition names the tailor Antonio Primaldo as the first to speak for them. Sources give different totals: Pope Francis said “about 800”, while other accounts count 813. The city was retaken in 1481, and the martyrs' relics are kept in a chapel of the cathedral. Pope Francis canonized them on 12 May 2013.",
+  "refs": [
+   [
+    "Pope Francis, Homily for the canonization of Antonio Primaldo and companions (12 May 2013)",
+    "https://www.vatican.va/content/francesco/en/homilies/2013/documents/papa-francesco_20130512_omelia-canonizzazioni.html"
+   ],
+   [
+    "Wikipedia: Martyrs of Otranto",
+    "https://en.wikipedia.org/wiki/Martyrs_of_Otranto"
+   ],
+   [
+    "Wikipedia: Otranto Cathedral",
+    "https://en.wikipedia.org/wiki/Otranto_Cathedral"
+   ]
+  ]
+ },
+ {
   "id": "new-st-peters",
   "year": 1506,
   "label": "1506",
@@ -743,6 +895,34 @@ export const historyEvents = [
   ]
  },
  {
+  "id": "lepanto",
+  "year": 1571,
+  "label": "1571",
+  "era": "renaissance",
+  "title": "The Battle of Lepanto",
+  "where": "Gulf of Patras, Greece; the fleet sailed from Messina",
+  "places": [
+   "zanipolo",
+   "maggiore"
+  ],
+  "certainty": "documented",
+  "text": "Pope St. Pius V brought Spain, Venice and other Catholic states together in a Holy League against the Ottoman fleet, then besieging Venetian Cyprus. The allied galleys met at Messina in Sicily under Don John of Austria, with the Roman Marcantonio Colonna and the Venetian Sebastiano Venier, and on 7 October 1571 they defeated the Turkish fleet near Lepanto, freeing thousands of Christian galley slaves. The Catholic Encyclopedia tells that at the hour of the battle Pius V broke off a meeting with the cardinals to give thanks for the victory, before any news had come. On that day the Rosary confraternities had held processions in Rome; the pope ordered a yearly commemoration, which became the feast of Our Lady of the Rosary on 7 October. Venice built the Chapel of the Rosary in Santi Giovanni e Paolo in 1582 to remember the victory, and Venier is buried in the same church. Pius V lies in Santa Maria Maggiore.",
+  "refs": [
+   [
+    "Wikipedia: Battle of Lepanto",
+    "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+   ],
+   [
+    "Wikipedia: Our Lady of the Rosary",
+    "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rosary"
+   ],
+   [
+    "Wikipedia: Santi Giovanni e Paolo, Venice",
+    "https://en.wikipedia.org/wiki/Santi_Giovanni_e_Paolo,_Venice"
+   ]
+  ]
+ },
+ {
   "id": "shroud-turin",
   "year": 1578,
   "label": "1578",
@@ -843,6 +1023,29 @@ export const historyEvents = [
    [
     "Museo Galileo: The abjuration",
     "https://brunelleschi.imss.fi.it/itineraries/itinerary/TheAbjuration.html"
+   ]
+  ]
+ },
+ {
+  "id": "vienna-1683",
+  "year": 1683,
+  "label": "1683",
+  "era": "renaissance",
+  "title": "The relief of Vienna",
+  "where": "Vienna; remembered in Rome",
+  "places": [],
+  "lat": 41.9034,
+  "lng": 12.4528,
+  "certainty": "documented",
+  "text": "In July 1683 an Ottoman army under the Grand Vizier Kara Mustafa laid siege to Vienna. Pope Innocent XI urged the German princes and King John III Sobieski of Poland to its relief, and sent the Italian Capuchin Marco d'Aviano as his envoy; on 12 September the Christian army charged down from the Kahlenberg and broke the siege. In thanksgiving Innocent XI extended the feast of the Holy Name of Mary to the whole Church. St. John Paul II beatified Marco d'Aviano in 2003.",
+  "refs": [
+   [
+    "Wikipedia: Battle of Vienna",
+    "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+   ],
+   [
+    "Wikipedia: Marco d'Aviano",
+    "https://en.wikipedia.org/wiki/Marco_d%27Aviano"
    ]
   ]
  },

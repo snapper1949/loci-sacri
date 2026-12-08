@@ -1203,7 +1203,7 @@ function renderHistory() {
   const h = document.createElement("h2");
   h.textContent = "History";
   const sub = document.createElement("p");
-  sub.textContent = `${historyEvents.length} moments in the story of the Church that happened in Italy, from the martyrdom of Peter to the election of Leo XIV. Tap one to see where it happened.`;
+  sub.textContent = `${historyEvents.length} moments in the story of the Church in Italy, from the martyrdom of Peter to the election of Leo XIV, including the Crusades and the battles Italy remembers. Tap one to see it on the map.`;
   head.append(h, sub);
   histEl.append(head);
   for (const [key, name, span] of historyEras) {

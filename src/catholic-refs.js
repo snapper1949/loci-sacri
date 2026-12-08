@@ -1817,6 +1817,14 @@ export const placeCatholicRefs = {
  ]
 };
 export const historyCatholicRefs = {
+ "leonine-city": [["Catholic Encyclopedia (1913): Pope Leo IV","https://www.newadvent.org/cathen/09159a.htm"]],
+ "first-crusade": [["Catholic Encyclopedia (1913): Blessed Pope Urban II","https://www.newadvent.org/cathen/15210a.htm"],["Catholic Encyclopedia (1913): Crusades","https://www.newadvent.org/cathen/04543c.htm"]],
+ "fourth-crusade": [["Catholic Encyclopedia (1913): Crusades","https://www.newadvent.org/cathen/04543c.htm"],["Catholic Encyclopedia (1913): Amalfi","https://www.newadvent.org/cathen/01379a.htm"]],
+ "francis-sultan": [["Catholic Encyclopedia (1913): St. Francis of Assisi","https://www.newadvent.org/cathen/06221a.htm"]],
+ "belgrade-noon-bell": [["Catholic Encyclopedia (1913): Pope Callistus III","https://www.newadvent.org/cathen/03187a.htm"]],
+ "otranto": [["Catholic Encyclopedia (1913): Otranto","https://www.newadvent.org/cathen/11351c.htm"]],
+ "lepanto": [["Catholic Encyclopedia (1913): Pope St. Pius V","https://www.newadvent.org/cathen/12130a.htm"],["Catholic Encyclopedia (1913): Feast of the Holy Rosary","https://www.newadvent.org/cathen/13189a.htm"],["Catholic Encyclopedia (1913): Lepanto","https://www.newadvent.org/cathen/09181b.htm"]],
+ "vienna-1683": [["Catholic Encyclopedia (1913): Pope Innocent XI","https://www.newadvent.org/cathen/08021a.htm"],["Catholic Encyclopedia (1913): Feast of the Holy Name of Mary","https://www.newadvent.org/cathen/10673b.htm"],["Catholic Encyclopedia (1913): Vienna","https://www.newadvent.org/cathen/15417a.htm"],["Catholic Encyclopedia (1913): John Sobieski","https://www.newadvent.org/cathen/14061c.htm"]],
  "peter-martyrdom": [
   [
    "Catholic Encyclopedia (1913): Peter, Saint",
