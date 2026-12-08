@@ -9035,8 +9035,8 @@ export const inDepth = {
      ]
     },
     "plan": [
-     43.05829,
-     12.58037
+     43.058497,
+     12.580672
     ]
    },
    {
@@ -9077,8 +9077,8 @@ export const inDepth = {
      "src": null
     },
     "plan": [
-     43.05832,
-     12.580575
+     43.058511,
+     12.580837
     ]
    },
    {
@@ -9105,8 +9105,8 @@ export const inDepth = {
      "The della Robbia altarpiece."
     ],
     "plan": [
-     43.058512,
-     12.580694
+     43.058623,
+     12.580856
     ]
    },
    {
