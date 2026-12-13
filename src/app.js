@@ -8,6 +8,7 @@ import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
 import { tripVisit } from "./trip-visit.js";
 import { tripMass } from "./trip-mass.js";
+import { travelGuides } from "./travel-guides.js";
 import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
@@ -307,6 +308,63 @@ function visitPilgrimSection(place, paragraphs) {
   const section = pageSection("visit", "Visiting as a pilgrim", paragraphs, paragraphs?.length ? null : mass);
   if (section && mass && paragraphs?.length) section.append(mass);
   return section;
+}
+
+function travelGuideBox(id) {
+  const guide = travelGuides[id];
+  if (!guide) return null;
+  const box = document.createElement("details");
+  box.className = "trip-guide";
+  const summary = document.createElement("summary");
+  summary.textContent = guide.button;
+  box.append(summary);
+  const head = document.createElement("div");
+  head.className = "trip-guide-head";
+  if (guide.mark) {
+    const mark = document.createElement("p");
+    mark.className = "trip-guide-mark";
+    mark.textContent = guide.mark;
+    head.append(mark);
+  }
+  const title = document.createElement("h3");
+  title.textContent = guide.title;
+  const by = document.createElement("p");
+  by.className = "trip-guide-by";
+  by.textContent = `By ${guide.by}`;
+  head.append(title, by);
+  box.append(head);
+  for (const section of guide.sections) {
+    const part = document.createElement("details");
+    part.className = "trip-guide-part";
+    const s = document.createElement("summary");
+    s.textContent = section.heading;
+    part.append(s);
+    if (section.intro) {
+      const p = document.createElement("p");
+      p.textContent = section.intro;
+      part.append(p);
+    }
+    for (const item of section.items) {
+      if (item.title) {
+        const h = document.createElement("h4");
+        h.textContent = item.title;
+        part.append(h);
+      }
+      for (const text of item.paras) {
+        const p = document.createElement("p");
+        p.textContent = text;
+        part.append(p);
+      }
+      if (item.facts?.length) {
+        const dl = document.createElement("dl");
+        dl.className = "visit-info";
+        for (const [label, text] of item.facts) dl.append(visitRow(label, text));
+        part.append(dl);
+      }
+    }
+    box.append(part);
+  }
+  return box;
 }
 
 function cityVisitBox(id) {
@@ -1125,6 +1183,8 @@ function renderTrip() {
     city.append(title, note);
     const vanBox = cityVisitBox(stop.id);
     if (vanBox) city.append(vanBox);
+    const guideBox = travelGuideBox(stop.id);
+    if (guideBox) city.append(guideBox);
     const here = tripPlan.cityPlaces[i];
     if (here.length) {
       const box = document.createElement("details");
