@@ -1298,18 +1298,4 @@ button { cursor: pointer; }
 .mass-times { margin-top: 14px; }
 .mass-times h4 { margin: 0 0 8px; font-family: var(--sans); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--burgundy, #7a1f2b); }
 :root[data-theme="dark"] .mass-times h4 { color: var(--gold); }
-.trip-guide { margin: 0 0 6px; }
-.trip-guide > summary { cursor: pointer; padding: 2px 0 8px; font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--burgundy); }
-.trip-guide-head { margin: 4px 0 10px; padding: 12px 14px; border-left: 3px solid var(--gold); background: #f8f1e2; }
-.trip-guide-mark { margin: 0 0 4px; font-family: var(--serif); font-size: 12px; letter-spacing: 0.2em; color: var(--gold); }
-.trip-guide-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 600; }
-.trip-guide-by { margin: 4px 0 0; font-family: var(--text); font-style: italic; font-size: 16px; }
-.trip-guide-part { margin: 0 0 4px 4px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
-.trip-guide-part > summary { cursor: pointer; padding: 6px 0; font-family: var(--serif); font-size: 15px; color: var(--burgundy); }
-.trip-guide-part h4 { margin: 12px 0 4px; font-family: var(--text); font-size: 17px; font-weight: 600; }
-.trip-guide-part p { margin: 0 0 10px; font-family: var(--text); font-size: 16px; line-height: 1.45; }
-.trip-guide-part .visit-info { margin: 0 0 12px; }
-.trip-guide-part .visit-info dd { font-size: 15px; }
-:root[data-theme="dark"] .trip-guide-head { background: rgba(255, 255, 255, 0.06); }
-:root[data-theme="dark"] .trip-guide > summary, :root[data-theme="dark"] .trip-guide-part > summary { color: var(--gold); }
-:root[data-theme="dark"] .trip-guide-part { border-bottom-color: rgba(255, 255, 255, 0.1); }
+.trip-guide-btn { margin: 2px 0 12px; }

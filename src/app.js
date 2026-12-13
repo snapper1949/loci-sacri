@@ -313,67 +313,49 @@ function visitPilgrimSection(place, paragraphs) {
 function travelGuideBox(id) {
   const guide = travelGuides[id];
   if (!guide) return null;
-  const box = document.createElement("details");
-  box.className = "trip-guide";
-  const summary = document.createElement("summary");
-  summary.textContent = guide.button;
-  box.append(summary);
-  const head = document.createElement("div");
-  head.className = "trip-guide-head";
-  if (guide.mark) {
-    const mark = document.createElement("p");
-    mark.className = "trip-guide-mark";
-    mark.textContent = guide.mark;
-    head.append(mark);
-  }
-  const title = document.createElement("h3");
-  title.textContent = guide.title;
-  const by = document.createElement("p");
-  by.className = "trip-guide-by";
-  by.textContent = `By ${guide.by}`;
-  head.append(title, by);
-  box.append(head);
-  for (const section of guide.sections) {
-    const part = document.createElement("details");
-    part.className = "trip-guide-part";
-    const s = document.createElement("summary");
-    s.textContent = section.heading;
-    part.append(s);
-    if (section.intro) {
-      const p = document.createElement("p");
-      p.textContent = section.intro;
-      part.append(p);
-    }
-    for (const item of section.items) {
-      if (item.title) {
-        const h = document.createElement("h4");
-        h.textContent = item.title;
-        part.append(h);
-      }
-      for (const text of item.paras) {
-        const p = document.createElement("p");
-        p.textContent = text;
-        part.append(p);
-      }
-      if (item.facts?.length) {
-        const dl = document.createElement("dl");
-        dl.className = "visit-info";
-        for (const [label, text] of item.facts) dl.append(visitRow(label, text));
-        part.append(dl);
-      }
-    }
-    box.append(part);
-  }
-  if (guide.refs?.length) {
-    const note = document.createElement("p");
-    note.className = "visit-checked";
-    note.textContent = guide.refsNote || "";
-    box.append(note);
-    const src = visitSources(guide.refs);
-    if (src) box.append(src);
-  }
-  return box;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "deep-btn trip-guide-btn";
+  const t = document.createElement("span");
+  t.textContent = guide.button;
+  const sub = document.createElement("small");
+  sub.textContent = `${guide.title}, by ${guide.by}`;
+  btn.append(t, sub);
+  btn.addEventListener("click", () => openDeep(`guide-${id}`));
+  return btn;
 }
+
+/** A travel guide shaped like an In depth page. */
+function guidePage(key) {
+  const guide = travelGuides[key];
+  if (!guide) return null;
+  const slug = (t) => t.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const chapters = [];
+  for (const section of guide.sections) {
+    section.items.forEach((item, i) => {
+      const title = item.title || section.heading;
+      const ch = { id: slug(title), kicker: section.heading, title, paras: item.paras, facts: item.facts };
+      if (item.photo) ch.photo = item.photo;
+      if (i === 0 && section.items.length > 1) ch.part = { title: section.heading, intro: section.intro };
+      else if (i === 0 && section.intro) ch.paras = [section.intro, ...item.paras];
+      chapters.push(ch);
+    });
+  }
+  return {
+    id: `guide-${key}`, guide: true, name: guide.title, subtitle: `By ${guide.by}`, eyebrow: guide.button,
+    close: `Close ${guide.button}`, intro: guide.intro, chapters, refs: guide.refs, refsNote: guide.refsNote,
+  };
+}
+
+function deepPage(id) {
+  if (id.startsWith("guide-")) return guidePage(id.slice(6));
+  const page = inDepth[id];
+  const place = byId.get(id);
+  if (!page || !place) return null;
+  return { ...page, name: place.name, subtitle: place.italianName, eyebrow: "In depth", close: "Close in depth" };
+}
+
+const deepHash = (id) => (id.startsWith("guide-") ? `#${id}` : `#indepth-${id}`);
 
 function cityVisitBox(id) {
   const info = tripVisit.cities[id];
@@ -1813,19 +1795,18 @@ let deepId = null;
 let deepMap = null;
 
 function renderDeep(id) {
-  const page = inDepth[id];
-  const place = byId.get(id);
+  const page = deepPage(id);
   deepEl.replaceChildren();
   const bar = document.createElement("div");
   bar.className = "deep-bar";
   const back = document.createElement("button");
   back.type = "button";
   back.className = "deep-back";
-  back.textContent = "Close in depth";
+  back.textContent = page.close;
   back.addEventListener("click", () => closeDeep());
   const barTitle = document.createElement("span");
   barTitle.className = "deep-bar-title";
-  barTitle.textContent = place.name;
+  barTitle.textContent = page.name;
   bar.append(back, barTitle);
 
   const wrap = document.createElement("div");
@@ -1847,12 +1828,12 @@ function renderDeep(id) {
   head.className = "deep-head";
   const eyebrow = document.createElement("p");
   eyebrow.className = "eyebrow";
-  eyebrow.textContent = "In depth";
+  eyebrow.textContent = page.eyebrow;
   const h = document.createElement("h2");
-  h.textContent = noOrphan(place.name);
+  h.textContent = noOrphan(page.name);
   const it = document.createElement("p");
   it.className = "italian";
-  it.textContent = place.italianName;
+  it.textContent = page.subtitle;
   const intro = document.createElement("p");
   intro.className = "deep-intro";
   intro.textContent = page.intro;
@@ -1926,7 +1907,7 @@ function renderDeep(id) {
     }
     const li = document.createElement("li");
     const a = document.createElement("a");
-    a.href = `#indepth-${id}`;
+    a.href = deepHash(id);
     const tocText = document.createElement("span");
     tocText.textContent = noOrphan(ch.title);
     a.append(tocText);
@@ -2056,7 +2037,7 @@ function renderDeep(id) {
     const rh = document.createElement("h3");
     rh.textContent = "Sources";
     const note = document.createElement("p");
-    note.textContent = "Hours and access change, above all around papal celebrations. Check the official site before a visit.";
+    note.textContent = page.refsNote || "Hours and access change, above all around papal celebrations. Check the official site before a visit.";
     refs.append(rh, ...refLists([...page.refs, ...(placeCatholicRefs[page.id] || [])]), note);
     body.append(refs);
   }
@@ -2079,9 +2060,12 @@ function renderDeep(id) {
 }
 
 function openDeep(id, { updateHash = true } = {}) {
-  if (!inDepth[id]) return;
-  if (state.selectedId !== id) selectPlace(id, { fly: false });
-  if (!updateHash) history.replaceState(null, "", `#indepth-${id}`);
+  const page = deepPage(id);
+  if (!page) return;
+  if (page.guide) {
+    if (state.mode !== "trip" || state.selectedId) setMode("trip", { updateHash: false });
+  } else if (state.selectedId !== id) selectPlace(id, { fly: false });
+  if (!updateHash) history.replaceState(null, "", deepHash(id));
   deepId = id;
   renderDeep(id);
   deepEl.hidden = false;
@@ -2092,8 +2076,8 @@ function openDeep(id, { updateHash = true } = {}) {
     deepMap.invalidateSize();
     if (deepMap.walkBounds?.length) deepMap.fitBounds(deepMap.walkBounds, { padding: [48, 48], maxZoom: 19 });
   });
-  document.title = `${byId.get(id).name} in depth — Loci Sacri`;
-  if (updateHash && location.hash !== `#indepth-${id}`) history.pushState(null, "", `#indepth-${id}`);
+  document.title = page.guide ? `${page.eyebrow}: ${page.name} — Loci Sacri` : `${page.name} in depth — Loci Sacri`;
+  if (updateHash && location.hash !== deepHash(id)) history.pushState(null, "", deepHash(id));
 }
 
 function closeDeep({ updateHash = true } = {}) {
@@ -2105,7 +2089,8 @@ function closeDeep({ updateHash = true } = {}) {
   deepEl.replaceChildren();
   app.classList.remove("deep-open");
   if (byId.has(id)) document.title = `${byId.get(id).name} — Loci Sacri`;
-  if (updateHash) history.pushState(null, "", `#${id}`);
+  else document.title = "Loci Sacri";
+  if (updateHash) history.pushState(null, "", id.startsWith("guide-") ? "#trip" : `#${id}`);
   requestAnimationFrame(() => map.invalidateSize());
 }
 
@@ -2113,6 +2098,10 @@ window.addEventListener("hashchange", () => {
   const id = decodeURIComponent(location.hash.replace("#", ""));
   if (id.startsWith("indepth-") && inDepth[id.slice(8)]) {
     if (deepId !== id.slice(8)) openDeep(id.slice(8), { updateHash: false });
+    return;
+  }
+  if (id.startsWith("guide-") && travelGuides[id.slice(6)]) {
+    if (deepId !== id) openDeep(id, { updateHash: false });
     return;
   }
   if (deepId) closeDeep({ updateHash: false });
@@ -2150,6 +2139,7 @@ if (initial === "trip" || initial === "history" || initial === "saints") setMode
 else if (initial.startsWith("saint-") && saintById.has(initial.slice(6))) openSaint(initial.slice(6), { updateHash: false });
 else if (byId.has(initial)) selectPlace(initial, { fly: true });
 else if (initial.startsWith("indepth-") && inDepth[initial.slice(8)]) openDeep(initial.slice(8), { updateHash: false });
+else if (initial.startsWith("guide-") && travelGuides[initial.slice(6)]) openDeep(initial, { updateHash: false });
 else if (churchIdFromHash(initial)) openChurchById(churchIdFromHash(initial));
 
 window.addEventListener("resize", () => map.invalidateSize());
