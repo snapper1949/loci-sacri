@@ -364,6 +364,14 @@ function travelGuideBox(id) {
     }
     box.append(part);
   }
+  if (guide.refs?.length) {
+    const note = document.createElement("p");
+    note.className = "visit-checked";
+    note.textContent = guide.refsNote || "";
+    box.append(note);
+    const src = visitSources(guide.refs);
+    if (src) box.append(src);
+  }
   return box;
 }
 

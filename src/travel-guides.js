@@ -4,6 +4,21 @@
  */
 export const travelGuides = {
  "lucca": {
+  "refs": [
+   [
+    "Lucca Tourism: Lucca walls FAQ (length of the walls)",
+    "https://turismo.lucca.it/en/city-walls-lucca-faq"
+   ],
+   [
+    "Lucca Tourism: San Paolino, exceptional patron saint",
+    "https://turismo.lucca.it/en/san-paolino-exceptional-patron-saint"
+   ],
+   [
+    "Wikipedia: Lucca (origin of the name)",
+    "https://en.wikipedia.org/wiki/Lucca"
+   ]
+  ],
+  "refsNote": "Luca's guide is his own writing. These sources back the few lines that were corrected.",
   "id": "lucca",
   "button": "Travel with Luca",
   "title": "The City of Lucca, Italy",
