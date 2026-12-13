@@ -2109,7 +2109,7 @@ export const historyCatholicRefs = {
  ]
 };
 
-const SECULAR = /(^|\.)(wikipedia\.org|wikimedia\.org|wikidata\.org|wikisource\.org|openstreetmap\.org|arcgis\.com|gutenberg\.org|scientificamerican\.com|hymnary\.org|primematters\.com|religionunplugged\.com|bluffton\.edu|imss\.fi\.it|ancient-history-sites\.com|sassidimatera\.it|stnicholascenter\.org|ccel\.org|bresciamusei\.com|sudtirol\.com|gardatourism\.it|umbriatourism\.it|turismoroma\.it|turismotorino\.org|beniculturali\.it|cultura\.gov\.it)$|(^|\.)comune\.|^turismo\./;
+const SECULAR = /(^|\.)(wikipedia\.org|wikimedia\.org|wikidata\.org|wikisource\.org|openstreetmap\.org|arcgis\.com|gutenberg\.org|scientificamerican\.com|hymnary\.org|primematters\.com|religionunplugged\.com|bluffton\.edu|imss\.fi\.it|ancient-history-sites\.com|sassidimatera\.it|stnicholascenter\.org|ccel\.org|bresciamusei\.com|sudtirol\.com|gardatourism\.it|umbriatourism\.it|turismoroma\.it|turismopadova\.it|bolognawelcome\.com|visitschio\.it|turismotorino\.org|beniculturali\.it|cultura\.gov\.it)$|(^|\.)comune\.|^turismo\./;
 
 /** 0 = Holy See (vatican.va, Vatican News and other .va sites), 1 = official shrine, diocese and order sites, Catholic press, Douay-Rheims, 2 = Catholic Encyclopedia (1913), 3 = other sources. */
 export function catholicRank([label, href]) {

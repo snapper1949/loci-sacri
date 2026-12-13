@@ -1295,3 +1295,6 @@ button { cursor: pointer; }
 .trip-van p { margin: 0 0 10px; font-family: var(--text); font-size: 16px; line-height: 1.45; }
 .trip-van { margin: 0 0 6px; }
 :root[data-theme="dark"] .visit-info { background: rgba(255, 255, 255, 0.06); }
+.mass-times { margin-top: 14px; }
+.mass-times h4 { margin: 0 0 8px; font-family: var(--sans); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--burgundy, #7a1f2b); }
+:root[data-theme="dark"] .mass-times h4 { color: var(--gold); }

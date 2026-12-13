@@ -7,6 +7,7 @@ import { historyEras, historyEvents } from "./history.js";
 import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
 import { tripVisit } from "./trip-visit.js";
+import { tripMass } from "./trip-mass.js";
 import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
@@ -275,6 +276,39 @@ function visitInfoSection(place) {
   return section;
 }
 
+function massTimesBlock(place) {
+  const info = tripMass.places[place.id];
+  if (!info) return null;
+  const box = document.createElement("div");
+  box.className = "mass-times";
+  const h = document.createElement("h4");
+  h.textContent = "Mass times";
+  box.append(h);
+  const dl = document.createElement("dl");
+  dl.className = "visit-info";
+  if (info.none) dl.append(visitRow("Mass", info.none));
+  if (info.wk) dl.append(visitRow("Weekdays", info.wk));
+  if (info.sat) dl.append(visitRow("Saturday", info.sat));
+  if (info.sun) dl.append(visitRow("Sundays and holy days", info.sun));
+  if (info.note) dl.append(visitRow("Note", info.note));
+  if (info.ask) dl.append(visitRow("Schedule", info.ask));
+  box.append(dl);
+  const note = document.createElement("p");
+  note.className = "visit-checked";
+  note.textContent = `Checked ${tripMass.checked}. Around Christmas, New Year and Epiphany timetables change; churches post holiday times at the door.`;
+  box.append(note);
+  const src = visitSources(info.src);
+  if (src) box.append(src);
+  return box;
+}
+
+function visitPilgrimSection(place, paragraphs) {
+  const mass = massTimesBlock(place);
+  const section = pageSection("visit", "Visiting as a pilgrim", paragraphs, paragraphs?.length ? null : mass);
+  if (section && mass && paragraphs?.length) section.append(mass);
+  return section;
+}
+
 function cityVisitBox(id) {
   const info = tripVisit.cities[id];
   if (!info) return null;
@@ -372,7 +406,7 @@ function renderDetail(place) {
     pageSection("history", "History", sec.history),
     pageSection("relics", "Relics, remains and tombs", sec.relics, callout),
     pageSection("art", "Art", sec.art),
-    pageSection("visit", "Visiting as a pilgrim", sec.visit),
+    visitPilgrimSection(place, sec.visit),
     pageSection("where", "Finding it", [sec.where || place.where]),
   ].filter(Boolean);
   blocks.at(-1).classList.add("where");
