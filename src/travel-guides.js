@@ -1,6 +1,6 @@
 /**
- * Personal travel guides for Our Trip stops, written by members of the travelling party
- * ("Travel with Luca": Lucca). Their own words, shown as written.
+ * Personal travel guides for Our Trip stops, written by Luca ("Travel with Luca").
+ * His own words; small slips fixed, corrections cited in refs.
  */
 export const travelGuides = {
  "lucca": {
@@ -518,5 +518,478 @@ export const travelGuides = {
    }
   ],
   "intro": "Luca’s guide to Lucca: its history, food, churches and relics, and the sights inside the walls."
+ },
+ "verona": {
+  "id": "verona",
+  "button": "Travel with Luca",
+  "title": "The City of Verona",
+  "by": "Luca",
+  "mark": "AMDG",
+  "intro": "Luca’s guide to Verona: its history, food, churches and relics, and the sights of the old city.",
+  "sections": [
+   {
+    "heading": "History of Verona",
+    "items": [
+     {
+      "title": null,
+      "paras": [
+       "The city of Verona was founded by the Romans and became a settlement in the 3rd century BC. It grew in importance due to its location between Italy and northern Europe. Towards the beginning of the 6th century, barbarian invasions brought conflict and instability. In the year 774, the city was captured by Charlemagne and ruled by his son Pippin. In the 12th century, Verona was an independent commune, which brought a period of peace and prosperity. During this time, the Scaligeri family were the political power in the city. The greatest member of the Scaligeri protected the exiled poet, Dante. In the 14th and 15th centuries, the city fell to Venice and remained that way until the 18th century. In 1797, it was ceded to Austria by Napoleon I, then in 1866 it was united to the Kingdom of Italy."
+      ],
+      "photo": [
+       "Verona cityscape sunny.jpg",
+       "Hoppend",
+       "CC0",
+       "Verona"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Region and Location",
+    "items": [
+     {
+      "title": null,
+      "paras": [
+       "The city of Verona is in the Veneto region of northern Italy. It lies at the foot of the Lessini Mountains, is 100 km west of Venice, and sits on the edge of the Adige River."
+      ],
+      "photo": [
+       "20110720 Verona 3078.jpg",
+       "Jakub Hałun",
+       "CC BY-SA 4.0",
+       "Verona and the Adige from Castel San Pietro"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Popular Foods",
+    "intro": "The city of Verona is known for risotto, Amarone risotto, nadalin, pandoro, polenta, pizza alla pala, etc.",
+    "items": [
+     {
+      "title": "Risotto",
+      "paras": [
+       "A popular and versatile group of dishes that is made of rice and stock. Other ingredients added to increase the variety are butter, saffron and Parmesan. Rice started to be grown and then sold in Venice and Genoa, and became a staple of Lombardy, Piedmont, Veneto, and Milan."
+      ],
+      "photo": [
+       "Risotto with speck and goat cheese (6101067436).jpg",
+       "Luca Nebuloni",
+       "CC BY 2.0",
+       "A risotto"
+      ]
+     },
+     {
+      "title": "Amarone Risotto",
+      "paras": [
+       "A traditional Veronese dish made with two ingredients, Vialone Nano rice and Amarone red wine. Onions, broth, olive oil, butter, salt, and pepper are also used. Before eating, it is recommended that the risotto sit, and when served, it is topped with Parmigiano Reggiano."
+      ]
+     },
+     {
+      "title": "Nadalin",
+      "paras": [
+       "The ancestor of the famous pandoro, the dessert was invented in the 13th century. It was made to celebrate the first Christmas in Verona under the Scala family who ruled the city. Nadalin is made with a vanilla and lemon-zested dough, and is known for its crunchy crust of granulated sugar, marsala wine, almonds, and pine nuts."
+      ],
+      "photo": [
+       "Nadalin.jpg",
+       "DinaBenedettoFerrandina",
+       "CC0",
+       "Nadalin, Verona’s Christmas cake"
+      ]
+     },
+     {
+      "title": "Pandoro",
+      "paras": [
+       "Traditional Christmas bread hailing from Verona. It gets its name from the phrase pan d’oro, which means golden bread. Traditionally, it is baked in a star-shaped mold. It is made with flour, eggs, sugar, butter, and yeast, and is flavored with vanilla and dusted with powdered sugar before being served. It is best served with sauces and creams, and even custard, berries, or ice cream."
+      ],
+      "photo": [
+       "Pandoro with slice.jpg",
+       "Wittylama",
+       "CC BY-SA 4.0",
+       "Pandoro"
+      ]
+     },
+     {
+      "title": "Polenta",
+      "paras": [
+       "It is a very ancient Italian dish, made with boiled cornmeal, and eaten in Roman times. During this time, it was called pulmentum, a staple of Roman soldiers and peasants."
+      ]
+     },
+     {
+      "title": "Pizza alla Pala",
+      "paras": [
+       "Invented by the Romans, it is a long, oval-shaped flatbread made with high-hydration, long-rising dough. The pizza is distinguished by its thick crust and a fluffy inside. The toppings can be anything from prosciutto and tomatoes to cheeses and olives."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Restaurants",
+    "items": [
+     {
+      "title": null,
+      "paras": [
+       "Antica Bottega del Vino, a historic bar and restaurant that dates back to the 15th century. Caffè Dante Bistrot, Osteria Ponte Pietra, Ristorante Maffei, etc. are other places to try the local Veronese food."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Churches and Relics",
+    "items": [
+     {
+      "title": "Cathedral of Verona",
+      "paras": [
+       "A Roman Catholic church dedicated to the Blessed Virgin Mary. The current church stands in the place of two previous churches, destroyed by an earthquake in 1117. Its façade features white and pink marble with reliefs depicting scenes from the Bible and the prophets. Inside, the cathedral houses Verona’s most precious painting, the Assumption of the Virgin, painted by Tiziano Vecellio (Titian) in 1535. In the center, a 12th-century octagonal baptistery stands, carved from a single block of red Verona marble."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Mon–Fri 10:00–17:00, Sat 10:00–15:30, Sun 13:30–17:30"
+       ],
+       [
+        "Tickets",
+        "€3.00 for entry (children under 11 are free)"
+       ],
+       [
+        "Best time",
+        "2:00 – 5:00 p.m."
+       ]
+      ],
+      "photo": [
+       "Italy - Verona - Cathedral.jpg",
+       "Arne Müseler",
+       "CC BY-SA 3.0 de",
+       "Verona Cathedral"
+      ]
+     },
+     {
+      "title": "Basilica of San Zeno",
+      "paras": [
+       "Considered one of the absolute masterpieces of Italian Romanesque architecture, the Basilica of St. Zeno is one of the most important places of worship in Verona. It is dedicated to St. Zeno, the patron of the city, whose remains are kept in the crypt. At least five other buildings preceded the current church. Work was done on the basilica throughout the centuries, halted by storms and issues, but finally completed in 1938. Outside is warm, brown stone and brick, along with a rose window. It has a bronze door with depictions of stories from the Bible and the life of St. Zeno. Inside there are frescoes, chapels, and a wooden ceiling. The main altar sits in the middle, done by Andrea Mantegna. Local tradition also places the marriage of Romeo and Juliet in the crypt of the basilica."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Mon–Fri 10:00–17:00, Sat 9:30–17:30, Sun 13:00–17:00"
+       ],
+       [
+        "Tickets",
+        "€4.00 for entry (children under 11 are free)"
+       ],
+       [
+        "Best time",
+        "At opening on a weekday morning"
+       ]
+      ],
+      "photo": [
+       "Basilica di san zeno 01.JPG",
+       "Sailko",
+       "CC BY 2.5",
+       "The Basilica of San Zeno"
+      ]
+     },
+     {
+      "title": "St. Zeno",
+      "paras": [
+       "Born in Africa around the year 300, he was highly educated and became a follower of Athanasius, patriarch of Alexandria. He visited Verona in 340 and entered the monastic life. In 362 he was elected to the See of Verona after the death of the bishop. He baptized many and converted those from Arianism, set up a convent for women, and reformed how the Agape feast was celebrated. Other reforms concerned adult baptism, which occurred by complete immersion, and giving medals to those newly baptized. More than 90 sermons are attributed to him concerning the Old Testament and Church teaching. St. Zeno died in 371; some call him a martyr while others don’t."
+      ],
+      "photo": [
+       "San Zeno che ride - San Zeno - Verona 2016 (3).jpg",
+       "José Luiz",
+       "CC BY-SA 4.0",
+       "“San Zeno che ride,” the laughing St. Zeno, in his basilica"
+      ]
+     },
+     {
+      "title": "Church of San Fermo Maggiore",
+      "paras": [
+       "Dedicated to Sts. Firmus and Rusticus, brothers who are local martyrs from the 3rd century. The church traces back to the 8th century, has two stories, and houses the relics of the saints it is dedicated to."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Mon, Wed–Fri 10:00–17:00, Tue 13:00–17:00, Sat 10:00–17:30, Sun 13:00–17:30"
+       ],
+       [
+        "Tickets",
+        "€4.00 for entry (children under 11 are free)"
+       ],
+       [
+        "Best time",
+        "Weekday mornings"
+       ]
+      ],
+      "photo": [
+       "San Fermo Maggiore - esterno (3).jpg",
+       "Andrea Bertozzi (Lo Scaligero)",
+       "CC BY-SA 4.0",
+       "The façade of San Fermo Maggiore"
+      ]
+     },
+     {
+      "title": "Basilica of St. Anastasia",
+      "paras": [
+       "Designed partly by St. Athanasius, the church was consecrated in 1471. The church is named after the co-patron of the city, St. Peter of Verona."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Mon–Fri 10:00–17:30, Sat 9:30–18:00, Sun 13:00–17:30"
+       ],
+       [
+        "Tickets",
+        "€4.00 for entry (children under 11 are free)"
+       ],
+       [
+        "Best time",
+        "Weekday mornings or late afternoons"
+       ]
+      ],
+      "photo": [
+       "Verona Blick vom Torre dei Lamberti auf die Chiesa di Sant'Anastasia 2.jpg",
+       "Zairon",
+       "CC BY-SA 4.0",
+       "Sant’Anastasia from the Lamberti Tower"
+      ]
+     },
+     {
+      "title": "Church of Santo Stefano",
+      "paras": [
+       "Built on top of a Roman temple, consecrated in 421, and the burial site for bishops of Verona."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Tue–Sat 9:00–12:00 and 4:00–5:30, Sun 8:00–12:00 and 4:00–7:30"
+       ],
+       [
+        "Tickets",
+        "Free"
+       ],
+       [
+        "Best time",
+        "In the morning; afternoons get busy"
+       ]
+      ],
+      "photo": [
+       "Chiesa di Santo Stefano - esterno (2).jpg",
+       "Andrea Bertozzi",
+       "CC BY-SA 4.0",
+       "Santo Stefano"
+      ]
+     },
+     {
+      "title": "Church of the Holy Apostles",
+      "paras": [
+       "The small church was dedicated in 751 and still contains its bell tower."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Open daily (check posted times at the door)"
+       ],
+       [
+        "Tickets",
+        "Free"
+       ]
+      ],
+      "photo": [
+       "Verona, chiesa dei Santi Apostoli 03.jpg",
+       "Syrio",
+       "CC BY-SA 4.0",
+       "Santi Apostoli"
+      ]
+     },
+     {
+      "title": "Church of San Lorenzo",
+      "paras": [
+       "Present since the 4th century, rebuilt after 1117 and World War II. The main altarpiece depicts the Madonna and Child with the Saints, and the church contains frescoes from the 13th and 14th centuries."
+      ],
+      "facts": [
+       [
+        "Times",
+        "Open daily (check posted times at the door)"
+       ],
+       [
+        "Tickets",
+        "May have to purchase a ticket"
+       ]
+      ],
+      "photo": [
+       "San Lorenzo dal ovest.jpg",
+       "Hermann Hammer",
+       "CC0",
+       "San Lorenzo from the west"
+      ]
+     },
+     {
+      "title": "Traditional Latin Mass",
+      "paras": [
+       "There are two churches with the Traditional Latin Mass (TLM) in Verona: the Rettoria di Santa Toscana and the Chiesa di San Giovanni in Foro."
+      ],
+      "photo": [
+       "Chiesa di Santa Toscana (2).jpg",
+       "Andrea Bertozzi",
+       "CC BY-SA 4.0",
+       "Santa Toscana"
+      ]
+     },
+     {
+      "title": "Combined Ticket",
+      "paras": [
+       "Four Historic Churches Pass: valid for one admission to all 4 historic churches (Basilica of San Zeno, Cathedral complex, Basilica of Sant’Anastasia, and Church of San Fermo), to be used within 90 days from purchase.",
+       "Family discount: for every two paying adults, up to 3 free entries are offered for youths under 18 years old. This applies to both the single-entry ticket and the 4 churches itinerary."
+      ],
+      "facts": [
+       [
+        "Four Historic Churches Pass",
+        "€8.00"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Relics in Verona",
+    "items": [
+     {
+      "title": "St. Zeno of Verona",
+      "paras": [
+       "The saint’s body lies in the crypt of the Basilica di San Zeno Maggiore."
+      ]
+     },
+     {
+      "title": "St. Gaspar Bertoni",
+      "paras": [
+       "A priest of Verona who founded the Congregation of the Sacred Stigmata. His feast day is on June 12. His body rests in a glass urn at the side altar of the Church of the Stimmate."
+      ],
+      "photo": [
+       "Bertoni II.jpg",
+       "Photo of a painting, uploaded by Rompiscatole",
+       "Public domain",
+       "St. Gaspar Bertoni"
+      ]
+     },
+     {
+      "title": "St. Giovanni Calabria",
+      "paras": [
+       "He opened his door to the poor and built a large community of boys, and founded the Poor Servants and the Poor Women Servants of Divine Providence. Later in his life, he had a friendship and exchanged letters with C. S. Lewis. His body rests in the Church of San Zeno in Monte."
+      ],
+      "photo": [
+       "Don Giovanni Calabria.JPG",
+       "Giacomo Augusto",
+       "CC BY-SA 3.0",
+       "St. Giovanni Calabria (portrait, private collection)"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Sites",
+    "items": [
+     {
+      "title": "Casa di Giulietta",
+      "paras": [
+       "Off to the side of Piazza delle Erbe is the house of Juliet. The house belonged to the Cappello family and is the medieval house that is attached to Juliet’s family in Shakespeare’s Romeo and Juliet. In the center of the courtyard stands a bronze statue of Juliet. The museum has a collection of frescoes, theater costumes, and a four-poster bed. The city of Verona added the famous pink marble balcony in 1936."
+      ],
+      "facts": [
+       [
+        "Open",
+        "Mon 14:00–19:00, Tue–Sun 9:00–19:00"
+       ],
+       [
+        "Tickets",
+        "Courtyard route €5.00; House & Balcony €12.00 (under 5 years, either route is free)"
+       ]
+      ],
+      "photo": [
+       "Casa di Giulietta (2).jpg",
+       "Andrea Bertozzi",
+       "CC BY-SA 4.0",
+       "The courtyard of Juliet’s House"
+      ]
+     },
+     {
+      "title": "Arena di Verona",
+      "paras": [
+       "Historians disagree on the exact year it was built, but most propose it was completed in 30 AD. Like the other arenas, it was used for gladiator games, hunts, etc., and could hold up to 30,000 people. When it was built, it stood outside the walls of the city. In the 3rd century, during the barbarian invasions, Emperor Gallienus included the arena as part of the walls to strengthen the city. In 1117, an earthquake destroyed three rows of arches. In the 20th century, the arena was used for concerts, and there are roughly 50 performances a year in the arena. Excavations under the arena have discovered a hydraulic complex, which allowed water to be brought inside the arena for water games and cleaning."
+      ],
+      "facts": [
+       [
+        "Open",
+        "Tue–Sun 9:00–19:00"
+       ],
+       [
+        "Tickets",
+        "€12.00 (children up to 7 are free)"
+       ]
+      ],
+      "photo": [
+       "Arena-XE3F2406a.jpg",
+       "Claconvr",
+       "CC BY-SA 4.0",
+       "The Arena"
+      ]
+     },
+     {
+      "title": "Piazza Bra",
+      "paras": [
+       "The square is one of the largest not only in Italy, but in Europe. The square is the city’s front room, surrounded by the Roman Arena, the Liston cafés, and the town hall. In the center stands a statue of the first king of united Italy, Vittorio Emanuele II."
+      ],
+      "photo": [
+       "Piazza Bra, Verona.jpg",
+       "Veronika Bashak",
+       "CC BY-SA 4.0",
+       "Piazza Bra"
+      ]
+     },
+     {
+      "title": "Castelvecchio",
+      "paras": [
+       "The name means Old Castle. It was built between 1354 and 1357 above the already existing fortress. It was built by the Della Scala family, specifically by Cangrande II. The castle was used as both a defensive fortification and estate. After the fall of the Della Scala family, the Venetians, Austrians, and French used the castle as a weapon depot, military academy, and army barracks. It was later turned into a museum for the city. It has over 29 rooms and a vast collection of sculptures, paintings, jewels, and weapons."
+      ],
+      "facts": [
+       [
+        "Open",
+        "Tue–Sun 10:00–18:00"
+       ],
+       [
+        "Tickets",
+        "€9.00 adults, €2.00 ages 18–25, under 18 free"
+       ]
+      ],
+      "photo": [
+       "Italy - Verona - Ponte Scaligero.jpg",
+       "Arne Müseler",
+       "CC BY-SA 3.0 de",
+       "Castelvecchio and its bridge, the Ponte Scaligero"
+      ]
+     },
+     {
+      "title": "Piazza dei Signori",
+      "paras": [
+       "Also known as the Square of the Lords or Dante’s Square, it is home to multiple government buildings of Verona. In the middle of the square stands a three-meter-tall marble statue of Dante Alighieri, erected in 1866. Dante was born in Florence, but he was exiled and spent time in Verona. The square also has the private chapel of the Scaligeri family, who ruled the city, and where they are buried."
+      ],
+      "photo": [
+       "Piazza dei Signori (Verona).jpg",
+       "Didier Descouens",
+       "CC BY-SA 4.0",
+       "Piazza dei Signori"
+      ]
+     },
+     {
+      "title": "Piazza delle Erbe",
+      "paras": [
+       "Connected to the nearby Piazza dei Signori, it is located where the Roman Forum used to be. Its name means “square of herbs,” due to the produce trade hosted in the square. Some main attractions in the square are the Column of the Market built in 1401, the Madonna Verona Fountain, the Column of St. Mark which symbolizes the Venetian Republic, the Palazzo Maffei, the Torre del Gardello, etc."
+      ],
+      "photo": [
+       "Piazza delle Erbe (Verona).jpg",
+       "Didier Descouens",
+       "CC BY-SA 4.0",
+       "Piazza delle Erbe and the Lamberti Tower"
+      ]
+     }
+    ]
+   }
+  ]
  }
 };
