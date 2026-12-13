@@ -1283,3 +1283,15 @@ button { cursor: pointer; }
 }
 .deep-pray-src a { color: var(--burgundy); }
 :root[data-theme="dark"] .deep-pray-src a { color: var(--gold-bright, #e9c46a); }
+
+/* Visiting info (Our trip places) */
+.visit-info { margin: 0; padding: 12px 14px; background: #f8f1e2; border-left: 3px solid var(--gold); }
+.visit-row + .visit-row { margin-top: 10px; }
+.visit-info dt { font-family: var(--sans); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.visit-info dd { margin: 3px 0 0; font-family: var(--text); font-size: 17px; line-height: 1.4; }
+.section .visit-checked, .visit-checked { margin: 8px 0 0; font-family: var(--sans); font-size: 13px; color: var(--ink-soft); }
+.visit-refs { margin-top: 10px; padding-top: 8px; }
+.trip-van > summary { cursor: pointer; padding: 2px 0 8px; font-family: var(--sans); font-size: 14px; color: var(--burgundy); }
+.trip-van p { margin: 0 0 10px; font-family: var(--text); font-size: 16px; line-height: 1.45; }
+.trip-van { margin: 0 0 6px; }
+:root[data-theme="dark"] .visit-info { background: rgba(255, 255, 255, 0.06); }

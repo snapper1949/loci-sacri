@@ -6,6 +6,7 @@ import { trip } from "./trip.js";
 import { historyEras, historyEvents } from "./history.js";
 import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
+import { tripVisit } from "./trip-visit.js";
 import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
@@ -236,6 +237,62 @@ function referencesSection(place) {
   return section;
 }
 
+function visitRow(label, text) {
+  const row = document.createElement("div");
+  row.className = "visit-row";
+  const dt = document.createElement("dt");
+  dt.textContent = label;
+  const dd = document.createElement("dd");
+  dd.textContent = text;
+  row.append(dt, dd);
+  return row;
+}
+
+function visitSources(refs) {
+  if (!refs?.length) return null;
+  const box = document.createElement("div");
+  box.className = "visit-refs refs";
+  box.append(...refLists(refs));
+  return box;
+}
+
+function visitInfoSection(place) {
+  const info = tripVisit.places[place.id];
+  if (!info) return null;
+  const dl = document.createElement("dl");
+  dl.className = "visit-info";
+  if (info.entry) dl.append(visitRow("Entry", info.entry));
+  if (info.book) dl.append(visitRow("Tickets and booking", info.book));
+  const van = [tripVisit.vanZones[info.van], info.vanNote].filter(Boolean).join(" ");
+  if (van) dl.append(visitRow("Arriving by van", van));
+  const note = document.createElement("p");
+  note.className = "visit-checked";
+  note.textContent = `Checked ${tripVisit.checked}. Prices, hours and traffic rules change, so confirm before you go.`;
+  const section = pageSection("visitinfo", "Visiting info", [], dl, true);
+  section.append(note);
+  const src = visitSources(info.refs);
+  if (src) section.append(src);
+  return section;
+}
+
+function cityVisitBox(id) {
+  const info = tripVisit.cities[id];
+  if (!info) return null;
+  const box = document.createElement("details");
+  box.className = "trip-van";
+  const summary = document.createElement("summary");
+  summary.textContent = info.title || "Arriving by van";
+  box.append(summary);
+  for (const text of info.paras) {
+    const p = document.createElement("p");
+    p.textContent = text;
+    box.append(p);
+  }
+  const src = visitSources(info.refs);
+  if (src) box.append(src);
+  return box;
+}
+
 function pageSection(key, heading, paragraphs, lead, open = false) {
   if (!paragraphs?.length && !lead) return null;
   const section = document.createElement("details");
@@ -311,6 +368,7 @@ function renderDetail(place) {
   const sec = placeSections[place.id] || { overview: [place.summary], history: place.account || [] };
   const blocks = [
     pageSection("overview", "Overview", sec.overview, null, true),
+    visitInfoSection(place),
     pageSection("history", "History", sec.history),
     pageSection("relics", "Relics, remains and tombs", sec.relics, callout),
     pageSection("art", "Art", sec.art),
@@ -1031,6 +1089,8 @@ function renderTrip() {
     note.className = "trip-note";
     note.textContent = stop.note;
     city.append(title, note);
+    const vanBox = cityVisitBox(stop.id);
+    if (vanBox) city.append(vanBox);
     const here = tripPlan.cityPlaces[i];
     if (here.length) {
       const box = document.createElement("details");
@@ -1062,6 +1122,8 @@ function renderTrip() {
         dayNote.className = "trip-note";
         dayNote.textContent = day.note;
         box.append(dayTitle, facts, dayNote);
+        const dayVan = cityVisitBox(day.id);
+        if (dayVan) box.append(dayVan);
         const there = tripPlan.dayTripPlaces[i][j];
         if (there.length) {
           const list = document.createElement("details");
