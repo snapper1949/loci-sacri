@@ -16,7 +16,7 @@ export const travelGuides = {
      {
       "title": null,
       "paras": [
-       "An Etruscan town, then established by the Romans as a colony in 180 BC. To the Romans, Lucca was known as Luca. The name Lucca is taken from the Latin, lucus, meaning “to cut” and lucare which means “luminous space.” Lucca was the principal city in Tuscany in the 9th and 10th centuries. Then from the year 1160 to 1799, almost 500 years, Lucca remained an independent republic. In the year 1805, Lucca turned into a monarchy by Napoleon Bonaparte. His sister, Elisa Bonaparte, ruled the city as the “Princess of Lucca.” When Florence replaced Lucca as the Tuscan capital, it began to lose its importance. It remains a hidden gem of Tuscany."
+       "An Etruscan town, then established by the Romans as a colony in 180 BC. To the Romans, Lucca was known as Luca. The name is thought to come from the Latin lucus, “sacred grove,” and lucare, “to cut”: a clearing cut in the woods. An older root, leuk, means “luminous space.” Lucca was the principal city in Tuscany in the 9th and 10th centuries. Then from the year 1160 to 1799, almost 500 years, Lucca remained an independent republic. In the year 1805, Lucca turned into a monarchy by Napoleon Bonaparte. His sister, Elisa Bonaparte, ruled the city as the “Princess of Lucca.” When Florence replaced Lucca as the Tuscan capital, it began to lose its importance. It remains a hidden gem of Tuscany."
       ]
      }
     ]
@@ -143,7 +143,7 @@ export const travelGuides = {
      {
       "title": "Church of Saints Paulinus and Donato",
       "paras": [
-       "Dedicated to St. Paul of Antioch, it is the only completely Renaissance-style church in the city. The façade is simple and linear, featuring statues of the two saints on the sides of the main door. Inside, it is finished with stone, a barrel vault, and many of its original paintings and sculptures. St. Paul of Antioch was the first bishop of Lucca, sent directly by St. Peter himself. He is the patron saint of Lucca and his feast day is on July 12th."
+       "Dedicated to St. Paulinus of Antioch (San Paolino) and St. Donatus, it is the only completely Renaissance-style church in the city. The façade is simple and linear, featuring statues of the two saints on the sides of the main door. Inside, it is finished with stone, a barrel vault, and many of its original paintings and sculptures. St. Paulinus is honored as the first bishop of Lucca; according to legend, he was sent by St. Peter himself. He is the patron saint of Lucca and his feast day is on July 12th."
       ],
       "facts": [
        [
@@ -306,7 +306,7 @@ export const travelGuides = {
      {
       "title": "Historic City Walls",
       "paras": [
-       "First Roman fortifications; the current walls of Lucca were built between the 16th and 17th centuries (1504–1648). Built with stone, brick, and earthwork, the walls are among the best-preserved Renaissance walls in Europe. The walls are about 4 kilometers long and 223 meters in circumference and are the second-largest intact example of a fully walled Renaissance city. The Republic of Lucca built the walls as protection from the ever-growing Republic of Florence. There was never an open war, so the city walls never underwent any sieges or military battles. In 1820, the walls were transformed into a green space and later turned into a public park. It takes roughly 45 minutes to walk, but an hour or more with views, breaks, and photos."
+       "First Roman fortifications; the current walls of Lucca were built between the 16th and 17th centuries (1504–1648). Built with stone, brick, and earthwork, the walls are among the best-preserved Renaissance walls in Europe. The walls are 4.2 kilometers long and are the second-largest intact example of a fully walled Renaissance city. The Republic of Lucca built the walls as protection from the ever-growing Republic of Florence. There was never an open war, so the city walls never underwent any sieges or military battles. In 1820, the walls were transformed into a green space and later turned into a public park. It takes roughly 45 minutes to walk, but an hour or more with views, breaks, and photos."
       ]
      },
      {
