@@ -41,6 +41,92 @@ export const tripVisit = {
     ]
    ]
   },
+  "trento": {
+   "title": "Trento by van",
+   "paras": [
+    "The historic centre around the Duomo and Santa Maria Maggiore is a ZTL watched by cameras 24 hours a day, open only to authorised vehicles. If you stay at a hotel or B&B inside it, the host can give you a temporary permit to stop for 30 minutes to load and unload luggage.",
+    "Park in a car park outside the zone and walk in. The city's 'Parcheggia a Trento' service shows free spaces in real time."
+   ],
+   "refs": [
+    [
+     "Visit Trento (official): parking",
+     "https://www.visittrento.it/en/useful-information/mobility/parking"
+    ]
+   ]
+  },
+  "bolzano": {
+   "title": "Bolzano by van",
+   "paras": [
+    "Bolzano's old centre is a ZTL active every day, 24 hours a day. Hotel guests can be authorised by their hotel to enter and park on a few listed streets, but only on weekday evenings from 19:15 to 8:30 and at weekends from Saturday 13:00. Otherwise park in a car park outside the zone; the cathedral is at the edge of the old town, near Piazza Walther."
+   ],
+   "refs": [
+    [
+     "Accessibilità Centri Storici: ZTL Bolzano",
+     "https://www.accessibilitacentristorici.it/ztl/trentino-alto-adige/bolzano.html"
+    ]
+   ]
+  },
+  "como": {
+   "title": "Como by van",
+   "paras": [
+    "The walled city (Città Murata), where the Duomo stands, is a camera-controlled ZTL. Park outside it: Autosilo Valduce on Viale Lecco is about 5 minutes' walk from the Duomo (about €1.50 for the first hour, €2 after). Sant'Abbondio is outside the walls, south of the centre."
+   ],
+   "refs": [
+    [
+     "Fleet Magazine: dove parcheggiare a Como",
+     "https://www.fleetmagazine.com/dove-come-quanto-costa-parcheggiare-a-como/"
+    ]
+   ]
+  },
+  "lucca": {
+   "title": "Lucca by van",
+   "paras": [
+    "Everything inside Lucca's walls is a ZTL with electronic gates; driving in while it is active brings an automatic fine. Park outside the walls, for example at the Carducci or Palatucci car parks (watched by cameras and linked to the centre by city buses), on Viale Castracani, or free at Campo di Marte and Borgo Giannotti, a few minutes' further walk. Then walk in through the gates."
+   ],
+   "refs": [
+    [
+     "Fleet Magazine: dove parcheggiare a Lucca",
+     "https://www.fleetmagazine.com/dove-parcheggiare-a-lucca-parcheggi-prezzi-consigli/"
+    ]
+   ]
+  },
+  "florence": {
+   "title": "Florence by van",
+   "paras": [
+    "Don't drive into the centre. Florence's ZTL is active Monday to Friday 7:30–20:00 and Saturday 7:30–16:00 (off on Sundays and holidays), and from April to early October also on Thursday, Friday and Saturday nights from 23:00 to 3:00. If your hotel is inside, give your plate to reception; you may stay up to 3 hours to unload luggage.",
+    "The easiest plan with a van is park-and-ride: Villa Costanza in Scandicci, right on the motorway, and Via Sansovino and Viale Guidoni are on the tram line into the centre; Ponte a Greve is free, by the Nenni-Torregalli tram stop. Florence is also an easy train ride from Lucca."
+   ],
+   "refs": [
+    [
+     "Destination Florence (official): car and ZTL",
+     "https://www.destinationflorence.com/en/editors/car-florence-ztl"
+    ]
+   ]
+  },
+  "siena": {
+   "title": "Siena by van",
+   "paras": [
+    "Siena's centre is a ZTL with cameras and steep fines, so park outside it. The Santa Caterina car park is near San Domenico and St. Catherine's house, with an escalator up toward the cathedral; the Il Duomo car park is near Porta San Marco, close to the cathedral. Both are open 24 hours (about €2 an hour). Fortezza-Stadio, by the Medici fortress, is one of the largest, with almost 800 spaces. Check current rates with Siena Parcheggi."
+   ],
+   "refs": [
+    [
+     "Discover Tuscany: parking lots in Siena",
+     "https://www.discovertuscany.com/siena/tourist-info/parking-lots-in-siena.html"
+    ]
+   ]
+  },
+  "chiusdino": {
+   "title": "Chiusdino by van",
+   "paras": [
+    "San Galgano is in open country, with a large car park beside the roofless abbey and more parking near the Montesiepi hermitage on the hill above."
+   ],
+   "refs": [
+    [
+     "Viaggiando Italia: Abbazia di San Galgano",
+     "https://www.viaggiando-italia.it/abbazia-di-san-galgano-e-spada-nella-roccia-guida-completa-allabbazia-senza-tetto-in-toscana/"
+    ]
+   ]
+  },
   "rome": {
    "title": "Rome by van",
    "paras": [
@@ -192,6 +278,385 @@ export const tripVisit = {
    "entry": "Free.",
    "van": "bagnoregio",
    "vanNote": "San Nicola is in Bagnoregio itself, on the way to the bridge."
+  },
+  "dominic": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "catherine-bologna": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "santo-stefano": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "san-petronio": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "madonna-san-luca": {
+   "entry": "Free; the panoramic terrace (San Luca Sky Experience) has its own ticket.",
+   "book": "Open daily 7:00–18:00 (30 minutes later from March to October). You can also walk up under the 4 km portico of over 600 arches.",
+   "van": "free-town",
+   "vanNote": "On the hill of La Guardia above Bologna, outside the ZTL.",
+   "refs": [
+    [
+     "Bologna Welcome (official): Sanctuary of San Luca",
+     "https://www.bolognawelcome.com/en/places/sanctuaries-churches-oratories/sanctuary-of-san-luca-eng"
+    ]
+   ]
+  },
+  "monza": {
+   "entry": "Cathedral free. The Theodelinda Chapel with the Iron Crown is by reservation only, even for individuals (tel. +39 039 326383), with a ticket.",
+   "book": "Tuesday to Saturday 9:00–13:00 and 14:00–18:00, Sunday 14:00–18:00.",
+   "van": "town-ztl",
+   "refs": [
+    [
+     "In Lombardia (official): Theodelinda Chapel and Iron Crown",
+     "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-monza/cappella-di-teodolinda-e-corona-ferrea"
+    ]
+   ]
+  },
+  "santa-giulia": {
+   "entry": "By museum ticket: the Brescia city museums ticket (four museums including Santa Giulia) is €18, or €19 with the Brixia archaeological area and Winged Victory.",
+   "book": "Closed Mondays except holidays.",
+   "van": "town-ztl",
+   "refs": [
+    [
+     "Fondazione Brescia Musei (official): tickets",
+     "https://www.bresciamusei.com/en/tickets/"
+    ]
+   ]
+  },
+  "angela-merici": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "parma": {
+   "entry": "Cathedral free. Baptistery and Diocesan Museum pass €12 (reduced €10), valid 2 days.",
+   "van": "town-ztl",
+   "refs": [
+    [
+     "Piazza Duomo Parma (official): hours and passes",
+     "https://www.piazzaduomoparma.com/en/?p=10"
+    ]
+   ]
+  },
+  "modena": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "piacenza-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "fidenza-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "mantua-blood": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "mantua-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "bergamo-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl",
+   "vanNote": "Bergamo's cathedral is in the Città Alta, the upper town, which is closed to most traffic; park below and take the funicular."
+  },
+  "caravaggio-shrine": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "A large sanctuary outside the town of Caravaggio."
+  },
+  "certosa-pavia": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "In the countryside north of Pavia."
+  },
+  "castiglione": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "sotto-il-monte": {
+   "entry": "Free.",
+   "van": "free-town"
+  },
+  "gianna-molla": {
+   "entry": "Free.",
+   "van": "free-town"
+  },
+  "bakhita": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "monte-berico": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "On the hill above Vicenza, outside the old town."
+  },
+  "prato-girdle": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "catherine-ricci": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "passignano": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "A country abbey in the Chianti hills."
+  },
+  "vallombrosa": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "A mountain abbey in the forest above Reggello."
+  },
+  "margaret-cortona": {
+   "entry": "Free.",
+   "van": "town-ztl",
+   "vanNote": "At the top of Cortona; the hilltown's centre is closed to traffic."
+  },
+  "agnes-montepulciano": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "arezzo-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "perugia-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl",
+   "vanNote": "Perugia's hilltop centre is closed to traffic; park below and ride the escalators or minimetro up."
+  },
+  "spoleto-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "todi-fortunato": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "collevalenza": {
+   "entry": "Free.",
+   "van": "free-town",
+   "vanNote": "A large modern sanctuary on the edge of the village."
+  },
+  "angela-foligno": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "valentine-terni": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "sarzana-duomo": {
+   "entry": "Free.",
+   "van": "town-ztl"
+  },
+  "trent-council": {
+   "entry": "Free.",
+   "van": "trento"
+  },
+  "bolzano-duomo": {
+   "entry": "Free.",
+   "van": "bolzano"
+  },
+  "pietralba": {
+   "entry": "Free.",
+   "van": "free-town",
+   "refs": [
+    [
+     "Sanctuary of Pietralba (official)",
+     "https://www.pietralba.it"
+    ]
+   ]
+  },
+  "como-duomo": {
+   "entry": "Free.",
+   "van": "como"
+  },
+  "abbondio": {
+   "entry": "Free.",
+   "van": "como",
+   "vanNote": "Outside the walls, so you can drive close."
+  },
+  "volto-santo": {
+   "entry": "Paid ticket for the cathedral and its archaeological area; the Visit Card Lucca combined ticket is accepted.",
+   "van": "lucca",
+   "refs": [
+    [
+     "Lucca Tourism (official): Cathedral Museum",
+     "https://www.turismo.lucca.it/en/le-attrazioni-di-lucca/musei/museo-della-cattedrale/"
+    ]
+   ]
+  },
+  "zita": {
+   "entry": "Free.",
+   "van": "lucca"
+  },
+  "gemma": {
+   "entry": "Free.",
+   "van": "lucca"
+  },
+  "zenobius": {
+   "entry": "Cathedral free. The dome, bell tower, baptistery, crypt and museum are seen with the Brunelleschi, Giotto or Ghiberti Pass.",
+   "book": "Passes are sold on the Opera del Duomo's official ticket site; book the dome climb ahead.",
+   "van": "florence",
+   "refs": [
+    [
+     "Opera di Santa Maria del Fiore (official): access the monuments",
+     "https://duomo.firenze.it/en/713/access-the-monuments"
+    ]
+   ]
+  },
+  "santa-croce-florence": {
+   "entry": "€10 (12–17 and university students €6). Free on some feasts, such as Easter, 15 August and 4 October.",
+   "book": "Monday to Saturday 9:30–17:30, Sunday and religious holidays 14:00–17:30, last entry 17:00. Booking online recommended (€1 fee).",
+   "van": "florence",
+   "refs": [
+    [
+     "Opera di Santa Croce (official): organise your visit",
+     "https://www.santacroceopera.it/en/organise-your-visit"
+    ]
+   ]
+  },
+  "santa-maria-novella": {
+   "entry": "€7.50 (2026).",
+   "van": "florence",
+   "refs": [
+    [
+     "The Better Vacation: best churches in Florence (2026)",
+     "https://thebettervacation.com/it/Firenze/le-migliori-chiese-di-Firenze/"
+    ]
+   ]
+  },
+  "san-lorenzo-florence": {
+   "entry": "The Medici Chapels behind the basilica are a separate museum with their own entrance and ticket.",
+   "van": "florence"
+  },
+  "san-miniato": {
+   "entry": "Free, including the crypt and mosaics; no ticket for Vespers at 17:30.",
+   "van": "florence",
+   "vanNote": "On the hill south of the Arno, above Piazzale Michelangelo, outside the ZTL, so you can drive up.",
+   "refs": [
+    [
+     "The Better Vacation: best churches in Florence (2026)",
+     "https://thebettervacation.com/it/Firenze/le-migliori-chiese-di-Firenze/"
+    ]
+   ]
+  },
+  "carmine-florence": {
+   "entry": "Church free. The Brancacci Chapel is a civic museum: €15 for non-residents since 1 February 2026.",
+   "book": "Book the Brancacci Chapel on the Florence civic museums' official box office.",
+   "van": "florence",
+   "refs": [
+    [
+     "ItaliaOggi: Florence museum prices from 2026",
+     "https://www.italiaoggi.it/economia-e-politica/attualita/firenze-dal-2026-piu-caro-entrare-nei-musei-vpzbvgru"
+    ],
+    [
+     "Florence Civic Museums: official box office",
+     "https://ticketsmuseums.comune.fi.it/"
+    ]
+   ]
+  },
+  "antoninus": {
+   "entry": "Check tickets and hours of the Museum of San Marco (Fra Angelico's convent) before you go.",
+   "van": "florence"
+  },
+  "pazzi": {
+   "entry": "Free.",
+   "van": "florence"
+  },
+  "siena-duomo": {
+   "entry": "By ticket, or with the OPA SI Pass, which covers the whole cathedral complex for three days with a digital audio guide. The inlaid marble floor is uncovered only a few months each year.",
+   "book": "Buy online at operaduomo.siena.it.",
+   "van": "siena",
+   "refs": [
+    [
+     "Visit Tuscany (official): OPA SI Pass",
+     "https://www.visittuscany.com/it/idee/siena-opa-si-pass/"
+    ]
+   ]
+  },
+  "catherine-siena": {
+   "entry": "Free.",
+   "van": "siena",
+   "vanNote": "The Santa Caterina car park is closest."
+  },
+  "casa-caterina": {
+   "entry": "Free.",
+   "van": "siena",
+   "vanNote": "The Santa Caterina car park is closest."
+  },
+  "siena-hosts": {
+   "entry": "Free.",
+   "van": "siena"
+  },
+  "galgano": {
+   "entry": "Montesiepi hermitage with the sword in the stone free, daily 9:00 to sunset (coin-operated lights). The roofless abbey below €6 (reduced €5), with its museum.",
+   "van": "chiusdino",
+   "refs": [
+    [
+     "Viaggiando Italia: Abbazia di San Galgano (prices 2025–2026)",
+     "https://www.viaggiando-italia.it/abbazia-di-san-galgano-e-spada-nella-roccia-guida-completa-allabbazia-senza-tetto-in-toscana/"
+    ]
+   ]
+  },
+  "milan": {
+   "entry": "Ticket for the tourist route: Culture Pass (cathedral, archaeological area, museum and San Gottardo) €15; rooftops by stairs €16, by lift €18; combined tickets €22 and €26 (2026 prices). Entry to pray is free through dedicated gates.",
+   "book": "Buy on the Duomo's official ticket site.",
+   "van": "milan",
+   "refs": [
+    [
+     "Duomo di Milano (official)",
+     "https://www.duomomilano.it/en/"
+    ],
+    [
+     "MilanoFree: Duomo di Milano, orari e biglietti (May 2026)",
+     "https://www.milanofree.it/turismo/monumenti/duomo-di-milano-storia-visite-orari-e-biglietti.html"
+    ]
+   ]
+  },
+  "grazie-milan": {
+   "entry": "Church free. Leonardo's Last Supper €15, rising to €25 for visits from 1 January 2027; free on the first Sunday of the month.",
+   "book": "Booking is essential: groups of about 40 people enter every 15 minutes.",
+   "van": "milan",
+   "refs": [
+    [
+     "Open: Cenacolo, biglietto a 25 euro dal 2027 (10 Dec. 2026)",
+     "https://www.open.online/2026/12/10/milano-cenacolo-leonardo-aumento-biglietti-25-euro-ministero/"
+    ],
+    [
+     "Museo del Cenacolo Vinciano (Ministry of Culture)",
+     "https://cultura.gov.it/luogo/museo-del-cenacolo-vinciano"
+    ]
+   ]
+  },
+  "ambrose": {
+   "entry": "Free.",
+   "van": "milan"
+  },
+  "eustorgio": {
+   "entry": "Free.",
+   "van": "milan"
+  },
+  "pisa-duomo": {
+   "entry": "Check current access with the Opera della Primaziale Pisana: tickets for Piazza dei Miracoli include the Duomo, the Camposanto and the museums; the Baptistery is under restoration.",
+   "van": "town-ztl",
+   "refs": [
+    [
+     "Mentelocale: Piazza dei Miracoli tickets (Oct. 2026)",
+     "https://www.mentelocale.it/pisa/143245-piazza-miracoli-pisa-biglietti-battistero-duomo-camposanto.htm"
+    ]
+   ]
   },
   "st-peter": {
    "entry": "Basilica free. Dome about €17 by stairs (551 steps) or €22 with the lift (320 steps); Necropolis (Scavi) by booking only.",
@@ -635,6 +1100,15 @@ export const tripVisit = {
   "assisi-mountain": "Up the slopes of Monte Subasio above Assisi on a narrow mountain road. With a large van, go early, when there is less traffic.",
   "loreto": "The basilica is at the top of the town. Park in one of the public car parks below the old centre and walk up; there is also a paid camper area on Via Cesare Maccari, a few minutes from the basilica.",
   "bagnoregio": "Park in Bagnoregio and walk; see the Bagnoregio note on the trip page.",
+  "trento": "Inside or beside the ZTL. Park outside it and walk.",
+  "bolzano": "At the edge of the ZTL. Park outside it and walk.",
+  "como": "In the walled city's ZTL. Park outside the walls and walk.",
+  "lucca": "Inside the walls (ZTL). Park outside the walls and walk in.",
+  "florence": "In the ZTL. Use park-and-ride and the tram, or the train (see the Florence note on the trip page).",
+  "siena": "In the ZTL. Park outside it (see the Siena note on the trip page) and walk.",
+  "chiusdino": "Open countryside with a large car park.",
+  "milan": "In Milan's Area C, the central congestion zone: Monday to Friday 7:30–19:30 every vehicle pays €7.50 a day, activated by midnight (or €22.50 within 7 days if forgotten). Weekends and holidays are free. Easier to park outside and take the metro.",
+  "town-ztl": "Like most Italian old towns, the centre is a camera-controlled ZTL. Park in a public car park outside the old centre and walk in.",
   "rome-centre": "Inside or beside the ZTL Centro Storico. Don't drive in: park outside the zone and come by metro, bus, taxi or on foot.",
   "rome-trastevere": "In the Trastevere ZTL (closed to cars every morning 6:30–10:00, and on weekend nights). Park outside it and walk in.",
   "rome-appia": "On the old Appian Way. On weekdays you can drive there. On Saturdays and Sundays 7:00–19:00 the road is a ZTL: you may drive in to visit, but must leave by the same gate the same day.",
