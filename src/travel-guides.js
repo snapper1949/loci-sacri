@@ -520,6 +520,25 @@ export const travelGuides = {
   "intro": "Luca’s guide to Lucca: its history, food, churches and relics, and the sights inside the walls."
  },
  "verona": {
+  "refs": [
+   [
+    "Wikipedia: Scaliger (rule of Verona, 1262–1387)",
+    "https://en.wikipedia.org/wiki/Scaliger"
+   ],
+   [
+    "Wikipedia: Basilica of San Zeno, Verona (completed by about 1138)",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Zeno,_Verona"
+   ],
+   [
+    "Wikipedia: Sant'Anastasia, Verona (Dominican builders, dedication)",
+    "https://en.wikipedia.org/wiki/Sant%27Anastasia,_Verona"
+   ],
+   [
+    "Eataly: What is pizza alla pala?",
+    "https://www.eataly.com/us_en/magazine/culture-and-tradition/pizza-alla-pala"
+   ]
+  ],
+  "refsNote": "Luca's guide is his own writing. These sources back the few lines that were corrected.",
   "id": "verona",
   "button": "Travel with Luca",
   "title": "The City of Verona",
@@ -533,7 +552,7 @@ export const travelGuides = {
      {
       "title": null,
       "paras": [
-       "The city of Verona was founded by the Romans and became a settlement in the 3rd century BC. It grew in importance due to its location between Italy and northern Europe. Towards the beginning of the 6th century, barbarian invasions brought conflict and instability. In the year 774, the city was captured by Charlemagne and ruled by his son Pippin. In the 12th century, Verona was an independent commune, which brought a period of peace and prosperity. During this time, the Scaligeri family were the political power in the city. The greatest member of the Scaligeri protected the exiled poet, Dante. In the 14th and 15th centuries, the city fell to Venice and remained that way until the 18th century. In 1797, it was ceded to Austria by Napoleon I, then in 1866 it was united to the Kingdom of Italy."
+       "The city of Verona was founded by the Romans and became a settlement in the 3rd century BC. It grew in importance due to its location between Italy and northern Europe. Towards the beginning of the 6th century, barbarian invasions brought conflict and instability. In the year 774, the city was captured by Charlemagne and ruled by his son Pippin. In the 12th century, Verona was an independent commune, which brought a period of peace and prosperity. From 1262 to 1387, the Scaligeri family were the political power in the city. The greatest member of the Scaligeri protected the exiled poet, Dante. In the 14th and 15th centuries, the city fell to Venice and remained that way until the 18th century. In 1797, it was ceded to Austria by Napoleon I, then in 1866 it was united to the Kingdom of Italy."
       ],
       "photo": [
        "Verona cityscape sunny.jpg",
@@ -616,7 +635,7 @@ export const travelGuides = {
      {
       "title": "Pizza alla Pala",
       "paras": [
-       "Invented by the Romans, it is a long, oval-shaped flatbread made with high-hydration, long-rising dough. The pizza is distinguished by its thick crust and a fluffy inside. The toppings can be anything from prosciutto and tomatoes to cheeses and olives."
+       "A Roman-style flatbread, it is long and oval-shaped, made with high-hydration, long-rising dough. The pizza is distinguished by its thick crust and a fluffy inside. The toppings can be anything from prosciutto and tomatoes to cheeses and olives."
       ]
      }
     ]
@@ -664,7 +683,7 @@ export const travelGuides = {
      {
       "title": "Basilica of San Zeno",
       "paras": [
-       "Considered one of the absolute masterpieces of Italian Romanesque architecture, the Basilica of St. Zeno is one of the most important places of worship in Verona. It is dedicated to St. Zeno, the patron of the city, whose remains are kept in the crypt. At least five other buildings preceded the current church. Work was done on the basilica throughout the centuries, halted by storms and issues, but finally completed in 1938. Outside is warm, brown stone and brick, along with a rose window. It has a bronze door with depictions of stories from the Bible and the life of St. Zeno. Inside there are frescoes, chapels, and a wooden ceiling. The main altar sits in the middle, done by Andrea Mantegna. Local tradition also places the marriage of Romeo and Juliet in the crypt of the basilica."
+       "Considered one of the absolute masterpieces of Italian Romanesque architecture, the Basilica of St. Zeno is one of the most important places of worship in Verona. It is dedicated to St. Zeno, the patron of the city, whose remains are kept in the crypt. At least five other buildings preceded the current church. Work was done on the basilica throughout the centuries, halted by storms and issues, and much of the present church was completed by about 1138. Outside is warm, brown stone and brick, along with a rose window. It has a bronze door with depictions of stories from the Bible and the life of St. Zeno. Inside there are frescoes, chapels, and a wooden ceiling. The main altar sits in the middle, done by Andrea Mantegna. Local tradition also places the marriage of Romeo and Juliet in the crypt of the basilica."
       ],
       "facts": [
        [
@@ -728,7 +747,7 @@ export const travelGuides = {
      {
       "title": "Basilica of St. Anastasia",
       "paras": [
-       "Designed partly by St. Athanasius, the church was consecrated in 1471. The church is named after the co-patron of the city, St. Peter of Verona."
+       "Built by the Dominican friars, who began the present church in 1290, it was consecrated in 1471. The church is formally named after the co-patron of the city, St. Peter of Verona (St. Peter Martyr); the people of Verona still call it by the name of the older church on the site, St. Anastasia."
       ],
       "facts": [
        [
