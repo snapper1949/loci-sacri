@@ -413,31 +413,8 @@ function sectionToggle(blocks) {
   return button;
 }
 
-/** Test of the Victorian engraved style (Carlos, Dec 16), on these places only. */
-const ENGRAVED = new Set(["st-peter"]);
-
-function engravedPieces(place) {
-  const head = document.createElement("p");
-  head.className = "engr-head";
-  head.setAttribute("aria-hidden", "true");
-  for (const text of [place.city, "Loci Sacri", place.region]) {
-    const span = document.createElement("span");
-    span.textContent = text;
-    head.append(span);
-  }
-  const fleuron = document.createElement("div");
-  fleuron.className = "engr-fleuron";
-  fleuron.setAttribute("aria-hidden", "true");
-  const tail = document.createElement("div");
-  tail.className = "engr-tail";
-  tail.setAttribute("aria-hidden", "true");
-  return { head, fleuron, tail };
-}
-
 function renderDetail(place) {
   detailEl.replaceChildren();
-  const engraved = ENGRAVED.has(place.id);
-  detailEl.classList.toggle("engraved", engraved);
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
@@ -509,10 +486,7 @@ function renderDetail(place) {
     deepBtn.addEventListener("click", () => openDeep(place.id));
   }
 
-  if (engraved) {
-    const { head, fleuron, tail } = engravedPieces(place);
-    detailEl.append(back, head, title, italian, fleuron, ...(photo ? [photo] : []), meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, tail, ...(refs ? [refs] : []));
-  } else detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
@@ -536,7 +510,6 @@ function clearSelection({ updateHash = true } = {}) {
   syncChurchHighlight();
   detailEl.hidden = true;
   detailEl.replaceChildren();
-  detailEl.classList.remove("engraved");
   showModePanels();
   document.title = modeTitle();
   const wanted = modeHash(state.mode);
@@ -925,7 +898,6 @@ function churchReferences(church) {
 
 async function renderChurch(church) {
   detailEl.replaceChildren();
-  detailEl.classList.remove("engraved");
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
@@ -1593,7 +1565,6 @@ function renderSaints() {
 
 function renderSaintPost(saint) {
   detailEl.replaceChildren();
-  detailEl.classList.remove("engraved");
   const back = document.createElement("button");
   back.type = "button";
   back.className = "back";
@@ -1707,7 +1678,6 @@ function setMode(mode, { updateHash = true } = {}) {
     if (!state.selectedId && !state.churchId) {
       detailEl.hidden = true;
       detailEl.replaceChildren();
-  detailEl.classList.remove("engraved");
     }
   }
   state.mode = mode;
