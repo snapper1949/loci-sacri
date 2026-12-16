@@ -1407,16 +1407,19 @@ button { cursor: pointer; }
 .detail.engraved .visit-checked { color: var(--engr-soft); }
 .detail.engraved .section-overview > p:first-of-type::first-letter {
   float: left;
-  margin: 6px 12px 0 0;
-  padding: 0.14em 0.2em 0.08em;
+  margin: 4px 10px 0 0;
+  width: 1.55em;
+  height: 1.55em;
+  display: grid;
+  place-items: center;
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 3.1em;
-  line-height: 0.9;
+  font-size: 2.6em;
+  line-height: 1.55em;
+  text-align: center;
   color: var(--engr-ink);
-  border: 5px double var(--engr-ink);
-  outline: 1px solid var(--engr-ink);
-  outline-offset: 3px;
+  border: 4px double var(--engr-ink);
+  border-radius: 50%;
   background: repeating-linear-gradient(135deg, transparent 0 2px, rgba(43, 29, 18, 0.16) 2px 3px);
 }
 .detail.engraved .callout { background: transparent; border: 1px solid var(--engr-ink); outline: 3px double var(--engr-ink); outline-offset: 3px; }
