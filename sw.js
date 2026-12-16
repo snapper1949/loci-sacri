@@ -5,7 +5,7 @@
  * Wikidata/Wikipedia requests always go to the network (tiles fall back to the browser's own cache).
  * Bump VERSION whenever app files change.
  */
-const VERSION = "2026-12-13-11";
+const VERSION = "2026-12-16-01";
 const SHELL = `shell-${VERSION}`;
 const MEDIA = "media-v1";
 const SHELL_FILES = [
@@ -15,6 +15,8 @@ const SHELL_FILES = [
   "favicon.png",
   "manifest.webmanifest",
   "icons/apple-touch-icon.png",
+  "ornaments/boss.png",
+  "ornaments/trefoil.svg",
   "icons/icon-192.png",
   "src/app.js",
   "src/data.js",
