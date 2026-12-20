@@ -966,18 +966,7 @@ button { cursor: pointer; }
 .trip:focus, .list:focus, .detail:focus { outline: none; }
 
 /* Saints */
-.saint-search {
-  width: 100%;
-  margin-top: 12px;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--white);
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 15px;
-}
-.saint-search:focus-visible { outline: 2px solid var(--burgundy); outline-offset: 1px; }
+.saint-search { display: block; margin-top: 12px; }
 .saint-list { margin-top: 6px; }
 .saint-card[hidden] { display: none; }
 .saint-none { margin: 14px 12px; font-family: var(--text); font-size: 17px; color: var(--ink-soft); }
