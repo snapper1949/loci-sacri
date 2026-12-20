@@ -8,7 +8,7 @@ import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
 import { tripVisit } from "./trip-visit.js";
 import { tripMass } from "./trip-mass.js";
-import { travelGuides } from "./travel-guides.js?v=64";
+import { travelGuides } from "./travel-guides.js?v=65";
 import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
@@ -1148,12 +1148,23 @@ function renderTrip() {
   const sub = document.createElement("p");
   const days = trip.stops.reduce((sum, stop) => sum + (stop.dayTrips || []).length, 0);
   sub.textContent = `${trip.stops.length} stops from Rome to Lucca, about ${total.toLocaleString("en-US")} km and ${driveTime(minutes)} of driving in all, with holy places to stop at along each road. Plus ${days} day trips from the stops.`;
+  const controls = document.createElement("div");
+  controls.className = "trip-controls";
+  const collapseAll = document.createElement("button");
+  collapseAll.type = "button";
+  collapseAll.textContent = "Collapse all";
+  collapseAll.addEventListener("click", () => setTripStopsCollapsed(true));
+  const expandAll = document.createElement("button");
+  expandAll.type = "button";
+  expandAll.textContent = "Expand all";
+  expandAll.addEventListener("click", () => setTripStopsCollapsed(false));
   const all = document.createElement("button");
   all.type = "button";
   all.className = "trip-all";
   all.textContent = "Show the whole route";
   all.addEventListener("click", () => focusTrip());
-  head.append(h, sub, all);
+  controls.append(collapseAll, expandAll, all);
+  head.append(h, sub, controls);
   tripEl.append(head);
 
   trip.stops.forEach((stop, i) => {
@@ -1162,19 +1173,30 @@ function renderTrip() {
     const title = document.createElement("button");
     title.type = "button";
     title.className = "trip-city-title";
+    title.setAttribute("aria-expanded", "true");
+    const content = document.createElement("div");
+    content.className = "trip-city-content";
+    content.id = `trip-stop-content-${stop.id}`;
+    title.setAttribute("aria-controls", content.id);
     title.innerHTML = `<span class="trip-num">${i + 1}</span>`;
     const name = document.createElement("span");
     name.textContent = stop.name;
     title.append(name);
-    title.addEventListener("click", () => focusStop(i));
+    title.addEventListener("click", () => {
+      const expanded = title.getAttribute("aria-expanded") === "true";
+      title.setAttribute("aria-expanded", String(!expanded));
+      content.hidden = expanded;
+    });
+    city.append(title, content);
+
     const note = document.createElement("p");
     note.className = "trip-note";
     note.textContent = stop.note;
-    city.append(title, note);
+    content.append(note);
     const vanBox = cityVisitBox(stop.id);
-    if (vanBox) city.append(vanBox);
+    if (vanBox) content.append(vanBox);
     const guideBox = travelGuideBox(stop.id);
-    if (guideBox) city.append(guideBox);
+    if (guideBox) content.append(guideBox);
     const here = tripPlan.cityPlaces[i];
     if (here.length) {
       const box = document.createElement("details");
@@ -1183,14 +1205,14 @@ function renderTrip() {
       summary.textContent = `${here.length} ${here.length === 1 ? "place" : "places"} in ${stop.name}`;
       box.append(summary);
       for (const place of here) box.append(tripCard(place));
-      city.append(box);
+      content.append(box);
     }
     const dayTrips = stop.dayTrips || [];
     if (dayTrips.length) {
       const label = document.createElement("p");
       label.className = "trip-along";
       label.textContent = dayTrips.length === 1 ? "Day trip" : "Day trips";
-      city.append(label);
+      content.append(label);
       dayTrips.forEach((day, j) => {
         const box = document.createElement("section");
         box.className = "trip-day";
@@ -1218,7 +1240,7 @@ function renderTrip() {
           for (const place of there) list.append(tripCard(place));
           box.append(list);
         }
-        city.append(box);
+        content.append(box);
       });
     }
     tripEl.append(city);
@@ -1253,10 +1275,18 @@ function renderTrip() {
       none.textContent = "No major shrines right on this road. Zoom in on the map to see every church along it.";
       block.append(none);
     }
-    tripEl.append(block);
+    content.append(block);
   });
 }
 
+function setTripStopsCollapsed(collapsed) {
+  tripEl.querySelectorAll(".trip-city").forEach((city) => {
+    const title = city.querySelector(".trip-city-title");
+    const content = city.querySelector(".trip-city-content");
+    title.setAttribute("aria-expanded", String(!collapsed));
+    content.hidden = collapsed;
+  });
+}
 function highlightLeg() {
   legLines.forEach((line, i) => {
     const on = state.leg === null || state.leg === i;
