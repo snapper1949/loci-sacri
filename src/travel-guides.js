@@ -519,10 +519,10 @@ export const travelGuides = {
   ],
   "intro": "Luca’s guide to Lucca: its history, food, churches and relics, and the sights inside the walls."
  },
-  {
-   "refs": [
-     [
-       "Como Cathedral: Visiting information",
+ "como": {
+  "refs": [
+   [
+    "Como Cathedral: Visiting information",
        "https://www.cattedraledicomo.it/en/visits/"
      ],
      [
