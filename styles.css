@@ -1201,6 +1201,30 @@ button { cursor: pointer; }
   object-fit: contain;
 }
 .deep .photo.deep-photo figcaption { padding: 6px 0 0; }
+.deep-gallery { margin: 0 0 18px; touch-action: pan-y; }
+.deep-gallery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+}
+.deep-gallery-arrow {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 13px;
+  color: var(--ink);
+  background: var(--paper-deep);
+  font: 600 12px var(--sans);
+  cursor: pointer;
+}
+.deep-gallery-arrow:hover { border-color: var(--gold); }
+.deep-gallery-count {
+  color: var(--ink-soft);
+  font: 500 12px var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+
 .deep-text p {
   font-family: var(--text);
   font-size: 19px;
