@@ -21578,11 +21578,25 @@ export const inDepth = {
     "id": "grave",
     "kicker": "Why here",
     "title": "The Apostle’s Grave",
-    "photo": [
-     "Vatican Necropolis tomb.jpg",
-     "Blue_439",
-     "CC BY-SA 3.0",
-     "A Roman tomb in the necropolis beneath the basilica"
+    "photos": [
+     [
+      "Vatican Necropolis tomb.jpg",
+      "Blue_439",
+      "CC BY-SA 3.0",
+      "A Roman tomb in the necropolis beneath the basilica"
+     ],
+     [
+      "Vatican Necropolis 01.jpg",
+      "Blue 439",
+      "CC BY-SA 3.0",
+      "The path through the Roman cemetery toward Peter’s tomb"
+     ],
+     [
+      "St. Peters's Tomb.jpg",
+      "Sandro Overend Rigillo",
+      "CC BY-SA 4.0",
+      "A view of the tomb of St. Peter"
+     ]
     ],
     "paras": [
      "Everything about St. Peter’s begins with one grave. Catholic tradition holds that Peter, the fisherman from Galilee whom Jesus named the rock, came to Rome and was put to death under Nero. The earliest reference to his death is the letter of Clement, bishop of Rome, to the Corinthians, written around AD 96. Tertullian places it in Nero’s persecution, and Eusebius, drawing on Origen, records that Peter was crucified head downwards.",
