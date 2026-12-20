@@ -1964,14 +1964,55 @@ function renderDeep(id) {
     const t = document.createElement("h3");
     t.textContent = noOrphan(ch.title);
     art.append(k, t);
-    if (ch.photo) {
-      const [file, by, license, caption] = ch.photo;
-      const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
-      if (fig && caption) {
-        const cap = fig.querySelector("figcaption");
-        cap.prepend(document.createTextNode(`${caption}. `));
-      }
-      if (fig) art.append(fig);
+    const chapterPhotos = ch.photos || (ch.photo ? [ch.photo] : []);
+    if (chapterPhotos.length) {
+      const gallery = document.createElement("div");
+      gallery.className = "deep-gallery";
+      gallery.setAttribute("aria-label", `Photos for ${ch.title}`);
+      const frame = document.createElement("div");
+      frame.className = "deep-gallery-frame";
+      let photoIndex = 0;
+      const paintPhoto = () => {
+        const [file, by, license, caption] = chapterPhotos[photoIndex];
+        const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
+        if (fig && caption) fig.querySelector("figcaption").prepend(document.createTextNode(`${caption}. `));
+        frame.replaceChildren(...(fig ? [fig] : []));
+        gallery.setAttribute("aria-label", `Photo ${photoIndex + 1} of ${chapterPhotos.length} for ${ch.title}`);
+        count.textContent = `${photoIndex + 1} / ${chapterPhotos.length}`;
+      };
+      const controls = document.createElement("div");
+      controls.className = "deep-gallery-controls";
+      const previous = document.createElement("button");
+      previous.type = "button";
+      previous.className = "deep-gallery-arrow";
+      previous.textContent = "Previous photo";
+      previous.setAttribute("aria-label", `Previous photo in ${ch.title}`);
+      const count = document.createElement("span");
+      count.className = "deep-gallery-count";
+      count.setAttribute("aria-live", "polite");
+      const next = document.createElement("button");
+      next.type = "button";
+      next.className = "deep-gallery-arrow";
+      next.textContent = "Next photo";
+      next.setAttribute("aria-label", `Next photo in ${ch.title}`);
+      const show = (step) => {
+        photoIndex = (photoIndex + step + chapterPhotos.length) % chapterPhotos.length;
+        paintPhoto();
+      };
+      previous.addEventListener("click", () => show(-1));
+      next.addEventListener("click", () => show(1));
+      let touchX = null;
+      frame.addEventListener("touchstart", (event) => { touchX = event.changedTouches[0]?.clientX ?? null; }, { passive: true });
+      frame.addEventListener("touchend", (event) => {
+        if (touchX === null) return;
+        const delta = event.changedTouches[0].clientX - touchX;
+        if (Math.abs(delta) > 45) show(delta < 0 ? 1 : -1);
+        touchX = null;
+      }, { passive: true });
+      controls.append(previous, count, next);
+      gallery.append(frame, controls);
+      paintPhoto();
+      art.append(gallery);
     }
     if (ch.where) {
       const w = document.createElement("div");
