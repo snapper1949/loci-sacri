@@ -1299,3 +1299,6 @@ button { cursor: pointer; }
 .mass-times h4 { margin: 0 0 8px; font-family: var(--sans); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--burgundy, #7a1f2b); }
 :root[data-theme="dark"] .mass-times h4 { color: var(--gold); }
 .trip-guide-btn { margin: 2px 0 12px; }
+
+/* Filtered saint cards stay hidden even when they have thumbnail styling. */
+.saint-card[hidden] { display: none; }
