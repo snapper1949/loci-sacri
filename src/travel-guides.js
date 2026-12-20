@@ -519,6 +519,201 @@ export const travelGuides = {
   ],
   "intro": "Luca’s guide to Lucca: its history, food, churches and relics, and the sights inside the walls."
  },
+ "trento": {
+ "refs": [
+  [
+   "Visit Trento: Cathedral of San Vigilio",
+   "https://www.visittrento.it/en/points-of-interest/cathedral-of-san-vigilio-trento-cathedral"
+  ],
+  [
+   "Visit Trento: Church of Santa Maria Maggiore",
+   "https://www.visittrento.it/en/points-of-interest/church-of-santa-maria-maggiore"
+  ],
+  [
+   "Visit Trento: The Christmas Market",
+   "https://www.visittrento.it/en/festivals-and-major-events/the-trento-christmas-market"
+  ],
+  [
+   "Buonconsiglio Castle: Plan your visit",
+   "https://www.buonconsiglio.it/de/castello-del-buonconsiglio/plan-your-visit-to-buonconsiglio-castle/"
+  ],
+  [
+   "City of Trento: Saints Peter and Paul church",
+   "https://www.comune.trento.it/Vivere-il-Comune/Luoghi/Chiesa-dei-Santi-Pietro-e-Paolo"
+  ]
+ ],
+ "refsNote": "The local food and winter notes follow Alec’s supplied Trento report. Seasonal events and visiting arrangements can change; check the linked official pages before you go.",
+ "id": "trento",
+ "button": "Travel with Alec",
+ "title": "Travel with Alec",
+ "by": "Alec",
+ "mark": "AMDG",
+ "sections": [
+  {
+   "heading": "Trento and the Council",
+   "items": [
+    {
+     "title": null,
+     "paras": [
+      "Trento sits in a broad Alpine valley in northern Italy’s Trentino region, with the mountains close on every side. The Romans called the settlement Tridentum. In the centuries that followed, prince-bishops shaped its civic and religious life, and the city became known across Europe when it hosted the Council of Trent from 1545 to 1563.",
+      "Italian and Central European influences meet in the city’s architecture and food. Begin in Piazza del Duomo, then take time to look up at the painted façades and mountain skyline."
+     ],
+     "photo": [
+      "Trento-cathedral-front.jpg",
+      "Matteo Ianeselli",
+      "CC BY-SA 3.0",
+      "The front of Trento Cathedral"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cathedral and Council Churches",
+   "intro": "Trento’s central churches preserve the memory of the Council and the city’s older Christian life.",
+   "items": [
+    {
+     "title": "Cathedral of San Vigilio",
+     "paras": [
+      "The cathedral stands on Piazza del Duomo and is dedicated to St. Vigilius, patron of the city. Its Romanesque-Lombard building was raised mainly in the twelfth and thirteenth centuries, with later Gothic work. The cathedral hosted important sessions of the Council of Trent, which met in the city between 1545 and 1563.",
+      "Inside, look for the medieval decoration, Renaissance chapels and the crypt associated with St. Vigilius. The cathedral is an active church, so check current visitor arrangements and be respectful during prayer and liturgy."
+     ],
+     "facts": [
+      [
+       "Patron",
+       "St. Vigilius"
+      ],
+      [
+       "Council of Trent",
+       "1545–1563"
+      ],
+      [
+       "Location",
+       "Piazza del Duomo"
+      ]
+     ],
+     "photo": [
+      "Trento-cathedral-front.jpg",
+      "Matteo Ianeselli",
+      "CC BY-SA 3.0",
+      "The cathedral façade"
+     ]
+    },
+    {
+     "title": "Santa Maria Maggiore",
+     "paras": [
+      "A short walk from the Duomo, Santa Maria Maggiore is a Renaissance church built from 1520 to 1524 at the direction of Prince-Bishop Bernardo Clesio. Its red stone and pale limestone make it easy to recognize, and the tall bell tower marks the surrounding streets.",
+      "The church hosted congregations during the final phase of the Council, beginning in 1562. Inside, notice the single broad nave and the art gathered around the sanctuary. Check the parish or tourism page for current access, since the church also serves the local community."
+     ],
+     "facts": [
+      [
+       "Built",
+       "1520–1524"
+      ],
+      [
+       "Council sessions",
+       "Final phase, from 1562"
+      ]
+     ],
+     "photo": [
+      "Trento - Santa Maria Maggiore.JPG",
+      "Syrio",
+      "CC BY-SA 4.0",
+      "Santa Maria Maggiore"
+     ]
+    },
+    {
+     "title": "Saints Peter and Paul",
+     "paras": [
+      "In the old center, the parish church of Saints Peter and Paul stands on medieval foundations and was rebuilt in late Gothic form in the fifteenth century. Its quieter scale offers a contrast to the cathedral and Santa Maria Maggiore. The marble altar and its statues of the two patron apostles are among the details to look for."
+     ],
+     "facts": [
+      [
+       "Location",
+       "Historic center"
+      ],
+      [
+       "Rebuilt",
+       "Late 15th century"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Food of Trentino",
+   "intro": "Trentino’s table combines mountain cooking with Italian ingredients and traditions from across the Alps.",
+   "items": [
+    {
+     "title": "Canederli",
+     "paras": [
+      "Canederli, also called Knödel, are substantial bread dumplings. Speck, cheese or spinach may be mixed through them; they are served in broth or with melted butter. A bowl makes a warming first course after a winter walk."
+     ],
+     "photo": [
+      "Canederli ai vari gusti.jpg",
+      "Nirhan",
+      "CC BY-SA 4.0",
+      "Canederli with spinach, cheese and liver"
+     ]
+    },
+    {
+     "title": "Strangolapreti Trentini",
+     "paras": [
+      "These soft dumplings are made with bread and spinach, seasoned with Parmesan and nutmeg, and usually finished with melted butter and sage. Their name means “priest-stranglers,” a playful local name for a beloved dish."
+     ]
+    },
+    {
+     "title": "Carne Salada e Fagioli",
+     "paras": [
+      "Carne salada is lean beef cured with salt and seasonings, then sliced thinly. It is served with beans and a simple dressing of olive oil and vinegar, making a lighter counterpoint to the region’s richer winter dishes."
+     ]
+    },
+    {
+     "title": "Polenta, Goulash and Mountain Stews",
+     "paras": [
+      "Polenta may arrive creamy, grilled or fried, often alongside local cheese and mushrooms. Trentino-style goulash reflects the region’s Central European ties, with beef, onions, paprika and spices slowly cooked into a hearty stew."
+     ]
+    },
+    {
+     "title": "Torta di Fregoloti",
+     "paras": [
+      "Finish with torta di fregoloti, a crumbly almond cake made with almonds, flour, butter and sugar. Its crisp, buttery texture makes it a fitting sweet with coffee after a long meal."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Trento in Winter",
+   "intro": "December brings a festive side to the historic center, while the nearby mountains invite longer walks. Market dates, museum hours and trail conditions vary, so confirm details before setting out.",
+   "items": [
+    {
+     "title": "Christmas Markets and Piazza del Duomo",
+     "paras": [
+      "The city’s Christmas market is traditionally spread between Piazza Fiera and Piazza Mostra, with wooden stalls, local crafts and regional food. The exact calendar and opening hours change each year; use the official Visit Trento page for the current season.",
+      "From there, walk to Piazza del Duomo and the Fountain of Neptune. The square’s historic façades and the cathedral make a beautiful winter circuit, especially as the evening lights come on. Seasonal activities in other squares can vary from year to year."
+     ]
+    },
+    {
+     "title": "Buonconsiglio Castle",
+     "paras": [
+      "The former residence of Trento’s prince-bishops, Buonconsiglio Castle is one of the city’s great historic sites. Its towers, courtyards and museum collections tell the story of the region across many centuries. Allow time to explore the castle at an unhurried pace, and check its official visitor page for current opening times and access."
+     ],
+     "photo": [
+      "Castello del Buonconsiglio a Trento.jpg",
+      "Lungoleno",
+      "CC BY-SA 4.0",
+      "Buonconsiglio Castle"
+     ]
+    },
+    {
+     "title": "A Walk Beyond the Center",
+     "paras": [
+      "For a gentler outing, continue through the old streets around Palazzo Pretorio and the civic tower. For snowshoeing or winter trails farther from town, choose a marked route suited to the weather and your experience; nearby mountain and gorge conditions can change quickly. Check local transport, trail notices and daylight before leaving."
+     ]
+    }
+   ]
+  }
+ ]
+},
  "como": {
   "refs": [
    [
