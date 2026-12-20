@@ -680,11 +680,34 @@ button { cursor: pointer; }
   cursor: pointer;
   text-align: left;
 }
-.trip-all {
+.trip-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
   margin-top: 10px;
+}
+.trip-controls > button {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px;
   font-family: var(--sans);
   font-size: 13px;
   color: var(--burgundy);
+}
+.trip-controls > button:hover { border-color: var(--gold); }
+.trip-controls .trip-all {
+  border-color: transparent;
+  padding-left: 0;
+  padding-right: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.trip-controls > button:focus-visible,
+.trip-city-title:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 .trip-city {
   margin: 16px 0 0;
@@ -697,11 +720,20 @@ button { cursor: pointer; }
   display: flex;
   align-items: center;
   gap: 10px;
+  width: 100%;
   font-family: var(--serif);
   font-size: 24px;
   font-weight: 600;
   color: var(--ink);
 }
+.trip-city-title::after {
+  content: "−";
+  margin-left: auto;
+  font-family: var(--sans);
+  font-size: 18px;
+  color: var(--gold);
+}
+.trip-city-title[aria-expanded="false"]::after { content: "+"; }
 .trip-num, .trip-stop {
   display: inline-grid;
   place-items: center;
