@@ -8,7 +8,7 @@ import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
 import { tripVisit } from "./trip-visit.js";
 import { tripMass } from "./trip-mass.js";
-import { travelGuides } from "./travel-guides.js?v=61";
+import { travelGuides } from "./travel-guides.js?v=62";
 import { catholicFirst, catholicRank, placeCatholicRefs, historyCatholicRefs } from "./catholic-refs.js";
 
 const app = document.querySelector("#app");
