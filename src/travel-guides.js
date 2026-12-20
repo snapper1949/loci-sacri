@@ -555,7 +555,7 @@ export const travelGuides = {
     {
      "title": null,
      "paras": [
-      "Trento sits in a broad Alpine valley in northern Italy’s Trentino region, with the mountains close on every side. The Romans called the settlement Tridentum. In the centuries that followed, prince-bishops shaped its civic and religious life, and the city became known across Europe when it hosted the Council of Trent from 1545 to 1563.",
+      "Trento sits in a broad Alpine valley in northern Italy’s Trentino-Alto Adige/Südtirol region, with the mountains close on every side. The Romans called the settlement Tridentum. In the centuries that followed, prince-bishops shaped its civic and religious life, and the city became known across Europe when it hosted the Council of Trent from 1545 to 1563.",
       "Italian and Central European influences meet in the city’s architecture and food. Begin in Piazza del Duomo, then take time to look up at the painted façades and mountain skyline."
      ],
      "photo": [
@@ -882,7 +882,7 @@ export const travelGuides = {
            "title": "A Hearty Winter Table",
            "paras": [
              "Casoeula (also written cassoeula) combines pork with Savoy cabbage in a slow-cooked stew. Pizzoccheri bring together buckwheat pasta, potatoes and cabbage with butter and cheese. You may also see braised game, wild boar, bresaola and other cured meats.",
-             "Look for local cheeses such as Zincarlin, Semuda, Casera and Triangolo del Lario. These dishes reflect the Alpine side of Como’s cooking as clearly as the fish dishes reflect the lake."
+             "Look for cheeses from the wider Lario and Alpine area, such as Zincarlin, Semuda, Casera and Triangolo del Lario. These dishes reflect the Alpine side of Como’s cooking as clearly as the fish dishes reflect the lake."
            ],
            "photo": [
              "Cassoeula.jpg",
@@ -913,12 +913,6 @@ export const travelGuides = {
            "title": "Up to Brunate",
            "paras": [
              "The historic Como–Brunate funicular climbs from the city to the hillside village of Brunate for a broad view over the lake and surrounding Alps. It is a memorable outing on a clear day; check the operator’s current timetable and service notices before you go."
-           ],
-           "photo": [
-             "Villa Olmo Invernale Como.jpg",
-             "Maurizio Moro5153",
-             "CC BY-SA 4.0",
-             "Villa Olmo in winter"
            ]
          },
          {
@@ -926,6 +920,12 @@ export const travelGuides = {
            "paras": [
              "Walk the lakeside promenade toward Villa Olmo and enjoy the villas and winter light along the shore. Garden access and opening arrangements can vary, and the villa itself may have separate access from its grounds.",
              "A boat trip can still be beautiful in the colder months, though routes and frequency may be reduced. For a longer outing, sections of the Greenway del Lago di Como link villages along the western shore; choose a stretch that fits the daylight and check local transport back."
+           ],
+           "photo": [
+             "Villa Olmo Invernale Como.jpg",
+             "Maurizio Moro5153",
+             "CC BY-SA 4.0",
+             "Villa Olmo in winter"
            ]
          },
          {
