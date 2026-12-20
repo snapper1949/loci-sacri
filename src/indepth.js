@@ -21626,12 +21626,6 @@ export const inDepth = {
     "id": "old",
     "kicker": "4th–16th century",
     "title": "Old St. Peter’s",
-    "photo": [
-     "Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg",
-     "Henry William Brewer",
-     "Public domain",
-     "Old St. Peter’s as it may have looked around 1450, a 19th-century reconstruction"
-    ],
     "paras": [
      "Once the Church was at peace, the emperor Constantine built a great basilica over the grave, in the 320s and 330s. To make a level platform on the slope, his builders cut into the hill and filled the Roman cemetery with earth, leaving only Peter’s grave and its monument intact. The church had a wide nave with two aisles on each side, a transept that gave it the shape of a T, and a large colonnaded atrium in front. Like the earliest Roman churches, it faced east, with the apse at the west end, as the present basilica still does.",
      "For more than a thousand years this was the church of the popes. Most of them, from Peter to the fifteenth century, were buried in it, and in it Charlemagne was crowned emperor on Christmas Day 800. Saracen raiders sacked it in 846. By the fifteenth century, after the long absence of the popes in Avignon, it was falling into ruin, and the decision was made to replace it. It came down gradually over a hundred years; its last part was demolished in 1605."
@@ -21653,18 +21647,32 @@ export const inDepth = {
       "Demolished",
       "1506–1605"
      ]
+    ],
+    "photos": [
+     [
+      "Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg",
+      "Henry William Brewer",
+      "Public domain",
+      "Old St. Peter’s as it may have looked around 1450, a 19th-century reconstruction"
+     ],
+     [
+      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
+      "SRP1998",
+      "CC BY 4.0",
+      "Michelangelo’s dome seen from the Vatican Gardens"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "building",
     "kicker": "1506–1626",
     "title": "Building the New Basilica",
-    "photo": [
-     "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
-     "SRP1998",
-     "CC BY 4.0",
-     "Michelangelo’s dome seen from the Vatican Gardens"
-    ],
     "paras": [
      "Pope Julius II decided in 1505 to pull down the ancient church and raise a new one, partly to house the tomb Michelangelo was to carve for him. A competition was held, and the design of Donato Bramante was chosen: a vast Greek cross with a dome inspired by the Pantheon. The foundation stone was laid on 18 April 1506.",
      "The work passed through the hands of the greatest architects of the age. After Bramante died in 1514, Raphael lengthened the plan into a nave; after Raphael’s death in 1520, Baldassare Peruzzi returned to Bramante’s scheme; Antonio da Sangallo the Younger strengthened Bramante’s piers, which had begun to crack. Rome was sacked in 1527, and progress was slow. On 1 January 1547 Pope Paul III gave the work to Michelangelo, then in his seventies. He accepted, he wrote, only for the love of God and in honour of the Apostle, and he is the principal designer of much of the building as it stands, above all the dome and the great curved walls behind the altar.",
@@ -21687,18 +21695,32 @@ export const inDepth = {
       "Popes who reigned while it was built",
       "more than twenty"
      ]
+    ],
+    "photos": [
+     [
+      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
+      "SRP1998",
+      "CC BY 4.0",
+      "Michelangelo’s dome seen from the Vatican Gardens"
+     ],
+     [
+      "Vatican St. Peter cupola bgiu.JPG",
+      "Bogdan Giușcă",
+      "CC BY-SA 3.0",
+      "Inside the dome, ringed by the words of Matthew 16"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "approach",
     "kicker": "The approach",
     "title": "Via della Conciliazione",
-    "photo": [
-     "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
-     "Jorge Franganillo",
-     "CC BY 2.0",
-     "Via della Conciliazione, looking toward St. Peter’s."
-    ],
     "paras": [
      "Most pilgrims arrive along Via della Conciliazione, the Road of the Conciliation, a straight street about 500 metres long that runs from Castel Sant’Angelo on the Tiber to St. Peter’s Square. It was built between 1936 and 1950 and is named for the Lateran Treaty of 1929, which settled the dispute between the Holy See and the Italian state.",
      "For centuries the way to St. Peter’s led through the Borgo, a maze of narrow streets whose central block, the “spina” or spine, stood between the river and the square, so the square and the basilica opened up all at once. Architects and popes had argued since the Renaissance over whether to clear it. Mussolini, who had signed the treaty, revived the idea of a grand avenue, and his architects Marcello Piacentini and Attilio Spaccarelli demolished the spina to make it. The street is still criticised for what was lost."
@@ -21741,18 +21763,32 @@ export const inDepth = {
     "plan": [
      41.90213,
      12.46
+    ],
+    "photos": [
+     [
+      "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
+      "Jorge Franganillo",
+      "CC BY 2.0",
+      "Via della Conciliazione, looking toward St. Peter’s."
+     ],
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "square",
     "kicker": "Bernini, 17th century",
     "title": "St. Peter’s Square and the Colonnade",
-    "photo": [
-     "St Peter's Square, Vatican City - April 2007.jpg",
-     "Diliff",
-     "CC BY-SA 3.0",
-     "St. Peter’s Square, framed by Bernini’s colonnades"
-    ],
     "paras": [
      "The square was laid out by Gian Lorenzo Bernini for Pope Alexander VII, so that the greatest number of people could see the Pope give his blessing from the façade or from a window of the Vatican Palace. Bernini had to work around an obelisk already standing in the middle and a fountain by Maderno of 1613. His solution was a piazza in two parts: a trapezoid next to the church that narrows toward it, so the façade looks taller and nearer, and a huge ellipse that slopes gently down to the obelisk.",
      "Both are framed by colonnades of the simple Tuscan order, four columns deep. Around the ellipse they open like two arms, which Bernini described as the maternal arms of Mother Church embracing the faithful. In 1675 he added a second fountain to balance Maderno’s.",
@@ -21796,18 +21832,32 @@ export const inDepth = {
     "plan": [
      41.90262,
      12.45742
+    ],
+    "photos": [
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ],
+     [
+      "Vatican Obelisk, St. Peter’s Square.jpg",
+      "Apaleutos25",
+      "CC BY-SA 4.0",
+      "The Vatican obelisk, about 25 metres of red granite"
+     ],
+     [
+      "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
+      "Jorge Franganillo",
+      "CC BY 2.0",
+      "Via della Conciliazione, looking toward St. Peter’s."
+     ]
     ]
    },
    {
     "id": "obelisk",
     "kicker": "The silent witness",
     "title": "The Vatican Obelisk",
-    "photo": [
-     "Vatican Obelisk, St. Peter’s Square.jpg",
-     "Apaleutos25",
-     "CC BY-SA 4.0",
-     "The Vatican obelisk, about 25 metres of red granite"
-    ],
     "paras": [
      "The obelisk in the centre of the square is an uninscribed shaft of Egyptian red granite about 25 metres high, nearly 40 metres with its base and cross. According to Pliny it came from Heliopolis, and it stood in Alexandria before the emperor Caligula had it shipped to Rome and set up in the circus on the Vatican hill. It is the only ancient obelisk in Rome that has never fallen, and because it stood in the circus where Peter is believed to have died, it has long been venerated as a witness to his martyrdom.",
      "In September 1586 Pope Sixtus V had it moved about 260 metres to its present place. The architect Domenico Fontana needed thirteen months of preparation, 800 men, 160 horses and 45 winches. When the ropes began to smoke and give way under the strain, a sailor from Sanremo, Benedetto Bresca, shouted “Water on the ropes!”, and the obelisk was saved. His town was granted the privilege of supplying the palms used in the basilica on Palm Sunday."
@@ -21847,18 +21897,32 @@ export const inDepth = {
     "plan": [
      41.9022,
      12.45724
+    ],
+    "photos": [
+     [
+      "Vatican Obelisk, St. Peter’s Square.jpg",
+      "Apaleutos25",
+      "CC BY-SA 4.0",
+      "The Vatican obelisk, about 25 metres of red granite"
+     ],
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "facade",
     "kicker": "Maderno, 1607–1614",
     "title": "The Façade, the Loggia and the Bells",
-    "photo": [
-     "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-     "Alvesgaspar",
-     "CC BY-SA 4.0",
-     "Maderno’s façade, with the benediction loggia at its centre"
-    ],
     "paras": [
      "Carlo Maderno’s façade is built of travertine, about 115 metres wide and 45 metres high, with a giant order of Corinthian columns. Along its top stand thirteen statues: Christ the Redeemer, St. John the Baptist and eleven of the apostles. Peter is not among them; his statue stands with Paul’s at the foot of the steps. The inscription across the frieze names Pope Paul V Borghese, a Roman, and the year 1612.",
      "The façade is often called the weakest part of the design: too broad for its height, and, together with the long nave, it hides Michelangelo’s dome from anyone standing close in the square. Its breadth comes from towers planned for each end. Bernini began bell towers for Urban VIII, but the south tower cracked as it settled, and in 1642 the work was stopped and later demolished. Two clocks now stand where the towers would have risen.",
@@ -21896,18 +21960,32 @@ export const inDepth = {
     "plan": [
      41.90219,
      12.4554
+    ],
+    "photos": [
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ],
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ],
+     [
+      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
+      "SRP1998",
+      "CC BY 4.0",
+      "Michelangelo’s dome seen from the Vatican Gardens"
+     ]
     ]
    },
    {
     "id": "doors",
     "kicker": "The narthex",
     "title": "The Portico, the Navicella and the Holy Door",
-    "photo": [
-     "Porta Santa San Pietro Vaticano.jpg",
-     "Piero.paoletti",
-     "CC BY-SA 4.0",
-     "Vico Consorti’s bronze Holy Door, at the foundry"
-    ],
     "paras": [
      "Behind the façade runs a long portico, the part of his design Maderno liked best, with a gilded stucco vault. At its two ends stand equestrian statues: Constantine at the moment of his vision of the Cross, by Bernini (1670), and Charlemagne by Agostino Cornacchini (18th century). Over the central entrance of the portico is the Navicella, a mosaic of the apostles’ boat in the storm designed by Giotto in the early fourteenth century for the old basilica; what survives is largely a seventeenth-century remaking.",
      "Five doorways lead into the church. The central bronze door by Filarete was made for the old basilica in the fifteenth century and enlarged to fit. The Door of Death, by the twentieth-century sculptor Giacomo Manzù, includes a portrait of Pope John XXIII. The door at the right end is the Holy Door. Between jubilees it is walled up with bricks; the Pope opens it at the start of a Holy Year, and pilgrims pass through it during the year.",
@@ -21949,18 +22027,32 @@ export const inDepth = {
     "plan": [
      41.90219,
      12.45495
+    ],
+    "photos": [
+     [
+      "Porta Santa San Pietro Vaticano.jpg",
+      "Piero.paoletti",
+      "CC BY-SA 4.0",
+      "Vico Consorti’s bronze Holy Door, at the foundry"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ],
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ]
     ]
    },
    {
     "id": "pieta",
     "kicker": "Michelangelo, 1498–1499",
     "title": "The Pietà",
-    "photo": [
-     "Pieta de Michelangelo - Vaticano.jpg",
-     "Stanislav Traykov",
-     "CC BY 2.5",
-     "Michelangelo’s Pietà, in the first chapel on the right"
-    ],
     "paras": [
      "In the first chapel on the right as you enter is Michelangelo’s Pietà, carved from Carrara marble in 1498–1499, when he was in his early twenties. It was commissioned by a French cardinal, Jean de Bilhères, as the altarpiece of his funeral chapel in the old basilica, and has been in this chapel since the eighteenth century. It is often taken as the beginning of the High Renaissance.",
      "Mary holds her dead Son across her lap. The group rises like a pyramid to her head, and her great mantle makes the impossible natural: a grown man lying full length on a woman’s knees. Christ’s body bears only small marks of the nails and the wound in his side. Mary is young, younger than her Son; Michelangelo told his biographer Condivi that purity keeps a woman young, and scholars also point to Dante’s line “Virgin mother, daughter of your Son”.",
@@ -22003,18 +22095,32 @@ export const inDepth = {
     "plan": [
      41.90246,
      12.45465
+    ],
+    "photos": [
+     [
+      "Pieta de Michelangelo - Vaticano.jpg",
+      "Stanislav Traykov",
+      "CC BY 2.5",
+      "Michelangelo’s Pietà, in the first chapel on the right"
+     ],
+     [
+      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
+      "Antoine Taveneaux",
+      "CC BY-SA 3.0",
+      "The bronze St. Peter, one foot worn by pilgrims"
+     ],
+     [
+      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
+      "Mariordo (Mario Roberto Durán Ortiz)",
+      "CC BY-SA 4.0",
+      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
+     ]
     ]
    },
    {
     "id": "chapels",
     "kicker": "The right aisle",
     "title": "St. John Paul II and the Blessed Sacrament",
-    "photo": [
-     "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
-     "Mariordo (Mario Roberto Durán Ortiz)",
-     "CC BY-SA 4.0",
-     "The tomb of St. John Paul II in the Chapel of St. Sebastian"
-    ],
     "paras": [
      "The second chapel on the right is dedicated to St. Sebastian. Beneath its altar lies St. John Paul II. He was first buried in the Grottoes in 2005; his body was moved here on 2 May 2011, and Pope Innocent XI, who had rested here, was moved to the altar of the Transfiguration. On the first pier of this aisle is the monument of Queen Christina of Sweden, who gave up her throne in 1654 to become a Catholic, and nearby is that of Countess Matilda of Canossa, defender of the papacy in the Investiture struggle. Both are buried in the basilica.",
      "Further on is the Chapel of the Blessed Sacrament, where the Sacrament is adored through the day. Bernini’s gilt-bronze tabernacle, his last work for St. Peter’s, is a small temple modelled on Bramante’s Tempietto, the shrine built where Peter was believed to have died, with an angel kneeling on each side. Behind it hangs the Holy Trinity by Pietro da Cortona, the only large altarpiece in the basilica that is still a painting: all the others have been remade in mosaic so they will last. The Blessed Sacrament is exposed for adoration from the end of the 8:30 a.m. Mass until benediction at the end of the day, Monday to Saturday."
@@ -22055,18 +22161,32 @@ export const inDepth = {
     "plan": [
      41.9025,
      12.454
+    ],
+    "photos": [
+     [
+      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
+      "Mariordo (Mario Roberto Durán Ortiz)",
+      "CC BY-SA 4.0",
+      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
+     ],
+     [
+      "Pieta de Michelangelo - Vaticano.jpg",
+      "Stanislav Traykov",
+      "CC BY 2.5",
+      "Michelangelo’s Pietà, in the first chapel on the right"
+     ],
+     [
+      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
+      "Dnalor 01",
+      "CC BY-SA 3.0",
+      "The Chair of St. Peter, held up by four Doctors of the Church"
+     ]
     ]
    },
    {
     "id": "nave",
     "kicker": "Maderno, 1607–1615",
     "title": "The Nave and the Bronze St. Peter",
-    "photo": [
-     "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-     "Antoine Taveneaux",
-     "CC BY-SA 3.0",
-     "The bronze St. Peter, one foot worn by pilgrims"
-    ],
     "paras": [
      "Michelangelo’s plan was a Greek cross. In the Counter-Reformation many felt that a Latin cross was more truly Christian, and there was also unease about leaving the holy ground of the old basilica unbuilt. So in 1607 Paul V had Maderno add three bays of nave. Seven hundred labourers worked on it, and it was ready by Palm Sunday 1615. Maderno set the axis slightly askew on purpose, so that the façade would line up with the obelisk outside.",
      "The scale is hard to grasp. The cherubs holding the holy water basins at the first piers look child-sized until you stand beside them: each is over two metres tall. Markers in the floor of the nave show the lengths of other great churches of the world for comparison. Medallions on the pilasters show the first 56 popes, and niches hold 39 statues of founders of religious orders.",
@@ -22108,18 +22228,32 @@ export const inDepth = {
     "plan": [
      41.90216,
      12.4544
+    ],
+    "photos": [
+     [
+      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
+      "Antoine Taveneaux",
+      "CC BY-SA 3.0",
+      "The bronze St. Peter, one foot worn by pilgrims"
+     ],
+     [
+      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
+      "Jebulon",
+      "CC0",
+      "Bernini’s baldachin, with the Chair of St. Peter behind"
+     ],
+     [
+      "Vatican St. Peter cupola bgiu.JPG",
+      "Bogdan Giușcă",
+      "CC BY-SA 3.0",
+      "Inside the dome, ringed by the words of Matthew 16"
+     ]
     ]
    },
    {
     "id": "dome",
     "kicker": "Michelangelo and della Porta",
     "title": "The Dome",
-    "photo": [
-     "Vatican St. Peter cupola bgiu.JPG",
-     "Bogdan Giușcă",
-     "CC BY-SA 3.0",
-     "Inside the dome, ringed by the words of Matthew 16"
-    ],
     "paras": [
      "The dome rises 136.57 metres from the floor to the top of the cross outside, making it the tallest dome in the world. Inside it is 41.47 metres across, a little less than the Pantheon’s and Florence Cathedral’s, the domes its builders set out to rival. Michelangelo redesigned it in 1547: two shells of brick, the outer one with sixteen stone ribs, raised on a drum ringed by sixteen pairs of Corinthian columns. When he died in 1564 the drum was complete.",
      "Giacomo della Porta and Domenico Fontana closed the dome in 1590, the last year of Sixtus V, giving it a taller, more pointed profile than Michelangelo’s model. Whether that was Michelangelo’s final intention or della Porta’s own change is still debated. In the cross on top are two lead caskets holding a fragment of the True Cross, a relic of St. Andrew and medallions of the Lamb of God. When cracks appeared in the eighteenth century, iron chains were set between the shells to bind it like the hoops of a barrel.",
@@ -22165,18 +22299,32 @@ export const inDepth = {
     "plan": [
      41.90231,
      12.45339
+    ],
+    "photos": [
+     [
+      "Vatican St. Peter cupola bgiu.JPG",
+      "Bogdan Giușcă",
+      "CC BY-SA 3.0",
+      "Inside the dome, ringed by the words of Matthew 16"
+     ],
+     [
+      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
+      "SRP1998",
+      "CC BY 4.0",
+      "Michelangelo’s dome seen from the Vatican Gardens"
+     ],
+     [
+      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
+      "Antoine Taveneaux",
+      "CC BY-SA 3.0",
+      "The bronze St. Peter, one foot worn by pilgrims"
+     ]
     ]
    },
    {
     "id": "piers",
     "kicker": "The crossing",
     "title": "The Four Piers and Their Relics",
-    "photo": [
-     "0 Statue de Saint Longin par Gian Lorenzo Bernini - Basilique St-Pierre - Vatican.jpg",
-     "Jean-Pol Grandmont",
-     "CC BY 3.0",
-     "Bernini’s St. Longinus, in one of the four dome piers"
-    ],
     "paras": [
      "The dome rests on four enormous piers, begun by Bramante and thickened by Michelangelo to about 18 metres across. Bernini hollowed them into niches and stairways, despite fears that the dome would fall, and above each niche made a balcony framed by two of the ancient twisted columns from the old basilica. They were built to display the basilica’s four great relics.",
      "Each niche holds a colossal statue of the saint linked to its relic: St. Longinus with the spear that pierced Christ’s side, by Bernini himself (1639); St. Helena with the True Cross and the nails, by Andrea Bolgi; St. Veronica with the veil bearing the face of Christ, by Francesco Mochi; and St. Andrew with his cross, by François Duquesnoy. The head of St. Andrew, kept here for centuries, was returned to Patras in Greece by Paul VI in 1964."
@@ -22212,18 +22360,32 @@ export const inDepth = {
     "plan": [
      41.90193,
      12.45358
+    ],
+    "photos": [
+     [
+      "0 Statue de Saint Longin par Gian Lorenzo Bernini - Basilique St-Pierre - Vatican.jpg",
+      "Jean-Pol Grandmont",
+      "CC BY 3.0",
+      "Bernini’s St. Longinus, in one of the four dome piers"
+     ],
+     [
+      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
+      "Jebulon",
+      "CC0",
+      "Bernini’s baldachin, with the Chair of St. Peter behind"
+     ],
+     [
+      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
+      "Dnalor 01",
+      "CC BY-SA 3.0",
+      "The Chair of St. Peter, held up by four Doctors of the Church"
+     ]
     ]
    },
    {
     "id": "baldachin",
     "kicker": "Bernini, 1623–1634",
     "title": "The Baldachin over the Tomb",
-    "photo": [
-     "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-     "Jebulon",
-     "CC0",
-     "Bernini’s baldachin, with the Chair of St. Peter behind"
-    ],
     "paras": [
      "Directly under the dome, above the papal altar and over Peter’s grave, stands Bernini’s bronze baldachin, his first work for St. Peter’s, commissioned by Urban VIII in 1623 and finished in 1634. It is about 29 metres high. Its four twisting columns echo the marble spiral columns that Constantine gave to the old basilica, which by the Middle Ages were believed to have come from Solomon’s Temple in Jerusalem. Eight of those columns survive, set in the balconies of the piers.",
      "The canopy imitates the cloth canopy carried over the Pope in procession, with bronze fringes and tassels. It is covered with the emblems of Urban VIII’s Barberini family: bees, laurel, and a radiant sun on the underside. Rome said the bronze was stripped from the porch of the Pantheon, hence the jibe “What the barbarians did not do, the Barberini did”, though the Pope’s accounts say most of that bronze went into cannon. The young Francesco Borromini drew the designs with Bernini and may have shaped them.",
@@ -22269,6 +22431,26 @@ export const inDepth = {
     "plan": [
      41.90212,
      12.45339
+    ],
+    "photos": [
+     [
+      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
+      "Jebulon",
+      "CC0",
+      "Bernini’s baldachin, with the Chair of St. Peter behind"
+     ],
+     [
+      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
+      "Dnalor 01",
+      "CC BY-SA 3.0",
+      "The Chair of St. Peter, held up by four Doctors of the Church"
+     ],
+     [
+      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
+      "Antoine Taveneaux",
+      "CC BY-SA 3.0",
+      "The bronze St. Peter, one foot worn by pilgrims"
+     ]
     ]
    },
    {
@@ -22310,18 +22492,32 @@ export const inDepth = {
     "plan": [
      41.90212,
      12.45363
+    ],
+    "photos": [
+     [
+      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
+      "Jebulon",
+      "CC0",
+      "Bernini’s baldachin, with the Chair of St. Peter behind"
+     ],
+     [
+      "Vatican Necropolis tomb.jpg",
+      "Blue_439",
+      "CC BY-SA 3.0",
+      "A mausoleum of the Roman cemetery under the basilica"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "chair",
     "kicker": "Bernini, enshrined 1666",
     "title": "The Chair of St. Peter",
-    "photo": [
-     "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
-     "Dnalor 01",
-     "CC BY-SA 3.0",
-     "The Chair of St. Peter, held up by four Doctors of the Church"
-    ],
     "paras": [
      "At the far end of the apse, framed by the baldachin, is Bernini’s Chair of St. Peter. Inside a great gilt-bronze throne is a wooden chair long venerated as Peter’s own. It was in fact a gift of the emperor Charles the Bald to Pope John VIII in 875; studies from 1968 to 1974 found that its oldest parts are from the sixth century. Its meaning is the office rather than the furniture: the chair stands for the authority of the Bishop of Rome as the successor of Peter.",
      "Bernini’s throne seems to float, its scrolling supports held lightly by four bronze Doctors of the Church: Ambrose and Augustine for the Latin Church, in mitres, and Athanasius and John Chrysostom for the Greek Church, bare-headed. On the back, in relief, Christ tells Peter to feed his sheep. Above, sunlight pours through a window of yellow alabaster around the Dove of the Holy Spirit, in a burst of gilded rays and clouds. The chair was enshrined with great celebration on 16 January 1666.",
@@ -22360,18 +22556,32 @@ export const inDepth = {
     "plan": [
      41.90214,
      12.45268
+    ],
+    "photos": [
+     [
+      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
+      "Dnalor 01",
+      "CC BY-SA 3.0",
+      "The Chair of St. Peter, held up by four Doctors of the Church"
+     ],
+     [
+      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
+      "Jebulon",
+      "CC0",
+      "Bernini’s baldachin, with the Chair of St. Peter behind"
+     ],
+     [
+      "Vatican St. Peter cupola bgiu.JPG",
+      "Bogdan Giușcă",
+      "CC BY-SA 3.0",
+      "Inside the dome, ringed by the words of Matthew 16"
+     ]
     ]
    },
    {
     "id": "tombs",
     "kicker": "Popes, queens and kings",
     "title": "The Great Tombs",
-    "photo": [
-     "Tomb of Pope Alexander VII by Bernini, St. Peter's Basilica (48466379271).jpg",
-     "Gary Todd",
-     "Public domain",
-     "Bernini’s tomb of Alexander VII, with Death rising from the doorway"
-    ],
     "paras": [
      "More than a hundred tombs lie in and under the basilica, among them 91 popes, St. Ignatius of Antioch, the emperor Otto II and the composer Palestrina. Many are among the great sculptures of their time.",
      "The most dramatic is Bernini’s tomb of Alexander VII, made in 1671–1678 when the sculptor was in his seventies, his last major work. It sits awkwardly over a doorway, and Bernini used the door: from it emerges a winged skeleton, Death, half hidden under a shroud of red marble, holding up an hourglass to the kneeling Pope. Figures of Charity and Truth stand before him; Truth rests her foot on a globe, her toe pierced by the thorn of Protestant England.",
@@ -22408,6 +22618,26 @@ export const inDepth = {
     "plan": [
      41.9018,
      12.45318
+    ],
+    "photos": [
+     [
+      "Tomb of Pope Alexander VII by Bernini, St. Peter's Basilica (48466379271).jpg",
+      "Gary Todd",
+      "Public domain",
+      "Bernini’s tomb of Alexander VII, with Death rising from the doorway"
+     ],
+     [
+      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
+      "Mariordo (Mario Roberto Durán Ortiz)",
+      "CC BY-SA 4.0",
+      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
+     ],
+     [
+      "Vatican Necropolis tomb.jpg",
+      "Blue_439",
+      "CC BY-SA 3.0",
+      "A mausoleum of the Roman cemetery under the basilica"
+     ]
     ]
    },
    {
@@ -22443,18 +22673,32 @@ export const inDepth = {
     "plan": [
      41.90186,
      12.45465
+    ],
+    "photos": [
+     [
+      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
+      "Mariordo (Mario Roberto Durán Ortiz)",
+      "CC BY-SA 4.0",
+      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
+     ],
+     [
+      "Porta Santa San Pietro Vaticano.jpg",
+      "Piero.paoletti",
+      "CC BY-SA 4.0",
+      "Vico Consorti’s bronze Holy Door, at the foundry"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "grottoes",
     "kicker": "One level down",
     "title": "The Vatican Grottoes",
-    "photo": [
-     "Pianta delle Grotte Vaticane.jpg",
-     "Carlo Fontana",
-     "Public domain",
-     "Carlo Fontana’s plan of the Grottoes"
-    ],
     "paras": [
      "Between the floor of the present church and that of Constantine’s basilica, about three metres below, lies a low church of chapels and tombs, the Vatican Grottoes. It was formed in the 1590s to support the new floor. Pope Clement VIII renovated the old crypt in 1592, and Paul V added corridors toward the Confession in 1616–1617. In the seventeenth century Bernini designed four small oratories at the foot of the dome piers.",
      "Many relics of the old basilica, frescoes, mosaics, sculpture and inscriptions, were saved here. Since the mid-twentieth century chapels have been added around Peter’s tomb for different nations, among them Ireland, Poland, Lithuania and Mexico. Popes are buried along its aisles; Pope Benedict XVI, buried on 5 January 2023, is the most recent."
@@ -22491,18 +22735,32 @@ export const inDepth = {
     "plan": [
      41.90203,
      12.45405
+    ],
+    "photos": [
+     [
+      "Pianta delle Grotte Vaticane.jpg",
+      "Carlo Fontana",
+      "Public domain",
+      "Carlo Fontana’s plan of the Grottoes"
+     ],
+     [
+      "Vatican Necropolis tomb.jpg",
+      "Blue_439",
+      "CC BY-SA 3.0",
+      "A mausoleum of the Roman cemetery under the basilica"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
     "id": "necropolis",
     "kicker": "The Scavi",
     "title": "The Necropolis and Peter’s Tomb",
-    "photo": [
-     "Vatican Necropolis tomb.jpg",
-     "Blue_439",
-     "CC BY-SA 3.0",
-     "A mausoleum of the Roman cemetery under the basilica"
-    ],
     "paras": [
      "Five to twelve metres below the basilica is a Roman cemetery of the first to fourth centuries: not a catacomb but an open-air street of family mausoleums along the slope of the Vatican hill, buried when Constantine levelled the site. In 1939, while a tomb was being dug for Pius XI, workmen broke into it. Pius XII ordered excavations, which ran from 1940 to 1949. They uncovered a row of mausoleums, more than a thousand burials, and the Tomb of the Julii, with mosaics that appear to be Christian.",
      "Under the high altar, where no mausoleum had ever been built, the excavators found a small niched monument of about AD 160 built into a red-painted wall: the trophy Gaius had described. Successive altars had been built over it, by Gregory the Great, Callixtus II in 1123 and Clement VIII in 1594. On 23 December 1950 Pius XII announced that the tomb of Peter had been found, while saying that the bones could not be identified with certainty.",
@@ -22549,6 +22807,26 @@ export const inDepth = {
     "plan": [
      41.90168,
      12.45401
+    ],
+    "photos": [
+     [
+      "Vatican Necropolis tomb.jpg",
+      "Blue_439",
+      "CC BY-SA 3.0",
+      "A mausoleum of the Roman cemetery under the basilica"
+     ],
+     [
+      "Pianta delle Grotte Vaticane.jpg",
+      "Carlo Fontana",
+      "Public domain",
+      "Carlo Fontana’s plan of the Grottoes"
+     ],
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ]
     ]
    },
    {
@@ -22577,7 +22855,27 @@ export const inDepth = {
     "part": {
      "title": "Plan Your Visit",
      "intro": ""
-    }
+    },
+    "photos": [
+     [
+      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
+      "Alvesgaspar",
+      "CC BY-SA 4.0",
+      "Maderno’s façade, with the benediction loggia at its centre"
+     ],
+     [
+      "St Peter's Square, Vatican City - April 2007.jpg",
+      "Diliff",
+      "CC BY-SA 3.0",
+      "St. Peter’s Square, framed by Bernini’s colonnades"
+     ],
+     [
+      "Vatican St. Peter cupola bgiu.JPG",
+      "Bogdan Giușcă",
+      "CC BY-SA 3.0",
+      "Inside the dome, ringed by the words of Matthew 16"
+     ]
+    ]
    }
   ],
   "refs": [
