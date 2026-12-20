@@ -21658,7 +21658,7 @@ export const inDepth = {
       "more than twenty"
      ]
     ],
-    "photos": [["Michelangelo buonarroti, pianta della basilica di san pietro a roma, 1565-70 ca. (gdsu).jpg","Michelangelo Buonarroti","Public domain","Michelangelo’s plan for the new basilica, about 1565–1570"],["StPetersplan OttoLeuger1904.jpg","Otto Lueger","Public domain","Early 20th-century plan of St. Peter’s Basilica"],["Saint Peter's Basilica in 1506 plan.jpg","Unknown, 1847 print","Public domain","A 19th-century printed plan illustrating the new basilica’s design"]]
+    "photos": [["Michelangelo buonarroti, pianta della basilica di san pietro a roma, 1565-70 ca. (gdsu).jpg","Francesco Bini (photographer); Michelangelo Buonarroti (plan)","CC BY-SA 4.0; Italian cultural heritage reuse conditions may apply","Photograph of Michelangelo’s plan for the basilica, about 1565–1570"],["StPetersplan OttoLeuger1904.jpg","Otto Lueger","Public domain","Early 20th-century plan of St. Peter’s Basilica"],["Saint Peter's Basilica in 1506 plan.jpg","Unknown, 1847 print","Public domain","A 19th-century printed plan illustrating the new basilica’s design"]]
    },
    {
     "id": "approach",
@@ -22351,7 +22351,7 @@ export const inDepth = {
      41.90186,
      12.45465
     ],
-    "photos": [["Baptismal fonts Saint Peter's Basilica Vatican City.jpg","Jebulon","CC0","The porphyry font in the Baptistery Chapel"],["Dome of the Chapel of the Baptistery in Saint Peter's Basilica.jpg","Livioandronico2013","CC BY-SA 4.0","The dome above the Baptistery Chapel"],["Baptism of Christ altarpiece in the Baptistery Chapel of Saint Peter's Basilica.jpg","Unknown photographer","CC BY-SA 4.0","The Baptism of Christ altarpiece in the chapel"]]
+    "photos": [["Baptismal fonts Saint Peter's Basilica Vatican City.jpg","Jebulon","CC0","The porphyry font in the Baptistery Chapel"],["Dome of the Chapel of the Baptistery in Saint Peter's Basilica.jpg","Livioandronico2013","CC BY-SA 4.0","The dome above the Baptistery Chapel"],["Baptism of Christ altarpiece in the Baptistery Chapel of Saint Peter's Basilica.jpg","Wilfredor","CC0","The Baptism of Christ altarpiece in the chapel"]]
    },
    {
     "id": "grottoes",
@@ -22476,7 +22476,7 @@ export const inDepth = {
      "title": "Plan Your Visit",
      "intro": ""
     },
-    "photos": [["Basilica di San Pietro - Queue for dome visitors.jpg","User Mattes","CC BY-SA 3.0","Visitors waiting for the route up to the dome"],["Passage in the dome of St Peters 1.JPG","Unknown photographer","CC BY-SA 3.0","The narrow passage used by visitors climbing inside the dome"],["View from Stpeters bottomcropped.jpg","Diliff and contributors","CC BY-SA 3.0","Panoramic view over Vatican City from the dome"]]
+    "photos": [["Basilica di San Pietro - Queue for dome visitors.jpg","User Mattes","CC BY-SA 3.0","Visitors waiting for the route up to the dome"],["Passage in the dome of St Peters 1.JPG","Gaius Cornelius","CC BY-SA 3.0","The narrow passage between the inner and outer dome walls used by visitors"],["View from Stpeters bottomcropped.jpg","Diliff and contributors","CC BY-SA 3.0","Panoramic view over Vatican City from the dome"]]
    }
   ],
   "refs": [
