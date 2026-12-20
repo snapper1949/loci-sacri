@@ -3528,9 +3528,9 @@ export const saints = [
    "St. Catherine of Genoa"
   ],
   "photo": [
-   "Saint Catherine of Genoa. Painting..jpg",
-   "Denys3200",
-   "CC BY-SA 4.0"
+   "Santa Caterina Fieschi Adorno-dipinto Giovanni Agostino Ratti.jpg",
+   "Dapa19",
+   "Public domain"
   ],
   "history": [
    "Caterina Fieschi was born in Genoa in 1447 into one of the city’s great families. At sixteen she was married to Giuliano Adorno, a man of careless and violent life, and for years she was deeply unhappy.",
