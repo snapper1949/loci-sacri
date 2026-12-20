@@ -519,6 +519,230 @@ export const travelGuides = {
   ],
   "intro": "Luca’s guide to Lucca: its history, food, churches and relics, and the sights inside the walls."
  },
+  {
+   "refs": [
+     [
+       "Como Cathedral: Visiting information",
+       "https://www.cattedraledicomo.it/en/visits/"
+     ],
+     [
+       "Como Cathedral: History and artworks",
+       "https://www.cattedraledicomo.it/en/duomo/"
+     ],
+     [
+       "Basilica of Sant’Abbondio: History",
+       "https://www.santabbondio.org/cenni-storici"
+     ],
+     [
+       "ATM: Como–Brunate Funicular",
+       "https://www.atm.it/EN/ALTRISERVIZI/TRASPORTO/Pages/FunicolareComoBrunate.aspx"
+     ]
+   ],
+   "refsNote": "The local food and winter notes follow Alec’s supplied Como report. Check official church and transport pages for current visiting arrangements.",
+   "id": "como",
+   "button": "Traveling with Alec",
+   "title": "Traveling with Alec",
+   "by": "Alec",
+   "mark": "AMDG",
+   "sections": [
+     {
+       "heading": "Como and the Lake",
+       "items": [
+         {
+           "title": null,
+           "paras": [
+             "Como sits at the southern end of the western arm of Lake Como, in Lombardy, north of Milan and close to the Swiss border. The city grew where lake routes meet roads leading toward the Alps, and its long history is visible in the old streets, churches, villas and waterfront.",
+             "The lake shapes the local table. Freshwater fish are served beside Alpine ingredients, while Como’s silk-making history is still part of the city’s identity. Take time to walk the historic center before heading down to the water."
+           ],
+           "photo": [
+             "Cathedral of Como (Italy) west facade.jpg",
+             "Eebie",
+             "CC BY 4.0",
+             "The west front of Como Cathedral"
+           ]
+         }
+       ]
+     },
+     {
+       "heading": "Churches of Como",
+       "intro": "The old center is compact enough to explore on foot. The cathedral and the older basilicas each tell a different part of Como’s story.",
+       "items": [
+         {
+           "title": "Como Cathedral",
+           "paras": [
+             "On Piazza del Duomo, the cathedral is the city’s great landmark and the mother church of the Diocese of Como. Its construction stretched from 1396 to 1770, making it one of the last major Gothic cathedrals built in Italy. The façade brings together Gothic sculpture and later Renaissance work; inside, look for the tapestries, painted decoration and carved altars.",
+             "The cathedral welcomes visitors and worshippers, but some areas require a ticket and visiting arrangements can change around services and events. Check the cathedral’s current visitor information before planning your visit."
+           ],
+           "facts": [
+             [
+               "Construction",
+               "1396–1770"
+             ],
+             [
+               "Location",
+               "Piazza del Duomo"
+             ]
+           ],
+           "photo": [
+             "Interno duomo di Como.jpg",
+             "Corby1960",
+             "CC BY-SA 4.0",
+             "The nave of Como Cathedral"
+           ]
+         },
+         {
+           "title": "Basilica of San Fedele",
+           "paras": [
+             "San Fedele stands in the small piazza of the same name, amid the lanes of the medieval center. The present church is chiefly Romanesque and dates to around the early twelfth century. It was built on an earlier Christian church and near the site of the Roman forum, and it served as Como’s cathedral before that role moved to the lakeside Duomo.",
+             "Pause outside to take in the stone portal and the close scale of the square. If you go inside, be mindful that sightseeing may pause during worship."
+           ],
+           "facts": [
+             [
+               "Church",
+               "Romanesque, around the 12th century"
+             ],
+             [
+               "Location",
+               "Piazza San Fedele"
+             ]
+           ],
+           "photo": [
+             "San Fedele, Como.jpg",
+             "Stefan Vladuck",
+             "CC BY-SA 4.0",
+             "The Basilica of San Fedele"
+           ]
+         },
+         {
+           "title": "Basilica of Sant’Abbondio",
+           "paras": [
+             "A short walk beyond the old center brings you to Sant’Abbondio, one of Como’s most important Romanesque churches. The present basilica took shape in the eleventh century over an earlier Christian church. Its paired bell towers and long, restrained façade give it a very different character from the richly decorated cathedral.",
+             "Inside, look for the medieval fresco cycle in the apse. The church and former monastic complex also recall Como’s early bishops and the city’s life beyond the lakeside center."
+           ],
+           "facts": [
+             [
+               "Present Romanesque church",
+               "11th century"
+             ],
+             [
+               "Earlier church",
+               "5th century"
+             ]
+           ],
+           "photo": [
+             "Basilica di Sant'Abbondio - Como (II).jpg",
+             "Capricornis crispus",
+             "CC BY-SA 4.0",
+             "Sant’Abbondio and its twin towers"
+           ]
+         },
+         {
+           "title": "Basilica of San Giorgio",
+           "paras": [
+             "In the Borgovico quarter, San Giorgio preserves Romanesque origins beneath later Baroque changes. Inside are frescoes associated with the Recchi brothers and the relics and sepulchre of St. Eutichius, remembered as a sixth-century bishop of Como."
+           ],
+           "facts": [
+             [
+               "Location",
+               "Borgovico"
+             ],
+             [
+               "Relic",
+               "St. Eutichius"
+             ]
+           ]
+         }
+       ]
+     },
+     {
+       "heading": "Food of the Lake and Mountains",
+       "intro": "Como’s cooking brings lake fish together with the richer dishes of the nearby mountains.",
+       "items": [
+         {
+           "title": "Fish from Lake Como",
+           "paras": [
+             "Try risotto with fillet of perch, a local favorite in which delicate lake fish is paired with creamy rice. Lavarello, also called whitefish, is another familiar catch and may be served grilled or as part of a fritto misto.",
+             "Missoltini are a more distinctive specialty: twaite shad, locally called agoni, salted, dried and pressed for keeping. They are traditionally served with polenta. Their concentrated flavor is a reminder of the older ways communities preserved a seasonal catch."
+           ],
+           "photo": [
+             "Misultin.jpg",
+             "Paolo Perini",
+             "CC BY-SA 2.0",
+             "Missoltini, preserved lake fish"
+           ]
+         },
+         {
+           "title": "Polenta Uncia",
+           "paras": [
+             "Polenta uncia is a warming mountain dish of soft cornmeal enriched with butter, garlic, sage and cheese. It is rich and filling, made for cold-weather meals and for sharing at the table."
+           ],
+           "photo": [
+             "Polenta \"uncia\" servita al rifugio del Monte Palanzone \"Rifugio Riella\" (Como) - 08-11-2015.JPG",
+             "Mænsard vokser",
+             "CC BY-SA 4.0",
+             "Polenta uncia from the Como area"
+           ]
+         },
+         {
+           "title": "A Hearty Winter Table",
+           "paras": [
+             "Casoeula (also written cassoeula) combines pork with Savoy cabbage in a slow-cooked stew. Pizzoccheri bring together buckwheat pasta, potatoes and cabbage with butter and cheese. You may also see braised game, wild boar, bresaola and other cured meats.",
+             "Look for local cheeses such as Zincarlin, Semuda, Casera and Triangolo del Lario. These dishes reflect the Alpine side of Como’s cooking as clearly as the fish dishes reflect the lake."
+           ],
+           "photo": [
+             "Cassoeula.jpg",
+             "Remulazz",
+             "CC BY-SA 4.0",
+             "Cassoeula, pork and cabbage stew"
+           ]
+         },
+         {
+           "title": "Miascia and Resta",
+           "paras": [
+             "For dessert, ask about miascia, a rustic cake made with bread and fruit, and resta, a sweet loaf associated with the lake district. Recipes vary from one kitchen to another, so they are good treats to look for in a bakery or restaurant serving local specialties."
+           ]
+         }
+       ]
+     },
+     {
+       "heading": "A Winter Visit",
+       "intro": "Como makes a good base for a slower winter visit. Some boat routes, gardens and attractions follow seasonal schedules, so check current openings before setting out.",
+       "items": [
+         {
+           "title": "The Historic Center",
+           "paras": [
+             "Begin around Piazza del Duomo and wander the lanes toward Piazza San Fedele. In winter, the shorter daylight makes the squares and church interiors especially inviting stops between walks. Seasonal lights and markets may be held, but their dates and locations change from year to year."
+           ]
+         },
+         {
+           "title": "Up to Brunate",
+           "paras": [
+             "The historic Como–Brunate funicular climbs from the city to the hillside village of Brunate for a broad view over the lake and surrounding Alps. It is a memorable outing on a clear day; check the operator’s current timetable and service notices before you go."
+           ],
+           "photo": [
+             "Villa Olmo Invernale Como.jpg",
+             "Maurizio Moro5153",
+             "CC BY-SA 4.0",
+             "Villa Olmo in winter"
+           ]
+         },
+         {
+           "title": "Along the Waterfront",
+           "paras": [
+             "Walk the lakeside promenade toward Villa Olmo and enjoy the villas and winter light along the shore. Garden access and opening arrangements can vary, and the villa itself may have separate access from its grounds.",
+             "A boat trip can still be beautiful in the colder months, though routes and frequency may be reduced. For a longer outing, sections of the Greenway del Lago di Como link villages along the western shore; choose a stretch that fits the daylight and check local transport back."
+           ]
+         },
+         {
+           "title": "Beyond the City",
+           "paras": [
+             "If you have extra time, the mountains offer another winter perspective on the lake. Conditions, lift operations and rail connections vary with weather and season, so check current transport information before making a day trip."
+           ]
+         }
+       ]
+     }
+   ]
+ },
  "verona": {
   "refs": [
    [
