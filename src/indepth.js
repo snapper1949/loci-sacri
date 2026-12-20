@@ -21578,26 +21578,7 @@ export const inDepth = {
     "id": "grave",
     "kicker": "Why here",
     "title": "The Apostle’s Grave",
-    "photos": [
-     [
-      "Vatican Necropolis tomb.jpg",
-      "Blue_439",
-      "CC BY-SA 3.0",
-      "A Roman tomb in the necropolis beneath the basilica"
-     ],
-     [
-      "Vatican Necropolis 01.jpg",
-      "Blue 439",
-      "CC BY-SA 3.0",
-      "The path through the Roman cemetery toward Peter’s tomb"
-     ],
-     [
-      "St. Peters's Tomb.jpg",
-      "Sandro Overend Rigillo",
-      "CC BY-SA 4.0",
-      "A view of the tomb of St. Peter"
-     ]
-    ],
+    "photos": [["Vatican Necropolis tomb.jpg","Blue_439","CC BY-SA 3.0","A Roman tomb in the necropolis beneath the basilica"],["Vatican Necropolis 01.jpg","Blue 439","CC BY-SA 3.0","The path through the Roman cemetery toward Peter’s tomb"],["St. Peters's Tomb.jpg","Sandro Overend Rigillo","CC BY-SA 4.0","A view of the tomb of St. Peter"]],
     "paras": [
      "Everything about St. Peter’s begins with one grave. Catholic tradition holds that Peter, the fisherman from Galilee whom Jesus named the rock, came to Rome and was put to death under Nero. The earliest reference to his death is the letter of Clement, bishop of Rome, to the Corinthians, written around AD 96. Tertullian places it in Nero’s persecution, and Eusebius, drawing on Origen, records that Peter was crucified head downwards.",
      "Tradition places the crucifixion in the Circus of Nero on the Vatican hill and the burial just outside it, across the Via Cornelia, in a cemetery of the kind Roman law required outside the city walls. Many Christians later chose to be buried near him. Around the year 200 a Roman priest named Gaius, arguing with the heretic Proclus, wrote: “If you will go to the Vatican or to the Ostian Way, you will find the trophies of those who laid the foundations of this church.”",
@@ -21648,26 +21629,7 @@ export const inDepth = {
       "1506–1605"
      ]
     ],
-    "photos": [
-     [
-      "Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg",
-      "Henry William Brewer",
-      "Public domain",
-      "Old St. Peter’s as it may have looked around 1450, a 19th-century reconstruction"
-     ],
-     [
-      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
-      "SRP1998",
-      "CC BY 4.0",
-      "Michelangelo’s dome seen from the Vatican Gardens"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg","Henry William Brewer","Public domain","19th-century reconstruction of Old St. Peter’s around 1450"],["Old St Peters Basilica plan.png","Locutus Borg, modified by Amandajm","Public domain","Plan of Constantine’s Old St. Peter’s Basilica"],["Old Saint Peters-historyofarchite00flet 0261.png","Banister Fletcher","Public domain","Historical plan of Old St. Peter’s Basilica published in 1905"]]
    },
    {
     "id": "building",
@@ -21696,26 +21658,7 @@ export const inDepth = {
       "more than twenty"
      ]
     ],
-    "photos": [
-     [
-      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
-      "SRP1998",
-      "CC BY 4.0",
-      "Michelangelo’s dome seen from the Vatican Gardens"
-     ],
-     [
-      "Vatican St. Peter cupola bgiu.JPG",
-      "Bogdan Giușcă",
-      "CC BY-SA 3.0",
-      "Inside the dome, ringed by the words of Matthew 16"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Michelangelo buonarroti, pianta della basilica di san pietro a roma, 1565-70 ca. (gdsu).jpg","Michelangelo Buonarroti","Public domain","Michelangelo’s plan for the new basilica, about 1565–1570"],["StPetersplan OttoLeuger1904.jpg","Otto Lueger","Public domain","Early 20th-century plan of St. Peter’s Basilica"],["Saint Peter's Basilica in 1506 plan.jpg","Unknown, 1847 print","Public domain","A 19th-century printed plan illustrating the new basilica’s design"]]
    },
    {
     "id": "approach",
@@ -21764,26 +21707,7 @@ export const inDepth = {
      41.90213,
      12.46
     ],
-    "photos": [
-     [
-      "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
-      "Jorge Franganillo",
-      "CC BY 2.0",
-      "Via della Conciliazione, looking toward St. Peter’s."
-     ],
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Roma-_Via_della_Conciliazione_-_52365342202.jpg","Jorge Franganillo","CC BY 2.0","Via della Conciliazione, looking toward St. Peter’s"],["Via della Conciliazione Roma.jpg","El fosilmaníaco","CC BY-SA 3.0","The approach along Via della Conciliazione toward the basilica"],["View along Via della Conciliazione.jpg","Ypsilon","CC0","View toward St. Peter’s along the broad approach street"]]
    },
    {
     "id": "square",
@@ -21833,26 +21757,7 @@ export const inDepth = {
      41.90262,
      12.45742
     ],
-    "photos": [
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ],
-     [
-      "Vatican Obelisk, St. Peter’s Square.jpg",
-      "Apaleutos25",
-      "CC BY-SA 4.0",
-      "The Vatican obelisk, about 25 metres of red granite"
-     ],
-     [
-      "Roma-_Via_della_Conciliazione_-_52365342202.jpg",
-      "Jorge Franganillo",
-      "CC BY 2.0",
-      "Via della Conciliazione, looking toward St. Peter’s."
-     ]
-    ]
+    "photos": [["St Peter's Square, Vatican City - April 2007.jpg","Diliff","CC BY-SA 3.0","St. Peter’s Square, framed by Bernini’s colonnades"],["Saint Peter's Square version 2.jpg","MarcusObal","CC BY-SA 3.0","A separate view across Bernini’s oval colonnade"],["Vatican Saint Peter's Square.JPG","Evadb","Public domain","St. Peter’s Square and the basilica"]]
    },
    {
     "id": "obelisk",
@@ -21898,26 +21803,7 @@ export const inDepth = {
      41.9022,
      12.45724
     ],
-    "photos": [
-     [
-      "Vatican Obelisk, St. Peter’s Square.jpg",
-      "Apaleutos25",
-      "CC BY-SA 4.0",
-      "The Vatican obelisk, about 25 metres of red granite"
-     ],
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Vatican Obelisk, St. Peter’s Square.jpg","Apaleutos25","CC BY-SA 4.0","The Vatican obelisk, about 25 metres of red granite"],["Obelisk Saint Peter square Vatican.jpg","Jebulon","CC0","The Egyptian obelisk at the centre of the square"],["The Vatican obelisk at St. Peter's Square.jpg","Argenberg","CC BY 2.0","The obelisk and its cross-topped base"]]
    },
    {
     "id": "facade",
@@ -21961,26 +21847,7 @@ export const inDepth = {
      41.90219,
      12.4554
     ],
-    "photos": [
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ],
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ],
-     [
-      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
-      "SRP1998",
-      "CC BY 4.0",
-      "Michelangelo’s dome seen from the Vatican Gardens"
-     ]
-    ]
+    "photos": [["Basilica di San Pietro in Vaticano September 2015-1a.jpg","Alvesgaspar","CC BY-SA 4.0","Maderno’s façade, with the benediction loggia at its centre"],["Saint Peter's Basilica, Vatican (façade).jpg","Mikhail Malykh","CC BY 3.0","The travertine façade and its upper statues"],["Basilique-Saint-Pierre-Vatican.jpg","Rundvald","Public domain","A frontal view of St. Peter’s Basilica façade"]]
    },
    {
     "id": "doors",
@@ -22028,26 +21895,7 @@ export const inDepth = {
      41.90219,
      12.45495
     ],
-    "photos": [
-     [
-      "Porta Santa San Pietro Vaticano.jpg",
-      "Piero.paoletti",
-      "CC BY-SA 4.0",
-      "Vico Consorti’s bronze Holy Door, at the foundry"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ],
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ]
-    ]
+    "photos": [["Porta Santa San Pietro Vaticano.jpg","Piero.paoletti","CC BY-SA 4.0","Vico Consorti’s bronze Holy Door"],["The Holy Doors, St. Peter's Basilica, Rome (45510156425).jpg","Deb Nystrom","CC BY 2.0","The Holy Door in the basilica’s portico"],["Rome basilica st peter 004.JPG","Mattana","Public domain","A view inside St. Peter’s portico"]]
    },
    {
     "id": "pieta",
@@ -22096,26 +21944,7 @@ export const inDepth = {
      41.90246,
      12.45465
     ],
-    "photos": [
-     [
-      "Pieta de Michelangelo - Vaticano.jpg",
-      "Stanislav Traykov",
-      "CC BY 2.5",
-      "Michelangelo’s Pietà, in the first chapel on the right"
-     ],
-     [
-      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-      "Antoine Taveneaux",
-      "CC BY-SA 3.0",
-      "The bronze St. Peter, one foot worn by pilgrims"
-     ],
-     [
-      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
-      "Mariordo (Mario Roberto Durán Ortiz)",
-      "CC BY-SA 4.0",
-      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
-     ]
-    ]
+    "photos": [["Pieta de Michelangelo - Vaticano.jpg","Stanislav Traykov","CC BY 2.5","Michelangelo’s Pietà, in the first chapel on the right"],["Pietà of the Saint Peter's Basilica by Michelangelo Buonarroti.jpg","Joseolgon","CC BY 4.0","Michelangelo’s Pietà from a separate angle"],["Pietà by Michelangelo Buonarroti in St. Peter's Basilica Vatican City (47554691981).jpg","Bely Medved","CC BY-SA 2.0","The Pietà in its protected chapel"]]
    },
    {
     "id": "chapels",
@@ -22162,26 +21991,7 @@ export const inDepth = {
      41.9025,
      12.454
     ],
-    "photos": [
-     [
-      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
-      "Mariordo (Mario Roberto Durán Ortiz)",
-      "CC BY-SA 4.0",
-      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
-     ],
-     [
-      "Pieta de Michelangelo - Vaticano.jpg",
-      "Stanislav Traykov",
-      "CC BY 2.5",
-      "Michelangelo’s Pietà, in the first chapel on the right"
-     ],
-     [
-      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
-      "Dnalor 01",
-      "CC BY-SA 3.0",
-      "The Chair of St. Peter, held up by four Doctors of the Church"
-     ]
-    ]
+    "photos": [["Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg","Mariordo (Mario Roberto Durán Ortiz)","CC BY-SA 4.0","The tomb of St. John Paul II in the Chapel of St. Sebastian"],["Altar of Saint Sebastian St Peter Basilica 04 2016 6196.jpg","Mariordo (Mario Roberto Durán Ortiz)","CC BY-SA 4.0","The altar in the Chapel of St. Sebastian"],["Altare del Santissimo Sacramento - Bernini.png","Alinari, 1908–1910","Public domain","Archival photograph of Bernini’s Blessed Sacrament altar"]]
    },
    {
     "id": "nave",
@@ -22229,26 +22039,7 @@ export const inDepth = {
      41.90216,
      12.4544
     ],
-    "photos": [
-     [
-      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-      "Antoine Taveneaux",
-      "CC BY-SA 3.0",
-      "The bronze St. Peter, one foot worn by pilgrims"
-     ],
-     [
-      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-      "Jebulon",
-      "CC0",
-      "Bernini’s baldachin, with the Chair of St. Peter behind"
-     ],
-     [
-      "Vatican St. Peter cupola bgiu.JPG",
-      "Bogdan Giușcă",
-      "CC BY-SA 3.0",
-      "Inside the dome, ringed by the words of Matthew 16"
-     ]
-    ]
+    "photos": [["Statue of Saint Peter by Arnolfo di Cambio 01.jpg","Antoine Taveneaux","CC BY-SA 3.0","The bronze St. Peter, one foot worn by pilgrims"],["Saint Peter's Basilica Inside.jpg","Maksim Sokolov","CC BY-SA 4.0","The nave and interior of St. Peter’s Basilica"],["St-peters-basilica-interior-pannini-1731.jpg","Giovanni Paolo Pannini","Public domain","Pannini’s 1731 painting of the basilica’s nave"]]
    },
    {
     "id": "dome",
@@ -22300,26 +22091,7 @@ export const inDepth = {
      41.90231,
      12.45339
     ],
-    "photos": [
-     [
-      "Vatican St. Peter cupola bgiu.JPG",
-      "Bogdan Giușcă",
-      "CC BY-SA 3.0",
-      "Inside the dome, ringed by the words of Matthew 16"
-     ],
-     [
-      "Vatican Gardens - formal garden and dome of St. Peter's.jpg",
-      "SRP1998",
-      "CC BY 4.0",
-      "Michelangelo’s dome seen from the Vatican Gardens"
-     ],
-     [
-      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-      "Antoine Taveneaux",
-      "CC BY-SA 3.0",
-      "The bronze St. Peter, one foot worn by pilgrims"
-     ]
-    ]
+    "photos": [["Vatican St. Peter cupola bgiu.JPG","Bogdan Giușcă","CC BY-SA 3.0","Inside the dome, ringed by the words of Matthew 16"],["Basilique Saint-Pierre Vatican dome.jpg","Myrabella","CC BY-SA 3.0","The dome viewed from a gallery in the Vatican Museums"],["0 Coupole - Basilique St-Pierre - Vatican (1).JPG","Jean-Pol Grandmont","CC BY 3.0","The interior cupola and its mosaics"]]
    },
    {
     "id": "piers",
@@ -22361,26 +22133,7 @@ export const inDepth = {
      41.90193,
      12.45358
     ],
-    "photos": [
-     [
-      "0 Statue de Saint Longin par Gian Lorenzo Bernini - Basilique St-Pierre - Vatican.jpg",
-      "Jean-Pol Grandmont",
-      "CC BY 3.0",
-      "Bernini’s St. Longinus, in one of the four dome piers"
-     ],
-     [
-      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-      "Jebulon",
-      "CC0",
-      "Bernini’s baldachin, with the Chair of St. Peter behind"
-     ],
-     [
-      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
-      "Dnalor 01",
-      "CC BY-SA 3.0",
-      "The Chair of St. Peter, held up by four Doctors of the Church"
-     ]
-    ]
+    "photos": [["0 Statue de Saint Longin par Gian Lorenzo Bernini - Basilique St-Pierre - Vatican.jpg","Jean-Pol Grandmont","CC BY 3.0","Bernini’s St. Longinus, in one of the four dome piers"],["Andrea bolgi, sant'elena, 1646, 01.jpg","Sailko","CC BY 3.0","The statue of St. Helena at one of the dome piers"],["St. Veronica Francesco Mochi.jpg","Christoph Wagener","CC BY-SA 3.0","Francesco Mochi’s St. Veronica at a dome pier"]]
    },
    {
     "id": "baldachin",
@@ -22432,26 +22185,7 @@ export const inDepth = {
      41.90212,
      12.45339
     ],
-    "photos": [
-     [
-      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-      "Jebulon",
-      "CC0",
-      "Bernini’s baldachin, with the Chair of St. Peter behind"
-     ],
-     [
-      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
-      "Dnalor 01",
-      "CC BY-SA 3.0",
-      "The Chair of St. Peter, held up by four Doctors of the Church"
-     ],
-     [
-      "Statue of Saint Peter by Arnolfo di Cambio 01.jpg",
-      "Antoine Taveneaux",
-      "CC BY-SA 3.0",
-      "The bronze St. Peter, one foot worn by pilgrims"
-     ]
-    ]
+    "photos": [["Baldaquin Bernin Saint-Pierre Vatican.jpg","Jebulon","CC0","Bernini’s baldachin above the papal altar"],["Saint Peter's Baldachin seen from the nave.jpg","Wilfredor","CC0","Bernini’s baldachin seen lengthwise from the nave"],["Baldacchino di San Pietro, G L Bernini.jpg","Erik Drost","CC BY 2.0","A separate view of Bernini’s bronze baldachin"]]
    },
    {
     "id": "confessio",
@@ -22493,26 +22227,7 @@ export const inDepth = {
      41.90212,
      12.45363
     ],
-    "photos": [
-     [
-      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-      "Jebulon",
-      "CC0",
-      "Bernini’s baldachin, with the Chair of St. Peter behind"
-     ],
-     [
-      "Vatican Necropolis tomb.jpg",
-      "Blue_439",
-      "CC BY-SA 3.0",
-      "A mausoleum of the Roman cemetery under the basilica"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Rom, Vatikan, Petrusgrab unterhalb des Papstaltars des Petersdoms in den Vatikanischen Grotten.jpg","Dnalor 01","CC BY-SA 3.0","Peter’s tomb beneath the papal altar, seen from the Confession"],["St. Peter’s tomb under st. Peter’s basilica in Rome.jpg","Sabashelreef","CC0","A close view of the tomb beneath the basilica"],["Vatican Necropolis 03.jpg","Blue 439","CC BY-SA 3.0","A distinct view of the ancient burial chambers below the basilica"]]
    },
    {
     "id": "chair",
@@ -22557,26 +22272,7 @@ export const inDepth = {
      41.90214,
      12.45268
     ],
-    "photos": [
-     [
-      "Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg",
-      "Dnalor 01",
-      "CC BY-SA 3.0",
-      "The Chair of St. Peter, held up by four Doctors of the Church"
-     ],
-     [
-      "Baldaquin Bernin Saint-Pierre Vatican.jpg",
-      "Jebulon",
-      "CC0",
-      "Bernini’s baldachin, with the Chair of St. Peter behind"
-     ],
-     [
-      "Vatican St. Peter cupola bgiu.JPG",
-      "Bogdan Giușcă",
-      "CC BY-SA 3.0",
-      "Inside the dome, ringed by the words of Matthew 16"
-     ]
-    ]
+    "photos": [["Rom, Vatikan, Petersdom, Cathedra Petri (Bernini) 4.jpg","Dnalor 01","CC BY-SA 3.0","Bernini’s Chair of St. Peter, held by the Doctors of the Church"],["Holy Spirit stained-glass window (Cathedra Petri).jpg","Wilfredo","CC0","The Holy Spirit window above the Chair of St. Peter"],["De Cathedra Petri ontworpen door Bernini in de absis van de Sint-Pietersbasiliek, Bestanddeelnr 191-1248.jpg","Willem van de Poll","CC0","1937 photograph of Bernini’s Cathedra Petri in the apse"]]
    },
    {
     "id": "tombs",
@@ -22619,26 +22315,7 @@ export const inDepth = {
      41.9018,
      12.45318
     ],
-    "photos": [
-     [
-      "Tomb of Pope Alexander VII by Bernini, St. Peter's Basilica (48466379271).jpg",
-      "Gary Todd",
-      "Public domain",
-      "Bernini’s tomb of Alexander VII, with Death rising from the doorway"
-     ],
-     [
-      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
-      "Mariordo (Mario Roberto Durán Ortiz)",
-      "CC BY-SA 4.0",
-      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
-     ],
-     [
-      "Vatican Necropolis tomb.jpg",
-      "Blue_439",
-      "CC BY-SA 3.0",
-      "A mausoleum of the Roman cemetery under the basilica"
-     ]
-    ]
+    "photos": [["Tomb of Pope Alexander VII by Bernini, St. Peter's Basilica (48466379271).jpg","Gary Todd","Public domain","Bernini’s tomb of Alexander VII, with Death rising from the doorway"],["Tomb of Stuart in the Vatican.jpg","Riccardov","Public domain","The Stuart family monument in the Vatican Grottoes"],["Rome basilica st peter 018.JPG","Mattana","Public domain","The tomb of Pope Innocent XII in St. Peter’s Basilica"]]
    },
    {
     "id": "baptistery",
@@ -22674,26 +22351,7 @@ export const inDepth = {
      41.90186,
      12.45465
     ],
-    "photos": [
-     [
-      "Ioannes Paulus II tomb St Peter Basilica 04 2016 6200.jpg",
-      "Mariordo (Mario Roberto Durán Ortiz)",
-      "CC BY-SA 4.0",
-      "The tomb of St. John Paul II in the Chapel of St. Sebastian"
-     ],
-     [
-      "Porta Santa San Pietro Vaticano.jpg",
-      "Piero.paoletti",
-      "CC BY-SA 4.0",
-      "Vico Consorti’s bronze Holy Door, at the foundry"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Baptismal fonts Saint Peter's Basilica Vatican City.jpg","Jebulon","CC0","The porphyry font in the Baptistery Chapel"],["Dome of the Chapel of the Baptistery in Saint Peter's Basilica.jpg","Livioandronico2013","CC BY-SA 4.0","The dome above the Baptistery Chapel"],["Baptism of Christ altarpiece in the Baptistery Chapel of Saint Peter's Basilica.jpg","Unknown photographer","CC BY-SA 4.0","The Baptism of Christ altarpiece in the chapel"]]
    },
    {
     "id": "grottoes",
@@ -22736,26 +22394,7 @@ export const inDepth = {
      41.90203,
      12.45405
     ],
-    "photos": [
-     [
-      "Pianta delle Grotte Vaticane.jpg",
-      "Carlo Fontana",
-      "Public domain",
-      "Carlo Fontana’s plan of the Grottoes"
-     ],
-     [
-      "Vatican Necropolis tomb.jpg",
-      "Blue_439",
-      "CC BY-SA 3.0",
-      "A mausoleum of the Roman cemetery under the basilica"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Pianta delle Grotte Vaticane.jpg","Carlo Fontana","Public domain","Carlo Fontana’s plan of the Grottoes"],["Tomb of Pius XI in the Vatican Grottoes.jpg","Wilfredor","CC0","The tomb of Pius XI in the Vatican Grottoes"],["St. Peter's Basilica-tomb1.JPG","Pe-Jo","CC BY-SA 3.0","A papal tomb among the Grottoes"]]
    },
    {
     "id": "necropolis",
@@ -22808,26 +22447,7 @@ export const inDepth = {
      41.90168,
      12.45401
     ],
-    "photos": [
-     [
-      "Vatican Necropolis tomb.jpg",
-      "Blue_439",
-      "CC BY-SA 3.0",
-      "A mausoleum of the Roman cemetery under the basilica"
-     ],
-     [
-      "Pianta delle Grotte Vaticane.jpg",
-      "Carlo Fontana",
-      "Public domain",
-      "Carlo Fontana’s plan of the Grottoes"
-     ],
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ]
-    ]
+    "photos": [["Apostle Peters Tomb.svg","JMvanDijk","CC BY 4.0","Schematic showing the supposed tomb of Peter beneath the current basilica"],["Christus Sol Invictus.jpeg","Unknown, ancient mosaic","Public domain","The early Christian mosaic of Christ as the sun in the Tomb of the Julii"],["St. Peter's tomb under st. Peter's basilica in Rome.jpg","Sabashelreef","CC0","Peter’s tomb beneath the basilica, reached from the ancient cemetery"]]
    },
    {
     "id": "visit",
@@ -22856,26 +22476,7 @@ export const inDepth = {
      "title": "Plan Your Visit",
      "intro": ""
     },
-    "photos": [
-     [
-      "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
-      "Alvesgaspar",
-      "CC BY-SA 4.0",
-      "Maderno’s façade, with the benediction loggia at its centre"
-     ],
-     [
-      "St Peter's Square, Vatican City - April 2007.jpg",
-      "Diliff",
-      "CC BY-SA 3.0",
-      "St. Peter’s Square, framed by Bernini’s colonnades"
-     ],
-     [
-      "Vatican St. Peter cupola bgiu.JPG",
-      "Bogdan Giușcă",
-      "CC BY-SA 3.0",
-      "Inside the dome, ringed by the words of Matthew 16"
-     ]
-    ]
+    "photos": [["Basilica di San Pietro - Queue for dome visitors.jpg","User Mattes","CC BY-SA 3.0","Visitors waiting for the route up to the dome"],["Passage in the dome of St Peters 1.JPG","Unknown photographer","CC BY-SA 3.0","The narrow passage used by visitors climbing inside the dome"],["View from Stpeters bottomcropped.jpg","Diliff and contributors","CC BY-SA 3.0","Panoramic view over Vatican City from the dome"]]
    }
   ],
   "refs": [
