@@ -128,8 +128,8 @@ export const saints = [
    "St. Peter"
   ],
   "photo": [
-   "St. Peter (portrayed as a Roman consul).jpg",
-   "Unknown author",
+   "El Greco - St. Peter - Google Art Project.jpg",
+   "El Greco",
    "Public domain"
   ],
   "history": [
