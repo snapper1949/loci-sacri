@@ -541,7 +541,7 @@ export const travelGuides = {
    "refsNote": "The local food and winter notes follow Alec’s supplied Como report. Check official church and transport pages for current visiting arrangements.",
    "id": "como",
    "button": "Traveling with Alec",
-   "title": "Traveling with Alec",
+   "title": "Travel with Alec",
    "by": "Alec",
    "mark": "AMDG",
    "sections": [
