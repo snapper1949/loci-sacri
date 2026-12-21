@@ -4,6 +4,7 @@ import { sections as placeSections } from "./sections.js";
 import { churchesIn, churchById, wikipediaSummary, wikiUrl } from "./churches.js";
 import { trip } from "./trip.js";
 import { historyEras, historyEvents } from "./history.js";
+import { significanceTiers, significanceForPlace } from "./significance.js";
 import { saints } from "./saints.js";
 import { inDepth } from "./indepth.js";
 import { tripVisit } from "./trip-visit.js";
@@ -172,6 +173,11 @@ function renderList() {
 
     const tags = document.createElement("span");
     tags.className = "tags";
+    const significance = significanceForPlace(place.id, historyIds);
+    const significanceTag = document.createElement("span");
+    significanceTag.className = `tag significance-tag significance-${significance.id}`;
+    significanceTag.textContent = significance.label;
+    tags.append(significanceTag);
     for (const kind of place.kinds) {
       const tag = document.createElement("span");
       tag.className = "tag";
@@ -463,7 +469,11 @@ function renderDetail(place) {
   const badge = document.createElement("span");
   badge.className = `badge ${place.certainty}`;
   badge.textContent = certaintyLabels[place.certainty];
-  meta.append(where, era, badge);
+  const significance = significanceForPlace(place.id, historyIds);
+  const significanceBadge = document.createElement("span");
+  significanceBadge.className = `badge significance-${significance.id}`;
+  significanceBadge.textContent = `${significance.label} significance`;
+  meta.append(where, era, badge, significanceBadge);
 
   const callout = document.createElement("div");
   callout.className = "callout";
@@ -512,7 +522,8 @@ function renderDetail(place) {
     deepBtn.addEventListener("click", () => openDeep(place.id));
   }
 
-  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(refs ? [refs] : []));
+  const timeline = timelineSection(place);
+  detailEl.append(back, ...(photo ? [photo] : []), title, italian, meta, ...(deepBtn ? [deepBtn] : []), ...(saintRow ? [saintRow] : []), toggle, ...blocks, ...(timeline ? [timeline] : []), ...(refs ? [refs] : []));
   detailEl.hidden = false;
   listEl.hidden = true;
   toolsEl.hidden = true;
@@ -521,6 +532,33 @@ function renderDetail(place) {
   saintsEl.hidden = true;
   detailEl.scrollTop = 0;
   document.title = `${place.name} — Loci Sacri`;
+}
+
+function timelineSection(place) {
+  const events = historyEvents.filter((event) => event.places.includes(place.id));
+  if (!events.length) return null;
+  const section = document.createElement("section");
+  section.className = "place-timeline";
+  const heading = document.createElement("h3");
+  heading.textContent = "Church History timeline";
+  const intro = document.createElement("p");
+  intro.textContent = "Moments in the Church’s history connected to this place.";
+  section.append(heading, intro);
+  for (const event of events) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "place-timeline-event";
+    const year = document.createElement("span");
+    year.className = "timeline-event-year";
+    year.textContent = event.label;
+    const title = document.createElement("span");
+    title.className = "timeline-event-title";
+    title.textContent = event.title;
+    button.append(year, title);
+    button.addEventListener("click", () => openEvent(event.id));
+    section.append(button);
+  }
+  return section;
 }
 
 function clearSelection({ updateHash = true } = {}) {
@@ -1379,6 +1417,10 @@ function eventPoint(event) {
 }
 
 const historyIds = new Set(historyEvents.flatMap((event) => event.places).filter((id) => byId.has(id)));
+const significanceForEvent = (event) =>
+  event.places
+    .map((id) => significanceForPlace(id, historyIds))
+    .sort((a, b) => a.rank - b.rank)[0] || significanceTiers.local;
 const historyLayer = L.layerGroup();
 const historyMarkers = new Map();
 historyEvents.forEach((event) => {
@@ -1407,6 +1449,10 @@ function renderHistory() {
   const sub = document.createElement("p");
   sub.textContent = `${historyEvents.length} moments in the story of the Church in Italy, from the martyrdom of Peter to the election of Leo XIV, including the Crusades and the battles Italy remembers. Tap one to see it on the map.`;
   head.append(h, sub);
+  const tierKey = document.createElement("p");
+  tierKey.className = "significance-key";
+  tierKey.textContent = significanceTiers.order.map((id) => significanceTiers[id].keyText).join(" · ");
+  head.append(tierKey);
   histEl.append(head);
   for (const [key, name, span] of historyEras) {
     const events = historyEvents.filter((event) => event.era === key);
@@ -1449,6 +1495,11 @@ function historyCard(event) {
   const p = document.createElement("p");
   p.textContent = event.text;
   body.append(p);
+  const eventTier = significanceForEvent(event);
+  const tierNote = document.createElement("p");
+  tierNote.className = `hist-significance significance-${eventTier.id}`;
+  tierNote.textContent = `${eventTier.label} significance · ${eventTier.description}`;
+  body.append(tierNote);
   if (event.certainty === "tradition") {
     const tag = document.createElement("p");
     tag.className = "hist-note";
