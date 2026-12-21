@@ -200,6 +200,29 @@ button { cursor: pointer; }
   border-radius: 0;
 }
 
+.city-result-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 8px 10px;
+  margin: 0 4px;
+  border-bottom: 1px solid var(--line);
+  color: var(--burgundy);
+}
+
+.city-result-title {
+  font-family: var(--serif);
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.city-result-count {
+  color: var(--ink-soft);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
 .card:hover { background: rgba(255, 252, 246, 0.7); }
 
 .card[aria-current="true"] {
