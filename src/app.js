@@ -51,8 +51,10 @@ function haystack(place) {
       place.italianName,
       place.city,
       place.region,
+      place.country,
       place.relic,
       place.summary,
+      place.where,
       place.saints.join(" "),
       (place.aliases || []).join(" "),
     ].join(" ")
@@ -94,7 +96,11 @@ function fillRegions() {
 }
 
 function renderList() {
-  const items = filtered();
+  const query = fold(state.query.trim());
+  const cityName = query
+    ? places.find((place) => fold(place.city) === query)?.city
+    : null;
+  const items = filtered().filter((place) => !cityName || fold(place.city) === query);
   const kindLabel = state.kind === "all" ? "" : kindLabels[state.kind];
   const regionLabel = state.region === "all" ? "" : state.region;
   const bits = [`${items.length} ${items.length === 1 ? "place" : "places"}`];
@@ -127,6 +133,21 @@ function renderList() {
     empty.append(text, clear);
     listEl.append(empty);
     return;
+  }
+
+  if (cityName) {
+    const heading = document.createElement("div");
+    heading.className = "city-result-heading";
+    heading.setAttribute("role", "heading");
+    heading.setAttribute("aria-level", "2");
+    const title = document.createElement("span");
+    title.className = "city-result-title";
+    title.textContent = cityName;
+    const count = document.createElement("span");
+    count.className = "city-result-count";
+    count.textContent = `${items.length} ${items.length === 1 ? "location" : "locations"}`;
+    heading.append(title, count);
+    listEl.append(heading);
   }
 
   for (const place of items) {
