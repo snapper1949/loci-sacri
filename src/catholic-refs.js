@@ -2114,7 +2114,7 @@ export const historyCatholicRefs = {
 };
 
 const WIKIPEDIA = /(^|\\.)(wikipedia\\.org|wikimedia\\.org|wikidata\\.org|wikisource\\.org)$/i;
-const CHURCH_HOST = /(^|\\.)(chiesacattolica\\.it|beweb\\.chiesacattolica\\.it|diocesidifoligno\\.it)$/i;
+const CHURCH_HOST = /chiesacattolica\\.it|beweb\\.chiesacattolica\\.it|dioces|arcidioces|diocese|parrocchia|santuario|basilica|cattedrale|abbazia|vatican/i;
 const CATHOLIC_PUBLICATION = /newadvent\\.org|avvenire\\.it|catholicnewsagency\\.com|catholicculture\\.org/i;
 
 /** 0 = Holy See; 1 = official Catholic Church source; 2 = Catholic reference works and publications; 3 = Wikipedia; 4 = other. */
