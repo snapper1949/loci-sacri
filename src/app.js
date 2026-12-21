@@ -229,7 +229,12 @@ function figureFor(photo, alt, extraClass = "", label = "Photo") {
 /** A references list with Catholic sources first, under two small headings. */
 function refLists(refs) {
   const sorted = catholicFirst(refs);
-  const groups = [["Catholic sources", sorted.filter((r) => catholicRank(r) < 3)], ["Other sources", sorted.filter((r) => catholicRank(r) === 3)]];
+  const groups = [
+    ["Official Catholic Church sources", sorted.filter((r) => catholicRank(r) < 2)],
+    ["Catholic reference works and publications", sorted.filter((r) => catholicRank(r) === 2)],
+    ["Wikipedia", sorted.filter((r) => catholicRank(r) === 3)],
+    ["Other sources", sorted.filter((r) => catholicRank(r) === 4)],
+  ];
   const nodes = [];
   for (const [name, list] of groups) {
     if (!list.length) continue;

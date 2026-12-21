@@ -827,6 +827,10 @@ export const placeCatholicRefs = {
    "https://www.newadvent.org/cathen/04006a.htm"
   ]
  ],
+ "cathedral-foligno": [
+  ["Diocese of Foligno: Cathedral of San Feliciano", "https://www.diocesidifoligno.it/wd-territorio-diocesi/zona-pastorale-citta/"],
+  ["BeWeB (Italian Episcopal Conference): Cathedral of San Feliciano", "https://www.beweb.chiesacattolica.it/cattedrali/cattedrale/709/Chiesa%2Bdi%2BSan%2BFeliciano"]
+ ],
  "angela-foligno": [
   [
    "Catholic Encyclopedia (1913): Angela of Foligno, Blessed",
@@ -2109,16 +2113,19 @@ export const historyCatholicRefs = {
  ]
 };
 
-const SECULAR = /(^|\.)(wikipedia\.org|wikimedia\.org|wikidata\.org|wikisource\.org|openstreetmap\.org|arcgis\.com|gutenberg\.org|scientificamerican\.com|hymnary\.org|primematters\.com|religionunplugged\.com|bluffton\.edu|imss\.fi\.it|ancient-history-sites\.com|sassidimatera\.it|stnicholascenter\.org|ccel\.org|bresciamusei\.com|sudtirol\.com|gardatourism\.it|umbriatourism\.it|turismoroma\.it|turismopadova\.it|bolognawelcome\.com|visitschio\.it|turismotorino\.org|beniculturali\.it|cultura\.gov\.it)$|(^|\.)comune\.|^turismo\./;
+const WIKIPEDIA = /(^|\\.)(wikipedia\\.org|wikimedia\\.org|wikidata\\.org|wikisource\\.org)$/i;
+const CHURCH_HOST = /chiesacattolica\\.it|beweb\\.chiesacattolica\\.it|dioces|arcidioces|diocese|parrocchia|santuario|basilica|cattedrale|abbazia|vatican/i;
+const CATHOLIC_PUBLICATION = /newadvent\\.org|avvenire\\.it|catholicnewsagency\\.com|catholicculture\\.org/i;
 
-/** 0 = Holy See (vatican.va, Vatican News and other .va sites), 1 = official shrine, diocese and order sites, Catholic press, Douay-Rheims, 2 = Catholic Encyclopedia (1913), 3 = other sources. */
+/** 0 = Holy See; 1 = official Catholic Church source; 2 = Catholic reference works and publications; 3 = Wikipedia; 4 = other. */
 export function catholicRank([label, href]) {
   let host = "";
-  try { host = new URL(href).hostname.replace(/^www\./, ""); } catch { return 3; }
-  if (/(^|\.)va$/.test(host)) return 0;
-  if (host === "newadvent.org") return 2;
-  if (/Douay/i.test(label + href)) return 1;
-  return SECULAR.test(host) ? 3 : 1;
+  try { host = new URL(href).hostname.replace(/^www\\./, ""); } catch { return 4; }
+  if (/(^|\\.)va$/i.test(host)) return 0;
+  if (/^Official (Catholic Church )?website$/i.test(label) || CHURCH_HOST.test(host) || /(^|\\.)(diocese|archdiocese|parish|sanctuary|basilica)\\./i.test(host)) return 1;
+  if (CATHOLIC_PUBLICATION.test(host) || /Catholic Encyclopedia/i.test(label)) return 2;
+  if (WIKIPEDIA.test(host)) return 3;
+  return 4;
 }
 
 /** Catholic sources first (stable within each group), duplicates removed. */
