@@ -223,6 +223,49 @@ button { cursor: pointer; }
   white-space: nowrap;
 }
 
+.significance-universal { color: #6b4820; background: #efe0c4; border-color: #d8bf95; }
+.significance-regional { color: #4c5a42; background: #e5eadf; border-color: #c9d2bd; }
+.significance-local { color: #6f5c4c; background: #f0ebe4; border-color: #ddd2c4; }
+
+.significance-key {
+  margin: 12px 0 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.hist-significance {
+  padding: 8px 10px;
+  border-left: 3px solid currentColor;
+  font-size: 13px;
+}
+
+.place-timeline {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.place-timeline h3 { margin: 0 0 6px; font-family: var(--serif); }
+.place-timeline > p { color: var(--ink-soft); margin: 0 0 8px; }
+
+.place-timeline-event {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  padding: 10px 0;
+  text-align: left;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.place-timeline-event:hover { color: var(--burgundy); }
+.timeline-event-year { min-width: 76px; color: var(--ink-soft); font-size: 13px; }
+.timeline-event-title { font-family: var(--serif); }
+
 .card:hover { background: rgba(255, 252, 246, 0.7); }
 
 .card[aria-current="true"] {
