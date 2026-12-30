@@ -21154,12 +21154,7 @@ export const inDepth = {
       "begun 1847"
      ]
     ],
-    "photo": [
-     "Rome - Basilica of Saint Paul Outside the Walls, papal portrait medallions.jpg",
-     "SRP1998",
-     "CC BY 4.0",
-     "The colonnade and the band of papal portraits"
-    ],
+    "photos": [["Rome - Basilica of Saint Paul Outside the Walls, papal portrait medallions.jpg","SRP1998","CC BY 4.0","The colonnade and the band of papal portraits"],["Rome - Basilica of Saint Paul Outside the Walls, nave.jpg","SRP1998","CC BY 4.0","The nave looking toward the papal altar, triumphal arch, and apse",{"position":"50% 50%"}],["Rome - Basilica of Saint Paul Outside the Walls, nave and ceiling.jpg","SRP1998","CC BY 4.0","The gilded coffered ceiling and rows of papal portraits above the colonnades",{"position":"50% 50%"}]],
     "where": "In the central nave, walking toward the altar.",
     "see": "A forest of grey granite columns under a gilded ceiling, the light soft through alabaster, and the popes looking down from their gold medallions.",
     "look": [
