@@ -5,7 +5,7 @@
  * Wikidata/Wikipedia requests always go to the network (tiles fall back to the browser's own cache).
  * Bump VERSION whenever app files change.
  */
-const VERSION = "2026-12-20-16";
+const VERSION = "2026-12-30-gallery-framing";
 const SHELL = `shell-${VERSION}`;
 const MEDIA = "media-v1";
 const SHELL_FILES = [
@@ -26,6 +26,7 @@ const SHELL_FILES = [
   "src/trip.js",
   "src/trip-places.js",
   "src/history.js",
+  "src/significance.js",
   "src/saints.js",
   "src/indepth.js",
   "src/trip-visit.js",
