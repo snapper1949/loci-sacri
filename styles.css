@@ -1443,3 +1443,9 @@ button { cursor: pointer; }
     outline-offset: -1px;
   }
 }
+
+/* Visible frame on each location gallery; the mat appears around full images. */
+.deep .deep-location-gallery .photo-frame {
+  outline: 1px solid var(--gold);
+  outline-offset: -1px;
+}
