@@ -2050,8 +2050,17 @@ function renderDeep(id) {
       frame.className = "deep-gallery-frame";
       let photoIndex = 0;
       const paintPhoto = () => {
-        const [file, by, license, caption] = chapterPhotos[photoIndex];
+        const [file, by, license, caption, framing = {}] = chapterPhotos[photoIndex];
         const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
+        if (fig) {
+          const img = fig.querySelector("img");
+          if (img) {
+            img.style.setProperty("--deep-photo-position", framing.position || "center top");
+            img.style.setProperty("--deep-photo-mobile-position", framing.mobilePosition || framing.position || "center top");
+            img.style.setProperty("--deep-photo-fit", framing.fit === "contain" ? "contain" : "cover");
+            img.style.setProperty("--deep-photo-mobile-fit", (framing.mobileFit || framing.fit) === "contain" ? "contain" : "cover");
+          }
+        }
         if (fig && caption) fig.querySelector("figcaption").prepend(document.createTextNode(`${caption}. `));
         frame.replaceChildren(...(fig ? [fig] : []));
         gallery.setAttribute("aria-label", `Photo ${photoIndex + 1} of ${chapterPhotos.length} for ${ch.title}`);
