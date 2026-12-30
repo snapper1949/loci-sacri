@@ -2053,6 +2053,8 @@ function renderDeep(id) {
         const [file, by, license, caption, framing = {}] = chapterPhotos[photoIndex];
         const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
         if (fig) {
+          fig.classList.toggle("deep-photo-matted", framing.fit === "contain");
+          fig.classList.toggle("deep-photo-mobile-matted", (framing.mobileFit || framing.fit) === "contain");
           const img = fig.querySelector("img");
           if (img) {
             img.style.setProperty("--deep-photo-position", framing.position || "center top");
