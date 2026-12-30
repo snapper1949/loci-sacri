@@ -1097,8 +1097,8 @@ button { cursor: pointer; }
 .saint-thumb {
   width: 64px;
   height: 80px;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: var(--deep-photo-fit, cover);
+  object-position: var(--deep-photo-position, center top);
   border-radius: 4px;
   background: var(--paper-deep);
 }
@@ -1412,3 +1412,34 @@ button { cursor: pointer; }
 
 /* Filtered saint cards stay hidden even when they have thumbnail styling. */
 .saint-card[hidden] { display: none; }
+
+/* Individual gallery framing can differ on narrow screens. */
+@media (max-width: 860px) {
+  .deep .photo.deep-photo .photo-frame img {
+    object-fit: var(--deep-photo-mobile-fit, var(--deep-photo-fit, cover));
+    object-position: var(--deep-photo-mobile-position, var(--deep-photo-position, center top));
+  }
+}
+
+/* A quiet geometric mat preserves the complete subject in uncropped images. */
+.deep-photo {
+  --gallery-mat-pattern:
+    repeating-linear-gradient(45deg, transparent 0 13px, rgba(154, 115, 64, 0.07) 13px 14px),
+    repeating-linear-gradient(-45deg, transparent 0 13px, rgba(154, 115, 64, 0.07) 13px 14px);
+}
+@media (min-width: 861px) {
+  .deep .photo.deep-photo-matted .photo-frame {
+    background-color: var(--paper-deep);
+    background-image: var(--gallery-mat-pattern);
+    outline: 1px solid var(--gold);
+    outline-offset: -1px;
+  }
+}
+@media (max-width: 860px) {
+  .deep .photo.deep-photo-mobile-matted .photo-frame {
+    background-color: var(--paper-deep);
+    background-image: var(--gallery-mat-pattern);
+    outline: 1px solid var(--gold);
+    outline-offset: -1px;
+  }
+}
