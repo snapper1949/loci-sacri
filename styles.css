@@ -1097,8 +1097,8 @@ button { cursor: pointer; }
 .saint-thumb {
   width: 64px;
   height: 80px;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: var(--deep-photo-fit, cover);
+  object-position: var(--deep-photo-position, center top);
   border-radius: 4px;
   background: var(--paper-deep);
 }
@@ -1412,3 +1412,11 @@ button { cursor: pointer; }
 
 /* Filtered saint cards stay hidden even when they have thumbnail styling. */
 .saint-card[hidden] { display: none; }
+
+/* Individual gallery framing can differ on narrow screens. */
+@media (max-width: 860px) {
+  .deep .photo.deep-photo .photo-frame img {
+    object-fit: var(--deep-photo-mobile-fit, var(--deep-photo-fit, cover));
+    object-position: var(--deep-photo-mobile-position, var(--deep-photo-position, center top));
+  }
+}
