@@ -1907,6 +1907,15 @@ const deepEl = document.getElementById("deep");
 let deepId = null;
 let deepMap = null;
 
+function galleryImageFit(width, height, requested) {
+  if (requested === "contain" || requested === "cover") return requested;
+  if (!width || !height) return "contain";
+  const ratio = width / height;
+  const frameRatio = 3 / 2;
+  const croppedFraction = 1 - Math.min(ratio, frameRatio) / Math.max(ratio, frameRatio);
+  return croppedFraction > 0.15 ? "contain" : "cover";
+}
+
 function renderDeep(id) {
   const page = deepPage(id);
   deepEl.replaceChildren();
@@ -2044,7 +2053,7 @@ function renderDeep(id) {
     const chapterPhotos = ch.photos || (ch.photo ? [ch.photo] : []);
     if (chapterPhotos.length) {
       const gallery = document.createElement("div");
-      gallery.className = "deep-gallery";
+      gallery.className = page.guide ? "deep-gallery" : "deep-gallery deep-location-gallery";
       gallery.setAttribute("aria-label", `Photos for ${ch.title}`);
       const frame = document.createElement("div");
       frame.className = "deep-gallery-frame";
@@ -2053,14 +2062,20 @@ function renderDeep(id) {
         const [file, by, license, caption, framing = {}] = chapterPhotos[photoIndex];
         const fig = figureFor(commonsCredit([file, by, license], 1400), caption || ch.title, "deep-photo");
         if (fig) {
-          fig.classList.toggle("deep-photo-matted", framing.fit === "contain");
-          fig.classList.toggle("deep-photo-mobile-matted", (framing.mobileFit || framing.fit) === "contain");
           const img = fig.querySelector("img");
           if (img) {
             img.style.setProperty("--deep-photo-position", framing.position || "center top");
             img.style.setProperty("--deep-photo-mobile-position", framing.mobilePosition || framing.position || "center top");
-            img.style.setProperty("--deep-photo-fit", framing.fit === "contain" ? "contain" : "cover");
-            img.style.setProperty("--deep-photo-mobile-fit", (framing.mobileFit || framing.fit) === "contain" ? "contain" : "cover");
+            const applyFraming = () => {
+              const desktopFit = galleryImageFit(img.naturalWidth, img.naturalHeight, framing.fit || (page.guide ? "cover" : null));
+              const mobileFit = galleryImageFit(img.naturalWidth, img.naturalHeight, framing.mobileFit || framing.fit || (page.guide ? "cover" : null));
+              img.style.setProperty("--deep-photo-fit", desktopFit);
+              img.style.setProperty("--deep-photo-mobile-fit", mobileFit);
+              fig.classList.toggle("deep-photo-matted", desktopFit === "contain");
+              fig.classList.toggle("deep-photo-mobile-matted", mobileFit === "contain");
+            };
+            img.addEventListener("load", applyFraming, { once: true });
+            applyFraming();
           }
         }
         if (fig && caption) fig.querySelector("figcaption").prepend(document.createTextNode(`${caption}. `));
