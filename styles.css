@@ -1420,3 +1420,26 @@ button { cursor: pointer; }
     object-position: var(--deep-photo-mobile-position, var(--deep-photo-position, center top));
   }
 }
+
+/* A quiet geometric mat preserves the complete subject in uncropped images. */
+.deep-photo {
+  --gallery-mat-pattern:
+    repeating-linear-gradient(45deg, transparent 0 13px, rgba(154, 115, 64, 0.07) 13px 14px),
+    repeating-linear-gradient(-45deg, transparent 0 13px, rgba(154, 115, 64, 0.07) 13px 14px);
+}
+@media (min-width: 861px) {
+  .deep .photo.deep-photo-matted .photo-frame {
+    background-color: var(--paper-deep);
+    background-image: var(--gallery-mat-pattern);
+    outline: 1px solid var(--gold);
+    outline-offset: -1px;
+  }
+}
+@media (max-width: 860px) {
+  .deep .photo.deep-photo-mobile-matted .photo-frame {
+    background-color: var(--paper-deep);
+    background-image: var(--gallery-mat-pattern);
+    outline: 1px solid var(--gold);
+    outline-offset: -1px;
+  }
+}
