@@ -1237,9 +1237,10 @@ function renderTrip() {
     const title = document.createElement("button");
     title.type = "button";
     title.className = "trip-city-title";
-    title.setAttribute("aria-expanded", "true");
+    title.setAttribute("aria-expanded", "false");
     const content = document.createElement("div");
     content.className = "trip-city-content";
+    content.hidden = true;
     content.id = `trip-stop-content-${stop.id}`;
     title.setAttribute("aria-controls", content.id);
     title.innerHTML = `<span class="trip-num">${i + 1}</span>`;
@@ -1803,6 +1804,8 @@ function setMode(mode, { updateHash = true } = {}) {
   if (mode === "saints" && !saintsEl.childElementCount) renderSaints();
   if (mode === "trip") {
     if (!tripEl.childElementCount) renderTrip();
+    setTripStopsCollapsed(true);
+    tripEl.querySelectorAll("details").forEach((section) => { section.open = false; });
     tripLayer.addTo(map);
   } else {
     map.removeLayer(tripLayer);
