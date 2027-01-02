@@ -21,16 +21,42 @@
           "1460"
         ]
       ],
-      "photo": [
-        "Todi - S.Fortunato.jpg",
-        "gaspa",
-        "CC BY 2.0",
-        "San Fortunato, Todi"
-      ],
       "part": {
         "title": "Before You Go",
         "intro": "A Gothic Franciscan church with the tomb of Jacopone da Todi."
-      }
+      },
+      "photos": [
+        [
+          "Todi - S.Fortunato.jpg",
+          "gaspa",
+          "CC BY 2.0",
+          "San Fortunato above its broad staircase",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Il Tempio di San Fortunato a Todi.jpg",
+          "Manne1409",
+          "CC0",
+          "The church and the historic town of Todi",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "20130517 182258 Chiostro di San Fortunato.jpg",
+          "Patriziabizzarri",
+          "CC BY-SA 3.0",
+          "The former Franciscan cloister",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ]
+      ]
     },
     {
       "id": "portal",
@@ -43,15 +69,37 @@
         "title": "The Walk",
         "intro": "Through the portal, past Masolino’s Madonna, down to the crypt."
       },
-      "photo": [
-        "Todi, Chiesa di San Fortunato 03.jpg",
-        "Parsifall",
-        "CC BY 4.0",
-        "The Gothic central portal of San Fortunato, Todi",
-        {
-          "fit": "contain",
-          "mobileFit": "contain"
-        }
+      "photos": [
+        [
+          "Todi, Chiesa di San Fortunato 03.jpg",
+          "Parsifall",
+          "CC BY 4.0",
+          "The Gothic central portal",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi022.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "The Virgin of the Annunciation beside the portal",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi023.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "The Angel Gabriel beside the portal",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ]
       ]
     },
     {
@@ -60,6 +108,38 @@
       "title": "Masolino’s Madonna",
       "paras": [
         "In the third chapel on the right is a fresco fragment of the Madonna and Child with angels painted in 1432 by Masolino da Panicale. The sixth chapel, of St. Francis, has frescoes from about 1340 by a follower of Giotto."
+      ],
+      "photos": [
+        [
+          "Todi, Chiesa di San Fortunato 07.jpg",
+          "Parsifall",
+          "CC BY 4.0",
+          "A fifteenth-century Madonna and Child in San Fortunato",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi032.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "Fourteenth-century frescoes in the Chapel of the Crucifixion",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi039.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "The medieval fresco of St. Francis",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ]
       ]
     },
     {
@@ -80,7 +160,39 @@
           "Douay-Rheims (Challoner), Matthew",
           "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
         ]
-      }
+      },
+      "photos": [
+        [
+          "Todi San Fortunato Cripta Tomba Iacopone P1200372.JPG",
+          "Crompippo",
+          "CC BY-SA 4.0",
+          "The tomb of Jacopone da Todi",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi036.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "The sarcophagus of Todi’s patron saints",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi037.jpg",
+          "Georges Jansoone (JoJan)",
+          "CC BY 3.0",
+          "The memorial to Jacopone in the crypt",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ]
+      ]
     },
     {
       "id": "visit",
@@ -92,7 +204,39 @@
       "part": {
         "title": "Plan Your Visit",
         "intro": ""
-      }
+      },
+      "photos": [
+        [
+          "22 Chiesa di San Fortunato, Piazza Umberto I (Todi), des de la Via Augusto Ciuffelli.jpg",
+          "Enric",
+          "CC BY-SA 4.0",
+          "Approaching San Fortunato from Via Augusto Ciuffelli",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Todi - Visita alla Chiesa di San Fortunato parte 5.jpg",
+          "Tinus70",
+          "CC BY-SA 4.0",
+          "The climb to the church",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ],
+        [
+          "Vista dalla Chiesa di San Fortunato Todi.jpg",
+          "Paola79",
+          "CC BY-SA 4.0",
+          "The view over Todi from San Fortunato",
+          {
+            "fit": "contain",
+            "mobileFit": "contain"
+          }
+        ]
+      ]
     }
   ],
   "refs": [
