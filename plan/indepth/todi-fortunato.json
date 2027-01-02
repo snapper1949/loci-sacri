@@ -1,0 +1,112 @@
+{
+  "id": "todi-fortunato",
+  "title": "San Fortunato, Todi",
+  "intro": "A pilgrim’s visit to San Fortunato in Todi and the tomb of Jacopone.",
+  "chapters": [
+    {
+      "id": "story",
+      "kicker": "Why here",
+      "title": "The Franciscans of Todi",
+      "paras": [
+        "San Fortunato stands at the top of a broad flight of steps in Todi. A Romanesque church here was in existence before 1198, when Pope Innocent III consecrated an altar to St. Cassian. In June 1292 the commune decided to rebuild it in Gothic style for the Franciscans. Work stopped with the plague of 1348, resumed in the 15th century under Giovanni di Santuccio of Firenzuola, and ended with the upper front unfinished.",
+        "The church keeps relics of St. Fortunatus, a 6th-century bishop of Todi, and the tomb of the Franciscan poet Jacopone da Todi."
+      ],
+      "facts": [
+        [
+          "Rebuilding decided",
+          "June 1292"
+        ],
+        [
+          "Bell tower completed",
+          "1460"
+        ]
+      ],
+      "photo": [
+        "Todi - S.Fortunato.jpg",
+        "gaspa",
+        "CC BY 2.0",
+        "San Fortunato, Todi"
+      ],
+      "part": {
+        "title": "Before You Go",
+        "intro": "A Gothic Franciscan church with the tomb of Jacopone da Todi."
+      }
+    },
+    {
+      "id": "portal",
+      "kicker": "Portal",
+      "title": "The Gothic Portal",
+      "paras": [
+        "The central doorway (1415–1458) has richly carved spiral pilasters with leaves, animals, saints and apostles; the Angel Gabriel and the Virgin of the Annunciation at its sides are attributed to followers of Jacopo della Quercia. Two stone lions from the old Romanesque doorway are now holy-water stoups."
+      ],
+      "part": {
+        "title": "The Walk",
+        "intro": "Through the portal, past Masolino’s Madonna, down to the crypt."
+      },
+      "photo": [
+        "Todi, Chiesa di San Fortunato 03.jpg",
+        "Parsifall",
+        "CC BY 4.0",
+        "The Gothic central portal of San Fortunato, Todi",
+        {
+          "fit": "contain",
+          "mobileFit": "contain"
+        }
+      ]
+    },
+    {
+      "id": "nave",
+      "kicker": "Nave",
+      "title": "Masolino’s Madonna",
+      "paras": [
+        "In the third chapel on the right is a fresco fragment of the Madonna and Child with angels painted in 1432 by Masolino da Panicale. The sixth chapel, of St. Francis, has frescoes from about 1340 by a follower of Giotto."
+      ]
+    },
+    {
+      "id": "crypt",
+      "kicker": "Crypt",
+      "title": "The Tomb of Jacopone",
+      "paras": [
+        "In the crypt under the presbytery is a mausoleum with the remains of Jacopone da Todi, St. Cassian and other patron saints. Faenzone painted Jacopone’s face on the crypt wall."
+      ],
+      "where": "In the crypt under the presbytery.",
+      "pray": {
+        "note": "With Jacopone and the Franciscans of Todi.",
+        "title": "Matthew 5:3 (Douay-Rheims)",
+        "lines": [
+          "Blessed are the poor in spirit: for theirs is the kingdom of heaven."
+        ],
+        "src": [
+          "Douay-Rheims (Challoner), Matthew",
+          "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)/Matthew"
+        ]
+      }
+    },
+    {
+      "id": "visit",
+      "kicker": "Practical",
+      "title": "Visiting as a Pilgrim",
+      "paras": [
+        "San Fortunato is near Piazza del Popolo in Todi. Check opening hours before you go."
+      ],
+      "part": {
+        "title": "Plan Your Visit",
+        "intro": ""
+      }
+    }
+  ],
+  "refs": [
+    [
+      "Wikipedia (English): San Fortunato, Todi",
+      "https://en.wikipedia.org/wiki/San_Fortunato,_Todi"
+    ],
+    [
+      "Wikipedia (Italiano): Chiesa di San Fortunato (Todi)",
+      "https://it.wikipedia.org/wiki/Chiesa_di_San_Fortunato_(Todi)"
+    ],
+    [
+      "Douay-Rheims Bible (Challoner), Wikisource",
+      "https://en.wikisource.org/wiki/Bible_(Douay-Rheims,_Challoner)"
+    ]
+  ]
+}
